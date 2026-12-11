@@ -1,0 +1,179 @@
+{
+ "id": "test_043",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor 700",
+  "Release Date": "2026-11-27",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 23",
+   "Status": "Available. Released 2026, November 27"
+  },
+  "Body": {
+   "Dimensions": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+   "Weight": "211 g (7.44 oz)",
+   "Build": "Glass front, glass back, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak)",
+   "Size": "6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio)",
+   "Resolution": "1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+   "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+   "GPU": "Adreno 825"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA",
+   "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 9000 mAh",
+   "Charging": "80W wired 27W reverse wired"
+  },
+  "Misc": {
+   "Colors": "White, Dark blue, Blue, Pink",
+   "Models": "FAA-AN00",
+   "Price": "About 500 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor 700",
+  "విడుదల తేదీ": "2026-11-27",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, నవంబర్ 23",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, నవంబర్ 27"
+  },
+  "బాడీ": {
+   "కొలతలు": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+   "బరువు": "211 g (7.44 oz)",
+   "నిర్మాణం": "Glass front, glass back, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 1B రంగులు, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (స్థానిక HDR peak)",
+   "పరిమాణం": "6.57 inches, 106.2 cm 2 (~91.2% screen-to-body నిష్పత్తి)",
+   "రిజల్యూషన్": "1264 x 2728 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~458 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 17, MagicOS 11",
+   "చిప్‌సెట్": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+   "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+   "GPU": "Adreno 825"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ట్రిపుల్": "200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF",
+   "ఫీచర్లు": "Color spectrum sensor, LED flash, HDR, panorama",
+   "వీడియో": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm",
+   "ఫీచర్లు": "HDR",
+   "వీడియో": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "సౌండ్": {
+   "లౌడ్స్పీకర్": "అవును, stereo స్పీకర్లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA",
+   "పొజిషనింగ్": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+   "NFC": "అవును",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Po 9000 mAh",
+   "ఛార్జింగ్": "80W వైర్డ్ 27W రివర్స్ వైర్డ్"
+  },
+  "ఇతర": {
+   "రంగులు": "White, Dark blue, Blue, Pink",
+   "మోడల్స్": "FAA-AN00",
+   "ధర": "సుమారుగా 500 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"[[T12]], నవంబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T14]], నవంబర్ [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"నిర్మాణం\": \"Glass front, glass back, aluminum frame\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T20]] రంగులు, [[T21]] Vivid, [[T22]] (స్థానిక [[T23]] peak)\",\n  \"పరిమాణం\": \"[[T24]] screen-to-body నిష్పత్తి)\",\n  \"రిజల్యూషన్\": \"[[T25]] పిక్సెల్స్, [[T26]] నిష్పత్తి ([[T27]] సాంద్రత)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T28]]\": \"[[T29]]\",\n  \"చిప్‌సెట్\": \"[[T30]] Gen [[T31]]\",\n  \"[[T32]]\": \"Octa-core ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T36]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ట్రిపుల్\": \"[[T37]] (wide), [[T38]] (periscope telephoto), [[T39]] optical zoom [[T40]] (ultrawide), [[T41]]\",\n  \"ఫీచర్లు\": \"Color spectrum sensor, [[T42]] flash, [[T43]], panorama\",\n  \"వీడియో\": \"[[T44]], gyro-EIS, [[T45]]\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T46]] (wide), [[T47]]\",\n  \"ఫీచర్లు\": \"[[T48]]\",\n  \"వీడియో\": \"[[T49]], gyro-EIS\"\n },\n \"సౌండ్\": {\n  \"లౌడ్స్పీకర్\": \"అవును, stereo స్పీకర్లతో\",\n  \"[[T50]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T51]]\": \"[[T52]], dual-band, [[T53]] Direct\",\n  \"[[T54]]\": \"[[T55]] Adaptive, [[T56]] Lossless, [[T57]]\",\n  \"పొజిషనింగ్\": \"[[T58]]\",\n  \"[[T59]]\": \"అవును\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"[[T60]]\": \"[[T61]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Po [[T62]]\",\n  \"ఛార్జింగ్\": \"[[T63]] వైర్డ్ [[T64]] రివర్స్ వైర్డ్\"\n },\n \"ఇతర\": {\n  \"రంగులు\": \"White, Dark blue, Blue, Pink\",\n  \"మోడల్స్\": \"[[T65]]\",\n  \"ధర\": \"సుమారుగా [[T66]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1018,
+    "prompt_tokens": 1059,
+    "total_tokens": 2077,
+    "prompt_tokens_details": {
+     "cached_tokens": 233
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 46.99
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 67,
+  "restored": 67,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

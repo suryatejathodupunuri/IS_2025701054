@@ -1,0 +1,177 @@
+{
+ "id": "test_018",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "vivo iQOO Neo11 Ultra",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 2100",
+   "4G bands": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 18",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "Weight": "225 g or 230 g (7.94 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1440 x 3200 pixels, 20:9 ratio (~514 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, Origin OS 6.0",
+   "Chipset": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "Features": "Color spectrum sensor, LED flash, panorama, HDR",
+   "Video": "8K, 4K, 1080p; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.5, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9100 mAh",
+   "Charging": "100W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "V2573A",
+   "Price": "About 430 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "vivo iQOO Neo11 Ultra",
+  "रिलीज़ की तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 2100",
+   "4G बैंड": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G बैंड": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, अगस्त 18",
+   "स्थिति": "उपलब्ध। रिलीज़ 2026, अगस्त 18"
+  },
+  "बॉडी": {
+   "आयाम": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "वजन": "225 g या 230 g (7.94 oz)",
+   "बनावट": "ग्लास फ्रंट, एल्युमीनियम फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 1B रंग, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)",
+   "आकार": "6.83 inches, 112.6 cm 2 (~90.8% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1440 x 3200 पिक्सल, 20:9 अनुपात (~514 ppi घनत्व)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, ओरिजिन OS 6.0",
+   "चिपसेट": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "डुअल": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "विशेषताएं": "कलर स्पेक्ट्रम सेंसर, LED फ्लैश, पैनोरमा, HDR",
+   "वीडियो": "8K, 4K, 1080p; gyro-EIS, OIS"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "16 MP, f/2.5, (wide)",
+   "वीडियो": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "लउडस्पीकर": "हाँ, स्टीरियो स्पीकर्स के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "पोजीशनिंग": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर": "फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, प्रॉक्सिमिटी, जाइरो, कंपास"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 9100 mAh",
+   "चार्जिंग": "100W वायर्ड रिवर्स वायर्ड"
+  },
+  "विविध": {
+   "रंग": "Black, White, Blue",
+   "मॉडल": "V2573A",
+   "कीमत": "लगभग 430 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T12]], अगस्त [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ [[T14]], अगस्त [[T15]]\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]] या [[T18]]\",\n  \"बनावट\": \"ग्लास फ्रंट, एल्युमीनियम फ्रेम\",\n  \"[[T19]]\": \"[[T20]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T21]] रंग, [[T22]] (typ), [[T23]] (peak)\",\n  \"आकार\": \"[[T24]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T25]] पिक्सल, [[T26]] अनुपात ([[T27]] घनत्व)\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"[[T28]]\": \"[[T29]], ओरिजिन [[T30]]\",\n  \"चिपसेट\": \"[[T31]]\",\n  \"[[T32]]\": \"Octa-core ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"[[T36]]\"\n },\n \"मुख्य कैमरा\": {\n  \"डुअल\": \"[[T37]] (wide), [[T38]], (ultrawide)\",\n  \"विशेषताएं\": \"कलर स्पेक्ट्रम सेंसर, [[T39]] फ्लैश, पैनोरमा, [[T40]]\",\n  \"वीडियो\": \"[[T41]]; gyro-EIS, [[T42]]\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"[[T43]], (wide)\",\n  \"वीडियो\": \"[[T44]]\"\n },\n \"ध्वनि\": {\n  \"लउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर्स के साथ\",\n  \"[[T45]] जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"[[T46]]\": \"[[T47]], dual-band\",\n  \"[[T48]]\": \"[[T49]]\",\n  \"पोजीशनिंग\": \"[[T50]]\",\n  \"[[T51]]\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T52]]\": \"[[T53]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, प्रॉक्सिमिटी, जाइरो, कंपास\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion [[T54]]\",\n  \"चार्जिंग\": \"[[T55]] वायर्ड रिवर्स वायर्ड\"\n },\n \"विविध\": {\n  \"रंग\": \"Black, White, Blue\",\n  \"मॉडल\": \"[[T56]]\",\n  \"कीमत\": \"लगभग [[T57]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 869,
+    "prompt_tokens": 983,
+    "total_tokens": 1852,
+    "prompt_tokens_details": {
+     "cached_tokens": 219
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 40.34
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 58,
+  "restored": 58,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

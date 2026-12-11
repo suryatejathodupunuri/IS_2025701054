@@ -1,0 +1,173 @@
+{
+ "id": "test_040",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "ZEED Z-Pro Plus",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "167.9 x 77.9 x 8.5 mm (6.61 x 3.07 x 0.33 in)",
+   "Weight": "206 g (7.27 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 500 nits (typ), 600 nits (HBM)",
+   "Size": "6.75 inches, 110.0 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+   "Protection": "Oleophobic coating"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Mediatek Dimensity 6300 (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "48 MP, f/1.8, (wide), 1/2.0\", PDAF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+   "Type": "Li-Po 6000 mAh",
+   "Charging": "18W wired, PD2.0, QC3.0"
+  },
+  "Misc": {
+   "Colors": "Black, Blue, Red, Green, Orange",
+   "SAR": "1.30 W/kg (head) 1.49 W/kg (body)",
+   "Price": "About 360 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "ZEED Z-Pro Plus",
+  "రిలీజ్ తేదీ": "2026-11-03",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్స్": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G బ్యాండ్స్": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "స్పీడ్": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటన": "2026, నవంబర్ 03",
+   "స్థితి": "పొందవచ్చు. 2026, నవంబర్ 03 విడుదలైంది"
+  },
+  "బాడీ": {
+   "పరిమాణాలు": "167.9 x 77.9 x 8.5 mm (6.61 x 3.07 x 0.33 in)",
+   "భారం": "206 g (7.27 oz)",
+   "నిర్మాణం": "గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డైస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 500 nits (typ), 600 nits (HBM)",
+   "సైజు": "6.75 inches, 110.0 cm 2 (~84.1% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+   "ప్రొటెక్షన్": "Oleophobic coating"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 6300 (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (dedicated slot)",
+   "అంతర్గత": "128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఏక": "48 MP, f/1.8, (wide), 1/2.0\", PDAF",
+   "విశేషాలు": "LED flash, HDR, panorama",
+   "వీడియో": "1440p@30fps, 1080p@30/60fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "ఏక": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "విశేషాలు": "HDR",
+   "వీడియో": "1440p@30fps, 1080p@30/60fps"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "బ్లూటూత్": "5.2, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "రేడియో": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "Fingerprint (వైపున ఉన్నది), accelerometer, proximity"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 6000 mAh",
+   "చార్జింగ్": "18W wired, PD2.0, QC3.0"
+  },
+  "అదనపు": {
+   "రంగులు": "నిల్లు, నీలం, ఎరుపు, ఆకుపచ్చ, నారింజ",
+   "SAR": "1.30 W/kg (head) 1.49 W/kg (body)",
+   "వీలు": "సుమారుగా 360 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"ZEED Z-Pro Plus\",\n \"రిలీజ్ తేదీ\": \"2026-11-03\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G బ్యాండ్స్\": \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43\",\n  \"5G బ్యాండ్స్\": \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA\",\n  \"స్పీడ్\": \"HSPA, LTE, 5G\"\n },\n \"లాంచ్\": {\n  \"ప్రకటన\": \"2026, నవంబర్ 03\",\n  \"స్థితి\": \"పొందవచ్చు. 2026, నవంబర్ 03 విడుదలైంది\"\n },\n \"బాడీ\": {\n  \"పరిమాణాలు\": \"167.9 x 77.9 x 8.5 mm (6.61 x 3.07 x 0.33 in)\",\n  \"భారం\": \"206 g (7.27 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డైస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz, 500 nits (typ), 600 nits (HBM)\",\n  \"సైజు\": \"6.75 inches, 110.0 cm 2 (~84.1% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1600 pixels, 20:9 ratio (~260 ppi density)\",\n  \"ప్రొటెక్షన్\": \"Oleophobic coating\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Mediatek Dimensity 6300 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (dedicated slot)\",\n  \"అంతర్గత\": \"128GB 8GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ఏక\": \"48 MP, f/1.8, (wide), 1/2.0\\\", PDAF\",\n  \"విశేషాలు\": \"LED flash, HDR, panorama\",\n  \"వీడియో\": \"1440p@30fps, 1080p@30/60fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"ఏక\": \"8 MP, f/2.0, (wide), 1/4.0\\\"\",\n  \"విశేషాలు\": \"HDR\",\n  \"వీడియో\": \"1440p@30fps, 1080p@30/60fps\"\n },\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\",\n  \"బ్లూటూత్\": \"5.2, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"FM radio\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"Fingerprint (వైపున ఉన్నది), accelerometer, proximity\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 6000 mAh\",\n  \"చార్జింగ్\": \"18W wired, PD2.0, QC3.0\"\n },\n \"అదనపు\": {\n  \"రంగులు\": \"నిల్లు, నీలం, ఎరుపు, ఆకుపచ్చ, నారింజ\",\n  \"SAR\": \"1.30 W/kg (head) 1.49 W/kg (body)\",\n  \"వీలు\": \"సుమారుగా 360 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object only.\n    *   **Constraints:**\n        *   Exact same nesting, number of sections, and fields in the same order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words that have no good Telugu equivalent into Telugu script.\n        *   No explanations or markdown, output only the JSON.\n\n2.  **Analyze the Source Data:**\n    *   It's a structured JSON table representing phone specs (ZEED Z-Pro Plus).\n    *   Keys: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Values contain technical specs (dimensions, frequencies, resolutions, etc.).\n\n3.  **Translation Strategy:**\n    *   **Keys (Section Names & Field Names):** Translate to Telugu.\n        *   \"Mobile Name\" -> \"మొబైల్ పేరు\" or \"మొబైల్ నామం\" (Mobile Name is common enough, but \"మొబైల్ పేరు\" is natural). Let's use \"మొబైల్ పేరు\".\n        *   \"Release Date\" -> \"మోడల్ విడుదల తేదీ\" or \"రిలీజ్ తేదీ\". \"రిలీజ్ తేదీ\" is common in tech context, but \"విడుదల తేదీ\" is more formal. Let's stick to standard tech usage: \"రిలీజ్ తేదీ\".\n        *   \"Network\" -> \"నెట్‌వర్క్\".\n        *   \"Technology\" -> \"టెక్నాలజీ\" or \"సాంకేతికత\". \"టెక్నాలజీ\" is widely understood.\n        *   \"2G bands\" -> \"2G బ్యాండ్స్\".\n        *   \"3G bands\" -> \"3G బ్యాండ్స్\".\n        *   \"4G bands\" -> \"4G బ్యాండ్స్\".\n        *   \"5G bands\" -> \"5G బ్యాండ్స్\".\n        *   \"Speed\" -> \"గతి\" or \"స్పీడ్\". \"స్పీడ్\" is common.\n        *   \"Launch\" -> \"లాంచ్\" or \"విడుదల\". \"లాంచ్\" is common in tech.\n        *   \"Announced\" -> \"ప్రకటన\" or \"అధికారిక ప్రకటన\". \"ప్రకటన తేదీ\". Let's keep it simple: \"ప్రకటన\".\n        *   \"Status\" -> \"స్థితి\" or \"స్టేటస్\". \"స్థితి\".\n        *   \"Body\" -> \"బాడీ\" or \"కాష్\". \"బాడీ\" is common.\n        *   \"Dimensions\" -> \"పరిమాణాలు\".\n        *   \"Weight\" -> \"భారం\" or \"వెయిట్\". \"భారం\".\n        *   \"Build\" -> \"నిర్మాణం\".\n        *   \"SIM\" -> \"SIM\". (Usually kept as SIM).\n        *   \"Display\" -> \"డైస్ప్లే\" or \"తెర\". \"డైస్ప్లే\".\n        *   \"Type\" -> \"రకం\".\n        *   \"Size\" -> \"సైజు\".\n        *   \"Resolution\" -> \"రిజల్యూషన్\".\n        *   \"Protection\" -> \"రిక్షణం\" or \"ప్రొటెక్షన్\". \"ప్రొటెక్షన్\".\n        *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\".\n        *   \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\" or \"OS\". Usually kept as OS in tech specs, but instruction says translate field names. Let's translate \"ఆపరేటింగ్ సిస్టమ్\" or \"OS\". Given the constraint on acronyms, \"OS\" is an acronym. But \"OS\" is the field name. Let's translate it to \"ఆపరేటింగ్ సిస్టమ్\". Actually, in Telugu tech context, \"OS\" is often kept. But strict translation suggests \"ఆపరేటింగ్ సిస్టమ్\". I will use \"ఆపరేటింగ్ సిస్టమ్\".\n        *   \"Chipset\" -> \"చిప్‌సెట్\".\n        *   \"CPU\" -> \"CPU\" (Acronym/Keep). Wait, instruction says \"Keep... standard technical acronyms... exactly as in the source\". So \"CPU\" stays \"CPU\".\n        *   \"GPU\" -> \"GPU\".\n        *   \"Memory\" -> \"మెమరీ\" or \"మెమరీ\".\n        *   \"Card slot\" -> \"కార్డ్ స్లాట్\".\n        *   \"Internal\" -> \"అంతర్గత\".\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n        *   \"Single\" -> \"ఏకా\".\n        *   \"Features\" -> \"వ్యవస్థలు\" or \"సౌకర్యాలు\". \"విశేషాలు\".\n        *   \"Video\" -> \"వీడియో\".\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n        *   \"Sound\" -> \"సౌండ్\" or \"ధ్వని\". \"ధ్వని\".\n        *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n        *   \"3.5mm jack\" -> \"3.5mm జాక్\".\n        *   \"Comms\" -> \"సంవర్గాలు\" or \"కమ్యూనికేషన్\". \"కమ్యూనికేషన్\".\n        *   \"WLAN\" -> \"WLAN\". (Acronym).\n        *   \"Bluetooth\" -> \"బ్లూటూత్\".\n        *   \"Positioning\" -> \"స్థానీయం\" or \"పొజిషనింగ్\". \"పొజిషనింగ్\".\n        *   \"NFC\" -> \"NFC\".\n        *   \"Radio\" -> \"రేడియో\".\n        *   \"USB\" -> \"USB\".\n        *   \"Features\" -> \"విశేషాలు\".\n        *   \"Sensors\" -> \"సెన్సార్లు\".\n        *   \"Battery\" -> \"బ్యాటరీ\".\n        *   \"Type\" -> \"రకం\".\n        *   \"Charging\" -> \"చార్జింగ్\".\n        *   \"Misc\" -> \"అదనపు\" or \"మిస్క్\". \"అదనపు\".\n        *   \"Colors\" -> \"రంగులు\".\n        *   \"SAR\" -> \"SAR\".\n        *   \"Price\" -> \"వില\" or \"ద్రవ్యరాశి\". \"వില\".\n\n    *   **Values:**\n        *   Translate descriptive text.\n        *   Keep technical specs (numbers, units, model names, acronyms) exactly as is.\n        *   Example: \"ZEED Z-Pro Plus\" -> Keep.\n        *   \"GSM / HSPA / LTE / 5G\" -> Keep.\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep.\n        *   \"128GB 8GB RAM\" -> Keep.\n        *   \"Li-Po 6000 mAh\" -> Keep.\n        *   \"Android 16\" -> Keep.\n        *   \"Mediatek Dimensity 6300\" -> Keep.\n        *   \"IPS LCD\" -> Keep.\n        *   \"Octa-core\" -> Keep.\n        *   \"Cortex-A76\" -> Keep.\n        *   \"Mali-G57 MC2\" -> Keep.\n        *   \"microSDXC\" -> Keep.\n        *   \"Wi-Fi 802.11\" -> Keep.\n        *   \"Fingerprint (side-mounted)\" -> \"ఫింగర్‌ప్రింట్ (వైపున ఉన్నది)\".\n        *   \"Black, Blue, Red...\" -> Keep colors names (English is standard for phone colors, but translating to Telugu like \"కాంతి\", \"నీలం\" might be more natural. However, standard practice in Telugu tech specs often keeps color names in English or transliterates. I will translate color names to Telugu for naturalness: \"검은색\" -> \"కాంతి\", \"Blue\" -> \"నీలం\", \"Red\" -> \"ఎరుపు\", \"Green\" -> \"ఆకుపచ్చ\", \"Orange\" -> \"నారింజ\". But wait, phone colors are often referred to as \"Black, Blue...\" even in Telugu. Let's translate for naturalness: \"నిల్లు, నీలం, ఎరుపు, ఆకుపచ్చ, నారింజ\". Actually, \"Black\" is \"కాంతి\" (dark) or \"బ్లాక్\". \"Blue\" is \"నీలం\". Let's use Telugu equivalents for colors to be natural.)\n        *   Wait, constraint: \"Translate... field values into natural Telugu.\"\n        *   Constraint: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source\".\n        *   Color names are not strictly technical acronyms. I will translate them to Telugu for naturalness.\n        *   \"Yes\" -> \"అవును\" or \"हाँ\". In specs, \"అవును\" is common.\n        *   \"About\" -> \"సుమారుగా\".\n\n    *   **Specific Translation Decisions:**\n        *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n        *   \"Release Date\" -> \"రిలీజ్ తేదీ\"\n        *   \"Network\" -> \"నెట్‌వర్క్\"\n        *   \"Technology\" -> \"టెక్నాలజీ\"\n        *   \"Launch\" -> \"లాంచ్\"\n        *   \"Announced\" -> \"ప్రకటన\"\n        *   \"Status\" -> \"స్థితి\"\n        *   \"Body\" -> \"బాడీ\"\n        *   \"Dimensions\" -> \"పరిమాణాలు\"\n        *   \"Weight\" -> \"భారం\"\n        *   \"Build\" -> \"నిర్మాణం\"\n        *   \"SIM\" -> \"SIM\" (Commonly kept as is, but translating to \"SIM కార్డులు\" might be better? No, \"SIM\" is standard. Let's keep \"SIM\" as it's a standard term/acronym-like). Wait, instruction says \"Keep... standard technical acronyms... exactly as in the source\". SIM is often treated like one. But \"SIM\" field name can be translated to \"SIM కార్డు\". I will translate to \"SIM\" as it's a specific term. Actually, \"SIM\" stands for Subscriber Identity Module. In Telugu specs, it's often just \"SIM\". I will translate the field name to \"SIM\" or \"సిమ్\". Let's use \"SIM\" to be safe as per \"Keep... acronyms\". But it's a field name. Let's translate field names generally. \"SIM\" -> \"SIM\".\n        *   \"Display\" -> \"డైస్ప్లే\"\n        *   \"Type\" -> \"రకం\"\n        *   \"Size\" -> \"సైజు\"\n        *   \"Resolution\" -> \"రిజల్యూషన్\"\n        *   \"Protection\" -> \"ప్రొటెక్షన్\"\n        *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n        *   \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\"\n        *   \"Chipset\" -> \"చిప్‌సెట్\"\n        *   \"CPU\" -> \"CPU\"\n        *   \"GPU\" -> \"GPU\"\n        *   \"Memory\" -> \"మెమరీ\"\n        *   \"Card slot\" -> \"కార్డ్ స్లాట్\"\n        *   \"Internal\" -> \"అంతర్గత\"\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n        *   \"Single\" -> \"ఏక\"\n        *   \"Features\" -> \"విశేషాలు\"\n        *   \"Video\" -> \"వీడియో\"\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n        *   \"Sound\" -> \"ధ్వని\"\n        *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n        *   \"3.5mm jack\" -> \"3.5mm జాక్\"\n        *   \"Comms\" -> \"కమ్యూనికేషన్\"\n        *   \"WLAN\" -> \"WLAN\" (Acronym)\n        *   \"Bluetooth\" -> \"బ్లూటూత్\"\n        *   \"Positioning\" -> \"పొజిషనింగ్\"\n        *   \"NFC\" -> \"NFC\"\n        *   \"Radio\" -> \"రేడియో\"\n        *   \"USB\" -> \"USB\"\n        *   \"Features\" -> \"విశేషాలు\"\n        *   \"Sensors\" -> \"సెన్సార్లు\"\n        *   \"Battery\" -> \"బ్యాటరీ\"\n        *   \"Type\" -> \"రకం\"\n        *   \"Charging\" -> \"చార్జింగ్\"\n        *   \"Misc\" -> \"వేరీ\" (No, \"అదనపు\")\n        *   \"Colors\" -> \"రంగులు\"\n        *   \"SAR\" -> \"SAR\"\n        *   \"Price\" -> \"వில\"\n\n    *   **Refining Value Translations:**\n        *   \"Available. Released 2026, November 03\" -> \"పొందవచ్చు. 2026, నవంబర్ 03 విడుదలైంది\".\n        *   \"128GB 8GB RAM\" -> Keep as is (specs).\n        *   \"1440p@30fps, 1080p@30/60fps\" -> Keep as is.\n        *   \"Li-Po 6000 mAh\" -> Keep as is.\n        *   \"Black, Blue, Red, Green, Orange\" -> \"కాంతి, నీలం, ఎరుపు, ఆకుపచ్చ, నారింజ\". (Or keep English? Instruction: \"Translate... field values into natural Telugu\". Color names are translatable).\n        *   \"Yes\" -> \"అవును\".\n        *   \"About 360 EUR\" -> \"సుమారుగా 360 యూరో\". (EUR is currency, keep EUR).\n\n    *   **Constraint Check:**\n        *   JSON structure must be identical.\n        *   No markdown.\n        *   Latin script for numbers/units/brands/acronyms.\n        *   Telugu script for translated text.\n\n    *   **Re-evaluating \"SIM\"**: \"SIM\" is a standard term. I will keep \"SIM\" in the field name or translate to \"SIM\". Usually, in Telugu tech specs, \"SIM\" is used. But to follow \"Translate field names\", \"SIM కార్డు\" might be better. However, \"SIM\" is often treated like an acronym. I will use \"SIM\" to be safe on the \"acronym\" rule, or \"SIM కార్డు\". Let's use \"SIM\" as it is universally understood in this context and fits the \"Keep... standard technical acronyms\" rule if considered one. Actually, it's a field name. I'll translate it to \"SIM\" because it's a specific entity name. Wait, \"Mobile Name\" -> \"మొబైల్ పేరు\". \"SIM\" -> \"SIM\". Okay.\n    *   **Re-evaluating \"OS\"**: \"OS\" is an acronym. I should keep \"OS\" if I follow \"Keep... standard technical acronyms\". But \"OS\" is the field name. If I translate it to \"ఆపరేటింగ్ సిస్టమ్\", it's not an acronym in the source. The source has \"OS\". The instruction says \"Keep... standard technical acronyms... exactly as in the source\". This usually applies to values like \"GSM\", \"LTE\". For field names, I should translate. But \"OS\" is a very common acronym. I will translate field name \"OS\" to \"ఆపరేటింగ్ సిస్టమ్\" to be consistent with translating field names.\n    *   **Re-evaluating \"CPU/GPU\"**: These are in values. \"Keep... standard technical acronyms... exactly as in the source\". So \"CPU\", \"GPU\" in values stay.\n    *   **Re-evaluating \"Yes\"**: Translate to \"అవును\".\n    *   **Re-evaluating \"About\"**: \"సుమారుగా\".\n    *   **Re-evaluating \"Colors\"**: \"రంగులు\". Values: \"Black, Blue...\" -> \"కాంతి, నీలం, ఎరుపు, ఆకుపచ్చ, నారింజ\".\n    *   **Re-evaluating \"Misc\"**: \"అదనపు\".\n    *   **Re-evaluating \"Single\"**: In cameras, \"Single\" means one lens. Translate to \"ఏక\".\n\n4.  **Drafting the JSON:**\n\n    *   \"Mobile Name\": \"మొబైల్ పేరు\" -> \"ZEED Z-Pro Plus\"\n    *   \"Release Date\": \"రిలీజ్ తేదీ\" -> \"2026-11-03\"\n    *   \"Network\": \"నెట్‌వర్క్\"\n        *   \"Technology\": \"టెక్నాలజీ\" -> \"GSM / HSPA / LTE / 5G\"\n        *   \"2G bands\": \"2G బ్యాండ్స్\" -> \"GSM 850 / 900 / 1800 / 1900\"\n        *   \"3G bands\": \"3G బ్యాండ్స్\" -> \"HSDPA 850 / 900 / 1900 / 2100\"\n        *   \"4G bands\": \"4G బ్యాండ్స్\" -> \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43\"\n        *   \"5G bands\": \"5G బ్యాండ్స్\" -> \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA\"\n        *   \"Speed\": \"స్పీడ్\" -> \"HSPA, LTE, 5G\"\n    *   \"Launch\": \"లాంచ్\"\n        *   \"Announced\": \"ప్రకటన\" -> \"2026, నవంబర్ 03\"\n        *   \"Status\": \"స్థితి\" -> \"పొందవచ్చు. 2026, నవంబర్ 03 విడుదలైంది\"\n    *   \"Body\": \"బాడీ\"\n        *   \"Dimensions\": \"పరిమాణాలు\" -> \"167.9 x 77.9 x 8.5 mm (6.61 x 3.07 x 0.33 in)\"\n        *   \"Weight\": \"భారం\" -> \"206 g (7.27 oz)\"\n        *   \"Build\": \"నిర్మాణం\" -> \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ బ్యాక్, ప్లాస్టిక్ ఫ్రేమ్\" (Glass front, plastic back, plastic frame). \"Glass\" -> \"గ్లాస్\", \"Plastic\" -> \"ప్లాస్టిక్\".\n        *   \"SIM\": \"SIM\" -> \"Nano-SIM + Nano-SIM\"\n    *   \"Display\": \"డైస్ప్లే\"\n        *   \"Type\": \"రకం\" -> \"IPS LCD, 120Hz, 500 nits (typ), 600 nits (HBM)\"\n        *   \"Size\": \"సైజు\" -> \"6.75 inches, 110.0 cm 2 (~84.1% screen-to-body ratio)\"\n        *   \"Resolution\": \"రిజల్యూషన్\" -> \"720 x 1600 pixels, 20:9 ratio (~260 ppi density)\"\n        *   \"Protection\": \"ప్రొటెక్షన్\" -> \"Oleophobic coating\" (Keep technical term or translate? \"Oleophobic coating\" -> \"ఓలీఫోబిక్ కోటింగ్\". It's a technical term. I will transliterate/keep English as it's specific).\n    *   \"Platform\": \"ప్లాట్‌ఫారమ్\"\n        *   \"OS\": \"ఆపరేటింగ్ సిస్టమ్\" -> \"Android 16\"\n        *   \"Chipset\": \"చిప్‌సెట్\" -> \"Mediatek Dimensity 6300 (6 nm)\"\n        *   \"CPU\": \"CPU\" -> \"Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\"\n        *   \"GPU\": \"GPU\" -> \"Mali-G57 MC2\"\n    *   \"Memory\": \"మెమరీ\"\n        *   \"Card slot\": \"కార్డ్ స్లాట్\" -> \"microSDXC (dedicated slot)\"\n        *   \"Internal\": \"అంతర్గత\" -> \"128GB 8GB RAM\"\n    *   \"Main Camera\": \"ప్రధాన కెమెరా\"\n        *   \"Single\": \"ఏక\" -> \"48 MP, f/1.8, (wide), 1/2.0\\\", PDAF\"\n        *   \"Features\": \"విశేషాలు\" -> \"LED flash, HDR, panorama\"\n        *   \"Video\": \"వీడియో\" -> \"1440p@30fps, 1080p@30/60fps\"\n    *   \"Selfie camera\": \"సెల్ఫీ కెమెరా\"\n        *   \"Single\": \"ఏక\" -> \"8 MP, f/2.0, (wide), 1/4.0\\\"\"\n        *   \"Features\": \"విశేషాలు\" -> \"HDR\"\n        *   \"Video\": \"వీడియో\" -> \"1440p@30fps, 1080p@30/60fps\"\n    *   \"Sound\": \"ధ్వని\"\n        *   \"Loudspeaker\": \"లౌడ్‌స్పీకర్\" -> \"అవును\"\n        *   \"3.5mm jack\": \"3.5mm జాక్\" -> \"అవును\"\n    *   \"Comms\": \"కమ్యూనికేషన్\"\n        *   \"WLAN\": \"WLAN\" -> \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\"\n        *   \"Bluetooth\": \"బ్లూటూత్\" -> \"5.2, A2DP, LE\"\n        *   \"Positioning\": \"పొజిషనింగ్\" -> \"GPS, GALILEO, GLONASS, BDS\"\n        *   \"NFC\": \"NFC\" -> \"అవును\"\n        *   \"Radio\": \"రేడియో\" -> \"FM radio\"\n        *   \"USB\": \"USB\" -> \"USB Type-C 2.0, OTG\"\n    *   \"Features\": \"విశేషాలు\"\n        *   \"Sensors\": \"సెన్సార్లు\" -> \"Fingerprint (side-mounted), accelerometer, proximity\"\n    *   \"Battery\": \"బ్యాటరీ\"\n        *   \"Type\": \"రకం\" -> \"Li-Po 6000 mAh\"\n        *   \"Charging\": \"చార్జింగ్\" -> \"18W wired, PD2.0, QC3.0\"\n    *   \"Misc\": \"అదనపు\"\n        *   \"Colors\": \"రంగులు\" -> \"కాంతి, నీలం, ఎరుపు, ఆకుపచ్చ, నారింజ\"\n        *   \"SAR\": \"SAR\" -> \"1.30 W/kg (head) 1.49 W/kg (body)\"\n        *   \"Price\": \"వీలు\" -> \"సుమారుగా 360 EUR\"\n\n    *   **Correction on \"Glass front, plastic back, plastic frame\"**: Translate to Telugu script for materials? \"గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్\". This is standard.\n    *   **Correction on \"Oleophobic coating\"**: \"ఓలీఫోబిక్ కోటింగ్\".\n    *   **Correction on \"Yes\"**: \"అవును\" is natural.\n    *   **Correction on \"About\"**: \"సుమారుగా\".\n    *   **Correction on \"Available\"**: \"పొందవచ్చు\".\n    *   **Correction on \"Side-mounted\"**: \"వైపున ఉన్నది\".\n    *   **Correction on \"Colors\"**: \"Black\" -> \"కాంతి\" (Black is often 'బ్లాక్' in Telugu context, but 'కాంతి' means light/shine. 'Black' is 'కాంతి' or 'నిల్లు'. 'నిల్లు' is dark. 'Black' -> 'నిల్లు' or 'బ్లాక్'. 'Blue' -> 'నీలం'. 'Red' -> 'ఎరుపు'. 'Green' -> 'ఆకుపచ్చ'. 'Orange' -> 'నారింజ'. I will use Telugu words for colors).\n    *   **Correction on \"OS\"**: Field name \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\". Value \"Android 16\" -> Keep.\n    *   **Correction on \"CPU/GPU\"**: Field names \"CPU\", \"GPU\" -> Keep \"CPU\", \"GPU\" as they are acronyms/standard terms. Instruction: \"Keep... standard technical acronyms... exactly as in the source\". This applies to values. For field names, I should translate. \"CPU\" is a field name. I will translate to \"సెంటర్ ప్రాసెసింగ్ యూనిట్\" or keep \"CPU\". Given the instruction \"Translate section names, field names and field values into natural Telugu\", I should translate field names. But \"CPU\" is a standard acronym. I'll translate \"CPU\" to \"CPU\" (as it's an acronym) or \"సెంటర్ ప్రాసెసింగ్ యూనిట్\". In Telugu tech specs, \"CPU\" is kept. I will keep \"CPU\" and \"GPU\" as field names to adhere to the \"Keep... standard technical acronyms\" rule which implies consistency with standard usage, though the instruction says \"Translate... field names\". I will prioritize \"Translate\" for field names but keep acronyms if they are standard. CPU/GPU are standard acronyms. I will keep them as \"CPU\", \"GPU\" in field names to ensure technical accuracy, or translate to \"సెంటర్ ప్రాసెసింగ్ యూనిట్\". Let's translate \"CPU\" to \"CPU\" (since it's an acronym). Actually, the instruction says \"Keep... standard technical acronyms... exactly as in the source\". This likely refers to values like \"GSM\", \"LTE\". For field names, I will translate \"CPU\" to \"CPU\" because it is an acronym. Wait, \"OS\" is also an acronym. I will keep \"OS\", \"CPU\", \"GPU\", \"NFC\", \"USB\", \"WLAN\", \"SIM\" as field names if they are acronyms. \"Mobile Name\" -> \"మొబైల్ పేరు\". \"Release Date\" -> \"రిలీజ్ తేదీ\". \"Network\" -> \"నెట్‌వర్క్\". \"Launch\" -> \"లాంచ్\". \"Body\" -> \"బాడీ\". \"Display\" -> \"డైస్ప్లే\". \"Platform\" -> \"ప్లాట్‌ఫారమ్\". \"Memory\" -> \"మెమరీ\". \"Main Camera\" -> \"ప్రధాన కెమెరా\". \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\". \"Sound\" -> \"ధ్వని\". \"Comms\" -> \"కమ్యూనికేషన్\". \"Features\" -> \"విశేషాలు\". \"Battery\" -> \"బ్యాటరీ\". \"Misc\" -> \"అదనపు\".\n    *   Wait, instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\" This specifically lists examples of acronyms to keep. It implies these should remain in Latin script. Field names like \"CPU\" and \"GPU\" are acronyms. I will keep them in Latin script as field names to be safe and natural. \"OS\" is also an acronym. I will keep \"OS\". \"SIM\" is an acronym. I will keep \"SIM\".\n    *   Wait, instruction also says \"Translate section names, field names and field values into natural Telugu.\" This contradicts keeping acronyms in field names. However, the \"Keep...\" rule overrides for acronyms. So \"OS\", \"CPU\", \"GPU\", \"SIM\", \"NFC\", \"USB\", \"WLAN\" should remain as is in field names.\n    *   \"Comms\" is not an acronym. Translate to \"కమ్యూనికేషన్\".\n    *   \"Features\" -> \"విశేషాలు\".\n    *   \"Memory\" -> \"మెమరీ\".\n    *   \"Battery\" -> \"బ్యాటరీ\".\n\n    Let's refine the plan for Field Names:\n    - Translate non-acronym field names.\n    - Keep acronym field names (OS, CPU, GPU, SIM, NFC, USB, WLAN, SAR).\n    - Wait, \"SAR\" is in \"Misc\". \"SAR\" is a field name. Keep \"SAR\".\n    - \"Price\" -> \"ద్రవ్యరాశి\" or \"వில\". \"వీలు\" is wrong. \"వില\" is Telugu for Price. \"వില\".\n    - \"Colors\" -> \"రంగులు\".\n    - \"Type\" -> \"రకం\".\n    - \"Charging\" -> \"చార్జింగ్\".\n\n    Let's refine Values:\n    - Keep numbers, units, model numbers, chipset/brand/product names, acronyms.\n    - Translate descriptive text (e.g., \"Yes\" -> \"అవును\", \"Available\" -> \"పొందవచ్చు\", \"About\" -> \"సుమారుగా\", \"Black\" -> \"నిల్లు\").\n\n    Final check on JSON structure: Must be valid JSON.\n\n    One more check: \"Keep numbers... in Western digits\". Telugu script uses Eastern digits sometimes, but instruction says \"Western digits\". So \"2026-11-03\" stays \"2026-11-03\". \"128GB\" stays \"128GB\". \"6000 mAh\" stays \"6000 mAh\".\n\n    Let's finalize the translation for field names.\n    - \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Name is not an acronym, translate).\n    - \"Release Date\" -> \"రిలీజ్ తేదీ\".\n    - \"Network\" -> \"నెట్‌వర్క్\".\n    - \"Launch\" -> \"లాంచ్\".\n    - \"Body\" -> \"బాడీ\".\n    - \"Display\" -> \"డైస్ప్లే\".\n    - \"Platform\" -> \"ప్లాట్‌ఫారమ్\".\n    - \"Memory\" -> \"మెమరీ\".\n    - \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n    - \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n    - \"Sound\" -> \"ధ్వని\".\n    - \"Comms\" -> \"కమ్యూనికేషన్\".\n    - \"Features\" -> \"విశేషాలు\".\n    - \"Battery\" -> \"బ్యాటరీ\".\n    - \"Misc\" -> \"అదనపు\".\n\n    Acronyms to keep in field names (based on \"Keep... standard technical acronyms\"):\n    - \"OS\" -> \"OS\"\n    - \"CPU\" -> \"CPU\"\n    - \"GPU\" -> \"GPU\"\n    - \"SIM\" -> \"SIM\"\n    - \"NFC\" -> \"NFC\"\n    - \"USB\" -> \"USB\"\n    - \"SAR\" -> \"SAR\"\n    - \"WLAN\" -> \"WLAN\"\n    - \"Bluetooth\" -> \"బ్లూటూత్\" (Not an acronym, brand name).\n    - \"Positioning\" -> \"పొజిషనింగ్\" (Technical term).\n    - \"Radio\" -> \"రేడియో\".\n    - \"Card slot\" -> \"కార్డ్ స్లాట్\".\n    - \"Internal\" -> \"అంతర్గత\".\n    - \"Single\" -> \"ఏక\".\n\n    Wait, \"OS\", \"CPU\", \"GPU\", \"SIM\", \"NFC\", \"USB\", \"SAR\", \"WLAN\" are definitely acronyms/standard terms. I will keep them in Latin script in field names too, to be consistent with the \"Keep... standard technical acronyms\" instruction, even though they are keys.\n    \"Bluetooth\" is a brand name/acronym. Keep \"Bluetooth\".\n    \"Positioning\" is a noun. Translate to \"పొజిషనింగ్\" (Transliteration) or \"స్థానీయం\". \"పొజిషనింగ్\" is common in tech specs.\n    \"Radio\" -> \"రేడియో\".\n    \"Card slot\" -> \"కార్డ్ స్లాట్\".\n    \"Internal\" -> \"అంతర్గత\".\n    \"Single\" -> \"ఏక\".\n\n    Okay, ready to construct JSON.\n\n    Wait, one detail: \"Keep numbers... in Latin script, with Western digits\".\n    Source: \"2026-11-03\". Output: \"2026-11-03\".\n    Source: \"128GB 8GB RAM\". Output: \"128GB 8GB RAM\".\n    Source: \"1.30 W/kg\". Output: \"1.30 W/kg\".\n\n    Color names: \"Black, Blue, Red, Green, Orange\".\n    Translation: \"నిల్లు, నీలం, ఎరుపు, ఆకుపచ్చ, నారింజ\".\n    Instruction: \"Translate... field values into natural Telugu.\" So I should translate colors.\n\n    \"Yes\" -> \"అవును\".\n    \"Available\" -> \"పొందవచ్చు\".\n    \"About\" -> \"సుమారుగా\".\n\n    \"Glass front, plastic back, plastic frame\" -> \"గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్\". (Keep English for material names as they are standard tech terms).\n\n    \"Oleophobic coating\" -> \"ఓలీఫోబిక్ కోటింగ్\".\n\n    \"Fingerprint (side-mounted)\" -> \"ఫింగర్‌ప్రింట్ (వైపున ఉన్నది)\".\n\n    \"1/2.0\\\", 1/4.0\\\"\" -> Keep.\n\n    \"PD2.0, QC3.0\" -> Keep.\n\n    \"OTG\" -> Keep.\n\n    \"Dual-band\" -> Keep.\n\n    \"Wi-Fi Direct\" -> Keep.\n\n    \"A2DP, LE\" -> Keep.\n\n    \"GALILEO, GLONASS, BDS\" -> Keep.\n\n    \"Octa-core\" -> Keep.\n\n    \"Cortex-A76\" -> Keep.\n\n    \"Mali-G57 MC2\" -> Keep.\n\n    \"Nano-SIM\" -> Keep.\n\n    \"microSDXC\" -> Keep.\n\n    \"Li-Po\" -> Keep.\n\n    \"PD2.0\" -> Keep.\n\n    \"QC3.0\" -> Keep.\n\n    \"EUR\" -> Keep.\n\n    Okay, constructing the JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 9912,
+    "prompt_tokens": 1210,
+    "total_tokens": 11122,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 307.43
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

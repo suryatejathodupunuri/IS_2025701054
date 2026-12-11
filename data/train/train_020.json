@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Honor X80 Pro Max",
+  "Release Date": "2026-06-22",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, June 22",
+    "Status": "Available. Released 2026, June 22"
+  },
+  "Body": {
+    "Dimensions": "162.2 x 77 x 8.1 mm (6.39 x 3.03 x 0.32 in)",
+    "Weight": "203 g (7.16 oz)",
+    "Build": "Glass front, plastic frame, plastic back or silicone polymer back (eco leather)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 2000 nits (HBM), 10000 nits (local HDR peak)",
+    "Size": "6.8 inches, 112.6 cm 2 (~90.2% screen-to-body ratio)",
+    "Resolution": "1280 x 2788 pixels, 19.5:9 ratio (~452 ppi density)",
+    "Protection": "Aluminosilicate glass"
+  },
+  "Platform": {
+    "OS": "Android 16, MagicOS 10",
+    "Chipset": "Qualcomm SM6850 Snapdragon 6 Gen 5 (4 nm)",
+    "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+    "GPU": "Adreno 812"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, f/1.9, (wide), PDAF, OIS (CIPA 6.0)",
+    "Features": "LED flash, panorama, HDR",
+    "Video": "4K, 1080p, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.0, (wide)",
+    "Video": "1080p"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+    "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, compass, gyro, proximity (ultrasound)"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Po 11000 mAh",
+    "Charging": "90W wired 27W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Orange/Gold, Red, Opal White",
+    "Models": "BSN-AN00",
+    "Price": "About 220 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, June 22 Status Available. Released 2026, June 22 Body Dimensions 162.2 x 77 x 8.1 mm (6.39 x 3.03 x 0.32 in) Weight 203 g (7.16 oz) Build Glass front, plastic frame, plastic back or silicone polymer back (eco leather) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water res",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 162.2 x 77 x 8.1 mm (6.39 x 3.03 x 0.32 in) Weight 203 g (7.16 oz) Build Glass front, plastic frame, plastic back or silicone polymer back (eco leather) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 10m) Drop resistant u",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, June 22 Status Available. Released 2026, June 22",
+        "below": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.8 inches, 112.6 cm 2 (~90.2% screen-to-body ratio) Resolution 1280 x 2788 pixels, 19.5:9 ratio (~452 ppi density) Protection Aluminosilicate glass Platform OS Android 16, MagicOS 10 Chipset Qu",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 162.2 x 77 x 8.1 mm (6.39 x 3.03 x 0.32 in) Weight 203 g (7.16 oz) Build Glass front, plastic frame, plastic back or silicone polymer back (eco leather) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 10m) Drop resistant u",
+        "below": "Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6850 Snapdragon 6 Gen 5 (4 nm) CPU Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Adreno 812 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM Main Camera Single 50 MP, f/1.9, (w",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 162.2 x 77 x 8.1 mm (6.39 x 3.03 x 0.32 in) Weight 203 g (7.16 oz) Build Glass front, plastic frame, plastic back or silicone polymer back (eco leather) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 10m) Drop resistant u",
+        "below": "Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM Main Camera Single 50 MP, f/1.9, (wide), PDAF, OIS (CIPA 6.0) Features LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, OIS Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p Sound Loudspeak",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.8 inches, 112.6 cm 2 (~90.2% screen-to-body ratio) Resolution 1280 x 2788 pixels, 19.5:9 ratio (~452 ppi density) Protection Aluminosilicate glass Platform OS Android 16, MagicOS 10 Chipset Qu",
+        "below": "Main Camera Single 50 MP, f/1.9, (wide), PDAF, OIS (CIPA 6.0) Features LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, OIS Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 6.0,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.8 inches, 112.6 cm 2 (~90.2% screen-to-body ratio) Resolution 1280 x 2788 pixels, 19.5:9 ratio (~452 ppi density) Protection Aluminosilicate glass Platform OS Android 16, MagicOS 10 Chipset Qu",
+        "below": "Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6850 Snapdragon 6 Gen 5 (4 nm) CPU Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Adreno 812 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM Main Camera Single 50 MP, f/1.9, (w",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS NFC Yes Infrared port Y",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6850 Snapdragon 6 Gen 5 (4 nm) CPU Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Adreno 812 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM Main Camera Single 50 MP, f/1.9, (w",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Finge",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM, 512GB 8GB RAM, 512GB 12GB RAM Main Camera Single 50 MP, f/1.9, (wide), PDAF, OIS (CIPA 6.0) Features LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, OIS Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p Sound Loudspeak",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, compass, gyro, proximity (ultrasound) Battery Type Si/C Li-Po 11000 mAh Charging 90W wired 27W reverse wired Misc Colors Black, Orange/Gold, Red, Opal White Models BSN-AN00 Price About 220 EUR Disclaimer. We can not guarantee that",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS NFC Yes Infrared port Y",
+        "below": "Battery Type Si/C Li-Po 11000 mAh Charging 90W wired 27W reverse wired Misc Colors Black, Orange/Gold, Red, Opal White Models BSN-AN00 Price About 220 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor X80 Pro Max - user ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Finge",
+        "below": "Misc Colors Black, Orange/Gold, Red, Opal White Models BSN-AN00 Price About 220 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor X80 Pro Max - user opinions and reviews ? Anonymous gIW 01 Dec 2026 EU? This phone isn't s",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Finge",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor X80 Pro Max - user opinions and reviews ? Anonymous gIW 01 Dec 2026 EU? This phone isn't sold here. It's not available on Amazon de Reply h humpity 7qf 06 Nov 2026 6 years EU",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "b921d9c05ca2",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_x80_pro_max_5g-14718.php",
+      "retrieved_at": "2026-12-10T16:25:16+05:30",
+      "release_date_evidence": "Status Available. Released 2026, June 22"
+    },
+    "release_year": 2026,
+    "family_group": "honor x80",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,375 @@
+{
+ "id": "test_030",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Infinix Smart 20e",
+  "Release Date": "2026-10-09",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, October 08",
+   "Status": "Available. Released 2026, October 09"
+  },
+  "Body": {
+   "Dimensions": "166.4 x 78.4 x 8.2 mm (6.55 x 3.09 x 0.32 in)",
+   "Weight": "-",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 700 nits (HBM)",
+   "Size": "6.75 inches, 111.4 cm 2 (~85.4% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, XOS 16.3",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF",
+   "Features": "LED flash, panorama",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "5000 mAh",
+   "Charging": "10W wired 5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Night Pulse, Silver Dancer, Deep Cherry, Hush Blue",
+   "Models": "X6843B",
+   "Price": "About 110 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Infinix Smart 20e",
+  "విడుదల తేదీ": "2026-10-09",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, October 08",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, October 09న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "166.4 x 78.4 x 8.2 mm (6.55 x 3.09 x 0.32 in)",
+   "బరువు": "-",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ బ్యాక్, ప్లాస్టిక్ ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 700 nits (HBM)",
+   "పరిమాణం": "6.75 inches, 111.4 cm 2 (~85.4% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, XOS 16.3",
+   "చిప్‌సెట్": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (dedicated slot)",
+   "ఇంటర్నల్": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF",
+   "ఫీచర్లు": "LED flash, panorama",
+   "వీడియో": "1440p@30fps, 1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+   "వీడియో": "1440p@30fps, 1080p@30fps"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "అవును",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "5000 mAh",
+   "ఛార్జింగ్": "10W వైర్డ్ 5W రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Night Pulse, Silver Dancer, Deep Cherry, Hush Blue",
+   "మోడల్స్": "X6843B",
+   "ధర": "సుమారు 110 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"Infinix Smart 20e\",\n \"విడుదల తేదీ\": \"2026-10-09\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 207,
+    "total_tokens": 249,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.01
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41\",\n  \"వేగం\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 173,
+    "prompt_tokens": 327,
+    "total_tokens": 500,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 10.34
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, October 08\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, October 09న విడుదల చేయబడింది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 219,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.87
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"166.4 x 78.4 x 8.2 mm (6.55 x 3.09 x 0.32 in)\",\n  \"బరువు\": \"-\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ బ్యాక్, ప్లాస్టిక్ ఫ్రేమ్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 259,
+    "total_tokens": 369,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.59
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz, 700 nits (HBM)\",\n  \"పరిమాణం\": \"6.75 inches, 111.4 cm 2 (~85.4% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 274,
+    "total_tokens": 387,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.88
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, XOS 16.3\",\n  \"చిప్‌సెట్\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 271,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.26
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (dedicated slot)\",\n  \"ఇంటర్నల్\": \"64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 230,
+    "total_tokens": 298,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.45
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide), 1/4.0\\\", 1.12µm, AF\",\n  \"ఫీచర్లు\": \"LED flash, panorama\",\n  \"వీడియో\": \"1440p@30fps, 1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 256,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.03
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"5 MP, f/2.2, (wide), 1/5.0\\\", 1.12µm\",\n  \"వీడియో\": \"1440p@30fps, 1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 79,
+    "prompt_tokens": 244,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.52
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"3.5mm jack\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 204,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.98
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్\",\n  \"Bluetooth\": \"5.2, A2DP, LE\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"అవును\",\n  \"Radio\": \"FM radio\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 275,
+    "total_tokens": 390,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.3
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 202,
+    "total_tokens": 237,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.91
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"5000 mAh\",\n  \"ఛార్జింగ్\": \"10W వైర్డ్ 5W రివర్స్ వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 210,
+    "total_tokens": 261,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.14
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Night Pulse, Silver Dancer, Deep Cherry, Hush Blue\",\n  \"మోడల్స్\": \"X6843B\",\n  \"ధర\": \"సుమారు 110 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 226,
+    "total_tokens": 290,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.57
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

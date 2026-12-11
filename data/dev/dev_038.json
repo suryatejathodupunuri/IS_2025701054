@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Samsung Galaxy F70",
+  "Release Date": "2026-10-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA/Sub6",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, October 19",
+    "Status": "Available. Released 2026, October 20"
+  },
+  "Body": {
+    "Dimensions": "164.4 x 77.9 x 7.5 mm (6.47 x 3.07 x 0.30 in)",
+    "Weight": "192 g (6.77 oz)",
+    "Build": "Glass front (Gorilla Glass Victus), plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "Super AMOLED, 90Hz",
+    "Size": "6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio)",
+    "Resolution": "1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density)",
+    "Protection": "Corning Gorilla Glass Victus"
+  },
+  "Platform": {
+    "OS": "Android 16, One UI 8.5",
+    "Chipset": "Exynos 1330 (5 nm)",
+    "CPU": "Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G68 MP2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, AF, OIS 5 MP, f/2.0, (ultrawide), 1/5.0\", 1.12µm 2 MP (macro)",
+    "Features": "LED flash, panorama, HDR",
+    "Video": "1080p@30fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "13 MP, f/2.0, (wide), 1/3.1\", 1.12µm",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+    "Bluetooth": "5.1, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, compass"
+  },
+  "Battery": {
+    "Type": "Li-Ion 5000 mAh",
+    "Charging": "25W wired"
+  },
+  "Misc": {
+    "Colors": "Vivid Violet, Bold Black",
+    "Models": "SM-E176E, SM-E176E/DS",
+    "SAR": "0.64 W/kg (head)",
+    "Price": "About 190 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Preliminary specifications Also known as Samsung Galaxy F70 5G",
+        "below": "Launch Announced 2026, October 19 Status Available. Released 2026, October 20 Body Dimensions 164.4 x 77.9 x 7.5 mm (6.47 x 3.07 x 0.30 in) Weight 192 g (6.77 oz) Build Glass front (Gorilla Glass Victus), plastic frame SIM Nano-SIM + Nano-SIM IP54 dust protected and water resistant (water splashes) ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Preliminary specifications Also known as Samsung Galaxy F70 5G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA/Sub6 Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 164.4 x 77.9 x 7.5 mm (6.47 x 3.07 x 0.30 in) Weight 192 g (6.77 oz) Build Glass front (Gorilla Glass Victus), plastic frame SIM Nano-SIM + Nano-SIM IP54 dust protected and water resistant (water splashes) Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Preliminary specifications Also known as Samsung Galaxy F70 5G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA/Sub6 Speed HSPA, LTE, 5G Launch Announced 2026, October 19 Status Available. Re",
+        "below": "Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density) Protection Corning Gorilla Glass Victus Platform OS Android 16, One UI 8.5 Chipset Exynos 1330 (5 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 G",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA/Sub6 Speed HSPA, LTE, 5G Launch Announced 2026, October 19 Status Available. Released 2026, October 20 Body Dimensions 164.4 x 77.9 x 7.5 mm (",
+        "below": "Platform OS Android 16, One UI 8.5 Chipset Exynos 1330 (5 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G68 MP2 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Triple 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 164.4 x 77.9 x 7.5 mm (6.47 x 3.07 x 0.30 in) Weight 192 g (6.77 oz) Build Glass front (Gorilla Glass Victus), plastic frame SIM Nano-SIM + Nano-SIM IP54 dust protected and water resistant (water splashes) Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Triple 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, AF, OIS 5 MP, f/2.0, (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panorama, HDR Video 1080p@30fps, gyro-EIS Selfie camera S",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density) Protection Corning Gorilla Glass Victus Platform OS Android 16, One UI 8.5 Chipset Exynos 1330 (5 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 G",
+        "below": "Main Camera Triple 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, AF, OIS 5 MP, f/2.0, (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panorama, HDR Video 1080p@30fps, gyro-EIS Selfie camera Single 13 MP, f/2.0, (wide), 1/3.1\", 1.12µm Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density) Protection Corning Gorilla Glass Victus Platform OS Android 16, One UI 8.5 Chipset Exynos 1330 (5 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 G",
+        "below": "Selfie camera Single 13 MP, f/2.0, (wide), 1/3.1\", 1.12µm Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Radio No USB USB Type-C 2.0 Features Sensors Finger",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, One UI 8.5 Chipset Exynos 1330 (5 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G68 MP2 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Triple 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Radio No USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Triple 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, AF, OIS 5 MP, f/2.0, (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panorama, HDR Video 1080p@30fps, gyro-EIS Selfie camera S",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Radio No USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing Battery Type Li-Ion 5000 mAh Chargi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Triple 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, AF, OIS 5 MP, f/2.0, (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panorama, HDR Video 1080p@30fps, gyro-EIS Selfie camera S",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing Battery Type Li-Ion 5000 mAh Charging 25W wired Misc Colors Vivid Violet, Bold Black Models SM-E176E, SM-E176E/DS SAR 0.64 W/kg (head) Price About 190 EUR Disclaimer. We can not guarantee that the inf",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, AF, OIS 5 MP, f/2.0, (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panorama, HDR Video 1080p@30fps, gyro-EIS Selfie camera Single 13 MP, f/2.0, (wide), 1/3.1\", 1.12µm Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms ",
+        "below": "Battery Type Li-Ion 5000 mAh Charging 25W wired Misc Colors Vivid Violet, Bold Black Models SM-E176E, SM-E176E/DS SAR 0.64 W/kg (head) Price About 190 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Samsung Galaxy F70 - user",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 13 MP, f/2.0, (wide), 1/3.1\", 1.12µm Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Radio No USB USB Type-C 2.0 Features Sensors Finger",
+        "below": "Misc Colors Vivid Violet, Bold Black Models SM-E176E, SM-E176E/DS SAR 0.64 W/kg (head) Price About 190 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Samsung Galaxy F70 - user opinions and reviews G Gino K32 06 Dec 2026 gal",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Radio No USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing Battery Type Li-Ion 5000 mAh Chargi",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Samsung Galaxy F70 - user opinions and reviews G Gino K32 06 Dec 2026 galaxy f70 = galaxy a17 👍 Reply J Jojo FTv 01 Dec 2026 Indian variant of this phone has NFC? Reply ? Anonymous",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "820576684488",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_f70_5g-15014.php",
+      "retrieved_at": "2026-12-10T16:11:28+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 20"
+    },
+    "release_year": 2026,
+    "family_group": "samsung galaxy f70",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

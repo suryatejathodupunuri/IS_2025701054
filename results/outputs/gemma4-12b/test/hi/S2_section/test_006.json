@@ -1,0 +1,377 @@
+{
+ "id": "test_006",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus N6",
+  "Release Date": "2026-07-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, June 30",
+   "Status": "Available. Released 2026, July 04"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "Weight": "224 g (7.90 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "Size": "6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OxygenOS 16, up to 2 major OS updates",
+   "Chipset": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), PDAF",
+   "Features": "LED flash, panorama",
+   "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Features": "Panorama",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Unspecified"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 47 min 5W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Fresh Mint, Midnight Green",
+   "Models": "CPH2955",
+   "Price": "₹ 24,999"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "OnePlus N6",
+  "रिलीज़ की तारीख": "2026-07-04",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 900 / 2100",
+   "4G बैंड": "LTE",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, June 30",
+   "स्थिति": "उपलब्ध। Released 2026, July 04"
+  },
+  "बॉडी": {
+   "आयाम": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "वजन": "224 g (7.90 oz)",
+   "बनावट": "ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "आकार": "6.8 inches, 113.0 cm 2 (~86.8% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, OxygenOS 16, 2 तक प्रमुख OS अपडेट",
+   "चिपसेट": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (साझा SIM स्लॉट का उपयोग करता है)",
+   "इंटरनल": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "सिंगल": "50 MP, f/1.8, (wide), PDAF",
+   "विशेषताएं": "LED flash, panorama",
+   "वीडियो": "1080p@30/60fps"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "8 MP, f/2.0, (wide)",
+   "विशेषताएं": "Panorama",
+   "वीडियो": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ",
+   "3.5mm jack": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "हाँ",
+   "Bluetooth": "हाँ",
+   "Positioning": "GPS",
+   "NFC": "नहीं",
+   "Radio": "अनिर्दिष्ट",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "अनिर्दिष्ट"
+  },
+  "बैटरी": {
+   "प्रकार": "8000 mAh",
+   "चार्जिंग": "45W वायर्ड, 47 मिनट में 50% 5W रिवर्स वायर्ड Bypass चार्जिंग"
+  },
+  "विविध": {
+   "रंग": "Fresh Mint, Midnight Green",
+   "मॉडल": "CPH2955",
+   "कीमत": "₹ 24,999"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"OnePlus N6\",\n \"रिलीज़ की तारीख\": \"2026-07-04\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 203,
+    "total_tokens": 239,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.95
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 900 / 2100\",\n  \"4G बैंड\": \"LTE\",\n  \"गति\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 269,
+    "total_tokens": 370,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.16
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, June 30\",\n  \"स्थिति\": \"उपलब्ध। Released 2026, July 04\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 219,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.67
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)\",\n  \"वजन\": \"224 g (7.90 oz)\",\n  \"बनावट\": \"ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 270,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.12
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)\",\n  \"आकार\": \"6.8 inches, 113.0 cm 2 (~86.8% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 283,
+    "total_tokens": 402,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.81
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 16, OxygenOS 16, 2 तक प्रमुख OS अपडेट\",\n  \"चिपसेट\": \"Mediatek Dimensity 6360 Apex (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 280,
+    "total_tokens": 392,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.66
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDXC (साझा SIM स्लॉट का उपयोग करता है)\",\n  \"इंटरनल\": \"128GB 4GB RAM, 128GB 6GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 223,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.33
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"सिंगल\": \"50 MP, f/1.8, (wide), PDAF\",\n  \"विशेषताएं\": \"LED flash, panorama\",\n  \"वीडियो\": \"1080p@30/60fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 235,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.67
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"8 MP, f/2.0, (wide)\",\n  \"विशेषताएं\": \"Panorama\",\n  \"वीडियो\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 226,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.84
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ\",\n  \"3.5mm jack\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 204,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.13
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"हाँ\",\n  \"Bluetooth\": \"हाँ\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"नहीं\",\n  \"Radio\": \"अनिर्दिष्ट\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 245,
+    "total_tokens": 319,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.19
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"अनिर्दिष्ट\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 192,
+    "total_tokens": 217,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.41
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"8000 mAh\",\n  \"चार्जिंग\": \"45W वायर्ड, 47 मिनट में 50% 5W रिवर्स वायर्ड Bypass चार्जिंग\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 222,
+    "total_tokens": 280,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.14
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Fresh Mint, Midnight Green\",\n  \"मॉडल\": \"CPH2955\",\n  \"कीमत\": \"₹ 24,999\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 222,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.86
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

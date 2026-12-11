@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "ZTE nubia A77",
+  "Release Date": "2026-08-19",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 14",
+    "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+    "Dimensions": "168 x 77 x 8.3 mm (6.61 x 3.03 x 0.33 in)",
+    "Weight": "193 g (6.81 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz",
+    "Size": "6.75 inches, 108.2 cm 2 (~83.6% screen-to-body ratio)",
+    "Resolution": "720 x 1640 pixels (~265 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc T8300 (6 nm)",
+    "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MP2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, (wide), PDAF Auxiliary lenses",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS",
+    "NFC": "Yes (market/region dependent)",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "5000 mAh",
+    "Charging": "22.5W wired Reverse wired Bypass Charging"
+  },
+  "Misc": {
+    "Colors": "Obsidian Black, Glacier White, Twilight Purple",
+    "Price": "About 240 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as ZTE nubia A77 5G Not to be confused with ZTE nubia A77 4G",
+        "below": "Launch Announced 2026, August 14 Status Available. Released 2026, August Body Dimensions 168 x 77 x 8.3 mm (6.61 x 3.03 x 0.33 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as ZTE nubia A77 5G Not to be confused with ZTE nubia A77 4G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 168 x 77 x 8.3 mm (6.61 x 3.03 x 0.33 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.75 inches, 108.2 cm 2 (~83.6% screen-to-body ratio) Resoluti",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as ZTE nubia A77 5G Not to be confused with ZTE nubia A77 4G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 14 Status Available. Released 20",
+        "below": "Display Type IPS LCD, 120Hz Size 6.75 inches, 108.2 cm 2 (~83.6% screen-to-body ratio) Resolution 720 x 1640 pixels (~265 ppi density) Platform OS Android 16 Chipset Unisoc T8300 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MP2 Memory Card slot microSDXC Internal 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 14 Status Available. Released 2026, August Body Dimensions 168 x 77 x 8.3 mm (6.61 x 3.03 x 0.33 in) Wei",
+        "below": "Platform OS Android 16 Chipset Unisoc T8300 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MP2 Memory Card slot microSDXC Internal 128GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie ca",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 168 x 77 x 8.3 mm (6.61 x 3.03 x 0.33 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.75 inches, 108.2 cm 2 (~83.6% screen-to-body ratio) Resoluti",
+        "below": "Memory Card slot microSDXC Internal 128GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 168 x 77 x 8.3 mm (6.61 x 3.03 x 0.33 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.75 inches, 108.2 cm 2 (~83.6% screen-to-body ratio) Resoluti",
+        "below": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS NF",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.75 inches, 108.2 cm 2 (~83.6% screen-to-body ratio) Resolution 720 x 1640 pixels (~265 ppi density) Platform OS Android 16 Chipset Unisoc T8300 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MP2 Memory Card slot microSDXC Internal 1",
+        "below": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted),",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.75 inches, 108.2 cm 2 (~83.6% screen-to-body ratio) Resolution 720 x 1640 pixels (~265 ppi density) Platform OS Android 16 Chipset Unisoc T8300 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MP2 Memory Card slot microSDXC Internal 1",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Bat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T8300 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MP2 Memory Card slot microSDXC Internal 128GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie ca",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 5000 mAh Charging 22.5W wir",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T8300 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MP2 Memory Card slot microSDXC Internal 128GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie ca",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 5000 mAh Charging 22.5W wired Reverse wired Bypass Charging Misc Colors Obsidian Black, Glacier White, Twilight Purple Price About 240 EUR Disclaimer. We can not guarantee that the information on this p",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS NF",
+        "below": "Battery Type 5000 mAh Charging 22.5W wired Reverse wired Bypass Charging Misc Colors Obsidian Black, Glacier White, Twilight Purple Price About 240 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZTE nubia A77 - user opinion",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted),",
+        "below": "Misc Colors Obsidian Black, Glacier White, Twilight Purple Price About 240 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZTE nubia A77 - user opinions and reviews ? Anonymous tA$ 06 Dec 2026 No it doesnt Reply P Puzzz gwJ ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 5000 mAh Charging 22.5W wir",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZTE nubia A77 - user opinions and reviews ? Anonymous tA$ 06 Dec 2026 No it doesnt Reply P Puzzz gwJ 03 Nov 2026 No update OS? Reply ? Anonymous DEP 25 Oct 2026 In Indonesia this d",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "4395bfe3550c",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/zte_nubia_a77_5g-14908.php",
+      "retrieved_at": "2026-12-10T16:16:18+05:30",
+      "release_date_evidence": "Released 2026, August 19"
+    },
+    "release_year": 2026,
+    "family_group": "zte nubia a77",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,252 @@
+{
+  "Mobile Name": "Ulefone Armor 35 Pro",
+  "Release Date": "2026-12-07",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 66, 71",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, November 23",
+    "Status": "Available. Released 2026, December 07"
+  },
+  "Body": {
+    "Dimensions": "179.7 x 84.1 x 19.8 mm (7.07 x 3.31 x 0.78 in)",
+    "Weight": "460 g (1.01 lb)",
+    "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 700 nits",
+    "Size": "6.78 inches, 109.2 cm 2 (~72.2% screen-to-body ratio)",
+    "Resolution": "1080 x 2460 pixels (~396 ppi density)",
+    "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+    "OS": "Android 16, up to 2 major OS updates",
+    "Chipset": "Mediatek Helio G200 (6 nm)",
+    "CPU": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS 20 MP, f/1.8, (night vision), infrared lights 16 MP, f/2.2, 123˚ (ultrawide), 1.2µm",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "16 MP, f/2.3, (wide), 1.0µm",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, 107 dB",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.2, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "Wireless FM radio, RDS, recording",
+    "USB": "USB Type-C 2.0, OTG, accessory connector pins"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+    "Type": "Li-Po 11000 mAh",
+    "Charging": "33W wired 10W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black",
+    "Price": "About 430 EUR"
+  },
+  "EU LABEL": {
+    "Energy": "Class A",
+    "Battery": "139:02h endurance, 1000 cycles",
+    "Free fall": "Class A (300 falls)",
+    "Repairability": "Class B"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, November 23 Status Available. Released 2026, December 07 Body Dimensions 179.7 x 84.1 x 19.8 mm (7.07 x 3.31 x 0.78 in) Weight 460 g (1.01 lb) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H c",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 66, 71 Speed HSPA, LTE",
+        "below": "Body Dimensions 179.7 x 84.1 x 19.8 mm (7.07 x 3.31 x 0.78 in) Weight 460 g (1.01 lb) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H compliant Accessory connector (ulefone endoscope, microscope) 800 lumens dedicate",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 66, 71 Speed HSPA, LTE Launch Announced 2026, November 23 Status Available. Rele",
+        "below": "Display Type IPS LCD, 120Hz, 700 nits Size 6.78 inches, 109.2 cm 2 (~72.2% screen-to-body ratio) Resolution 1080 x 2460 pixels (~396 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 16, up to 2 major OS updates Chipset Mediatek Helio G200 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 179.7 x 84.1 x 19.8 mm (7.07 x 3.31 x 0.78 in) Weight 460 g (1.01 lb) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H compliant Accessory connector (ulefone endoscope, microscope) 800 lumens dedicate",
+        "below": "Platform OS Android 16, up to 2 major OS updates Chipset Mediatek Helio G200 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC (dedicated slot) Internal 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS 20 MP",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 179.7 x 84.1 x 19.8 mm (7.07 x 3.31 x 0.78 in) Weight 460 g (1.01 lb) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H compliant Accessory connector (ulefone endoscope, microscope) 800 lumens dedicate",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS 20 MP, f/1.8, (night vision), infrared lights 16 MP, f/2.2, 123˚ (ultrawide), 1.2µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Sin",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 700 nits Size 6.78 inches, 109.2 cm 2 (~72.2% screen-to-body ratio) Resolution 1080 x 2460 pixels (~396 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 16, up to 2 major OS updates Chipset Mediatek Helio G200 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76",
+        "below": "Main Camera Triple 50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS 20 MP, f/1.8, (night vision), infrared lights 16 MP, f/2.2, 123˚ (ultrawide), 1.2µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 16 MP, f/2.3, (wide), 1.0µm Video 1080p@30fps Sound Loudspeaker Yes, 107",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 700 nits Size 6.78 inches, 109.2 cm 2 (~72.2% screen-to-body ratio) Resolution 1080 x 2460 pixels (~396 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 16, up to 2 major OS updates Chipset Mediatek Helio G200 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76",
+        "below": "Selfie camera Single 16 MP, f/2.3, (wide), 1.0µm Video 1080p@30fps Sound Loudspeaker Yes, 107 dB 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio Wireless FM radio, RDS, recording USB USB ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, up to 2 major OS updates Chipset Mediatek Helio G200 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC (dedicated slot) Internal 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS 20 MP",
+        "below": "Sound Loudspeaker Yes, 107 dB 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio Wireless FM radio, RDS, recording USB USB Type-C 2.0, OTG, accessory connector pins Features Sensors Fingerpr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS 20 MP, f/1.8, (night vision), infrared lights 16 MP, f/2.2, 123˚ (ultrawide), 1.2µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Sin",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio Wireless FM radio, RDS, recording USB USB Type-C 2.0, OTG, accessory connector pins Features Sensors Fingerprint (side-mounted), accelerometer, gyro, pro",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.9, (wide), 1.0µm, PDAF, OIS 20 MP, f/1.8, (night vision), infrared lights 16 MP, f/2.2, 123˚ (ultrawide), 1.2µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 16 MP, f/2.3, (wide), 1.0µm Video 1080p@30fps Sound Loudspeaker Yes, 107",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer Battery Type Li-Po 11000 mAh Charging 33W wired 10W reverse wired Misc Colors Black Price About 430 EUR EU LABEL Energy Class A Battery 139:02h endurance, 1000 cycles Free fall Class A (300 falls) Repaira",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 16 MP, f/2.3, (wide), 1.0µm Video 1080p@30fps Sound Loudspeaker Yes, 107 dB 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio Wireless FM radio, RDS, recording USB USB ",
+        "below": "Battery Type Li-Po 11000 mAh Charging 33W wired 10W reverse wired Misc Colors Black Price About 430 EUR EU LABEL Energy Class A Battery 139:02h endurance, 1000 cycles Free fall Class A (300 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio Wireless FM radio, RDS, recording USB USB Type-C 2.0, OTG, accessory connector pins Features Sensors Fingerprint (side-mounted), accelerometer, gyro, pro",
+        "below": "Misc Colors Black Price About 430 EUR EU LABEL Energy Class A Battery 139:02h endurance, 1000 cycles Free fall Class A (300 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Ulefone Armor 35 Pro - user",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio Wireless FM radio, RDS, recording USB USB Type-C 2.0, OTG, accessory connector pins Features Sensors Fingerprint (side-mounted), accelerometer, gyro, pro",
+        "below": "EU LABEL Energy Class A Battery 139:02h endurance, 1000 cycles Free fall Class A (300 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Ulefone Armor 35 Pro - user opinions and reviews D Doge ptR 07 De",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio Wireless FM radio, RDS, recording USB USB Type-C 2.0, OTG, accessory connector pins Features Sensors Fingerprint (side-mounted), accelerometer, gyro, pro",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Ulefone Armor 35 Pro - user opinions and reviews D Doge ptR 07 Dec 2026 Your comment about Armor 35 Pro. Reply M Mickelmas Rk2 04 Dec 2026 Looking at the specs on the Armour 35 whe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "7c5f41f7c3aa",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/ulefone_armor_35_pro-15101.php",
+      "retrieved_at": "2026-12-10T16:07:43+05:30",
+      "release_date_evidence": "Status Available. Released 2026, December 07"
+    },
+    "release_year": 2026,
+    "family_group": "ulefone armor 35",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

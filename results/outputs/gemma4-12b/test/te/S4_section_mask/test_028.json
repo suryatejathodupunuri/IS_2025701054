@@ -1,0 +1,325 @@
+{
+ "id": "test_028",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "Speed": "No",
+   "GPRS": "No",
+   "EDGE": "No"
+  },
+  "Launch": {
+   "Announced": "2026, September 02",
+   "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, aluminum frame, plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "Unspecified"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "Battery": {
+   "Charging": "5W wireless"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Models": "RIV-B10, RIV-B12"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Huawei Watch D3",
+  "విడుదల తేదీ": "2026-09-23",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "సెల్యులార్ కనెక్టివిటీ లేదు",
+   "2G బ్యాండ్‌లు": "N/A",
+   "3G బ్యాండ్‌లు": "N/A",
+   "4G బ్యాండ్‌లు": "N/A",
+   "వేగం": "లేదు",
+   "GPRS": "లేదు",
+   "EDGE": "లేదు"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, సెప్టెంబర్ 02",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, సెప్టెంబర్ 23"
+  },
+  "బాడీ": {
+   "కొలతలు": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "బరువు": "40 g (1.41 oz)",
+   "నిర్మాణం": "Glass front, aluminum frame, plastic back",
+   "SIM": "లేదు"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 3000 nits (peak)",
+   "పరిమాణం": "1.92 inches",
+   "రిజల్యూషన్": "480 x 408 పిక్సెల్స్ (~328 ppi డెన్సిటీ)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "నిర్దేశించబడలేదు"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "లేదు",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "స్థాన నిర్ణయం",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)",
+   "Radio": "రేడియో",
+   "USB": "లేదు"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "బ్యాటరీ": {
+   "ఛార్జింగ్": "5W వైర్‌లెస్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Black, Gold",
+   "మోడల్స్": "RIV-B10, RIV-B12"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 226
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.36
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"సెల్యులార్ కనెక్టివిటీ లేదు\",\n  \"[[T2]] బ్యాండ్‌లు\": \"[[T3]]\",\n  \"[[T4]] బ్యాండ్‌లు\": \"[[T5]]\",\n  \"[[T6]] బ్యాండ్‌లు\": \"[[T7]]\",\n  \"వేగం\": \"లేదు\",\n  \"[[T8]]\": \"లేదు\",\n  \"[[T9]]\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 301,
+    "total_tokens": 422,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.02
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T10]], సెప్టెంబర్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T12]], సెప్టెంబర్ [[T13]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 256,
+    "total_tokens": 334,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 10.6
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T14]]\",\n  \"బరువు\": \"[[T15]]\",\n  \"నిర్మాణం\": \"Glass front, aluminum frame, plastic back\",\n  \"[[T16]]\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 267,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.2
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T17]] (peak)\",\n  \"పరిమాణం\": \"[[T18]]\",\n  \"రిజల్యూషన్\": \"[[T19]] పిక్సెల్స్ ([[T20]] డెన్సిటీ)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 261,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.35
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"Platform\": {\n  \"[[T21]]\": \"[[T22]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 232,
+    "total_tokens": 264,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.87
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"నిర్దేశించబడలేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 234,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.15
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"[[T23]] jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 239,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.05
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T24]]\": \"లేదు\",\n  \"[[T25]]\": \"[[T26]]\",\n  \"Positioning\": \"స్థాన నిర్ణయం\",\n  \"[[T28]]\": \"అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)\",\n  \"Radio\": \"రేడియో\",\n  \"[[T29]]\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 295,
+    "total_tokens": 396,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.0
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Accelerometer, gyro, compass, heart rate, [[T30]], thermometer (skin temperature), differential pressure sensor, barometer\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 248,
+    "total_tokens": 295,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 7.67
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"ఛార్జింగ్\": \"[[T31]] వైర్‌లెస్\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 229,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.95
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Black, Gold\",\n  \"మోడల్స్\": \"[[T32]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 238,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.88
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 33,
+  "restored": 32,
+  "missing": 1,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

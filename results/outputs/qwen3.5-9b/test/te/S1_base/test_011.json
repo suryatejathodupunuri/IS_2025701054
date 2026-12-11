@@ -1,0 +1,163 @@
+{
+ "id": "test_011",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Lava Smart 4",
+  "Release Date": "2026-08-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 900 / 1800",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "1, 3, 5, 8, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 10",
+   "Status": "Available. Released 2026, August 10"
+  },
+  "Body": {
+   "Dimensions": "165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)",
+   "Weight": "197 g (6.95 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio)",
+   "Resolution": "540 x 1210 pixels, 20:9 ratio (~202 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16 (Go edition)",
+   "Chipset": "Unisoc SC9863A (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "32GB 3GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP",
+   "Features": "LED flash, panorama",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "5 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2, A2DP",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Ajanta Grey, Konark Gold",
+   "Price": "About 80 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Lava Smart 4",
+  "మోతాదు తేదీ": "2026-08-10",
+  "జాడ": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 900 / 1800",
+   "3G బ్యాండ్స్": "HSDPA 900 / 2100",
+   "4G బ్యాండ్స్": "1, 3, 5, 8, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "విడుదల": {
+   "ప్రకటన": "2026, ఆగస్టు 10",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టు 10 విడుదలైంది"
+  },
+  "శరీరం": {
+   "మాపాలు": "165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)",
+   "భారం": "197 g (6.95 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "దృశ్యం": {
+   "రకం": "TFT",
+   "సైజు": "6.56 అంగుళాలు, 103.3 cm 2 (~81.9% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "విభజన": "540 x 1210 పిక్సెల్స్, 20:9 నిష్పత్తి (~202 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫారం": {
+   "OS": "Android 16 (Go ఎడిషన్)",
+   "చిప్‌సెట్": "Unisoc SC9863A (28 nm)",
+   "CPU": "ఆక్టా-కోర్ (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (విశేష స్లాట్)",
+   "అంతర్గతం": "32GB 3GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "8 MP",
+   "విశేషాలు": "LED ఫ్లాష్, పానోరామా",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "ఒక్కటి": "5 MP",
+   "వీడియో": "అవును"
+  },
+  "శబ్దం": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "సంప్రదాయాలు": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "బ్లూటూత్": "4.2, A2DP",
+   "స్థానీయీకరణ": "GPS",
+   "NFC": "లేదు",
+   "రేడియో": "FM రేడియో",
+   "USB": "USB Type-C, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 5000 mAh",
+   "ఛార్జింగ్": "10W వైర్డ్"
+  },
+  "వివిధ": {
+   "రంగులు": "Ajanta Grey, Konark Gold",
+   "ద్రవ్యరాశి": "సుమారు 80 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Lava Smart 4\",\n \"మోతాదు తేదీ\": \"2026-08-10\",\n \"జాడ\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 900 / 1800\",\n  \"3G బ్యాండ్స్\": \"HSDPA 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"1, 3, 5, 8, 40, 41\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"విడుదల\": {\n  \"ప్రకటన\": \"2026, ఆగస్టు 10\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టు 10 విడుదలైంది\"\n },\n \"శరీరం\": {\n  \"మాపాలు\": \"165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)\",\n  \"భారం\": \"197 g (6.95 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"దృశ్యం\": {\n  \"రకం\": \"TFT\",\n  \"సైజు\": \"6.56 అంగుళాలు, 103.3 cm 2 (~81.9% స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"విభజన\": \"540 x 1210 పిక్సెల్స్, 20:9 నిష్పత్తి (~202 ppi సాంద్రత)\"\n },\n \"ప్లాట్‌ఫారం\": {\n  \"OS\": \"Android 16 (Go ఎడిషన్)\",\n  \"చిప్‌సెట్\": \"Unisoc SC9863A (28 nm)\",\n  \"CPU\": \"ఆక్టా-కోర్ (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\",\n  \"GPU\": \"IMG8322\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (విశేష స్లాట్)\",\n  \"అంతర్గతం\": \"32GB 3GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"8 MP\",\n  \"విశేషాలు\": \"LED ఫ్లాష్, పానోరామా\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"ఒక్కటి\": \"5 MP\",\n  \"వీడియో\": \"అవును\"\n },\n \"శబ్దం\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"సంప్రదాయాలు\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n\",\n  \"బ్లూటూత్\": \"4.2, A2DP\",\n  \"స్థానీయీకరణ\": \"GPS\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"FM రేడియో\",\n  \"USB\": \"USB Type-C, OTG\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion 5000 mAh\",\n  \"ఛార్జింగ్\": \"10W వైర్డ్\"\n },\n \"వివిధ\": {\n  \"రంగులు\": \"Ajanta Grey, Konark Gold\",\n  \"ద్రవ్యరాశి\": \"సుమారు 80 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1033,
+    "prompt_tokens": 898,
+    "total_tokens": 1931,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 38.22
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

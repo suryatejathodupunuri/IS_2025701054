@@ -1,0 +1,163 @@
+{
+ "id": "test_021",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus 4G",
+  "Release Date": "2026-08-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "218.5 g (7.72 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor X7e Plus 4G",
+  "మోతాదు తేదీ": "2026-08-21",
+  "సంబంధం": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్స్": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "విడుదల": {
+   "ప్రకటన": "2026, ఆగస్టు",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదలైంది"
+  },
+  "శరీరం": {
+   "మాపాలు": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "భారం": "218.5 g (7.72 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "దృశ్యం": {
+   "రకం": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "సైజు": "6.87 అంగుళాలు, 114.3 cm 2 (~86.5% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "విభజన": "720 x 1592 పిక్సెల్స్ (~254 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, MagicOS 10",
+   "చిప్‌సెట్": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గతం": "256GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "విశేషాలు": "LED ఫ్లాష్, పానోరామా, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP, f/2.2, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "శబ్దం": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టీరియో స్పీకర్లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంభాషణలు": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "బ్లూటూత్": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "స్థానీయీకరణ": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "అవును (మార్కెట్/రిజియన్ ఆధారపడి ఉంటుంది)",
+   "రేడియో": "నిర్దిష్టం లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 8100 mAh",
+   "చార్జింగ్": "45W వైర్డ్ 7.5W రివర్స్ వైర్డ్"
+  },
+  "వివిధ": {
+   "రంగులు": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Honor X7e Plus 4G\",\n \"మోతాదు తేదీ\": \"2026-08-21\",\n \"సంబంధం\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G బ్యాండ్స్\": \"LTE\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"విడుదల\": {\n  \"ప్రకటన\": \"2026, ఆగస్టు\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదలైంది\"\n },\n \"శరీరం\": {\n  \"మాపాలు\": \"168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)\",\n  \"భారం\": \"218.5 g (7.72 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"దృశ్యం\": {\n  \"రకం\": \"TFT LCD, 120Hz, 1020 nits (HBM)\",\n  \"సైజు\": \"6.87 అంగుళాలు, 114.3 cm 2 (~86.5% స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"విభజన\": \"720 x 1592 పిక్సెల్స్ (~254 ppi సాంద్రత)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, MagicOS 10\",\n  \"చిప్‌సెట్\": \"Qualcomm SM6225 Snapdragon 685 (6 nm)\",\n  \"CPU\": \"Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)\",\n  \"GPU\": \"Adreno 610\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గతం\": \"256GB 6GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"108 MP, f/1.8, (wide), AF Auxiliary Lens\",\n  \"విశేషాలు\": \"LED ఫ్లాష్, పానోరామా, HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"5 MP, f/2.2, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"శబ్దం\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్లతో\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"సంభాషణలు\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\",\n  \"బ్లూటూత్\": \"4.2, A2DP, LE, aptX HD, LHDC 5.0\",\n  \"స్థానీయీకరణ\": \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\",\n  \"NFC\": \"అవును (మార్కెట్/రిజియన్ ఆధారపడి ఉంటుంది)\",\n  \"రేడియో\": \"నిర్దిష్టం లేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 8100 mAh\",\n  \"చార్జింగ్\": \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\"\n },\n \"వివిధ\": {\n  \"రంగులు\": \"Sunrise Orange, Desert Gold, Velvet Black\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1198,
+    "prompt_tokens": 1025,
+    "total_tokens": 2223,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 34.94
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,87 @@
+{
+ "id": "test_004",
+ "back": {
+  "Mobile Name": "Lava Smart 4 Plus",
+  "Expiry Date": "2026-06-25",
+  "Technical Details": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Bands": "GSM 900 / 1800",
+   "3G Bands": "HSDPA 900 / 2100",
+   "4G Bands": "1, 3, 5, 8, 28, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, June 25",
+   "Status": "Available. Released on June 25, 2026"
+  },
+  "Body": {
+   "Dimensions": "165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in)",
+   "Weight": "-",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 90Hz",
+   "Size": "6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+   "Operating System": "Android 15 (Go Edition)",
+   "Chipset": "Unisoc SC9863A (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "LED flash",
+   "Video": "1080p@30fps"
+  },
+  "Selfie Camera": {
+   "Single": "5 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "Yes"
+  },
+  "Connectivity": {
+   "Wi-Fi": "Wi-Fi 802.11 b/g/n/ac",
+   "Bluetooth": "4.2, A2DP",
+   "Positioning": "GPS, GLONASS",
+   "NFC": "No",
+   "Infrared Port": "Yes",
+   "Radio": "FM Radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "10W Wired"
+  },
+  "Misc": {
+   "Colors": "Nilgiri Blue, Himalayan Silver",
+   "Price": "Approx 90 Euro"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Lava Smart 4 Plus\",\n \"Expiry Date\": \"2026-06-25\",\n \"Technical Details\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Bands\": \"GSM 900 / 1800\",\n  \"3G Bands\": \"HSDPA 900 / 2100\",\n  \"4G Bands\": \"1, 3, 5, 8, 28, 40, 41\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, June 25\",\n  \"Status\": \"Available. Released on June 25, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in)\",\n  \"Weight\": \"-\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 90Hz\",\n  \"Size\": \"6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1600 pixels, 20:9 ratio (~260 ppi density)\"\n },\n \"Platform\": {\n  \"Operating System\": \"Android 15 (Go Edition)\",\n  \"Chipset\": \"Unisoc SC9863A (28 nm)\",\n  \"CPU\": \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\",\n  \"GPU\": \"IMG8322\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"64GB 4GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"13 MP\",\n  \"Features\": \"LED flash\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"5 MP\",\n  \"Video\": \"Yes\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Connectivity\": {\n  \"Wi-Fi\": \"Wi-Fi 802.11 b/g/n/ac\",\n  \"Bluetooth\": \"4.2, A2DP\",\n  \"Positioning\": \"GPS, GLONASS\",\n  \"NFC\": \"No\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"FM Radio\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted), accelerometer\"\n },\n \"Battery\": {\n  \"Type\": \"Li-Ion 5000 mAh\",\n  \"Charging\": \"10W Wired\"\n },\n \"Misc\": {\n  \"Colors\": \"Nilgiri Blue, Himalayan Silver\",\n  \"Price\": \"Approx 90 Euro\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 756,
+   "prompt_tokens": 1012,
+   "total_tokens": 1768,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 39.07
+ }
+}

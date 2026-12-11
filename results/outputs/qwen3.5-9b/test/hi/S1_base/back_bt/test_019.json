@@ -1,0 +1,103 @@
+{
+ "id": "test_019",
+ "back": {
+  "Mobile Name": "Google Pixel 11 Pro XL",
+  "Release Date": "2026-08-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Band": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International",
+   "5G Band": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released on August 20, 2026"
+  },
+  "Body": {
+   "Dimensions": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+   "Weight": "226 g (7.97 oz)",
+   "Build": "Glass front (Gorilla Glass Victus 2), Glass back (Gorilla Glass Victus 2), Aluminum frame",
+   "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 simultaneously; USA)"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+   "Size": "6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)",
+   "Resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+   "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "Platform": {
+   "OS": "Android 17, maximum 7 major OS updates",
+   "Chipset": "Google Tensor G6 (3 nm)",
+   "CPU": "7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+   "GPU": "IMG CXTP-48-1536"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+   "Features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+   "Video": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+  },
+  "Selfie Camera": {
+   "Single": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD",
+   "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5115 mAh",
+   "Charging": "45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging"
+  },
+  "Other": {
+   "Colors": "Canyon, Olive, Fog, Obsidian",
+   "Model": "G4HCD, GBC0H",
+   "Price": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+   "Display": "2333 nits maximum brightness (measured)",
+   "Loudspeaker": "-25.0 LUFS (Very Good)",
+   "Battery": "Active use score 16:45h"
+  },
+  "EU Label": {
+   "Energy": "Class B",
+   "Battery": "50:10h endurance, 1000 cycles",
+   "Free Fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Google Pixel 11 Pro XL\",\n \"Release Date\": \"2026-08-20\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Band\": \"1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International\",\n  \"5G Band\": \"1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, August 12\",\n  \"Status\": \"Available. Released on August 20, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)\",\n  \"Weight\": \"226 g (7.97 oz)\",\n  \"Build\": \"Glass front (Gorilla Glass Victus 2), Glass back (Gorilla Glass Victus 2), Aluminum frame\",\n  \"SIM\": \"· Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 simultaneously; USA)\"\n },\n \"Display\": {\n  \"Type\": \"LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)\",\n  \"Size\": \"6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)\",\n  \"Resolution\": \"1344 x 2992 pixels, 20:9 ratio (~486 ppi density)\",\n  \"Protection\": \"Corning Gorilla Glass Victus 2\"\n },\n \"Platform\": {\n  \"OS\": \"Android 17, maximum 7 major OS updates\",\n  \"Chipset\": \"Google Tensor G6 (3 nm)\",\n  \"CPU\": \"7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)\",\n  \"GPU\": \"IMG CXTP-48-1536\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"Main Camera\": {\n  \"Triple\": \"50 MP, f/1.7, 24mm (wide), 1/1.3\\\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\\\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\\\", 0.7µm, multi-directional PDAF\",\n  \"Features\": \"Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance\",\n  \"Video\": \"8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF\",\n  \"Features\": \"HDR, panorama\",\n  \"Video\": \"4K@30/60fps, 1080p@30/60fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD\",\n  \"Positioning\": \"GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC\",\n  \"NFC\": \"Yes\",\n  \"Radio\": \"No\",\n  \"USB\": \"USB Type-C 3.2\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer\"\n },\n \"Battery\": {\n  \"Type\": \"Li-Ion 5115 mAh\",\n  \"Charging\": \"45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging\"\n },\n \"Other\": {\n  \"Colors\": \"Canyon, Olive, Fog, Obsidian\",\n  \"Model\": \"G4HCD, GBC0H\",\n  \"Price\": \"₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63\"\n },\n \"Our Tests\": {\n  \"Performance\": \"AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)\",\n  \"Display\": \"2333 nits maximum brightness (measured)\",\n  \"Loudspeaker\": \"-25.0 LUFS (Very Good)\",\n  \"Battery\": \"Active use score 16:45h\"\n },\n \"EU Label\": {\n  \"Energy\": \"Class B\",\n  \"Battery\": \"50:10h endurance, 1000 cycles\",\n  \"Free Fall\": \"Class A (270 falls)\",\n  \"Repairability\": \"Class B\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1710,
+   "prompt_tokens": 1850,
+   "total_tokens": 3560,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 80.16
+ }
+}

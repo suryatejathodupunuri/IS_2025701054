@@ -1,0 +1,151 @@
+{
+ "id": "test_013",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Release Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announced": "2026, August 21",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, removable",
+   "Charging": "10W wired 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "About 50 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Nokia 300 Charge",
+  "रिलीज़ की तारीख": "2026-08-13",
+  "नेटवर्क": {
+   "तकनीकी": "GSM",
+   "2G बैंड": "GSM 900 / 1800",
+   "GPRS": "हाँ",
+   "EDGE": "हाँ"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, August 21",
+   "स्थिति": "उपलब्ध। Released 2026, August"
+  },
+  "बॉडी": {
+   "आयाम": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "वजन": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "TFT",
+   "आकार": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "चिपसेट": "Unisoc SC6531E"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDHC",
+   "फ़ोनबुक": "हाँ",
+   "कॉल रिकॉर्ड": "हाँ",
+   "इंटरनल": "4 MB 4 MB RAM"
+  },
+  "मुख्य कैमरा": {
+   "नहीं": "QVGA"
+  },
+  "साउंड": {
+   "लउडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "कॉम्स": {
+   "WLAN": "नहीं",
+   "Bluetooth": "Unspecified",
+   "पोजीशनिंग": "नहीं",
+   "NFC": "नहीं",
+   "रेडियो": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "विशेषताएं": {
+   "मैसेजिंग": "SMS",
+   "गेम्स": "हाँ",
+   "Java": "नहीं"
+  },
+  "बैटरी": {
+   "प्रकार": "3700 mAh, removable",
+   "चार्जिंग": "10W wired 10W reverse wired"
+  },
+  "विविध": {
+   "रंग": "Green, Sandstone, Black",
+   "कीमत": "लगभग 50 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"Nokia 300 Charge\",\n \"रिलीज़ की तारीख\": \"2026-08-13\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM\",\n  \"2G बैंड\": \"GSM 900 / 1800\",\n  \"GPRS\": \"हाँ\",\n  \"EDGE\": \"हाँ\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, August 21\",\n  \"स्थिति\": \"उपलब्ध। Released 2026, August\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n  \"वजन\": \"138 g (4.87 oz)\",\n  \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"TFT\",\n  \"आकार\": \"2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"चिपसेट\": \"Unisoc SC6531E\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDHC\",\n  \"फ़ोनबुक\": \"हाँ\",\n  \"कॉल रिकॉर्ड\": \"हाँ\",\n  \"इंटरनल\": \"4 MB 4 MB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"नहीं\": \"QVGA\"\n },\n \"साउंड\": {\n  \"लउडस्पीकर\": \"हाँ\",\n  \"3.5mm जैक\": \"हाँ\"\n },\n \"कॉम्स\": {\n  \"WLAN\": \"नहीं\",\n  \"Bluetooth\": \"Unspecified\",\n  \"पोजीशनिंग\": \"नहीं\",\n  \"NFC\": \"नहीं\",\n  \"रेडियो\": \"Unspecified\",\n  \"USB\": \"USB Type-C\"\n },\n \"विशेषताएं\": {\n  \"मैसेजिंग\": \"SMS\",\n  \"गेम्स\": \"हाँ\",\n  \"Java\": \"नहीं\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"3700 mAh, removable\",\n  \"चार्जिंग\": \"10W wired 10W reverse wired\"\n },\n \"विविध\": {\n  \"रंग\": \"Green, Sandstone, Black\",\n  \"कीमत\": \"लगभग 50 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 618,
+    "prompt_tokens": 740,
+    "total_tokens": 1358,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 58.13
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,88 @@
+{
+ "id": "test_030",
+ "back": {
+  "Mobile Name": "Infinix Smart 20e",
+  "Release Date": "2026-10-09",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Band": "1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, October 08",
+   "Status": "Available. Released on 2026, October 09"
+  },
+  "Body": {
+   "Dimensions": "166.4 x 78.4 x 8.2 mm (6.55 x 3.09 x 0.32 in)",
+   "Weight": "-",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 700 nits (HBM)",
+   "Size": "6.75 inches, 111.4 cm² (~85.4% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "Operating System": "Android 16, XOS 16.3",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF",
+   "Features": "LED flash, Panorama",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide), 1/5.0\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "Yes"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, Dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes",
+   "Radio": "FM Radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "5000 mAh",
+   "Charging": "10W wired 5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Night Pulse, Silver Dancer, Deep Cherry, Hash Blue",
+   "Models": "X6843B",
+   "Price": "Approx 110 Euro"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Infinix Smart 20e\",\n \"Release Date\": \"2026-10-09\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Band\": \"1, 2, 3, 4, 5, 7, 8, 20, 28, 38, 40, 41\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, October 08\",\n  \"Status\": \"Available. Released on 2026, October 09\"\n },\n \"Body\": {\n  \"Dimensions\": \"166.4 x 78.4 x 8.2 mm (6.55 x 3.09 x 0.32 in)\",\n  \"Weight\": \"-\",\n  \"Build\": \"Glass front, plastic back, plastic frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 120Hz, 700 nits (HBM)\",\n  \"Size\": \"6.75 inches, 111.4 cm² (~85.4% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)\"\n },\n \"Platform\": {\n  \"Operating System\": \"Android 16, XOS 16.3\",\n  \"Chipset\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"8 MP, f/2.0, (wide), 1/4.0\\\", 1.12µm, AF\",\n  \"Features\": \"LED flash, Panorama\",\n  \"Video\": \"1440p@30fps, 1080p@30fps\"\n },\n \"Selfie camera\": {\n  \"Single\": \"5 MP, f/2.2, (wide), 1/5.0\\\", 1.12µm\",\n  \"Video\": \"1440p@30fps, 1080p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, Dual-band\",\n  \"Bluetooth\": \"5.2, A2DP, LE\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"Yes\",\n  \"Radio\": \"FM Radio\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"5000 mAh\",\n  \"Charging\": \"10W wired 5W reverse wired\"\n },\n \"Misc\": {\n  \"Colors\": \"Night Pulse, Silver Dancer, Deep Cherry, Hash Blue\",\n  \"Models\": \"X6843B\",\n  \"Price\": \"Approx 110 Euro\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 958,
+   "prompt_tokens": 1096,
+   "total_tokens": 2054,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8082",
+  "latency_s": 45.59
+ }
+}

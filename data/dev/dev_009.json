@@ -1,0 +1,230 @@
+{
+  "Mobile Name": "Nokia 123 Shield",
+  "Release Date": "2026-07-10",
+  "Network": {
+    "Technology": "GSM",
+    "2G bands": "GSM 900 / 1800",
+    "GPRS": "Yes",
+    "EDGE": "Yes"
+  },
+  "Launch": {
+    "Announced": "2026, July",
+    "Status": "Available. Released 2026, July"
+  },
+  "Body": {
+    "Dimensions": "132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in)",
+    "Weight": "108 g (3.81 oz)",
+    "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+    "Type": "TFT",
+    "Size": "2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio)",
+    "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+    "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+    "Card slot": "microSDHC",
+    "Phonebook": "Yes",
+    "Call records": "Yes",
+    "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+    "No": "QVGA",
+    "Features": "LED flash",
+    "Video": "No"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "Unspecified",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "Wireless FM radio",
+    "USB": "USB Type-C"
+  },
+  "Features": {
+    "Messaging": "SMS",
+    "Games": "Yes",
+    "Java": "No"
+  },
+  "Battery": {
+    "Type": "1750 mAh, removable"
+  },
+  "Misc": {
+    "Colors": "Green, Purple",
+    "Models": "TA-1748",
+    "Price": "About 40 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, July Status Available. Released 2026, July Body Dimensions 132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in) Weight 108 g (3.81 oz) SIM Dual SIM (Mini-SIM, dual stand-by) IP65 dust tight and water resistant (low pressure water jets) Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6%",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM 2G bands GSM 900 / 1800 GPRS Yes EDGE Yes",
+        "below": "Body Dimensions 132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in) Weight 108 g (3.81 oz) SIM Dual SIM (Mini-SIM, dual stand-by) IP65 dust tight and water resistant (low pressure water jets) Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~16",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM 2G bands GSM 900 / 1800 GPRS Yes EDGE Yes Launch Announced 2026, July Status Available. Released 2026, July",
+        "below": "Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~167 ppi density) Platform Chipset Unisoc SC6531E Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4 MB 4 MB RAM Main Camera No QVGA Features LED flash Video No Selfie ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM 2G bands GSM 900 / 1800 GPRS Yes EDGE Yes Launch Announced 2026, July Status Available. Released 2026, July Body Dimensions 132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in) Weight 108 g (3.81 oz) SIM Dual SIM (Mini-SIM, dual stand-by) IP65 dust tight and water resistant (low pressur",
+        "below": "Platform Chipset Unisoc SC6531E Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4 MB 4 MB RAM Main Camera No QVGA Features LED flash Video No Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in) Weight 108 g (3.81 oz) SIM Dual SIM (Mini-SIM, dual stand-by) IP65 dust tight and water resistant (low pressure water jets) Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~16",
+        "below": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4 MB 4 MB RAM Main Camera No QVGA Features LED flash Video No Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in) Weight 108 g (3.81 oz) SIM Dual SIM (Mini-SIM, dual stand-by) IP65 dust tight and water resistant (low pressure water jets) Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~16",
+        "below": "Main Camera No QVGA Features LED flash Video No Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors Messaging SMS Games Yes Java No MP3 player",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in) Weight 108 g (3.81 oz) SIM Dual SIM (Mini-SIM, dual stand-by) IP65 dust tight and water resistant (low pressure water jets) Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~16",
+        "below": "Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors Messaging SMS Games Yes Java No MP3 player Battery Type 1750 mAh, removable",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 132.7 x 57 x 15 mm (5.22 x 2.24 x 0.59 in) Weight 108 g (3.81 oz) SIM Dual SIM (Mini-SIM, dual stand-by) IP65 dust tight and water resistant (low pressure water jets) Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~16",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors Messaging SMS Games Yes Java No MP3 player Battery Type 1750 mAh, removable Misc Colors Green, Purple Models TA-1748 Price About 40 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT Size 2.4 inches, 17.8 cm 2 (~23.6% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~167 ppi density) Platform Chipset Unisoc SC6531E Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4 MB 4 MB RAM Main Camera No QVGA Features LED flash Video No Selfie ",
+        "below": "Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors Messaging SMS Games Yes Java No MP3 player Battery Type 1750 mAh, removable Misc Colors Green, Purple Models TA-1748 Price About 40 EUR Disclaimer. We can not guarantee that the informat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform Chipset Unisoc SC6531E Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4 MB 4 MB RAM Main Camera No QVGA Features LED flash Video No Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes",
+        "below": "Features Sensors Messaging SMS Games Yes Java No MP3 player Battery Type 1750 mAh, removable Misc Colors Green, Purple Models TA-1748 Price About 40 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4 MB 4 MB RAM Main Camera No QVGA Features LED flash Video No Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C",
+        "below": "Battery Type 1750 mAh, removable Misc Colors Green, Purple Models TA-1748 Price About 40 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 123 Shield - user opinions and reviews L Laur SXT 09 Nov 2026 No Reply W Who is o",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera No QVGA Features LED flash Video No Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors Messaging SMS Games Yes Java No MP3 player",
+        "below": "Misc Colors Green, Purple Models TA-1748 Price About 40 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 123 Shield - user opinions and reviews L Laur SXT 09 Nov 2026 No Reply W Who is on the line LiH 10 Sep 2026 How ca",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors Messaging SMS Games Yes Java No MP3 player Battery Type 1750 mAh, removable",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 123 Shield - user opinions and reviews L Laur SXT 09 Nov 2026 No Reply W Who is on the line LiH 10 Sep 2026 How can that be when most countries are ending 2g ..he asked wonde",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "be83430760af",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/nokia_123_shield-14818.php",
+      "retrieved_at": "2026-12-10T16:20:30+05:30",
+      "release_date_evidence": "Released 2026, July 10"
+    },
+    "release_year": 2026,
+    "family_group": "nokia 123 shield",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

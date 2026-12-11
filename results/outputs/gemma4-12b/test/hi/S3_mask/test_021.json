@@ -1,0 +1,169 @@
+{
+ "id": "test_021",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus 4G",
+  "Release Date": "2026-08-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "218.5 g (7.72 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor X7e Plus 4G",
+  "रिलीज़ की तारीख": "2026-08-21",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, August",
+   "स्थिति": "उपलब्ध। 2026, August को रिलीज़ किया गया"
+  },
+  "बॉडी": {
+   "आयाम": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "वजन": "218.5 g (7.72 oz)",
+   "बनावट": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "आकार": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 6GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "Dual": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "विशेषताएं": "LED flash, panorama, HDR",
+   "वीडियो": "1080p@30fps"
+  },
+  "सेल्फी कैमरा": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "वीडियो": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, stereo speakers के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "पोजीशनिंग": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "हाँ (बाज़ार/क्षेत्र पर निर्भर)",
+   "रेडियो": "अनिर्दिष्ट",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Po 8100 mAh",
+   "चार्जिंग": "45W wired 7.5W reverse wired"
+  },
+  "विविध": {
+   "रंग": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"गति\": \"[[T9]]\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T10]], August\",\n  \"स्थिति\": \"उपलब्ध। [[T11]], August को रिलीज़ किया गया\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"[[T12]]\",\n  \"वजन\": \"[[T13]]\",\n  \"बनावट\": \"Glass front, plastic frame, plastic back\",\n  \"[[T14]]\": \"[[T15]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T16]]\",\n  \"आकार\": \"[[T17]] screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"[[T18]] pixels ([[T19]] density)\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"[[T20]]\": \"[[T21]]\",\n  \"Chipset\": \"[[T22]]\",\n  \"[[T23]]\": \"Octa-core ([[T24]]\",\n  \"[[T25]]\": \"[[T26]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"[[T27]]\"\n },\n \"मुख्य कैमरा\": {\n  \"Dual\": \"[[T28]], (wide), [[T29]] Auxiliary Lens\",\n  \"विशेषताएं\": \"[[T30]] flash, panorama, [[T31]]\",\n  \"वीडियो\": \"[[T32]]\"\n },\n \"सेल्फी कैमरा\": {\n  \"Single\": \"[[T33]], (wide)\",\n  \"वीडियो\": \"[[T34]]\"\n },\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, stereo speakers के साथ\",\n  \"[[T35]] जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"[[T36]]\": \"[[T37]] a/b/g/n/ac, dual-band, [[T38]] Direct\",\n  \"[[T39]]\": \"[[T40]]\",\n  \"पोजीशनिंग\": \"[[T41]]\",\n  \"[[T42]]\": \"हाँ (बाज़ार/क्षेत्र पर निर्भर)\",\n  \"रेडियो\": \"अनिर्दिष्ट\",\n  \"[[T43]]\": \"[[T44]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Po [[T45]]\",\n  \"चार्जिंग\": \"[[T46]] wired [[T47]] reverse wired\"\n },\n \"विविध\": {\n  \"रंग\": \"Sunrise Orange, Desert Gold, Velvet Black\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 743,
+    "prompt_tokens": 898,
+    "total_tokens": 1641,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 34.43
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 48,
+  "restored": 48,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

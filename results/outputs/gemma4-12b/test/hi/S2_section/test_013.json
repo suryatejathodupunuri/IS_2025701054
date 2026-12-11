@@ -1,0 +1,343 @@
+{
+ "id": "test_013",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Release Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announced": "2026, August 21",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, removable",
+   "Charging": "10W wired 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "About 50 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Nokia 300 Charge",
+  "रिलीज़ की तारीख": "2026-08-13",
+  "नेटवर्क": {
+   "तकनीकी": "GSM",
+   "2G बैंड": "GSM 900 / 1800",
+   "GPRS": "हाँ",
+   "EDGE": "हाँ"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, August 21",
+   "स्थिति": "उपलब्ध। Released 2026, August"
+  },
+  "बॉडी": {
+   "आयाम": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "वजन": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "TFT",
+   "आकार": "2.4 inches, 17.8 cm 2 (~23.7% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "चिपसेट": "Unisoc SC6531E"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDHC",
+   "फोनबुक": "हाँ",
+   "कॉल रिकॉर्ड": "हाँ",
+   "इंटरनल": "4 MB 4 MB RAM"
+  },
+  "मुख्य कैमरा": {
+   "रिज़ॉल्यूशन": "QVGA"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ",
+   "3.5mm jack": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "नहीं",
+   "Bluetooth": "अनिर्दिष्ट",
+   "Positioning": "नहीं",
+   "NFC": "नहीं",
+   "Radio": "अनिर्दिष्ट",
+   "USB": "USB Type-C"
+  },
+  "विशेषताएँ": {
+   "मैसेजिंग": "SMS",
+   "गेम्स": "हाँ",
+   "Java": "नहीं"
+  },
+  "बैटरी": {
+   "प्रकार": "3700 mAh, रिमूवेबल",
+   "चार्जिंग": "10W वायर्ड 10W रिवर्स वायर्ड"
+  },
+  "विविध": {
+   "रंग": "Green, Sandstone, Black",
+   "कीमत": "लगभग 50 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Nokia 300 Charge\",\n \"रिलीज़ की तारीख\": \"2026-08-13\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 206,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.32
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM\",\n  \"2G बैंड\": \"GSM 900 / 1800\",\n  \"GPRS\": \"हाँ\",\n  \"EDGE\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 227,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.9
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, August 21\",\n  \"स्थिति\": \"उपलब्ध। Released 2026, August\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 216,
+    "total_tokens": 267,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.64
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n  \"वजन\": \"138 g (4.87 oz)\",\n  \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 256,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.66
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"TFT\",\n  \"आकार\": \"2.4 inches, 17.8 cm 2 (~23.7% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 252,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.53
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"चिपसेट\": \"Unisoc SC6531E\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 198,
+    "total_tokens": 229,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.07
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDHC\",\n  \"फोनबुक\": \"हाँ\",\n  \"कॉल रिकॉर्ड\": \"हाँ\",\n  \"इंटरनल\": \"4 MB 4 MB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 224,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.43
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"रिज़ॉल्यूशन\": \"QVGA\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 192,
+    "total_tokens": 216,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.44
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ\",\n  \"3.5mm jack\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 204,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.3
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"नहीं\",\n  \"Bluetooth\": \"अनिर्दिष्ट\",\n  \"Positioning\": \"नहीं\",\n  \"NFC\": \"नहीं\",\n  \"Radio\": \"अनिर्दिष्ट\",\n  \"USB\": \"USB Type-C\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 239,
+    "total_tokens": 308,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.92
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"मैसेजिंग\": \"SMS\",\n  \"गेम्स\": \"हाँ\",\n  \"Java\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 206,
+    "total_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.64
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"3700 mAh, रिमूवेबल\",\n  \"चार्जिंग\": \"10W वायर्ड 10W रिवर्स वायर्ड\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 213,
+    "total_tokens": 264,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.27
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Green, Sandstone, Black\",\n  \"कीमत\": \"लगभग 50 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 207,
+    "total_tokens": 248,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.21
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

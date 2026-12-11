@@ -1,0 +1,234 @@
+{
+  "Mobile Name": "Philips S7210",
+  "Release Date": "2026-06-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+    "5G bands": "1, 28, 41, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, June",
+    "Status": "Available. Released 2026, June"
+  },
+  "Body": {
+    "Dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+    "Weight": "203 g (7.16 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD",
+    "Size": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+    "Resolution": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc T765 (6 nm)",
+    "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, AF",
+    "Features": "LED flash",
+    "Video": "Yes"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "Yes",
+    "Positioning": "GPS",
+    "NFC": "No",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted)"
+  },
+  "Battery": {
+    "Type": "Li-Po 5700 mAh"
+  },
+  "Misc": {
+    "Colors": "Black, Titan",
+    "Price": "About 150 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, June Status Available. Released 2026, June Body Dimensions 168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in) Weight 203 g (7.16 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66 5G bands 1, 28, 41, 78 SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in) Weight 203 g (7.16 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ppi density) Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66 5G bands 1, 28, 41, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, June Status Available. Released 2026,",
+        "below": "Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ppi density) Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Intern",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66 5G bands 1, 28, 41, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, June Status Available. Released 2026,",
+        "below": "Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Single 50 MP, AF Features LED flash Video Yes Selfie camera Single 8 MP Video Yes",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, June Status Available. Released 2026, June Body Dimensions 168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in) Weight 203 g (7.16 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ",
+        "below": "Memory Card slot microSDXC Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Single 50 MP, AF Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio U",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in) Weight 203 g (7.16 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ppi density) Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU",
+        "below": "Main Camera Single 50 MP, AF Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted)",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ppi density) Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Intern",
+        "below": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted) Battery Type Li-Po 5700 mAh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ppi density) Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Intern",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted) Battery Type Li-Po 5700 mAh Misc Colors Black, Titan Price About 150 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD Size 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) Resolution 720 x 1612 pixels, 20:9 ratio (~262 ppi density) Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Intern",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted) Battery Type Li-Po 5700 mAh Misc Colors Black, Titan Price About 150 EUR Disclaimer. We can not guarantee that the information on this p",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T765 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Single 50 MP, AF Features LED flash Video Yes Selfie camera Single 8 MP Video Yes",
+        "below": "Features Sensors Fingerprint (side-mounted) Battery Type Li-Po 5700 mAh Misc Colors Black, Titan Price About 150 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM Main Camera Single 50 MP, AF Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio U",
+        "below": "Battery Type Li-Po 5700 mAh Misc Colors Black, Titan Price About 150 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 50 MP, AF Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted)",
+        "below": "Misc Colors Black, Titan Price About 150 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted) Battery Type Li-Po 5700 mAh",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "8b7a7e00f84b",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/philips_s7210_5g-15068.php",
+      "retrieved_at": "2026-12-10T16:08:58+05:30",
+      "release_date_evidence": "Released 2026, June 20"
+    },
+    "release_year": 2026,
+    "family_group": "philips s7210",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

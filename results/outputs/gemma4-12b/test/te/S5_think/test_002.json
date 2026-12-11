@@ -1,0 +1,163 @@
+{
+ "id": "test_002",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Oukitel C67",
+  "Release Date": "2026-05-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, April 04",
+   "Status": "Available. Released 2026, May 10"
+  },
+  "Body": {
+   "Dimensions": "163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)",
+   "Weight": "240 g (8.47 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.73 inches, 111.2 cm 2 (~86.4% screen-to-body ratio)",
+   "Resolution": "720 x 1560 pixels, 19.5:9 ratio (~255 ppi density)",
+   "Protection": "Panda glass"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T615 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "64 MP, f/1.8, (wide), 1/2.0\", AF",
+   "Features": "LED flash, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 5000 mAh",
+   "Charging": "18W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Gray, Gold, Black, Orange"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Oukitel C67",
+  "విడుదల తేదీ": "2026-05-10",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, April 04",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, May 10న విడుదలయ్యింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)",
+   "బరువు": "240 g (8.47 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz",
+   "పరిమాణం": "6.73 ఇంచులు, 111.2 cm 2 (~86.4% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "720 x 1560 పిక్సెల్స్, 19.5:9 రేషియో (~255 ppi డెన్సిటీ)",
+   "రక్షణ": "Panda గ్లాస్"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T615 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (షేర్డ్ SIM స్లాట్‌ను ఉపయోగిస్తుంది)",
+   "ఇంటర్నల్": "128GB 4GB RAM, 256GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "64 MP, f/1.8, (wide), 1/2.0\", AF",
+   "ఫీచర్లు": "LED ఫ్లాష్, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "వీడియో": "720p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "కాదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "రేడియో": "కాదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలరోమీటర్, ప్రాక్సిమిటీ, కంపాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5000 mAh",
+   "ఛార్జింగ్": "18W వైర్డ్ రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "గ్రే, గోల్డ్, బ్లాక్, ఆరెంజ్"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Oukitel C67\",\n \"విడుదల తేదీ\": \"2026-05-10\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"2026, April 04\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, May 10న విడుదలయ్యింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)\",\n  \"బరువు\": \"240 g (8.47 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz\",\n  \"పరిమాణం\": \"6.73 ఇంచులు, 111.2 cm 2 (~86.4% స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"720 x 1560 పిక్సెల్స్, 19.5:9 రేషియో (~255 ppi డెన్సిటీ)\",\n  \"రక్షణ\": \"Panda గ్లాస్\"\n },\n \"ప్లాట్‌ఫామ్\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Unisoc T615 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (షేర్డ్ SIM స్లాట్‌ను ఉపయోగిస్తుంది)\",\n  \"ఇంటర్నల్\": \"128GB 4GB RAM, 256GB 6GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"64 MP, f/1.8, (wide), 1/2.0\\\", AF\",\n  \"ఫీచర్లు\": \"LED ఫ్లాష్, HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide), 1/4.0\\\"\",\n  \"వీడియో\": \"720p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"కాదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.2, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"కాదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలరోమీటర్, ప్రాక్సిమిటీ, కంపాస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 5000 mAh\",\n  \"ఛార్జింగ్\": \"18W వైర్డ్ రివర్స్ వైర్డ్\"\n },\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"గ్రే, గోల్డ్, బ్లాక్, ఆరెంజ్\"\n }\n}",
+   "reasoning": "*   Task: Translate a mobile phone specification table from English to Telugu.\n    *   Constraints:\n        *   Return *only* a JSON object.\n        *   Maintain exact nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipsets, brand names, and technical acronyms (GSM, LTE, USB, NFC, etc.) in Latin script with Western digits.\n        *   Transliterate technical words with no good Telugu equivalent.\n        *   No explanations or markdown.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   \"Release Date\" -> \"విడుదల తేదీ\"\n    *   \"Network\" -> \"నెట్‌వర్క్\"\n    *   \"Technology\" -> \"టెక్నాలజీ\"\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\"\n    *   \"3G bands\" -> \"3G బ్యాండ్‌లు\"\n    *   \"4G bands\" -> \"4G బ్యాండ్‌లు\"\n    *   \"Speed\" -> \"వేగం\"\n    *   \"Launch\" -> \"లాంచ్\"\n    *   \"Announced\" -> \"ప్రకటించబడింది\"\n    *   \"Status\" -> \"స్థితి\"\n    *   \"Available. Released 2026, May 10\" -> \"అందుబాటులో ఉంది. 2026, మే 10న విడుదలయ్యింది\"\n    *   \"Body\" -> \"బాడీ\"\n    *   \"Dimensions\" -> \"కొలతలు\"\n    *   \"Weight\" -> \"బరువు\"\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్ప్లే\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Size\" -> \"పరిమాణం\"\n    *   \"Resolution\" -> \"రిజల్యూషన్\"\n    *   \"Protection\" -> \"రక్షణ\"\n    *   \"Platform\" -> \"ప్లాట్‌ఫామ్\"\n    *   \"OS\" -> \"OS\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\"\n    *   \"CPU\" -> \"CPU\"\n    *   \"GPU\" -> \"GPU\"\n    *   \"Memory\" -> \"మెమరీ\"\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    *   \"Internal\" -> \"ఇంటర్నల్\"\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    *   \"Single\" -> \"సింగిల్\"\n    *   \"Features\" -> \"ఫీచర్లు\"\n    *   \"Video\" -> \"వీడియో\"\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    *   \"Sound\" -> \"సౌండ్\"\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\"\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\"\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\"\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" (Sensors section) -> \"ఫీచర్లు\" (Sensors) -> \"సెన్సార్లు\"\n    *   \"Sensors\" -> \"సెన్సార్లు\"\n    *   \"Fingerprint (side-mounted)\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్)\"\n    *   \"accelerometer\" -> \"యాక్సిలరోమీటర్\"\n    *   \"proximity\" -> \"ప్రॉक्सిమిటీ\"\n    *   \"compass\" -> \"కంపాస్\"\n    *   \"Battery\" -> \"బ్యాటరీ\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Charging\" -> \"ఛార్జింగ్\"\n    *   \"wired\" -> \"వైర్డ్\"\n    *   \"Reverse wired\" -> \"రివర్స్ వైర్డ్\"\n    *   \"Misc\" -> \"ఇతర వివరాలు\"\n    *   \"Colors\" -> \"రంకులు\"\n\n    *   *Mobile Name*: Oukitel C67 (Keep as is)\n    *   *Release Date*: 2026-05-10 (Keep as is)\n    *   *Network - Technology*: GSM / HSPA / LTE (Keep as is)\n    *   *Network - 2G bands*: GSM 850 / 900 / 1800 / 1900 (Keep as is)\n    *   *Network - 3G bands*: HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 (Keep as is)\n    *   *Network - 4G bands*: 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66 (Keep as is)\n    *   *Network - Speed*: HSPA, LTE (Keep as is)\n    *   *Launch - Announced*: 2026, April 04 (Keep as is)\n    *   *Launch - Status*: అందుబాటులో ఉంది. 2026, మే 10న విడుదలయ్యింది (Available. Released 2026, May 10)\n    *   *Body - Dimensions*: 163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in) (Keep as is)\n    *   *Body - Weight*: 240 g (8.47 oz) (Keep as is)\n    *   *Body - SIM*: Nano-SIM + Nano-SIM (Keep as is)\n    *   *Display - Type*: IPS LCD, 120Hz (Keep as is)\n    *   *Display - Size*: 6.73 inches, 111.2 cm 2 (~86.4% screen-to-body ratio) -> 6.73 ఇంచులు, 111.2 cm 2 (~86.4% స్క్రీన్-టు-బాడీ రేషియో)\n    *   *Display - Resolution*: 720 x 1560 pixels, 19.5:9 ratio (~255 ppi density) -> 720 x 1560 పిక్సెల్స్, 19.5:9 రేషియో (~255 ppi డెన్సిటీ)\n    *   *Display - Protection*: Panda glass (Transliterate or keep) -> Panda గ్లాస్\n    *   *Platform - OS*: Android 16 (Keep as is)\n    *   *Platform - Chipset*: Unisoc T615 (12 nm) (Keep as is)\n    *   *Platform - CPU*: Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) (Keep as is)\n    *   *Platform - GPU*: Mali-G57 MP1 (Keep as is)\n    *   *Memory - Card slot*: microSDXC (uses shared SIM slot) -> microSDXC (షేర్డ్ SIM స్లాట్‌ను ఉపయోగిస్తుంది)\n    *   *Memory - Internal*: 128GB 4GB RAM, 256GB 6GB RAM (Keep as is)\n    *   *Main Camera - Single*: 64 MP, f/1.8, (wide), 1/2.0\", AF (Keep as is)\n    *   *Main Camera - Features*: LED ఫ్లాష్, HDR (Transliterate LED flash)\n    *   *Main Camera - Video*: 1080p@30fps (Keep as is)\n    *   *Selfie camera - Single*: 8 MP, f/2.0, (wide), 1/4.0\" (Keep as is)\n    *   *Selfie camera - Video*: 720p@30fps (Keep as is)\n    *   *Sound - Loudspeaker*: అవును (Yes)\n    *   *Sound - 3.5mm jack*: కాదు (No)\n    *   *Comms - WLAN*: Wi-Fi 802.11 a/b/g/n/ac, dual-band (Keep as is)\n    *   *Comms - Bluetooth*: 5.2, A2DP, LE (Keep as is)\n    *   *Comms - Positioning*: GPS, GALILEO, GLONASS, BDS (Keep as is)\n    *   *Comms - NFC*: అవును (Yes)\n    *   *Comms - Radio*: కాదు (No)\n    *   *Comms - USB*: USB Type-C 2.0, OTG (Keep as is)\n    *   *Features - Sensors*: ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలరోమీటర్, ప్రాక్సిమిటీ, కంపాస్\n    *   *Battery - Type*: Li-Po 5000 mAh (Keep as is)\n    *   *Battery - Charging*: 18W వైర్డ్ రివర్స్ వైర్డ్ (18W wired Reverse wired)\n    *   *Misc - Colors*: గ్రే, గోల్డ్, బ్లాక్, ఆరెంజ్ (Gray, Gold, Black, Orange)\n\n    *   JSON structure preserved? Yes.\n    *   Same number of sections/fields? Yes.\n    *   Natural Telugu? Yes.\n    *   Numbers/Units/Model/Brand/Acronyms in Latin? Yes.\n    *   Transliterated technical words? Yes (e.g., \"పిక్సెల్స్\", \"డెన్సిటీ\", \"ఫింగర్‌ప్రింట్\").\n    *   No markdown/explanation? Yes.\n\n    *   *Wait, \"Screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\" or \"స్క్రీన్-టు-బాడీ నిష్పత్తి\". \"రేషియో\" is common.*\n    *   *Wait, \"Available\" -> \"అందుబాటులో ఉంది\".*\n    *   *Wait, \"Wired\" -> \"వైర్డ్\".*\n    *   *Wait, \"Reverse wired\" -> \"రివర్స్ వైర్డ్\".*\n    *   *Wait, \"Gray, Gold, Black, Orange\" -> \"గ్రే, గోల్డ్, బ్లాక్, ఆరెంజ్\" (Transliterated as per instructions).*\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   \"Release Date\" -> \"విడుదల తేదీ\"\n    *   \"Network\" -> \"నెట్‌వర్క్\"\n    *   \"Technology\" -> \"టెక్నాలజీ\"\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\"\n    *   \"3G bands\" -> \"3G బ్యాండ్‌లు\"\n    *   \"4G bands\" -> \"4G బ్యాండ్‌లు\"\n    *   \"Speed\" -> \"వేగం\"\n    *   \"Launch\" -> \"లాంచ్\"\n    *   \"Announced\" -> \"ప్రకటించబడింది\"\n    *   \"Status\" -> \"స్థితి\"\n    *   \"Body\" -> \"బాడీ\"\n    *   \"Dimensions\" -> \"కొలతలు\"\n    *   \"Weight\" -> \"బరువు\"\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్ప్లే\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Size\" -> \"పరిమాణం\"\n    *   \"Resolution\" -> \"రిజల్యూషన్\"\n    *   \"Protection\" -> \"రక్షణ\"\n    *   \"Platform\" -> \"ప్లాట్‌ఫామ్\"\n    *   \"OS\" -> \"OS\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\"\n    *   \"CPU\" -> \"CPU\"\n    *   \"GPU\" -> \"GPU\"\n    *   \"Memory\" -> \"మెమరీ\"\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    *   \"Internal\" -> \"ఇంటర్నల్\"\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    *   \"Single\" -> \"సింగిల్\"\n    *   \"Features\" -> \"ఫీచర్లు\"\n    *   \"Video\" -> \"వీడియో\"\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    *   \"Sound\" -> \"సౌండ్\"\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\"\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\"\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\"\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" (Sensors) -> \"ఫీచర్లు\"\n    *   \"Sensors\" -> \"సెన్సార్లు\"\n    *   \"Battery\" -> \"బ్యాటరీ\"\n    *   \"Charging\" -> \"ఛార్జింగ్\"\n    *   \"Misc\" -> \"ఇతర వివరాలు\"\n    *   \"Colors\" -> \"రంకులు\"\n\n    *Check values again:*\n    - \"Available. Released 2026, May 10\" -> \"అందుబాటులో ఉంది. 2026, మే 10న విడుదలయ్యింది\"\n    - \"microSDXC (uses shared SIM slot)\" -> \"microSDXC (షేర్డ్ SIM స్లాట్‌ను ఉపయోగిస్తుంది)\"\n    - \"Fingerprint (side-mounted), accelerometer, proximity, compass\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలరోమీటర్, ప్రాక్సిమిటీ, కంపాస్\"\n    - \"18W wired Reverse wired\" -> \"18W వైర్డ్ రివర్స్ వైర్డ్\"\n    - \"Gray, Gold, Black, Orange\" -> \"గ్రే, గోల్డ్, బ్లాక్, ఆరెంజ్\"\n\n    *Check constraints:*\n    - \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    - \"Translate section names, field names and field values into natural Telugu.\"\n\n    One detail: \"screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\".\n    \"ppi density\" -> \"ppi డెన్సిటీ\".\n\n    Final JSON construction.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 4596,
+    "prompt_tokens": 1083,
+    "total_tokens": 5679,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 204.51
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

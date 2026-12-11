@@ -1,0 +1,381 @@
+{
+ "id": "test_023",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark Go 3 Pro",
+  "Release Date": "2026-09-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 28",
+   "Status": "Available. Released 2026, September 04"
+  },
+  "Body": {
+   "Dimensions": "-",
+   "Weight": "-",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "Dual-LED",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Infrared port": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Po 5200 mAh",
+   "Charging": "15W wired"
+  },
+  "Misc": {
+   "Colors": "Black, Gray, Orange, Burgundy Red",
+   "Price": "About 140 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Spark Go 3 Pro",
+  "విడుదల తేదీ": "2026-09-04",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, ఆగస్టు 28",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, సెప్టెంబర్ 04"
+  },
+  "బాడీ": {
+   "కొలతలు": "-",
+   "బరువు": "-",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ బ్యాక్, ప్లాస్టిక్ ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz",
+   "పరిమాణం": "6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (dedicated slot)",
+   "ఇంటర్నల్": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "13 MP",
+   "ఫీచర్లు": "Dual-LED",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP",
+   "వీడియో": "అవును"
+  },
+  "ధ్వని": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "అవును"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "అవును",
+   "Positioning": "స్థాన నిర్ణయం",
+   "NFC": "కాదు",
+   "Infrared port": "ఇన్‌ఫ్రారెడ్ పోర్ట్",
+   "Radio": "FM రేడియో",
+   "USB": "USB Type-C, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5200 mAh",
+   "ఛార్జింగ్": "15W వైర్డ్"
+  },
+  "Misc": {
+   "Colors": "Black, Gray, Orange, Burgundy Red",
+   "Price": "సుమారుగా 140 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 226
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.25
+  },
+  {
+   "unit": "Network",
+   "content": "```json\n{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 283,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+     "cached_tokens": 278
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.68
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T10]], ఆగస్టు [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T12]], సెప్టెంబర్ [[T13]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 256,
+    "total_tokens": 331,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.1
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"-\",\n  \"బరువు\": \"-\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ బ్యాక్, ప్లాస్టిక్ ఫ్రేమ్\",\n  \"[[T14]]\": \"[[T15]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 259,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 11.56
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T16]]\",\n  \"పరిమాణం\": \"[[T17]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T18]] pixels, [[T19]] ratio ([[T20]] density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 272,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.75
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T21]]\": \"[[T22]]\",\n  \"చిప్‌సెట్\": \"[[T23]]\",\n  \"[[T24]]\": \"Octa-core ([[T25]]\",\n  \"[[T26]]\": \"[[T27]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 281,
+    "total_tokens": 369,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 12.22
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T28]] (dedicated slot)\",\n  \"ఇంటర్నల్\": \"[[T29]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 244,
+    "total_tokens": 292,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.34
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"[[T30]]\",\n  \"ఫీచర్లు\": \"Dual-LED\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 247,
+    "total_tokens": 299,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 12.86
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T31]]\",\n  \"వీడియో\": \"అవును\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 238,
+    "total_tokens": 284,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.08
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"[[T32]] జాక్\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 243,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 13.31
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T33]]\": \"[[T34]] a/b/g/n/ac, dual-band\",\n  \"[[T35]]\": \"అవును\",\n  \"Positioning\": \"స్థాన నిర్ణయం\",\n  \"[[T37]]\": \"కాదు\",\n  \"Infrared port\": \"ఇన్‌ఫ్రారెడ్ పోర్ట్\",\n  \"Radio\": \"[[T38]] రేడియో\",\n  \"[[T39]]\": \"[[T40]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 322,
+    "total_tokens": 450,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.03
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 232,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.66
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po [[T41]]\",\n  \"ఛార్జింగ్\": \"[[T42]] వైర్డ్\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 244,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.49
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Black, Gray, Orange, Burgundy Red\",\n  \"Price\": \"సుమారుగా [[T43]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 244,
+    "total_tokens": 285,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.2
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 44,
+  "restored": 43,
+  "missing": 1,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

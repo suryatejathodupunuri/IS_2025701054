@@ -1,0 +1,385 @@
+{
+ "id": "test_018",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "vivo iQOO Neo11 Ultra",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 2100",
+   "4G bands": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 18",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "Weight": "225 g or 230 g (7.94 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1440 x 3200 pixels, 20:9 ratio (~514 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, Origin OS 6.0",
+   "Chipset": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "Features": "Color spectrum sensor, LED flash, panorama, HDR",
+   "Video": "8K, 4K, 1080p; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.5, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9100 mAh",
+   "Charging": "100W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "V2573A",
+   "Price": "About 430 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "vivo iQOO Neo11 Ultra",
+  "रिलीज़ तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 2100",
+   "4G बैंड": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G बैंड": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, अगस्त 18",
+   "स्थिति": "उपलब्ध। 2026, अगस्त 18 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "वजन": "225 g या 230 g (7.94 oz)",
+   "निर्माण": "ग्लास फ्रंट, एल्युमीनियम फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B रंग, 144Hz, 2160Hz PWM, 1100 nits (औसत), 2000 nits (HBM), 4500 nits (शिखर)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.8% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1440 x 3200 पिक्सेल, 20:9 अनुपात (~514 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, OS 6.0 से मूल",
+   "चिपसेट": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "ऑक्टा-कोर (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "द्वैत": "50 MP, f/1.9, 23mm (वाइड), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (अल्ट्रावाइड)",
+   "विशेषताएं": "रंग स्पेक्ट्रम सेंसर, LED फ्लैश, पैनोरामा, HDR",
+   "वीडियो": "8K, 4K, 1080p; ज़ाय्रो-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.5, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल-बैंड",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "स्थिति निर्धारण": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "अंगूठे का निशान (स्क्रीन के नीचे, अल्ट्रासोनिक), त्वरितमापी, निकटता, गायरो, दिशा-संकेतक"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 9100 mAh",
+   "चार्जिंग": "100W तार द्वारा Reverse तार द्वारा"
+  },
+  "Misc": {
+   "Colors": "काला, सफेद, नीला",
+   "Models": "V2573A",
+   "Price": "लगभग 430 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 229,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 225
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.43
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 298,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 294
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.19
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"[[T12]], अगस्त [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। [[T14]], अगस्त [[T15]] को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 254,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.62
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]] या [[T18]]\",\n  \"निर्माण\": \"ग्लास फ्रंट, एल्युमीनियम फ्रेम\",\n  \"[[T19]]\": \"[[T20]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 272,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.19
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T21]] रंग, [[T22]] (औसत), [[T23]] (शिखर)\",\n  \"Size\": \"[[T24]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"[[T25]] पिक्सेल, [[T26]] अनुपात ([[T27]] घनत्व)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 285,
+    "total_tokens": 388,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.48
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"[[T28]]\": \"[[T29]], [[T30]] से मूल\",\n  \"चिपसेट\": \"[[T31]]\",\n  \"[[T32]]\": \"ऑक्टा-कोर ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 284,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.31
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"[[T36]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 235,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.47
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"द्वैत\": \"[[T37]] (वाइड), [[T38]], (अल्ट्रावाइड)\",\n  \"विशेषताएं\": \"रंग स्पेक्ट्रम सेंसर, [[T39]] फ्लैश, पैनोरामा, [[T40]]\",\n  \"वीडियो\": \"[[T41]]; ज़ाय्रो-EIS, [[T42]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 286,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.24
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T43]], (wide)\",\n  \"Video\": \"[[T44]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 242,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.48
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T45]] जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 241,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.71
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"[[T46]]\": \"[[T47]], ड्यूल-बैंड\",\n  \"[[T48]]\": \"[[T49]]\",\n  \"स्थिति निर्धारण\": \"[[T50]]\",\n  \"[[T51]]\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T52]]\": \"[[T53]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 308,
+    "total_tokens": 430,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.68
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"अंगूठे का निशान (स्क्रीन के नीचे, अल्ट्रासोनिक), त्वरितमापी, निकटता, गायरो, दिशा-संकेतक\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 238,
+    "total_tokens": 312,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.33
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion [[T54]]\",\n  \"चार्जिंग\": \"[[T55]] तार द्वारा Reverse तार द्वारा\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 247,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.36
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"काला, सफेद, नीला\",\n  \"Models\": \"[[T56]]\",\n  \"Price\": \"लगभग [[T57]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 251,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.04
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 58,
+  "restored": 58,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

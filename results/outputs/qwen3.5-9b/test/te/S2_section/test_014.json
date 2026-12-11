@@ -1,0 +1,381 @@
+{
+ "id": "test_014",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Robot Phone",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm",
+   "Weight": "248 g (8.75 oz)",
+   "Build": "Glass front, aluminum frame, titanium gimbal",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "Size": "6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)",
+   "Protection": "Giant Rhinoceros Glass"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "Features": "Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading",
+   "Video": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display), accelerometer, compass, gyro, proximity"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 7060 mAh",
+   "Charging": "120W wired 50W wireless"
+  },
+  "Misc": {
+   "Colors": "Silver, Gray",
+   "Models": "APH-AN00",
+   "Price": "About 1280 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "హానర్ రోబోట్ ఫోన్",
+  "మోతాదు తేదీ": "2026-08-18",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన తేదీ": "2026, ఆగస్టు 12",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదలైంది"
+  },
+  "Body": {
+   "Dimensions": "విస్తరించిన: 190.5 x 72.9 x 9.6 మి.మీ. కెమెరాతో ముడిపెట్టిన: 151.4 x 72.9 x 9.6 మి.మీ.",
+   "Weight": "248 గ్రా (8.75 ఓజ్)",
+   "Build": "కాంతి ముందు, అల్యూమినియం ఫ్రేమ్, టైటానియం జింబల్",
+   "SIM": "నానో-SIM + నానో-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B రంగులు, 120Hz, HDR, 4320Hz PWM, 2000 నైట్స్ (HBM), 6800 నైట్స్ (పీక్)",
+   "Size": "6.31 ఇంచెస్, 97.6 cm 2 (~88.4% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "1216 x 2640 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~461 ppi సాంద్రత)",
+   "Protection": "జైంట్ రైనోసెరస్ గ్లాస్"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "ఆపరేటింగ్ సిస్టమ్": "Android 16, MagicOS 10",
+   "చిప్‌సెట్": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "ఆక్టా-కోర్ (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గతం": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "త్రైపుల్": "200 MP, f/1.6, 23mm (వైడ్), 1/1.28\", PDAF, OIS, విత్తించే మోటర్ చేత నడిపే 4DoF జింబల్ సిస్టమ్ 200 MP, f/2.6, 62mm (పెరిస్కోప్ టెలిఫోటో), 1/1.4\", PDAF, OIS, 2.7x ఆప్టికల్ జూమ్ 50 MP, f/2.0, 122˚ (అల్ట్రావైడ్), డ్యూయల్ పిక్సెల్ PDAF",
+   "విశేషాలు": "లేజర్ AF, LED ఫ్లాష్, రంగు స్పెక్ట్రం సెన్సార్, 3D ఆటోమేటెడ్ సబ్జెక్ట్ ట్రాకింగ్, 10-bit Log-C3 వీడియో ఎన్కోడింగ్, LUT రంగు గ్రేడింగ్",
+   "వీడియో": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, జైరో-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టీరియో స్పీకర్‌లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంభాషణలు": {
+   "వై-ఫై": "Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్",
+   "బ్లూటూత్": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "స్థానీయీకరణం": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "అవును",
+   "ఇన్‌రెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 3.2, డిస్ప్లే పోర్ట్ 1.2, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద), అక్సలెరోమీటర్, కాంప్యాస్, జైరో, ప్రాక్సిమిటీ"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Po 7060 mAh",
+   "ఛార్జింగ్": "120W వైర్డ్ 50W లేస్‌లెస్"
+  },
+  "Misc": {
+   "Colors": "సిల్వర్, గ్రే",
+   "Models": "APH-AN00",
+   "Price": "సుమారు 1280 యూరో"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"హానర్ రోబోట్ ఫోన్\",\n \"మోతాదు తేదీ\": \"2026-08-18\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 205,
+    "total_tokens": 258,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.1
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"5G బ్యాండ్‌లు\": \"SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 181,
+    "prompt_tokens": 314,
+    "total_tokens": 495,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.16
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన తేదీ\": \"2026, ఆగస్టు 12\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదలైంది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 221,
+    "total_tokens": 306,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.65
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"Body\": {\n  \"Dimensions\": \"విస్తరించిన: 190.5 x 72.9 x 9.6 మి.మీ. కెమెరాతో ముడిపెట్టిన: 151.4 x 72.9 x 9.6 మి.మీ.\",\n  \"Weight\": \"248 గ్రా (8.75 ఓజ్)\",\n  \"Build\": \"కాంతి ముందు, అల్యూమినియం ఫ్రేమ్, టైటానియం జింబల్\",\n  \"SIM\": \"నానో-SIM + నానో-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 282,
+    "total_tokens": 450,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.84
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"LTPO OLED, 1B రంగులు, 120Hz, HDR, 4320Hz PWM, 2000 నైట్స్ (HBM), 6800 నైట్స్ (పీక్)\",\n  \"Size\": \"6.31 ఇంచెస్, 97.6 cm 2 (~88.4% స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"1216 x 2640 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~461 ppi సాంద్రత)\",\n  \"Protection\": \"జైంట్ రైనోసెరస్ గ్లాస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 315,
+    "total_tokens": 505,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.14
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫామ్\": {\n  \"ఆపరేటింగ్ సిస్టమ్\": \"Android 16, MagicOS 10\",\n  \"చిప్‌సెట్\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"ఆక్టా-కోర్ (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 281,
+    "total_tokens": 414,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.72
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గతం\": \"512GB 12GB RAM, 1TB 16GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 218,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.12
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"త్రైపుల్\": \"200 MP, f/1.6, 23mm (వైడ్), 1/1.28\\\", PDAF, OIS, విత్తించే మోటర్ చేత నడిపే 4DoF జింబల్ సిస్టమ్ 200 MP, f/2.6, 62mm (పెరిస్కోప్ టెలిఫోటో), 1/1.4\\\", PDAF, OIS, 2.7x ఆప్టికల్ జూమ్ 50 MP, f/2.0, 122˚ (అల్ట్రావైడ్), డ్యూయల్ పిక్సెల్ PDAF\",\n  \"విశేషాలు\": \"లేజర్ AF, LED ఫ్లాష్, రంగు స్పెక్ట్రం సెన్సార్, 3D ఆటోమేటెడ్ సబ్జెక్ట్ ట్రాకింగ్, 10-bit Log-C3 వీడియో ఎన్కోడింగ్, LUT రంగు గ్రేడింగ్\",\n  \"వీడియో\": \"4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, జైరో-EIS, OIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 368,
+    "prompt_tokens": 420,
+    "total_tokens": 788,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 10.96
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"50 MP, f/2.0, 22mm (wide)\",\n  \"Video\": \"4K@30/60fps, 1080p@30/60fps, gyro-EIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 243,
+    "total_tokens": 313,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.11
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో\",\n  \"3.5mm జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 210,
+    "total_tokens": 271,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.77
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణలు\": {\n  \"వై-ఫై\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్\",\n  \"బ్లూటూత్\": \"6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA\",\n  \"స్థానీయీకరణం\": \"GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS\",\n  \"NFC\": \"అవును\",\n  \"ఇన్‌రెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 3.2, డిస్ప్లే పోర్ట్ 1.2, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 372,
+    "total_tokens": 627,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 8.1
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద), అక్సలెరోమీటర్, కాంప్యాస్, జైరో, ప్రాక్సిమిటీ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 205,
+    "total_tokens": 280,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.47
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Po 7060 mAh\",\n  \"ఛార్జింగ్\": \"120W వైర్డ్ 50W లేస్‌లెస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 220,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.12
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"సిల్వర్, గ్రే\",\n  \"Models\": \"APH-AN00\",\n  \"Price\": \"సుమారు 1280 యూరో\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 220,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.28
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

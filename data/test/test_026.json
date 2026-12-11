@@ -1,0 +1,219 @@
+{
+  "Mobile Name": "Apple Watch Series 12",
+  "Release Date": "2026-09-18",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 09",
+    "Status": "Available. Released 2026, September 18"
+  },
+  "Body": {
+    "Dimensions": "46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic",
+    "Weight": "36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)",
+    "Build": "Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case",
+    "SIM": "eSIM"
+  },
+  "Display": {
+    "Type": "Retina LTPO3 OLED, 2000 nits (peak)",
+    "Size": "1.96 inches",
+    "Resolution": "496 x 416 pixels (~326 ppi density)",
+    "Protection": "Sapphire crystal"
+  },
+  "Platform": {
+    "OS": "watchOS 27, upgradable to watchOS 27.2",
+    "Chipset": "Apple S11",
+    "CPU": "Dual-core",
+    "GPU": "PowerVR"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "64GB"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 b/g/n, dual-band",
+    "Bluetooth": "5.3, A2DP, LE",
+    "Positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)"
+  },
+  "Battery": {
+    "Type": "Li-Ion 377 mAh",
+    "Charging": "Wireless, 0-80% in 30 min"
+  },
+  "Misc": {
+    "Colors": "Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès only), Pearl White Ceramic, Night Blue Ceramic",
+    "Models": "A3582, A3587",
+    "Price": "€ 444.00"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 46MM (GPS + CELLULAR) 42MM (GPS + CELLULAR)",
+        "below": "Launch Announced 2026, September 09 Status Available. Released 2026, September 18 Body Dimensions 46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic Weight 36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz) Build Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case SIM eSIM IP6X",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71 5G bands 1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA S",
+        "below": "Body Dimensions 46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic Weight 36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz) Build Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case SIM eSIM IP6X certified 50m water resistant ECG certified (region dependent SW application; HW ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71 5G bands 1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA S",
+        "below": "Display Type Retina LTPO3 OLED, 2000 nits (peak) Size 1.96 inches Resolution 496 x 416 pixels (~326 ppi density) Protection Sapphire crystal Wide-angle OLED Platform OS watchOS 27, upgradable to watchOS 27.2 Chipset Apple S11 CPU Dual-core GPU PowerVR Memory Card slot No Internal 64GB Camera No Soun",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic Weight 36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz) Build Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case SIM eSIM IP6X certified 50m water resistant ECG certified (region dependent SW application; HW ",
+        "below": "Platform OS watchOS 27, upgradable to watchOS 27.2 Chipset Apple S11 CPU Dual-core GPU PowerVR Memory Card slot No Internal 64GB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 b/g/n, dual-band Bluetooth 5.3, A2DP, LE Positioning GPS, GLONASS, GALILEO, QZSS, BDS NFC Yes Radio N",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic Weight 36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz) Build Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case SIM eSIM IP6X certified 50m water resistant ECG certified (region dependent SW application; HW ",
+        "below": "Memory Card slot No Internal 64GB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 b/g/n, dual-band Bluetooth 5.3, A2DP, LE Positioning GPS, GLONASS, GALILEO, QZSS, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, always-on heart rate, barometer, always-on altim",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic Weight 36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz) Build Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case SIM eSIM IP6X certified 50m water resistant ECG certified (region dependent SW application; HW ",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 b/g/n, dual-band Bluetooth 5.3, A2DP, LE Positioning GPS, GLONASS, GALILEO, QZSS, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, tempe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic Weight 36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz) Build Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case SIM eSIM IP6X certified 50m water resistant ECG certified (region dependent SW application; HW ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 b/g/n, dual-band Bluetooth 5.3, A2DP, LE Positioning GPS, GLONASS, GALILEO, QZSS, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (bo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic Weight 36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz) Build Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case SIM eSIM IP6X certified 50m water resistant ECG certified (region dependent SW application; HW ",
+        "below": "Comms WLAN Wi-Fi 802.11 b/g/n, dual-band Bluetooth 5.3, A2DP, LE Positioning GPS, GLONASS, GALILEO, QZSS, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water) Health Sens",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type Retina LTPO3 OLED, 2000 nits (peak) Size 1.96 inches Resolution 496 x 416 pixels (~326 ppi density) Protection Sapphire crystal Wide-angle OLED Platform OS watchOS 27, upgradable to watchOS 27.2 Chipset Apple S11 CPU Dual-core GPU PowerVR Memory Card slot No Internal 64GB Camera No Soun",
+        "below": "Features Sensors Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water) Health Sensing System: third‑generation electrical heart sensor, always‑on optical heart sensor, blood oxygen sensor, temperature sensor Temperat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS watchOS 27, upgradable to watchOS 27.2 Chipset Apple S11 CPU Dual-core GPU PowerVR Memory Card slot No Internal 64GB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 b/g/n, dual-band Bluetooth 5.3, A2DP, LE Positioning GPS, GLONASS, GALILEO, QZSS, BDS NFC Yes Radio N",
+        "below": "Battery Type Li-Ion 377 mAh Charging Wireless, 0-80% in 30 min Misc Colors Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès only), Pearl White Ceramic, Night Blue Ceramic Models A3582, A3587 Price € 444.00 Disclaimer. We can not guarantee that the information on this page is 100% cor",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water) Health Sensing System: third‑generation electrical heart sensor, always‑on optical heart sensor, blood oxygen sensor, temperature sensor Temperat",
+        "below": "Misc Colors Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès only), Pearl White Ceramic, Night Blue Ceramic Models A3582, A3587 Price € 444.00 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water) Health Sensing System: third‑generation electrical heart sensor, always‑on optical heart sensor, blood oxygen sensor, temperature sensor Temperat",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "e3ed6da180c7",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/apple_watch_series_12-14937.php",
+      "retrieved_at": "2026-12-10T16:14:50+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 18"
+    },
+    "release_year": 2026,
+    "family_group": "apple watch series 12",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

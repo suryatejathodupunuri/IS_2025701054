@@ -1,0 +1,173 @@
+{
+ "id": "test_014",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Robot Phone",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm",
+   "Weight": "248 g (8.75 oz)",
+   "Build": "Glass front, aluminum frame, titanium gimbal",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "Size": "6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)",
+   "Protection": "Giant Rhinoceros Glass"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "Features": "Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading",
+   "Video": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display), accelerometer, compass, gyro, proximity"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 7060 mAh",
+   "Charging": "120W wired 50W wireless"
+  },
+  "Misc": {
+   "Colors": "Silver, Gray",
+   "Models": "APH-AN00",
+   "Price": "About 1280 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor Robot Phone",
+  "रिलीज़ की तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, August 12",
+   "स्थिति": "उपलब्ध। रिलीज़ 2026, August 18"
+  },
+  "बॉडी": {
+   "आयाम": "अनफोल्डेड: 190.5 x 72.9 x 9.6 mm फोल्डेड कैमरा: 151.4 x 72.9 x 9.6 mm",
+   "वजन": "248 g (8.75 oz)",
+   "बनावट": "Glass फ्रंट, aluminum फ्रेम, titanium gimbal",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "आकार": "6.31 inches, 97.6 cm 2 (~88.4% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1216 x 2640 pixels, 19.5:9 अनुपात (~461 ppi घनत्व)",
+   "सुरक्षा": "Giant Rhinoceros Glass"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, MagicOS 10",
+   "चिपसेट": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ट्रिपल": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal सिस्टम 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "विशेषताएं": "Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 वीडियो एन्कोडिंग, LUT कलर ग्रेडिंग",
+   "वीडियो": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "50 MP, f/2.0, 22mm (wide)",
+   "वीडियो": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "ध्वनि": {
+   "लउडस्पीकर": "हाँ, stereo स्पीकर्स के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "पोजीशनिंग": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर": "Fingerprint (डिस्प्ले के नीचे), accelerometer, compass, gyro, proximity"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Po 7060 mAh",
+   "चार्जिंग": "120W वायर्ड 50W वायरलेस"
+  },
+  "विविध": {
+   "रंग": "Silver, Gray",
+   "मॉडल": "APH-AN00",
+   "कीमत": "लगभग 1280 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"Honor Robot Phone\",\n \"रिलीज़ की तारीख\": \"2026-08-18\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड\": \"LTE\",\n  \"5G बैंड\": \"SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, August 12\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ 2026, August 18\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"अनफोल्डेड: 190.5 x 72.9 x 9.6 mm फोल्डेड कैमरा: 151.4 x 72.9 x 9.6 mm\",\n  \"वजन\": \"248 g (8.75 oz)\",\n  \"बनावट\": \"Glass फ्रंट, aluminum फ्रेम, titanium gimbal\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)\",\n  \"आकार\": \"6.31 inches, 97.6 cm 2 (~88.4% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"1216 x 2640 pixels, 19.5:9 अनुपात (~461 ppi घनत्व)\",\n  \"सुरक्षा\": \"Giant Rhinoceros Glass\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 16, MagicOS 10\",\n  \"चिपसेट\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"512GB 12GB RAM, 1TB 16GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"ट्रिपल\": \"200 MP, f/1.6, 23mm (wide), 1/1.28\\\", PDAF, OIS, retractable motorized 4DoF gimbal सिस्टम 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\\\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF\",\n  \"विशेषताएं\": \"Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 वीडियो एन्कोडिंग, LUT कलर ग्रेडिंग\",\n  \"वीडियो\": \"4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"50 MP, f/2.0, 22mm (wide)\",\n  \"वीडियो\": \"4K@30/60fps, 1080p@30/60fps, gyro-EIS\"\n },\n \"ध्वनि\": {\n  \"लउडस्पीकर\": \"हाँ, stereo स्पीकर्स के साथ\",\n  \"3.5mm जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA\",\n  \"पोजीशनिंग\": \"GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS\",\n  \"NFC\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 3.2, Display Port 1.2, OTG\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"Fingerprint (डिस्प्ले के नीचे), accelerometer, compass, gyro, proximity\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Po 7060 mAh\",\n  \"चार्जिंग\": \"120W वायर्ड 50W वायरलेस\"\n },\n \"विविध\": {\n  \"रंग\": \"Silver, Gray\",\n  \"मॉडल\": \"APH-AN00\",\n  \"कीमत\": \"लगभग 1280 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1314,
+    "prompt_tokens": 1418,
+    "total_tokens": 2732,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 61.72
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

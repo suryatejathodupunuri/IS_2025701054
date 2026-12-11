@@ -1,0 +1,379 @@
+{
+ "id": "test_037",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Win2",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+   "Dimensions": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "Weight": "237 g (8.36 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+   "Size": "6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio)",
+   "Resolution": "1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K, 1080p, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10100 mAh",
+   "Charging": "100W wired 80W wireless 27W reverse wired Reverse wireless"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue/Red",
+   "Models": "BRM-AN00",
+   "Price": "About 730 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor Win2",
+  "रिलीज़ तारीख": "2026-11-01",
+  "जाल": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, 21 अक्टूबर",
+   "स्थिति": "उपलब्ध। 2026, 01 नवंबर को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "वजन": "237 g (8.36 oz)",
+   "निर्माण": "ग्लास फ्रंट, एल्युमीनियम फ्रेम",
+   "SIM": "नैनो-SIM + नैनो-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+   "Size": "6.89 inches, 116.9 cm² (~92.0% screen-to-body ratio)",
+   "Resolution": "1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 17, MagicOS 11",
+   "चिपसेट": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "ऑक्टा-कोर (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "द्वैत": "200 MP, f/1.9, (वाइड), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (अल्ट्रावाइड), AF",
+   "विशेषताएं": "LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K, 1080p, gyro-EIS"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल-बैंड, Wi-Fi Direct",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "स्थिति निर्धारण": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "अंगूठे का निशान (स्क्रीन के नीचे, अल्ट्रासोनिक), त्वरित मीटर, जिरॉस्कोप, कंपास, निकटता (अल्ट्रासाउंड)"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Po 10100 mAh",
+   "चार्जिंग": "100W तारित 80W तारहीन 27W उल्टा तारित उल्टा तारहीन"
+  },
+  "Misc": {
+   "Colors": "काला, सफेद, नीला/लाल",
+   "Models": "BRM-AN00",
+   "Price": "लगभग 730 यूरो"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Honor Win2\",\n \"रिलीज़ तारीख\": \"2026-11-01\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 201,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.33
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"जाल\": {\n  \"तकनीक\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G बैंड\": \"LTE\",\n  \"5G बैंड\": \"SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 301,
+    "total_tokens": 442,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.25
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"2026, 21 अक्टूबर\",\n  \"स्थिति\": \"उपलब्ध। 2026, 01 नवंबर को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 217,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.16
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)\",\n  \"वजन\": \"237 g (8.36 oz)\",\n  \"निर्माण\": \"ग्लास फ्रंट, एल्युमीनियम फ्रेम\",\n  \"SIM\": \"नैनो-SIM + नैनो-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 116,
+    "prompt_tokens": 261,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.89
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)\",\n  \"Size\": \"6.89 inches, 116.9 cm² (~92.0% screen-to-body ratio)\",\n  \"Resolution\": \"1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 305,
+    "total_tokens": 440,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.99
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 17, MagicOS 11\",\n  \"चिपसेट\": \"Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)\",\n  \"CPU\": \"ऑक्टा-कोर (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)\",\n  \"GPU\": \"Adreno 850\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 275,
+    "total_tokens": 399,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.51
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 247,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.3
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"द्वैत\": \"200 MP, f/1.9, (वाइड), 1/1.4\\\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (अल्ट्रावाइड), AF\",\n  \"विशेषताएं\": \"LED फ्लैश, HDR, पैनोरामा\",\n  \"वीडियो\": \"4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 168,
+    "prompt_tokens": 313,
+    "total_tokens": 481,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.27
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"50 MP, f/2.0, 22mm (wide)\",\n  \"Video\": \"4K, 1080p, gyro-EIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 225,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.24
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"3.5mm जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 206,
+    "total_tokens": 258,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.67
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल-बैंड, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA\",\n  \"स्थिति निर्धारण\": \"GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)\",\n  \"NFC\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 3.2, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 365,
+    "total_tokens": 578,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 8.49
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"अंगूठे का निशान (स्क्रीन के नीचे, अल्ट्रासोनिक), त्वरित मीटर, जिरॉस्कोप, कंपास, निकटता (अल्ट्रासाउंड)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 207,
+    "total_tokens": 288,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.8
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Po 10100 mAh\",\n  \"चार्जिंग\": \"100W तारित 80W तारहीन 27W उल्टा तारित उल्टा तारहीन\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 225,
+    "total_tokens": 303,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.74
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"काला, सफेद, नीला/लाल\",\n  \"Models\": \"BRM-AN00\",\n  \"Price\": \"लगभग 730 यूरो\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 220,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.38
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

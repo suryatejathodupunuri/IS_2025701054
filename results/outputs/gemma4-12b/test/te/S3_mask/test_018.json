@@ -1,0 +1,177 @@
+{
+ "id": "test_018",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "vivo iQOO Neo11 Ultra",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 2100",
+   "4G bands": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 18",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "Weight": "225 g or 230 g (7.94 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1440 x 3200 pixels, 20:9 ratio (~514 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, Origin OS 6.0",
+   "Chipset": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "Features": "Color spectrum sensor, LED flash, panorama, HDR",
+   "Video": "8K, 4K, 1080p; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.5, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9100 mAh",
+   "Charging": "100W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "V2573A",
+   "Price": "About 430 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "vivo iQOO Neo11 Ultra",
+  "విడుదల తేదీ": "2026-08-18",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 800 / 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G బ్యాండ్‌లు": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, ఆగస్టు 18",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, ఆగస్టు 18"
+  },
+  "బాడీ": {
+   "కొలతలు": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "బరువు": "225 g లేదా 230 g (7.94 oz)",
+   "నిర్మాణం": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 1B రంగులు, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)",
+   "పరిమాణం": "6.83 inches, 112.6 cm 2 (~90.8% screen-to-body నిష్పత్తి)",
+   "రిజల్యూషన్": "1440 x 3200 పిక్సెల్స్, 20:9 నిష్పత్తి (~514 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, Origin OS 6.0",
+   "Chipset": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "Dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "ఫీచర్లు": "Color spectrum sensor, LED ఫ్లాష్, panorama, HDR",
+   "వీడియో": "8K, 4K, 1080p; gyro-EIS, OIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "Single": "16 MP, f/2.5, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "Loudspeaker": "అవును, stereo స్పీకర్లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "అవును",
+   "Infrared port": "అవును",
+   "Radio": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 9100 mAh",
+   "ఛార్జింగ్": "100W వైర్డ్ రివర్స్ వైర్డ్"
+  },
+  "ఇతర": {
+   "రంగులు": "Black, White, Blue",
+   "మోడల్స్": "V2573A",
+   "ధర": "సుమారుగా 430 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"[[T12]], ఆగస్టు [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T14]], ఆగస్టు [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]] లేదా [[T18]]\",\n  \"నిర్మాణం\": \"Glass front, aluminum frame\",\n  \"[[T19]]\": \"[[T20]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T21]] రంగులు, [[T22]] (typ), [[T23]] (peak)\",\n  \"పరిమాణం\": \"[[T24]] screen-to-body నిష్పత్తి)\",\n  \"రిజల్యూషన్\": \"[[T25]] పిక్సెల్స్, [[T26]] నిష్పత్తి ([[T27]] సాంద్రత)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T28]]\": \"[[T29]], Origin [[T30]]\",\n  \"Chipset\": \"[[T31]]\",\n  \"[[T32]]\": \"Octa-core ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T36]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"Dual\": \"[[T37]] (wide), [[T38]], (ultrawide)\",\n  \"ఫీచర్లు\": \"Color spectrum sensor, [[T39]] ఫ్లాష్, panorama, [[T40]]\",\n  \"వీడియో\": \"[[T41]]; gyro-EIS, [[T42]]\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"Single\": \"[[T43]], (wide)\",\n  \"వీడియో\": \"[[T44]]\"\n },\n \"సౌండ్\": {\n  \"Loudspeaker\": \"అవును, stereo స్పీకర్లతో\",\n  \"[[T45]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T46]]\": \"[[T47]], dual-band\",\n  \"[[T48]]\": \"[[T49]]\",\n  \"Positioning\": \"[[T50]]\",\n  \"[[T51]]\": \"అవును\",\n  \"Infrared port\": \"అవును\",\n  \"Radio\": \"లేదు\",\n  \"[[T52]]\": \"[[T53]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion [[T54]]\",\n  \"ఛార్జింగ్\": \"[[T55]] వైర్డ్ రివర్స్ వైర్డ్\"\n },\n \"ఇతర\": {\n  \"రంగులు\": \"Black, White, Blue\",\n  \"మోడల్స్\": \"[[T56]]\",\n  \"ధర\": \"సుమారుగా [[T57]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 916,
+    "prompt_tokens": 983,
+    "total_tokens": 1899,
+    "prompt_tokens_details": {
+     "cached_tokens": 219
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 42.74
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 58,
+  "restored": 58,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

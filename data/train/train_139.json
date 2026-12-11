@@ -1,0 +1,238 @@
+{
+  "Mobile Name": "Oppo K15x",
+  "Release Date": "2026-10-02",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 3, 5, 8, 28, 34, 38, 39, 40, 41",
+    "5G bands": "1, 3, 5, 8, 28, 41, 48, 77, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, October 02",
+    "Status": "Available. Released 2026, October 02"
+  },
+  "Body": {
+    "Dimensions": "166.6 x 78.5 x 8.6 mm (6.56 x 3.09 x 0.34 in)",
+    "Weight": "212 g (7.48 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 1125 nits (peak)",
+    "Size": "6.75 inches, 111.4 cm 2 (~85.2% screen-to-body ratio)",
+    "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, ColorOS 16",
+    "Chipset": "Mediatek Dimensity 6300 (6 nm)",
+    "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 6GB RAM, 256GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "13 MP, f/2.2, 27mm (wide), AF Auxiliary lens",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP, f/2.2, 27mm (wide)",
+    "Features": "Panorama",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.4, A2DP, LE, aptX HD",
+    "Positioning": "GPS, GALILEO, GLONASS, QZSS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "6500 mAh",
+    "Charging": "45W wired 5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Purple, White",
+    "Models": "PLT150",
+    "Price": "About 230 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 02 Status Available. Released 2026, October 02 Body Dimensions 166.6 x 78.5 x 8.6 mm (6.56 x 3.09 x 0.34 in) Weight 212 g (7.48 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 34, 38, 39, 40, 41 5G bands 1, 3, 5, 8, 28, 41, 48, 77, 78 SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 166.6 x 78.5 x 8.6 mm (6.56 x 3.09 x 0.34 in) Weight 212 g (7.48 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 1125 nits (peak) Size 6.75 inches, 111.4 cm 2 (~85.2% screen-t",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 34, 38, 39, 40, 41 5G bands 1, 3, 5, 8, 28, 41, 48, 77, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, October 02 Status Available. Released 2026, October 02",
+        "below": "Display Type IPS LCD, 120Hz, 1125 nits (peak) Size 6.75 inches, 111.4 cm 2 (~85.2% screen-to-body ratio) Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6300 (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 34, 38, 39, 40, 41 5G bands 1, 3, 5, 8, 28, 41, 48, 77, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, October 02 Status Available. Released 2026, October 02 B",
+        "below": "Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6300 (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 6GB RAM, 256GB 6GB RAM UFS 2.2 Main Camera Dual 13 MP, f/2.2, 27mm (wide), AF Auxiliary lens Features LED f",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 166.6 x 78.5 x 8.6 mm (6.56 x 3.09 x 0.34 in) Weight 212 g (7.48 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 1125 nits (peak) Size 6.75 inches, 111.4 cm 2 (~85.2% screen-t",
+        "below": "Memory Card slot microSDXC Internal 128GB 6GB RAM, 256GB 6GB RAM UFS 2.2 Main Camera Dual 13 MP, f/2.2, 27mm (wide), AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps Selfie camera Single 5 MP, f/2.2, 27mm (wide) Features Panorama Video 1080p@30fps Sound Loudspeaker Yes 3.5mm ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 1125 nits (peak) Size 6.75 inches, 111.4 cm 2 (~85.2% screen-to-body ratio) Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6300 (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "below": "Main Camera Dual 13 MP, f/2.2, 27mm (wide), AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps Selfie camera Single 5 MP, f/2.2, 27mm (wide) Features Panorama Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2D",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 1125 nits (peak) Size 6.75 inches, 111.4 cm 2 (~85.2% screen-to-body ratio) Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6300 (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+        "below": "Selfie camera Single 5 MP, f/2.2, 27mm (wide) Features Panorama Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fing",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6300 (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 6GB RAM, 256GB 6GB RAM UFS 2.2 Main Camera Dual 13 MP, f/2.2, 27mm (wide), AF Auxiliary lens Features LED f",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 6500 mAh Ch",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6300 (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 6GB RAM, 256GB 6GB RAM UFS 2.2 Main Camera Dual 13 MP, f/2.2, 27mm (wide), AF Auxiliary lens Features LED f",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 6500 mAh Charging 45W wired 5W reverse wired Mis",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 128GB 6GB RAM, 256GB 6GB RAM UFS 2.2 Main Camera Dual 13 MP, f/2.2, 27mm (wide), AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps Selfie camera Single 5 MP, f/2.2, 27mm (wide) Features Panorama Video 1080p@30fps Sound Loudspeaker Yes 3.5mm ",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 6500 mAh Charging 45W wired 5W reverse wired Misc Colors Purple, White Models PLT150 Price About 230 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 13 MP, f/2.2, 27mm (wide), AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps Selfie camera Single 5 MP, f/2.2, 27mm (wide) Features Panorama Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2D",
+        "below": "Battery Type 6500 mAh Charging 45W wired 5W reverse wired Misc Colors Purple, White Models PLT150 Price About 230 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP, f/2.2, 27mm (wide) Features Panorama Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fing",
+        "below": "Misc Colors Purple, White Models PLT150 Price About 230 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 6500 mAh Ch",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "9a45b5a5f6da",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oppo_k15x_5g-14996.php",
+      "retrieved_at": "2026-12-10T16:12:04+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 02"
+    },
+    "release_year": 2026,
+    "family_group": "oppo k15x",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

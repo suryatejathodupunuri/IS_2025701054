@@ -1,0 +1,92 @@
+{
+ "id": "test_034",
+ "back": {
+  "Mobile Name": "OnePlus Ace 7 Pro",
+  "Release Date": "2026-10-29",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 2100",
+   "4G Bands": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G Bands": "1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced Date": "2026, October 29",
+   "Status": "Available. Released 2026, October 29"
+  },
+  "Body": {
+   "Dimensions": "162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)",
+   "Weight": "218 g or 225 g (7.69 oz)",
+   "Build": "Glass front (Crystal Shield Glass), aluminum frame, glass back or glass-fiber reinforced plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+   "Size": "6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie Camera": {
+   "Single": "16 MP, f/2.4, 23mm (wide), 1/3\", 1.0µm",
+   "Features": "Panorama",
+   "Video": "1080p@30fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "Positioning",
+   "NFC": "Yes",
+   "Infrared port": "Infrared port",
+   "Radio": "Radio",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W Wired, 44W/100W UFCS, 55W PPS, 18W PD/QC, 60% in 30 min bypass charging"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "PMS110",
+   "Price": "Approximately 650 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"OnePlus Ace 7 Pro\",\n \"Release Date\": \"2026-10-29\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 2100\",\n  \"4G Bands\": \"1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G Bands\": \"1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced Date\": \"2026, October 29\",\n  \"Status\": \"Available. Released 2026, October 29\"\n },\n \"Body\": {\n  \"Dimensions\": \"162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)\",\n  \"Weight\": \"218 g or 225 g (7.69 oz)\",\n  \"Build\": \"Glass front (Crystal Shield Glass), aluminum frame, glass back or glass-fiber reinforced plastic back\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)\",\n  \"Size\": \"6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)\",\n  \"Resolution\": \"1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)\",\n  \"Protection\": \"Crystal Shield Glass\"\n },\n \"Platform\": {\n  \"OS\": \"Android 17, ColorOS 17\",\n  \"Chipset\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"Main Camera\": {\n  \"Dual\": \"200 MP, f/1.8, 23mm (wide), 1/1.56\\\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom\",\n  \"Features\": \"Color spectrum sensor, LED flash, HDR, panorama\",\n  \"Video\": \"8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"16 MP, f/2.4, 23mm (wide), 1/3\\\", 1.0µm\",\n  \"Features\": \"Panorama\",\n  \"Video\": \"1080p@30fps, gyro-EIS\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Comms\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5\",\n  \"Positioning\": \"Positioning\",\n  \"NFC\": \"Yes\",\n  \"Infrared port\": \"Infrared port\",\n  \"Radio\": \"Radio\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Ion 9000 mAh\",\n  \"Charging\": \"100W Wired, 44W/100W UFCS, 55W PPS, 18W PD/QC, 60% in 30 min bypass charging\"\n },\n \"Misc\": {\n  \"Colors\": \"Black, White, Blue\",\n  \"Models\": \"PMS110\",\n  \"Price\": \"Approximately 650 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1292,
+   "prompt_tokens": 1519,
+   "total_tokens": 2811,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 62.61
+ }
+}

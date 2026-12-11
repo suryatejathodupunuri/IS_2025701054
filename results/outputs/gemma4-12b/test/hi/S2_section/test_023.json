@@ -1,0 +1,375 @@
+{
+ "id": "test_023",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark Go 3 Pro",
+  "Release Date": "2026-09-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 28",
+   "Status": "Available. Released 2026, September 04"
+  },
+  "Body": {
+   "Dimensions": "-",
+   "Weight": "-",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "Dual-LED",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Infrared port": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Po 5200 mAh",
+   "Charging": "15W wired"
+  },
+  "Misc": {
+   "Colors": "Black, Gray, Orange, Burgundy Red",
+   "Price": "About 140 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Tecno Spark Go 3 Pro",
+  "रिलीज़ की तारीख": "2026-09-04",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 900 / 2100",
+   "4G बैंड": "LTE",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, August 28",
+   "स्थिति": "उपलब्ध। Released 2026, September 04"
+  },
+  "बॉडी": {
+   "आयाम": "-",
+   "वजन": "-",
+   "बनावट": "ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 120Hz",
+   "आकार": "6.78 inches, 111.0 cm 2 (~85.1% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, HIOS 16",
+   "चिपसेट": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (डेडिकेटेड स्लॉट)",
+   "इंटरनल": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "सिंगल": "13 MP",
+   "विशेषताएं": "Dual-LED",
+   "वीडियो": "हाँ"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "8 MP",
+   "वीडियो": "हाँ"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, stereo speakers के साथ",
+   "3.5mm jack": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "हाँ",
+   "Positioning": "GPS",
+   "NFC": "नहीं",
+   "Infrared port": "हाँ",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Fingerprint (side-mounted), accelerometer"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Po 5200 mAh",
+   "चार्जिंग": "15W वायर्ड"
+  },
+  "विविध": {
+   "रंग": "Black, Gray, Orange, Burgundy Red",
+   "कीमत": "लगभग 140 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Tecno Spark Go 3 Pro\",\n \"रिलीज़ की तारीख\": \"2026-09-04\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 206,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.01
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 900 / 2100\",\n  \"4G बैंड\": \"LTE\",\n  \"गति\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 269,
+    "total_tokens": 370,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 8.01
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, August 28\",\n  \"स्थिति\": \"उपलब्ध। Released 2026, September 04\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 219,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.51
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"-\",\n  \"वजन\": \"-\",\n  \"बनावट\": \"ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 223,
+    "total_tokens": 280,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.89
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"IPS LCD, 120Hz\",\n  \"आकार\": \"6.78 inches, 111.0 cm 2 (~85.1% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"720 x 1600 pixels, 20:9 ratio (~259 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 262,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.75
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 16, HIOS 16\",\n  \"चिपसेट\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 269,
+    "total_tokens": 371,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.03
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDXC (डेडिकेटेड स्लॉट)\",\n  \"इंटरनल\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 220,
+    "total_tokens": 274,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.04
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"सिंगल\": \"13 MP\",\n  \"विशेषताएं\": \"Dual-LED\",\n  \"वीडियो\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 211,
+    "total_tokens": 253,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.65
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"8 MP\",\n  \"वीडियो\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 201,
+    "total_tokens": 232,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.82
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, stereo speakers के साथ\",\n  \"3.5mm jack\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 208,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.0
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"हाँ\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"नहीं\",\n  \"Infrared port\": \"हाँ\",\n  \"Radio\": \"FM radio\",\n  \"USB\": \"USB Type-C, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 273,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.37
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Fingerprint (side-mounted), accelerometer\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 198,
+    "total_tokens": 228,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.54
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Po 5200 mAh\",\n  \"चार्जिंग\": \"15W वायर्ड\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 209,
+    "total_tokens": 252,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.5
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Black, Gray, Orange, Burgundy Red\",\n  \"कीमत\": \"लगभग 140 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 210,
+    "total_tokens": 254,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.12
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

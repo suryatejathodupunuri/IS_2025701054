@@ -1,0 +1,237 @@
+{
+  "Mobile Name": "Tecno Camon Slim",
+  "Release Date": "2026-09-17",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 02",
+    "Status": "Available. Released 2026, September"
+  },
+  "Body": {
+    "Dimensions": "162.6 x 77.3 x 6.4 mm (6.40 x 3.04 x 0.25 in)",
+    "Weight": "171 g (6.03 oz)",
+    "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+    "Type": "AMOLED, 144Hz, 2160Hz PWM",
+    "Size": "6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio)",
+    "Resolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, HIOS 16, up to 3 major OS updates",
+    "Chipset": "Mediatek Dimensity 7300e (6 nm)",
+    "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G610"
+  },
+  "Memory": {
+    "Card slot": "Unspecified",
+    "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, f/2.2, 14mm, 112˚ (ultrawide), 1/4.0\", 1.12µm",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1440p@30fps, 1080p@60fps"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, (wide)",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Yes",
+    "Bluetooth": "Yes",
+    "Positioning": "GPS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "6000 mAh",
+    "Charging": "45W wired"
+  },
+  "Misc": {
+    "Colors": "Matisse Black, Van Gogh Blue, Burgundy Red",
+    "Models": "CN6",
+    "Price": "About 420 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Tecno Camon Slim 5G",
+        "below": "Launch Announced 2026, September 02 Status Available. Released 2026, September Body Dimensions 162.6 x 77.3 x 6.4 mm (6.40 x 3.04 x 0.25 in) Weight 171 g (6.03 oz) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Tecno Camon Slim 5G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 162.6 x 77.3 x 6.4 mm (6.40 x 3.04 x 0.25 in) Weight 171 g (6.03 oz) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) MIL-STD-810H compliant* * does not guarantee ruggedness or use in",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Tecno Camon Slim 5G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, September 02 Status Available. Released 2026, September",
+        "below": "Display Type AMOLED, 144Hz, 2160Hz PWM Size 6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio) Resolution 1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density) Platform OS Android 16, HIOS 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 162.6 x 77.3 x 6.4 mm (6.40 x 3.04 x 0.25 in) Weight 171 g (6.03 oz) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) MIL-STD-810H compliant* * does not guarantee ruggedness or use in",
+        "below": "Platform OS Android 16, HIOS 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 Memory Card slot Unspecified Internal 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 162.6 x 77.3 x 6.4 mm (6.40 x 3.04 x 0.25 in) Weight 171 g (6.03 oz) SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) MIL-STD-810H compliant* * does not guarantee ruggedness or use in",
+        "below": "Memory Card slot Unspecified Internal 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, f/2.2, 14mm, 112˚ (ultrawide), 1/4.0\", 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@60fps Selfie camera Single 32 MP, (wide) Video Yes Sound Loudspea",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 144Hz, 2160Hz PWM Size 6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio) Resolution 1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density) Platform OS Android 16, HIOS 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2",
+        "below": "Main Camera Triple 50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, f/2.2, 14mm, 112˚ (ultrawide), 1/4.0\", 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@60fps Selfie camera Single 32 MP, (wide) Video Yes Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 144Hz, 2160Hz PWM Size 6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio) Resolution 1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density) Platform OS Android 16, HIOS 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2",
+        "below": "Selfie camera Single 32 MP, (wide) Video Yes Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Yes Bluetooth Yes Positioning GPS NFC Yes Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, HIOS 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 Memory Card slot Unspecified Internal 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Yes Bluetooth Yes Positioning GPS NFC Yes Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, proximity, compass Battery Type 6000 mAh Ch",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, HIOS 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 Memory Card slot Unspecified Internal 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP",
+        "below": "Comms WLAN Yes Bluetooth Yes Positioning GPS NFC Yes Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, proximity, compass Battery Type 6000 mAh Charging 45W wired Misc Colors Matisse Black, Van Gogh Blue, Burgundy Red Model",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, f/2.2, 14mm, 112˚ (ultrawide), 1/4.0\", 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@60fps Selfie camera Single 32 MP, (wide) Video Yes Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, proximity, compass Battery Type 6000 mAh Charging 45W wired Misc Colors Matisse Black, Van Gogh Blue, Burgundy Red Models CN6 Price About 420 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.8, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, f/2.2, 14mm, 112˚ (ultrawide), 1/4.0\", 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@60fps Selfie camera Single 32 MP, (wide) Video Yes Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5",
+        "below": "Battery Type 6000 mAh Charging 45W wired Misc Colors Matisse Black, Van Gogh Blue, Burgundy Red Models CN6 Price About 420 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Tecno Camon Slim - user opinions and reviews",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 32 MP, (wide) Video Yes Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Yes Bluetooth Yes Positioning GPS NFC Yes Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer",
+        "below": "Misc Colors Matisse Black, Van Gogh Blue, Burgundy Red Models CN6 Price About 420 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Tecno Camon Slim - user opinions and reviews s sayabosanhidup XVx 30 Sep 2026 what a ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Yes Bluetooth Yes Positioning GPS NFC Yes Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, proximity, compass Battery Type 6000 mAh Ch",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Tecno Camon Slim - user opinions and reviews s sayabosanhidup XVx 30 Sep 2026 what a perfect phone with an ip66 ip68 ip69 ip69k with an equilateral and uni form bezels and",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "6830297a5a7e",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/tecno_camon_slim_5g-14918.php",
+      "retrieved_at": "2026-12-10T16:15:48+05:30",
+      "release_date_evidence": "Released 2026, September 17"
+    },
+    "release_year": 2026,
+    "family_group": "tecno camon slim",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

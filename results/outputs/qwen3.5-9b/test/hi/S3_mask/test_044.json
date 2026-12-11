@@ -1,0 +1,179 @@
+{
+ "id": "test_044",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor 700 Pro",
+  "Release Date": "2026-11-27",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 23",
+   "Status": "Available. Released 2026, November 27"
+  },
+  "Body": {
+   "Dimensions": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+   "Weight": "213 g (7.51 oz)",
+   "Build": "Glass front, glass back, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak)",
+   "Size": "6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio)",
+   "Resolution": "1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 829"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA",
+   "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 9000 mAh",
+   "Charging": "80W wired 50W wireless 27W reverse wired"
+  },
+  "Misc": {
+   "Colors": "White, Dark blue, Blue, Pink",
+   "Models": "FAP-AN00",
+   "Price": "About 630 EUR"
+  }
+ },
+ "pred": {
+  "Mobile Name": "Honor 700 Pro",
+  "Release Date": "2026-11-27",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, नवंबर 23",
+   "Status": "उपलब्ध। 2026, नवंबर 27 में जारी किया गया"
+  },
+  "Body": {
+   "Dimensions": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+   "Weight": "213 g (7.51 oz)",
+   "Build": "ग्लास फ्रंट, ग्लास बैक, एल्यूमीनियम फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B रंग, 120Hz, 3840Hz PWM, HDR चमकदार, 1800 nits (HBM), 8000 nits (स्थानीय HDR शिखर)",
+   "Size": "6.57 inches, 106.2 cm 2 (~91.2% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1264 x 2728 पिक्सेल, 19.5:9 अनुपात (~458 ppi घनत्व)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8845 Snapdragon 8 जनरेशन 5 (3 nm)",
+   "CPU": "ऑक्टा-कोर (2x3.8 GHz ओरियन V3 फ़ॉenix L + 6x3.32 GHz ओरियन V3 फ़ॉenix M)",
+   "GPU": "Adreno 829"
+  },
+  "Memory": {
+   "Card slot": "नहीं",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.9, 24mm (वाइड), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (पेरिस्कोप टेलीफोटो), PDAF, OIS (CIPA 6.5), 3.5x ऑप्टिकल ज़ूम 12 MP, f/2.2, 16mm, 112˚ (अल्ट्रावाइड), PDAF",
+   "Features": "रंग स्पेक्ट्रम सेंसर, LED फ्लैश, HDR, पैनोरामा",
+   "Video": "4K@30/60fps, 1080p@30/60fps, ज़ाइरो-ईआईएस, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (वाइड), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "4K@30fps, 1080p@30/60fps, ज़ाइरो-ईआईएस"
+  },
+  "Sound": {
+   "Loudspeaker": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल-बैंड, Wi-Fi डायरेक्ट",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX एडाप्टिव, aptX लॉसलेस, LHDC 5, ASHA",
+   "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+   "NFC": "हाँ",
+   "Infrared port": "हाँ",
+   "Radio": "नहीं",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, ज़ाइरो, प्रॉक्सिमिटी, कंपास"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 9000 mAh",
+   "Charging": "80W वायरल 50W वायरलेस 27W रिवर्स वायरल"
+  },
+  "Misc": {
+   "Colors": "सफ़ेद, गहरा नीला, नीला, गुलाबी",
+   "Models": "FAP-AN00",
+   "Price": "लगभग 630 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"Mobile Name\": \"[[T0]]\",\n \"Release Date\": \"[[T1]]\",\n \"Network\": {\n  \"Technology\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"Speed\": \"[[T11]]\"\n },\n \"Launch\": {\n  \"Announced\": \"[[T12]], नवंबर [[T13]]\",\n  \"Status\": \"उपलब्ध। [[T14]], नवंबर [[T15]] में जारी किया गया\"\n },\n \"Body\": {\n  \"Dimensions\": \"[[T16]]\",\n  \"Weight\": \"[[T17]]\",\n  \"Build\": \"ग्लास फ्रंट, ग्लास बैक, एल्यूमीनियम फ्रेम\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"Display\": {\n  \"Type\": \"[[T20]] रंग, [[T21]] चमकदार, [[T22]] (स्थानीय [[T23]] शिखर)\",\n  \"Size\": \"[[T24]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"[[T25]] पिक्सेल, [[T26]] अनुपात ([[T27]] घनत्व)\"\n },\n \"Platform\": {\n  \"[[T28]]\": \"[[T29]]\",\n  \"Chipset\": \"[[T30]] जनरेशन [[T31]]\",\n  \"[[T32]]\": \"ऑक्टा-कोर ([[T33]] ओरियन [[T34]] फ़ॉenix [[T35]] ओरियन [[T36]] फ़ॉenix [[T37]]\",\n  \"[[T38]]\": \"[[T39]]\"\n },\n \"Memory\": {\n  \"Card slot\": \"नहीं\",\n  \"Internal\": \"[[T40]]\"\n },\n \"Main Camera\": {\n  \"Triple\": \"[[T41]] (वाइड), [[T42]] (पेरिस्कोप टेलीफोटो), [[T43]] ऑप्टिकल ज़ूम [[T44]] (अल्ट्रावाइड), [[T45]]\",\n  \"Features\": \"रंग स्पेक्ट्रम सेंसर, [[T46]] फ्लैश, [[T47]], पैनोरामा\",\n  \"Video\": \"[[T48]], ज़ाइरो-ईआईएस, [[T49]]\"\n },\n \"Selfie camera\": {\n  \"Single\": \"[[T50]] (वाइड), [[T51]]\",\n  \"Features\": \"[[T52]]\",\n  \"Video\": \"[[T53]], ज़ाइरो-ईआईएस\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T54]] जैक\": \"नहीं\"\n },\n \"Comms\": {\n  \"[[T55]]\": \"[[T56]], ड्यूल-बैंड, [[T57]] डायरेक्ट\",\n  \"[[T58]]\": \"[[T59]] एडाप्टिव, [[T60]] लॉसलेस, [[T61]]\",\n  \"Positioning\": \"[[T62]]\",\n  \"[[T63]]\": \"हाँ\",\n  \"Infrared port\": \"हाँ\",\n  \"Radio\": \"नहीं\",\n  \"[[T64]]\": \"[[T65]]\"\n },\n \"Features\": {\n  \"Sensors\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, ज़ाइरो, प्रॉक्सिमिटी, कंपास\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Po [[T66]]\",\n  \"Charging\": \"[[T67]] वायरल [[T68]] वायरलेस [[T69]] रिवर्स वायरल\"\n },\n \"Misc\": {\n  \"Colors\": \"सफ़ेद, गहरा नीला, नीला, गुलाबी\",\n  \"Models\": \"[[T70]]\",\n  \"Price\": \"लगभग [[T71]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1076,
+    "prompt_tokens": 1090,
+    "total_tokens": 2166,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 31.45
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 72,
+  "restored": 72,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

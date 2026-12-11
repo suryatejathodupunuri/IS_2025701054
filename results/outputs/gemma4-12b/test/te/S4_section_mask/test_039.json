@@ -1,0 +1,387 @@
+{
+ "id": "test_039",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "ZEED Z-Pro Max",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in)",
+   "Weight": "221 g (7.80 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM)",
+   "Size": "6.9 inches, 116.9 cm 2 (~85.7% screen-to-body ratio)",
+   "Resolution": "1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density)",
+   "Protection": "Oleophobic coating"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\"",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1440p@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.2, (wide), 1/3.0\"",
+   "Features": "HDR",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 6000 mAh",
+   "Charging": "40W wired, PD, PPS, PE2.0, UFCS"
+  },
+  "Misc": {
+   "Colors": "Orange, Black",
+   "SAR": "1.44 W/kg (head) 1.79 W/kg (body)",
+   "Price": "About 410 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "ZEED Z-Pro Max",
+  "విడుదల తేదీ": "2026-11-03",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G బ్యాండ్‌లు": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, నవంబర్ 03",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, నవంబర్ 03"
+  },
+  "బాడీ": {
+   "కొలతలు": "169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in)",
+   "బరువు": "221 g (7.80 oz)",
+   "నిర్మాణం": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM)",
+   "పరిమాణం": "6.9 inches, 116.9 cm 2 (~85.7% screen-to-body ratio)",
+   "రిజల్యూషన్": "1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density)",
+   "రక్షణ": "Oleophobic కోటింగ్"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (Dedicated slot)",
+   "ఇంటర్నల్": "256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\"",
+   "ఫీచర్లు": "LED ఫ్లాష్, HDR, పనోరమా",
+   "వీడియో": "1440p@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "13 MP, f/2.2, (wide), 1/3.0\"",
+   "ఫీచర్లు": "HDR",
+   "వీడియో": "1440p@30fps, 1080p@30/60fps"
+  },
+  "ధ్వని": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "అవును"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "స్థాన నిర్ణయం (Positioning)",
+   "NFC": "అవును",
+   "Radio": "FM రేడియో",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 6000 mAh",
+   "ఛార్జింగ్": "40W వైర్డ్, PD, PPS, PE2.0, UFCS"
+  },
+  "Misc": {
+   "Colors": "ఆరెంజ్, బ్లాక్",
+   "SAR": "1.44 W/kg (head) 1.79 W/kg (body)",
+   "Price": "సుమారుగా 410 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.74
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 300,
+    "total_tokens": 414,
+    "prompt_tokens_details": {
+     "cached_tokens": 295
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.25
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T12]], నవంబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T14]], నవంబర్ [[T15]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 256,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.06
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"నిర్మాణం\": \"Glass front, plastic back, plastic frame\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 271,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.45
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T20]] (typ), [[T21]]\",\n  \"పరిమాణం\": \"[[T22]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T23]] pixels, [[T24]] ratio ([[T25]] density)\",\n  \"రక్షణ\": \"Oleophobic కోటింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 290,
+    "total_tokens": 387,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.33
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T26]]\": \"[[T27]]\",\n  \"చిప్‌సెట్\": \"Mediatek [[T28]]\",\n  \"[[T29]]\": \"Octa-core ([[T30]]\",\n  \"[[T31]]\": \"[[T32]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 284,
+    "total_tokens": 375,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.54
+  },
+  {
+   "unit": "Memory",
+   "content": "```json\n{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T33]] (Dedicated slot)\",\n  \"ఇంటర్నల్\": \"[[T34]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 244,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.79
+  },
+  {
+   "unit": "Main Camera",
+   "content": "```json\n{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"[[T35]], (wide), [[T36]], (ultrawide), [[T37]]\",\n  \"ఫీచర్లు\": \"[[T38]] ఫ్లాష్, [[T39]], పనోరమా\",\n  \"వీడియో\": \"[[T40]], gyro-EIS\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 282,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.21
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T41]], (wide), [[T42]]\",\n  \"ఫీచర్లు\": \"[[T43]]\",\n  \"వీడియో\": \"[[T44]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 262,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.59
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"[[T45]] జాక్\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 243,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.31
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T46]]\": \"[[T47]], dual-band, [[T48]] Direct\",\n  \"[[T49]]\": \"[[T50]]\",\n  \"Positioning\": \"స్థాన నిర్ణయం (Positioning)\",\n  \"[[T52]]\": \"అవును\",\n  \"Radio\": \"[[T53]] రేడియో\",\n  \"[[T54]]\": \"[[T55]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 313,
+    "total_tokens": 426,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.89
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer, gyro, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 238,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.66
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po [[T56]]\",\n  \"ఛార్జింగ్\": \"[[T57]] వైర్డ్, [[T58]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 250,
+    "total_tokens": 308,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.54
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"ఆరెంజ్, బ్లాక్\",\n  \"[[T59]]\": \"[[T60]] W/kg (head) [[T61]] W/kg (body)\",\n  \"Price\": \"సుమారుగా [[T62]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 271,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.22
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 63,
+  "restored": 62,
+  "missing": 1,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

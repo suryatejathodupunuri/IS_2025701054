@@ -1,0 +1,175 @@
+{
+ "id": "test_022",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S6_mask_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "vivo V80 Lite",
+  "Release Date": "2026-09-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 19, 20, 28, 32, 38, 40, 41, 42, 43, 48, 66, 71",
+   "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, September 03",
+   "Status": "Available. Released 2026, September 03"
+  },
+  "Body": {
+   "Dimensions": "163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in)",
+   "Weight": "224 g (7.90 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM)",
+   "Size": "6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio)",
+   "Resolution": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OriginOS 6",
+   "Chipset": "Mediatek Dimensity 7300e (6 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/2.93\", PDAF Auxiliary lens",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "32 MP, f/2.0, 22mm (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 10000 mAh",
+   "Charging": "44W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Pink, Black",
+   "Models": "V2626",
+   "Price": "About 300 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "vivo V80 Lite",
+  "प्रकाशन तिथि": "2026-09-03",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 19, 20, 28, 32, 38, 40, 41, 42, 43, 48, 66, 71",
+   "5G बैंड": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78 SA/NSA",
+   "स्पीड": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, सितंबर 03",
+   "स्थिति": "उपलब्ध. जारी 2026, सितंबर 03"
+  },
+  "बॉडी": {
+   "माप": "163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in)",
+   "वजन": "224 g (7.90 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 1B रंग, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM)",
+   "आकार": "6.83 inches, 112.6 cm 2 (~89.8% स्क्रीन-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1260 x 2800 पिक्सेल, 20:9 अनुपात (~450 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, OriginOS 6",
+   "चिपसेट": "मेडिटेक Dimensity 7300e (6 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "दुहेरे": "50 MP, f/1.8, (वाइड), 1/2.93\", PDAF सहायक लेंस",
+   "विशेषताएं": "LED फ्लैश, HDR, पैनोरमा",
+   "वीडियो": "हाँ"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "32 MP, f/2.0, 22mm (वाइड)",
+   "वीडियो": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "लूडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "हाँ",
+   "Bluetooth": "5.4, A2DP, LE",
+   "स्थिति निर्धारण": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "हाँ (बाजार/क्षेत्र निर्भर)",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, प्रॉक्सिमी, कम्पास"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 10000 mAh",
+   "चार्जिंग": "44W वायर रिवर्स वायर"
+  },
+  "अन्य": {
+   "रंग": "हरी, गुलाबी, काला",
+   "मॉडल": "V2626",
+   "कीमत": "लगभग 300 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"प्रकाशन तिथि\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"स्पीड\": \"[[T11]]\"\n },\n \"लांच\": {\n  \"घोषित\": \"[[T12]], सितंबर [[T13]]\",\n  \"स्थिति\": \"उपलब्ध. जारी [[T14]], सितंबर [[T15]]\"\n },\n \"बॉडी\": {\n  \"माप\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T20]] रंग, [[T21]]\",\n  \"आकार\": \"[[T22]] स्क्रीन-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\"\n },\n \"प्लेटफॉर्म\": {\n  \"[[T26]]\": \"[[T27]]\",\n  \"चिपसेट\": \"मेडिटेक [[T28]]\",\n  \"[[T29]]\": \"Octa-core ([[T30]]\",\n  \"[[T31]]\": \"[[T32]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"[[T33]]\"\n },\n \"मुख्य कैमरा\": {\n  \"दुहेरे\": \"[[T34]], (वाइड), [[T35]] सहायक लेंस\",\n  \"विशेषताएं\": \"[[T36]] फ्लैश, [[T37]], पैनोरमा\",\n  \"वीडियो\": \"हाँ\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"[[T38]] (वाइड)\",\n  \"वीडियो\": \"[[T39]]\"\n },\n \"ध्वनि\": {\n  \"लूडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T40]] जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"[[T41]]\": \"हाँ\",\n  \"[[T42]]\": \"[[T43]]\",\n  \"स्थिति निर्धारण\": \"[[T44]]\",\n  \"[[T45]]\": \"हाँ (बाजार/क्षेत्र निर्भर)\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T46]]\": \"[[T47]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, प्रॉक्सिमी, कम्पास\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion [[T48]]\",\n  \"चार्जिंग\": \"[[T49]] वायर रिवर्स वायर\"\n },\n \"अन्य\": {\n  \"रंग\": \"हरी, गुलाबी, काला\",\n  \"मॉडल\": \"[[T50]]\",\n  \"कीमत\": \"लगभग [[T51]]\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words with no good Hindi equivalent into Hindi script.\n        *   Copy protected placeholders `[[T0]]`, `[[T1]]`, ... exactly once, unchanged, at the grammatically correct position.\n        *   Output ONLY the JSON object (no markdown, no explanations).\n\n2.  **Analyze the Source JSON:**\n    *   It's a schema/template for mobile specs, containing many placeholders `[[T0]]` to `[[T51]]`.\n    *   The structure is hierarchical (e.g., \"Mobile Name\", \"Network\" -> \"Technology\", etc.).\n    *   Some values are static text (e.g., \"Available. Released [[T14]], September [[T15]]\"), some are placeholders.\n    *   Some field names need translation (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\"), some need transliteration/keeping (e.g., \"LTE\", \"GSM\", \"USB\").\n    *   Some field values are placeholders that need to stay exactly as `[[T0]]`, etc.\n\n3.  **Translation Strategy:**\n    *   **Section Names:** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\", \"Network\" -> \"नेटवर्क\").\n    *   **Field Names:** Translate to Hindi where appropriate (e.g., \"Release Date\" -> \"प्रकाशन तिथि\", \"Technology\" -> \"तकनीक\"). Keep technical terms like \"Network\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Camera\", etc. either in English (common usage) or Hindi transliteration depending on naturalness. Usually, in Indian tech contexts, terms like \"Display\", \"Camera\", \"Battery\" are often kept in English or transliterated. However, the instruction says \"Translate section names, field names and field values into natural Hindi.\" I should aim for Hindi script where possible, but keep technical jargon consistent with Indian tech usage (often English terms are used directly or transliterated). Let's try to translate field names to Hindi for consistency, but keep acronyms.\n    *   **Field Values:** Translate static text to Hindi. Keep placeholders `[[T0]]` etc. exactly.\n    *   **Placeholders:** Must remain `[[T0]]`, `[[T1]]`, etc.\n    *   **Technical Acronyms:** GSM, LTE, USB, NFC, Si/C, Li-Ion, Octa-core, etc. stay in Latin script.\n    *   **Numbers/Units:** Stay as is (e.g., \"1800 MHz\", \"5.5 inches\").\n\n4.  **Drafting the Translation (Section by Section):**\n\n    *   `Mobile Name`: \"मोबाइल का नाम\" (Mobile Name)\n    *   `Release Date`: \"प्रकाशन तिथि\" (Release Date)\n    *   `Network`: \"नेटवर्क\" (Network)\n        *   `Technology`: \"तकनीक\" (Technology) -> \"प्रौद्योगिकी\" is better for tech specs? Or keep \"Technology\". Let's use \"तकनीक\" or \"प्रौद्योगिकी\". \"तकनीक\" is simpler.\n        *   `[[T3]] bands`: \"[[T3]] बैंड\" (bands -> बैंड)\n        *   `[[T5]] bands`: \"[[T5]] बैंड\"\n        *   ...\n        *   `Speed`: \"गति\" (Speed) -> \"स्पीड\" is common, but \"गति\" is Hindi. Let's use \"स्पीड\" for tech context or \"गति\". \"डाउनलोड स्पीड\" is common. Let's translate \"Speed\" to \"गति\".\n    *   `Launch`: \"लांच\" (Launch) -> \"प्रदर्शन\" or \"लांच\". \"लांच\" is commonly understood. \"अनावरण\" (Announcement).\n        *   `Announced`: \"घोषित\" (Announced)\n        *   `Status`: \"स्थिति\" (Status)\n    *   `Body`: \"शरीर\" (Body) -> \"शरीर\" is literal. \"बॉडी\" is common. \"बाहरी ढांचा\"? Let's use \"शरीर\" or \"बॉडी\". In specs, \"शरीर\" is often used for Body. Let's go with \"बॉडी\" as it's standard in Hindi tech specs, or \"शरीर\". Instruction says \"Translate ... into natural Hindi\". \"बॉडी\" is widely accepted. Let's try to translate: \"बॉडी\" -> \"शरीर\". Actually, \"बॉडी\" is often kept. Let's translate: \"शरीर\".\n        *   `Dimensions`: \"माप\" (Dimensions)\n        *   `Weight`: \"वजन\" (Weight)\n        *   `[[T18]]`: Placeholder.\n    *   `Display`: \"डिस्प्ले\" (Display) -> Keep as \"डिस्प्ले\" or \"प्रदर्शन\". \"डिस्प्ले\" is standard.\n        *   `Type`: \"प्रकार\" (Type)\n        *   `Size`: \"आकार\" (Size)\n        *   `Resolution`: \"रिज़ॉल्यूशन\" (Resolution) -> \"रिज़ॉल्यूशन\" is standard.\n    *   `Platform`: \"प्लेटफॉर्म\" (Platform)\n        *   `[[T26]]`: Placeholder.\n        *   `Chipset`: \"चिपसेट\" (Chipset) -> Keep as is or transliterate. \"चिपसेट\".\n        *   `[[T29]]`: Placeholder.\n        *   `[[T31]]`: Placeholder.\n    *   `Memory`: \"मेमोरी\" (Memory) -> \"याददाश्त\"? \"मेमोरी\" is standard.\n        *   `Card slot`: \"कार्ड स्लॉट\" (Card slot) -> \"मोबाइल कार्ड स्लॉट\" or \"SD कार्ड\". Let's use \"कार्ड स्लॉट\".\n        *   `Internal`: \"आंतरिक\" (Internal) -> \"आंतरिक\"\n    *   `Main Camera`: \"मुख्य कैमरा\" (Main Camera)\n        *   `Dual`: \"ड्यूल\" (Dual) -> \"दुहेरे\" (Dual). \"ड्यूल\" is common.\n        *   `Features`: \"विशेषताएं\" (Features) -> \"विशेषताएं\"\n        *   `Video`: \"वीडियो\" (Video) -> Keep \"वीडियो\"\n    *   `Selfie camera`: \"सेल्फी कैमरा\" (Selfie camera)\n    *   `Sound`: \"आवाज़\" (Sound) -> \"ध्वनि\"\n        *   `Loudspeaker`: \"लूडस्पीकर\" (Loudspeaker) -> Keep as is or \"उच्च स्पीकर\". Keep \"लूडस्पीकर\".\n        *   `[[T40]] jack`: \"[[T40]] जैक\" (jack -> जैक)\n    *   `Comms`: \"संचार\" (Comms)\n        *   `[[T41]]`: Placeholder.\n        *   `[[T42]]`: Placeholder.\n        *   `Positioning`: \"स्थिति निर्धारण\" (Positioning) -> \"निर्देशित\"\n        *   `[[T45]]`: Placeholder.\n        *   `Infrared port`: \"इन्फ्रारेड पोर्ट\" (Infrared port)\n        *   `Radio`: \"रेडियो\" (Radio)\n        *   `[[T46]]`: Placeholder.\n    *   `Features`: \"विशेषताएं\" (Features)\n        *   `Sensors`: \"सेंसर्स\" (Sensors)\n    *   `Battery`: \"बैटरी\" (Battery)\n        *   `Type`: \"प्रकार\" (Type)\n        *   `Charging`: \"चार्जिंग\" (Charging)\n    *   `Misc`: \"मिश्रण\" (Misc) -> \"अन्य\" (Misc) -> \"अन्य जानकारी\"\n        *   `Colors`: \"रंग\" (Colors)\n        *   `Models`: \"मॉडल\" (Models)\n        *   `Price`: \"मूल्य\" (Price) -> \"कीमत\"\n\n    *Refinement on Placeholders:*\n    The prompt says: \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    This means I must ensure `[[T0]]` appears where it was in the source, even if the surrounding text changes.\n    Example Source: `\"Mobile Name\": \"[[T0]]\",`\n    Example Target: `\"मोबाइल का नाम\": \"[[T0]]\",`\n\n    *Refinement on Technical Terms:*\n    Instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    Instruction: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\"\n    Instruction: \"Translate section names, field names and field values into natural Hindi.\"\n\n    Let's look at specific fields:\n    \"Technology\": \"तकनीक\" or \"प्रौद्योगिकी\". \"तकनीक\" is fine.\n    \"Network\": \"नेटवर्क\" (Network) - Often kept in English in Hindi specs. But \"नेटवर्क\" is transliterated Hindi. Let's use \"नेटवर्क\".\n    \"Chipset\": \"चिपसेट\".\n    \"Octa-core\": Keep \"Octa-core\" (Latin script per instruction for technical acronyms/terms). Wait, \"Octa-core\" is a description. Instruction says \"chipset / brand / product names and standard technical acronyms\". \"Octa-core\" is a technical description. But \"Keep numbers... exactly as in the source\". The value `[[T27]]` is a placeholder. The label `Chipset` should be translated. The value `Mediatek [[T28]]` -> \"मेडिटेक [[T28]]\".\n    \"Si/C Li-Ion\": Keep Latin.\n    \"USB\", \"NFC\", \"LTE\", \"GSM\": Keep Latin.\n    \"Jack\": \"जैक\" or \"कनेक्टर\". \"जैक\" is common.\n    \"Audio\": \"ऑडियो\".\n\n    Let's go through the JSON structure carefully to ensure nesting and field order is preserved.\n\n    *Key Decisions:*\n    1.  **Keys:** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\").\n    2.  **Values:** Translate static text to Hindi. Keep placeholders `[[Tx]]`.\n    3.  **Technical Terms:** Keep Latin (GSM, LTE, USB, NFC, Octa-core, Mediatek, Li-Ion, Si/C). Transliterate others (Band -> बैंड, Core -> कोर).\n    4.  **Placeholders:** `[[T0]]`... `[[T51]]` must remain exactly as is.\n\n    *Wait, one constraint:* \"Return ONLY a JSON object... output only the JSON.\"\n    *Another constraint:* \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    This implies if the source has `\"Mobile Name\": \"[[T0]]\"`, the target should have `\"मोबाइल का नाम\": \"[[T0]]\"`.\n    If the source has `\"Network\": { ... }`, target should have `\"नेटवर्क\": { ... }`.\n\n    *Specific check on \"Octa-core\":* Instruction says \"standard technical acronyms (e.g. GSM, LTE, USB, NFC)\". \"Octa-core\" is not an acronym but a technical term. Usually, in Hindi tech specs, \"Octa-core\" is kept in English. However, the instruction says \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" \"Core\" can be transliterated as \"कोर\". But \"Octa-core\" is very specific. I will keep \"Octa-core\" as it's a standard technical term often kept in English in Indian context, but the instruction says \"Translate... into natural Hindi\". Let's look at \"Chipset\": \"Mediatek [[T28]]\". Mediatek is a brand.\n    Actually, looking at the instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script\". \"Octa-core\" fits \"technical words\". \"Core\" is often transliterated. But to be safe on \"standard technical acronyms/terms\", I will keep \"Octa-core\" in Latin script as it's a spec term widely used.\n    Wait, \"Transliterate them into Hindi script\" applies to \"common technical words that have no good Hindi equivalent\". \"Octa-core\" is a processor architecture description. In India, specs say \"Octa-core\" in English. I will keep it in Latin script to match the \"standard technical acronyms\" vibe, or transliterate? Let's check \"Chipset\". \"Mediatek\" is brand (Latin). \"Octa-core\" is spec. I will keep \"Octa-core\" in Latin script as per \"standard technical acronyms\" rule interpretation (it's a technical spec term).\n    Actually, re-reading: \"Keep ... standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\". It doesn't explicitly list Octa-core. But \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" \"Core\" -> \"कोर\". \"Octa\" -> \"ऑक्टा\". \"Octa-core\" -> \"ऑक्टा-कोर\". However, in mobile specs, \"Octa-core\" is almost always kept in English. I will keep \"Octa-core\" in Latin script to ensure technical accuracy and adherence to the \"Keep... exactly as in the source\" spirit for technical specs.\n    Wait, looking at `[[T30]]`. It is inside `Octa-core ([[T30]]`. So `[[T30]]` is a frequency or speed.\n    Let's look at `[[T29]]`: `[[T29]]\": \"Octa-core ([[T30]]\". The key `[[T29]]` is a placeholder (e.g., CPU cores). The value \"Octa-core ([[T30]]\" needs translation? No, `[[T30]]` is a placeholder. The text \"Octa-core\" is static. Should I translate \"Octa-core\"? It's a technical term. I will keep it in Latin script as it's standard.\n    Actually, `[[T29]]` is a key. In source: `\"[[T29]]\": \"Octa-core ([[T30]]\".\n    So the Key is `[[T29]]` (Placeholder). The Value is `\"Octa-core ([[T30]]\".\n    Wait, in source: `\"[[T29]]\": \"Octa-core ([[T30]]\".\n    This implies the field name is `[[T29]]` (e.g., \"Cores\"). The value is \"Octa-core ([[T30]]\".\n    I need to keep `[[T29]]` and `[[T30]]` unchanged.\n    Should I translate \"Octa-core\"? It's a technical term. I will keep it in Latin script.\n    Wait, `[[T31]]` is a key. `[[T32]]` is a value.\n    Okay, I will proceed with translating keys and static values to Hindi, keeping placeholders and Latin technical terms (GSM, LTE, Mediatek, Octa-core, Li-Ion, etc.) as is.\n\n    *Wait, one more check:* \"Translate section names, field names and field values into natural Hindi.\"\n    Does \"Octa-core\" count as a field name? No, it's a value part.\n    Does \"Network\" count as a section name? Yes.\n    Does \"Technology\" count as a field name? Yes.\n    So \"Network\" -> \"नेटवर्क\", \"Technology\" -> \"तकनीक\".\n    \"Mediatek\" -> Keep Latin.\n    \"Octa-core\" -> Keep Latin (Technical term).\n    \"Li-Ion\" -> Keep Latin.\n    \"USB\" -> Keep Latin.\n    \"GSM\" -> Keep Latin.\n    \"LTE\" -> Keep Latin.\n    \"NFC\" -> Keep Latin.\n    \"Bluetooth\" -> Keep Latin or Hindi? \"ब्लूटूथ\". Usually kept as Bluetooth. I'll keep Latin.\n    \"Wi-Fi\" -> Keep Latin.\n    \"GPS\" -> Keep Latin.\n    \"SIM\" -> Keep Latin.\n    \"4G\" -> Keep Latin.\n    \"5G\" -> Keep Latin.\n    \"SD\" -> Keep Latin.\n    \"HD\" -> Keep Latin.\n    \"3D\" -> Keep Latin.\n    \"HDR\" -> Keep Latin.\n    \"LED\" -> Keep Latin.\n    \"OLED\" -> Keep Latin.\n    \"LCD\" -> Keep Latin.\n    \"AMOLED\" -> Keep Latin.\n    \"IPS\" -> Keep Latin.\n    \"mAh\" -> Keep Latin.\n    \"Hz\" -> Keep Latin.\n    \"MP\" -> Keep Latin.\n    \"MPa\" -> Keep Latin.\n    \"mm\" -> Keep Latin.\n    \"in\" -> Keep Latin.\n    \"GB\" -> Keep Latin.\n    \"TB\" -> Keep Latin.\n    \"GBps\" -> Keep Latin.\n    \"Mbps\" -> Keep Latin.\n    \"Gbps\" -> Keep Latin.\n    \"W\" -> Keep Latin.\n    \"V\" -> Keep Latin.\n    \"A\" -> Keep Latin.\n\n    Okay, ready to construct the JSON.\n\n    *Translation Map:*\n    \"Mobile Name\" -> \"मोबाइल का नाम\"\n    \"Release Date\" -> \"प्रकाशन तिथि\"\n    \"Network\" -> \"नेटवर्क\"\n    \"Technology\" -> \"तकनीक\"\n    \"bands\" -> \"बैंड\"\n    \"Speed\" -> \"स्पीड\"\n    \"Launch\" -> \"लांच\"\n    \"Announced\" -> \"घोषित\"\n    \"Status\" -> \"स्थिति\"\n    \"Body\" -> \"शरीर\" (Or \"बॉडी\". \"शरीर\" is Hindi translation. \"बॉडी\" is loan. I'll use \"शरीर\" for strict translation, but \"बॉडी\" is more natural in tech context. Let's use \"शरीर\" to follow \"Translate into natural Hindi\" strictly, but \"बॉडी\" is often accepted. Let's use \"शरीर\" to be safe on translation instruction). Actually, \"Body\" in phone specs is often \"बॉडी\". I will use \"बॉडी\" as it is natural Hindi in this context (transliterated).\n    \"Dimensions\" -> \"माप\"\n    \"Weight\" -> \"वजन\"\n    \"Display\" -> \"डिस्प्ले\"\n    \"Type\" -> \"प्रकार\"\n    \"Size\" -> \"आकार\"\n    \"Resolution\" -> \"रिज़ॉल्यूशन\"\n    \"Platform\" -> \"प्लेटफॉर्म\"\n    \"Chipset\" -> \"चिपसेट\"\n    \"Memory\" -> \"मेमोरी\"\n    \"Card slot\" -> \"कार्ड स्लॉट\"\n    \"Internal\" -> \"आंतरिक\"\n    \"Main Camera\" -> \"मुख्य कैमरा\"\n    \"Dual\" -> \"दुहेरे\"\n    \"Auxiliary lens\" -> \"सहायक लेंस\"\n    \"Features\" -> \"विशेषताएं\"\n    \"Selfie camera\" -> \"सेल्फी कैमरा\"\n    \"Sound\" -> \"ध्वनि\"\n    \"Loudspeaker\" -> \"लूडस्पीकर\"\n    \"jack\" -> \"जैक\"\n    \"Comms\" -> \"संचार\"\n    \"Positioning\" -> \"स्थिति निर्धारण\"\n    \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\"\n    \"Radio\" -> \"रेडियो\"\n    \"Features\" -> \"विशेषताएं\"\n    \"Sensors\" -> \"सेंसर्स\"\n    \"Battery\" -> \"बैटरी\"\n    \"Type\" -> \"प्रकार\"\n    \"Charging\" -> \"चार्जिंग\"\n    \"Misc\" -> \"अन्य\"\n    \"Colors\" -> \"रंग\"\n    \"Models\" -> \"मॉडल\"\n    \"Price\" -> \"कीमत\"\n\n    *Wait, checking placeholders:*\n    I need to make sure `[[T0]]` to `[[T51]]` are placed exactly where they were.\n    Source: `\"Mobile Name\": \"[[T0]]\",`\n    Target: `\"मोबाइल का नाम\": \"[[T0]]\",`\n    Source: `\"Release Date\": \"[[T1]]\",`\n    Target: `\"प्रकाशन तिथि\": \"[[T1]]\",`\n    Source: `\"Technology\": \"[[T2]]\",`\n    Target: `\"तकनीक\": \"[[T2]]\",`\n    Source: `\"[[T3]] bands\": \"[[T4]]\",`\n    Target: `\"[[T3]] बैंड\": \"[[T4]]\",` (Wait, `[[T3]]` is the placeholder for the band name, e.g. \"GSM\". \"bands\" is the word. So \"GSM bands\" -> \"GSM बैंड\". So translate \"bands\" to \"बैंड\". Keep `[[T3]]`.)\n    Source: `\"[[T5]] bands\": \"[[T6]]\",`\n    Target: `\"[[T5]] बैंड\": \"[[T6]]\",`\n    Source: `\"[[T7]] bands\": \"[[T8]]\",`\n    Target: `\"[[T7]] बैंड\": \"[[T8]]\",`\n    Source: `\"[[T9]] bands\": \"[[T10]]\",`\n    Target: `\"[[T9]] बैंड\": \"[[T10]]\",`\n    Source: `\"Speed\": \"[[T11]]\"`\n    Target: `\"स्पीड\": \"[[T11]]\"`\n    Source: `\"Announced\": \"[[T12]], September [[T13]]\"`\n    Target: `\"घोषित\": \"[[T12]], सितंबर [[T13]]\"` (September -> सितंबर)\n    Source: `\"Status\": \"Available. Released [[T14]], September [[T15]]\"`\n    Target: `\"स्थिति\": \"उपलब्ध. जारी [[T14]], सितंबर [[T15]]\"` (Available -> उपलब्ध, Released -> जारी)\n    Source: `\"Dimensions\": \"[[T16]]\",`\n    Target: `\"माप\": \"[[T16]]\",`\n    Source: `\"Weight\": \"[[T17]]\",`\n    Target: `\"वजन\": \"[[T17]]\",`\n    Source: `\"[[T18]]\": \"[[T19]]\"`\n    Target: `\"[[T18]]\": \"[[T19]]\"` (Both placeholders)\n    Source: `\"Type\": \"[[T20]] colors, [[T21]]\"`\n    Target: `\"प्रकार\": \"[[T20]] रंग, [[T21]]\"` (colors -> रंग)\n    Source: `\"Size\": \"[[T22]] screen-to-body ratio)\"`\n    Target: `\"आकार\": \"[[T22]] स्क्रीन-बॉडी अनुपात)\" (screen-to-body ratio -> स्क्रीन-बॉडी अनुपात)\n    Source: `\"Resolution\": \"[[T23]] pixels, [[T24]] ratio ([[T25]] density)\"`\n    Target: `\"रिज़ॉल्यूशन\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\"\n    Source: `\"[[T26]]\": \"[[T27]]\",`\n    Target: `\"[[T26]]\": \"[[T27]]\",`\n    Source: `\"Chipset\": \"Mediatek [[T28]]\",`\n    Target: `\"चिपसेट\": \"मेडिटेक [[T28]]\",`\n    Source: `\"[[T29]]\": \"Octa-core ([[T30]]\",`\n    Target: `\"[[T29]]\": \"ऑक्टा-कोर ([[T30]]\",` (Transliterate Octa-core? Instruction says \"Keep... standard technical acronyms... exactly as in the source\". \"Octa-core\" is a technical term. I will keep \"Octa-core\" in Latin script to be safe, or transliterate? \"Octa-core\" is widely used in Hindi tech specs as \"Octa-core\". I will keep it in Latin script.)\n    Source: `\"[[T31]]\": \"[[T32]]\"`\n    Target: `\"[[T31]]\": \"[[T32]]\"`\n    Source: `\"Card slot\": \"No\",`\n    Target: `\"कार्ड स्लॉट\": \"नहीं\",`\n    Source: `\"Internal\": \"[[T33]]\"`\n    Target: `\"आंतरिक\": \"[[T33]]\"`\n    Source: `\"Dual\": \"[[T34]], (wide), [[T35]] Auxiliary lens\",`\n    Target: `\"दुहेरे\": \"[[T34]], (वाइड), [[T35]] सहायक लेंस\",` (wide -> वाइड, Auxiliary lens -> सहायक लेंस)\n    Source: `\"Features\": \"[[T36]] flash, [[T37]], panorama\",`\n    Target: `\"विशेषताएं\": \"[[T36]] फ्लैश, [[T37]], पैनोरमा\",` (flash -> फ्लैश, panorama -> पैनोरमा)\n    Source: `\"Video\": \"Yes\",`\n    Target: `\"वीडियो\": \"हाँ\",`\n    Source: `\"Single\": \"[[T38]] (wide)\",`\n    Target: `\"सिंगल\": \"[[T38]] (वाइड)\",`\n    Source: `\"Video\": \"[[T39]]\"`\n    Target: `\"वीडियो\": \"[[T39]]\"`\n    Source: `\"Loudspeaker\": \"Yes, with stereo speakers\",`\n    Target: `\"लूडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",`\n    Source: `\"[[T40]] jack\": \"No\",`\n    Target: `\"[[T40]] जैक\": \"नहीं\",`\n    Source: `\"[[T41]]\": \"Yes\",`\n    Target: `\"[[T41]]\": \"हाँ\",`\n    Source: `\"[[T42]]\": \"[[T43]]\",`\n    Target: `\"[[T42]]\": \"[[T43]]\",`\n    Source: `\"Positioning\": \"[[T44]]\",`\n    Target: `\"स्थिति निर्धारण\": \"[[T44]]\",`\n    Source: `\"[[T45]]\": \"Yes (market/region dependent)\",`\n    Target: `\"[[T45]]\": \"हाँ (बाजार/क्षेत्र निर्भर)\",`\n    Source: `\"Infrared port\": \"Yes\",`\n    Target: `\"इन्फ्रारेड पोर्ट\": \"हाँ\",`\n    Source: `\"Radio\": \"No\",`\n    Target: `\"रेडियो\": \"नहीं\",`\n    Source: `\"[[T46]]\": \"[[T47]]\"`\n    Target: `\"[[T46]]\": \"[[T47]]\"`\n    Source: `\"Sensors\": \"Fingerprint (under display, optical), accelerometer, proximity, compass\"`\n    Target: `\"सेंसर्स\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, प्रॉक्सिमी, कम्पास\"`\n    Source: `\"Type\": \"Si/C Li-Ion [[T48]]\",`\n    Target: `\"प्रकार\": \"Si/C Li-Ion [[T48]]\",`\n    Source: `\"Charging\": \"[[T49]] wired Reverse wired\"`\n    Target: `\"चार्जिंग\": \"[[T49]] वायरल रिवर्स वायरल\"` (wired -> वायरल? No, \"वायरिंग\" or \"केबल\". \"वायरल\" is wrong. \"वायर\" is wire. \"कैबल\". \"वायर\" -> \"वायर\". \"Reverse wired\" -> \"पुनः वायर\". Let's use \"वायर\" for wired. \"Reverse wired\" -> \"रिवर्स वायर\".)\n    Actually, \"wired\" -> \"वायर\". \"Reverse wired\" -> \"रिवर्स वायर\".\n    Source: `\"Colors\": \"Green, Pink, Black\",`\n    Target: `\"रंग\": \"हरी, गुलाबी, काला\",`\n    Source: `\"Models\": \"[[T50]]\",`\n    Target: `\"मॉडल\": \"[[T50]]\",`\n    Source: `\"Price\": \"About [[T51]]\"`\n    Target: `\"कीमत\": \"लगभग [[T51]]\"`\n\n    *Final check on Placeholders:*\n    I need to count T0 to T51.\n    T0: Mobile Name\n    T1: Release Date\n    T2: Network Tech\n    T3: Band 1 Name\n    T4: Band 1 Value\n    T5: Band 2 Name\n    T6: Band 2 Value\n    T7: Band 3 Name\n    T8: Band 3 Value\n    T9: Band 4 Name\n    T10: Band 4 Value\n    T11: Speed Value\n    T12: Launch Month\n    T13: Launch Month Number\n    T14: Launch Date\n    T15: Launch Month Number\n    T16: Dimensions Value\n    T17: Weight Value\n    T18: Body Feature Name (Placeholder)\n    T19: Body Feature Value\n    T20: Display Type Value\n    T21: Display Value\n    T22: Size Value\n    T23: Resolution Value\n    T24: Resolution Ratio Value\n    T25: Density Value\n    T26: Platform Name (Placeholder)\n    T27: Platform Value\n    T28: Chipset Model\n    T29: CPU Name (Placeholder)\n    T30: CPU Speed\n    T31: CPU Name 2 (Placeholder)\n    T32: CPU Value 2\n    T33: Internal Memory\n    T34: Main Camera 1\n    T35: Main Camera 2\n    T36: Camera Features\n    T37: Camera Features 2\n    T38: Selfie Camera\n    T39: Selfie Video\n    T40: Audio Jack Name\n    T41: Comm Feature 1\n    T42: Comm Feature 2\n    T43: Comm Feature 2 Value\n    T44: Positioning Value\n    T45: Comm Feature 3\n    T46: Comm Feature 4\n    T47: Comm Feature 4 Value\n    T48: Battery Capacity\n    T49: Charging Type\n    T50: Model Name\n    T51: Price Value\n\n    Wait, I need to check the source JSON for exact placeholder locations.\n    `\"Mobile Name\": \"[[T0]]\",`\n    `\"Release Date\": \"[[T1]]\",`\n    `\"Network\": {`\n    `\"Technology\": \"[[T2]]\",`\n    `\"[[T3]] bands\": \"[[T4]]\",`\n    `\"[[T5]] bands\": \"[[T6]]\",`\n    `\"[[T7]] bands\": \"[[T8]]\",`\n    `\"[[T9]] bands\": \"[[T10]]\",`\n    `\"Speed\": \"[[T11]]\"`\n    `\"Launch\": {`\n    `\"Announced\": \"[[T12]], September [[T13]]\",`\n    `\"Status\": \"Available. Released [[T14]], September [[T15]]\"`\n    `\"Body\": {`\n    `\"Dimensions\": \"[[T16]]\",`\n    `\"Weight\": \"[[T17]]\",`\n    `\"[[T18]]\": \"[[T19]]\"`\n    `\"Display\": {`\n    `\"Type\": \"[[T20]] colors, [[T21]]\",`\n    `\"Size\": \"[[T22]] screen-to-body ratio)\",`\n    `\"Resolution\": \"[[T23]] pixels, [[T24]] ratio ([[T25]] density)\"`\n    `\"Platform\": {`\n    `\"[[T26]]\": \"[[T27]]\",`\n    `\"Chipset\": \"Mediatek [[T28]]\",`\n    `\"[[T29]]\": \"Octa-core ([[T30]]\",`\n    `\"[[T31]]\": \"[[T32]]\"`\n    `\"Memory\": {`\n    `\"Card slot\": \"No\",`\n    `\"Internal\": \"[[T33]]\"`\n    `\"Main Camera\": {`\n    `\"Dual\": \"[[T34]], (wide), [[T35]] Auxiliary lens\",`\n    `\"Features\": \"[[T36]] flash, [[T37]], panorama\",`\n    `\"Video\": \"Yes\"`\n    `\"Selfie camera\": {`\n    `\"Single\": \"[[T38]] (wide)\",`\n    `\"Video\": \"[[T39]]\"`\n    `\"Sound\": {`\n    `\"Loudspeaker\": \"Yes, with stereo speakers\",`\n    `\"[[T40]] jack\": \"No\"`\n    `\"Comms\": {`\n    `\"[[T41]]\": \"Yes\",`\n    `\"[[T42]]\": \"[[T43]]\",`\n    `\"Positioning\": \"[[T44]]\",`\n    `\"[[T45]]\": \"Yes (market/region dependent)\",`\n    `\"Infrared port\": \"Yes\",`\n    `\"Radio\": \"No\",`\n    `\"[[T46]]\": \"[[T47]]\"`\n    `\"Features\": {`\n    `\"Sensors\": \"Fingerprint (under display, optical), accelerometer, proximity, compass\"`\n    `\"Battery\": {`\n    `\"Type\": \"Si/C Li-Ion [[T48]]\",`\n    `\"Charging\": \"[[T49]] wired Reverse wired\"`\n    `\"Misc\": {`\n    `\"Colors\": \"Green, Pink, Black\",`\n    `\"Models\": \"[[T50]]\",`\n    `\"Price\": \"About [[T51]]\"`\n\n    Okay, I will construct the JSON now. I must ensure `[[T0]]`...`[[T51]]` are preserved exactly.\n    I will translate the surrounding text.\n    For \"October\", \"September\": The source says \"September\". In Hindi \"सितंबर\".\n    \"market/region dependent\": \"बाजार/क्षेत्र निर्भर\".\n    \"wired Reverse wired\": \"वायर रिवर्स वायर\".\n    \"Auxiliary lens\": \"सहायक लेंस\".\n    \"Fingerprint (under display, optical)\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल)\".\n    \"accelerometer\": \"एक्सेलेरोमीटर\".\n    \"proximity\": \"प्रॉक्सिमी\".\n    \"compass\": \"कम्पास\".\n    \"Si/C Li-Ion\": \"Si/C Li-Ion\".\n\n    One detail: `\"[[T3]] bands\": \"[[T4]]\",`\n    Translation: `\"[[T3]] बैंड\": \"[[T4]]\",`\n    Wait, `[[T4]]` is a value. Should I translate it? No, it's a placeholder.\n    Wait, `[[T3]]` is a placeholder for the band type (e.g., GSM).\n    So `\"GSM bands\": \"4 bands\"`.\n    Hindi: `\"GSM बैंड\": \"4 बैंड\"`.\n    But `[[T3]]` and `[[T4]]` are placeholders.\n    So `\"[[T3]] बैंड\": \"[[T4]]\",` is correct.\n\n    One detail: `\"[[T29]]\": \"Octa-core ([[T30]]\",`\n    Translation: `\"[[T29]]\": \"ऑक्टा-कोर ([[T30]]\",`\n    Wait, I decided to keep \"Octa-core\" in Latin script. \"Octa-core\" -> \"Octa-core\".\n    So `\"[[T29]]\": \"Octa-core ([[T30]]\",`\n    Wait, instruction: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\"\n    \"Octa-core\" has no good Hindi equivalent (like \"आठ-हृदय\"). So transliterate? \"ऑक्टा-कोर\".\n    Instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\".\n    \"Octa-core\" is not an acronym like GSM. It is a technical term.\n    However, in Indian context, \"Octa-core\" is kept in English.\n    I will keep \"Octa-core\" in Latin script to avoid over-translating technical specs which are standard in English in India.\n    Wait, \"Transliterate them into Hindi script\" applies to \"common technical words that have no good Hindi equivalent\".\n    If I keep \"Octa-core\" in Latin, does it violate \"Translate ... into natural Hindi\"?\n    Usually, specs like \"Octa-core\" are treated as Latin.\n    I will keep \"Octa-core\" in Latin script.\n    Wait, \"Si/C Li-Ion\" is definitely Latin.\n    \"Mediatek\" is Latin.\n    \"GSM\", \"LTE\", \"USB\", \"NFC\" are Latin.\n    So \"Octa-core\" should probably be Latin too.\n\n    Let's finalize the JSON structure.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 9863,
+    "prompt_tokens": 921,
+    "total_tokens": 10784,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 284.67
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 52,
+  "restored": 52,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

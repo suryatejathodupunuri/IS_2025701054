@@ -1,0 +1,383 @@
+{
+ "id": "test_035",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus 16",
+  "Release Date": "2026-10-31",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 12",
+   "Status": "Available. Released 2026, October 31"
+  },
+  "Body": {
+   "Dimensions": "161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)",
+   "Weight": "217 g or 220 g (7.65 oz)",
+   "Build": "Glass front (Crystal Shield Glass), aluminum frame, glass back (Crystal Shield Glass) or glass-fiber reinforced plastic back",
+   "SIM": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)",
+   "Size": "6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.61µm, PDAF",
+   "Features": "Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 18mm (ultrawide), AF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual or tri-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (exc. China)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W wired, 44/100W UFCS, 55W PPS, 18W PD/QC 50W wireless Reverse wireless 5W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Orange",
+   "Models": "PYB110",
+   "Price": "About 800 EUR (price in China)"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "OnePlus 16",
+  "విడుదల తేదీ": "2026-10-31",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G బ్యాండ్‌లు": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, October 12",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, October 31"
+  },
+  "బాడీ": {
+   "కొలతలు": "161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)",
+   "బరువు": "217 g లేదా 220 g (7.65 oz)",
+   "నిర్మాణం": "Glass ఫ్రంట్ (Crystal Shield Glass), aluminum ఫ్రేమ్, glass బ్యాక్ (Crystal Shield Glass) లేదా glass-fiber reinforced plastic బ్యాక్",
+   "SIM": "· Nano-SIM + Nano-SIM + eSIM (ఒకేసారి గరిష్టంగా 2) · Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)",
+   "పరిమాణం": "6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)",
+   "రిజల్యూషన్": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "రక్షణ": "Crystal Shield Glass"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 17, ColorOS 17",
+   "చిప్‌సెట్": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ట్రిపుల్": "200 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.61µm, PDAF",
+   "ఫీచర్లు": "Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview",
+   "వీడియో": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "50 MP, f/2.0, 18mm (ultrawide), AF",
+   "ఫీచర్లు": "HDR, panorama",
+   "వీడియో": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును, stereo speakers తో",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్ లేదా ట్రి-బ్యాండ్, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "పొజిషనింగ్": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+   "NFC": "అవును",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (China మినహా)"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 9000 mAh",
+   "ఛార్జింగ్": "100W వైర్డ్, 44/100W UFCS, 55W PPS, 18W PD/QC 50W వైర్‌లెస్ రివర్స్ వైర్‌లెస్ 5W రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Black, Silver, Orange",
+   "మోడల్స్": "PYB110",
+   "ధర": "సుమారుగా 800 EUR (చైనాలో ధర)"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"OnePlus 16\",\n \"విడుదల తేదీ\": \"2026-10-31\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 204,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.05
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G బ్యాండ్‌లు\": \"1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 364,
+    "prompt_tokens": 515,
+    "total_tokens": 879,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 18.5
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, October 12\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, October 31\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 219,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.96
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)\",\n  \"బరువు\": \"217 g లేదా 220 g (7.65 oz)\",\n  \"నిర్మాణం\": \"Glass ఫ్రంట్ (Crystal Shield Glass), aluminum ఫ్రేమ్, glass బ్యాక్ (Crystal Shield Glass) లేదా glass-fiber reinforced plastic బ్యాక్\",\n  \"SIM\": \"· Nano-SIM + Nano-SIM + eSIM (ఒకేసారి గరిష్టంగా 2) · Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 156,
+    "prompt_tokens": 311,
+    "total_tokens": 467,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 8.08
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)\",\n  \"పరిమాణం\": \"6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)\",\n  \"రక్షణ\": \"Crystal Shield Glass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 158,
+    "prompt_tokens": 318,
+    "total_tokens": 476,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 9.95
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 17, ColorOS 17\",\n  \"చిప్‌సెట్\": \"Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)\",\n  \"CPU\": \"Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)\",\n  \"GPU\": \"Adreno 850\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 278,
+    "total_tokens": 392,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.38
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 238,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.99
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"ట్రిపుల్\": \"200 MP, f/1.6, 23mm (wide), 1/1.4\\\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\\\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\\\", 0.61µm, PDAF\",\n  \"ఫీచర్లు\": \"Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview\",\n  \"వీడియో\": \"8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 386,
+    "total_tokens": 610,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 10.45
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/2.0, 18mm (ultrawide), AF\",\n  \"ఫీచర్లు\": \"HDR, panorama\",\n  \"వీడియో\": \"4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 257,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.67
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును, stereo speakers తో\",\n  \"3.5mm jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 208,
+    "total_tokens": 249,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.31
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్ లేదా ట్రి-బ్యాండ్, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5\",\n  \"పొజిషనింగ్\": \"GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)\",\n  \"NFC\": \"అవును\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 3.2, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 224,
+    "prompt_tokens": 370,
+    "total_tokens": 594,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 12.71
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (China మినహా)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 216,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.49
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion 9000 mAh\",\n  \"ఛార్జింగ్\": \"100W వైర్డ్, 44/100W UFCS, 55W PPS, 18W PD/QC 50W వైర్‌లెస్ రివర్స్ వైర్‌లెస్ 5W రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 252,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.58
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Black, Silver, Orange\",\n  \"మోడల్స్\": \"PYB110\",\n  \"ధర\": \"సుమారుగా 800 EUR (చైనాలో ధర)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 223,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.12
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

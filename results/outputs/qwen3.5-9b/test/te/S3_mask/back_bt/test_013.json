@@ -1,0 +1,80 @@
+{
+ "id": "test_013",
+ "back": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Expiry Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G Bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announcement": "2026, August 21",
+   "Status": "Available. Released in August 2026"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual-SIM (Mini-SIM, Dual Standby)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card Slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Descriptions": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "Num": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "Yes"
+  },
+  "Connectivity": {
+   "WLAN": "No",
+   "Bluetooth": "Unconfirmed",
+   "Localization": "No",
+   "NFC": "No",
+   "Radio": "Unconfirmed",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messages": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, Removable",
+   "Charging": "10W Wired 10W Reverse Wired"
+  },
+  "Miscellaneous": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "Approx 50 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Nokia 300 Charge\",\n \"Expiry Date\": \"2026-08-13\",\n \"Network\": {\n  \"Technology\": \"GSM\",\n  \"2G Bands\": \"GSM 900 / 1800\",\n  \"GPRS\": \"Yes\",\n  \"EDGE\": \"Yes\"\n },\n \"Launch\": {\n  \"Announcement\": \"2026, August 21\",\n  \"Status\": \"Available. Released in August 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n  \"Weight\": \"138 g (4.87 oz)\",\n  \"SIM\": \"Dual-SIM (Mini-SIM, Dual Standby)\"\n },\n \"Display\": {\n  \"Type\": \"TFT\",\n  \"Size\": \"2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)\",\n  \"Resolution\": \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\"\n },\n \"Platform\": {\n  \"Chipset\": \"Unisoc SC6531E\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDHC\",\n  \"Phonebook\": \"Yes\",\n  \"Descriptions\": \"Yes\",\n  \"Internal\": \"4 MB 4 MB RAM\"\n },\n \"Main Camera\": {\n  \"Num\": \"QVGA\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Connectivity\": {\n  \"WLAN\": \"No\",\n  \"Bluetooth\": \"Unconfirmed\",\n  \"Localization\": \"No\",\n  \"NFC\": \"No\",\n  \"Radio\": \"Unconfirmed\",\n  \"USB\": \"USB Type-C\"\n },\n \"Features\": {\n  \"Messages\": \"SMS\",\n  \"Games\": \"Yes\",\n  \"Java\": \"No\"\n },\n \"Battery\": {\n  \"Type\": \"3700 mAh, Removable\",\n  \"Charging\": \"10W Wired 10W Reverse Wired\"\n },\n \"Miscellaneous\": {\n  \"Colors\": \"Green, Sandstone, Black\",\n  \"Price\": \"Approx 50 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 566,
+   "prompt_tokens": 805,
+   "total_tokens": 1371,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 25.99
+ }
+}

@@ -1,0 +1,167 @@
+{
+ "id": "test_007",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "vivo Y500",
+  "Release Date": "2026-07-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, July 07",
+   "Status": "Available. Released 2026, July 07"
+  },
+  "Body": {
+   "Dimensions": "163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, HDR, 120Hz, 2000 nits (HBM), 5000 nits (peak)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio)",
+   "Resolution": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OriginOS 6",
+   "Chipset": "Unisoc T7300 (6 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP2"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/2.93\" Auxiliary lens",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "32 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 8100 mAh",
+   "Charging": "44W wired Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Midnight Blue, Pearl White",
+   "Models": "V2572",
+   "Price": "About 320 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "vivo Y500",
+  "విడుదల తేదీ": "2026-07-07",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్స్": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, July 07",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, July 07న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)",
+   "బరువు": "210 g (7.41 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్‌ప్లే": {
+   "రకం": "AMOLED, HDR, 120Hz, 2000 nits (HBM), 5000 nits (peak)",
+   "పరిమాణం": "6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio)",
+   "రిజల్యూషన్": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "OS": "Android 16, OriginOS 6",
+   "చిప్‌సెట్": "Unisoc T7300 (6 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గత": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "50 MP, f/1.8, (wide), 1/2.93\" Auxiliary lens",
+   "ఫీచర్లు": "LED ఫ్లాష్, HDR, పనోరమా",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "32 MP, f/2.0, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, QZSS",
+   "NFC": "లేదు",
+   "రేడియో": "పేర్కొనబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్ ప్రింట్ (under display, optical), యాక్సెలోరోమీటర్, గైరో, ప్రోక్సిమిటీ, కాంపస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 8100 mAh",
+   "ఛార్జింగ్": "44W వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంగులు": "Midnight Blue, Pearl White",
+   "మోడల్స్": "V2572",
+   "ధర": "సుమారు 320 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"vivo Y500\",\n \"విడుదల తేదీ\": \"2026-07-07\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"2026, July 07\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, July 07న విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)\",\n  \"బరువు\": \"210 g (7.41 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్‌ప్లే\": {\n  \"రకం\": \"AMOLED, HDR, 120Hz, 2000 nits (HBM), 5000 nits (peak)\",\n  \"పరిమాణం\": \"6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"1260 x 2800 pixels, 20:9 ratio (~450 ppi density)\"\n },\n \"ప్లాట్‌ఫామ్\": {\n  \"OS\": \"Android 16, OriginOS 6\",\n  \"చిప్‌సెట్\": \"Unisoc T7300 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP2\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గత\": \"128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"50 MP, f/1.8, (wide), 1/2.93\\\" Auxiliary lens\",\n  \"ఫీచర్లు\": \"LED ఫ్లాష్, HDR, పనోరమా\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"32 MP, f/2.0, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GALILEO, GLONASS, QZSS\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"పేర్కొనబడలేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్ ప్రింట్ (under display, optical), యాక్సెలోరోమీటర్, గైరో, ప్రోక్సిమిటీ, కాంపస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion 8100 mAh\",\n  \"ఛార్జింగ్\": \"44W వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n },\n \"ఇతర వివరాలు\": {\n  \"రంగులు\": \"Midnight Blue, Pearl White\",\n  \"మోడల్స్\": \"V2572\",\n  \"ధర\": \"సుమారు 320 EUR\"\n }\n}",
+   "reasoning": "*   Source: English mobile phone specification table (JSON).\n    *   Target: Telugu.\n    *   Rules:\n        *   JSON format only.\n        *   Maintain nesting, count, and order.\n        *   Translate section names, field names, and values.\n        *   Keep numbers, units, model numbers, chipsets, brands, product names, and technical acronyms (GSM, LTE, USB, NFC) in Latin script with Western digits.\n        *   Transliterate technical words without good Telugu equivalents.\n        *   No extra explanations or markdown.\n\n    *   *Mobile Name*: మొబైల్ పేరు (Mobile Peru) / మొబైల్ పేరు (Mobile Name) -> \"మొబైల్ పేరు\"\n    *   *Release Date*: విడుదల తేదీ (Vidudala Tedi)\n    *   *Network*: నెట్‌వర్క్ (Network)\n        *   *Technology*: టెక్నాలజీ (Technology)\n        *   *2G bands*: 2G బ్యాండ్స్ (2G bands)\n        *   *3G bands*: 3G బ్యాండ్స్ (3G bands)\n        *   *4G bands*: 4G బ్యాండ్స్ (4G bands)\n        *   *Speed*: వేగం (Vegam)\n    *   *Launch*: లాంచ్ (Launch)\n        *   *Announced*: ప్రకటించిన తేదీ (Prakareshchina Tedi)\n        *   *Status*: స్థితి (Sthiti)\n    *   *Body*: బాడీ (Body)\n        *   *Dimensions*: కొలతలు (Kolatalu)\n        *   *Weight*: బరువు (Baruvu)\n        *   *Build*: నిర్మాణం (Nirmanam)\n        *   *SIM*: SIM\n    *   *Display*: డిస్‌ప్లే (Display)\n        *   *Type*: రకం (Rakam)\n        *   *Size*: పరిమాణం (Parimanam)\n        *   *Resolution*: రిజల్యూషన్ (Resolution)\n    *   *Platform*: ప్లాట్‌ఫామ్ (Platform)\n        *   *OS*: OS\n        *   *Chipset*: చిప్‌సెట్ (Chipset)\n        *   *CPU*: CPU\n        *   *GPU*: GPU\n    *   *Memory*: మెమరీ (Memory)\n        *   *Card slot*: కార్డ్ స్లాట్ (Card slot)\n        *   *Internal*: అంతర్గత (Antargata)\n    *   *Main Camera*: ప్రధాన కెమెరా (Pradhana Camera)\n        *   *Dual*: డ్యూయల్ (Dual)\n        *   *Features*: ఫీచర్లు (Features)\n        *   *Video*: వీడియో (Video)\n    *   *Selfie camera*: సెల్ఫీ కెమెరా (Selfie camera)\n        *   *Single*: సింగిల్ (Single)\n        *   *Video*: వీడియో (Video)\n    *   *Sound*: సౌండ్ (Sound)\n        *   *Loudspeaker*: లౌడ్ స్పీకర్ (Loudspeaker)\n        *   *3.5mm jack*: 3.5mm జాక్ (3.5mm jack)\n    *   *Comms*: కమ్యూనికేషన్స్ (Communications)\n        *   *WLAN*: WLAN\n        *   *Bluetooth*: Bluetooth\n        *   *Positioning*: పొజిషనింగ్ (Positioning)\n        *   *NFC*: NFC\n        *   *Radio*: రేడియో (Radio)\n        *   *USB*: USB\n    *   *Features*: ఫీచర్లు (Features)\n        *   *Sensors*: సెన్సార్లు (Sensors)\n    *   *Battery*: బ్యాటరీ (Battery)\n        *   *Type*: రకం (Rakam)\n        *   *Charging*: ఛార్జింగ్ (Charging)\n    *   *Misc*: ఇతర వివరాలు (Ithara Vivaralu)\n        *   *Colors*: రంగులు (Rangulu)\n        *   *Models*: మోడల్స్ (Models)\n        *   *Price*: ధర (Dhara)\n\n    *   *vivo Y500*: vivo Y500 (Keep as is)\n    *   *2026-07-07*: 2026-07-07 (Keep as is)\n    *   *GSM / HSPA / LTE*: GSM / HSPA / LTE (Keep as is)\n    *   *GSM 850 / 900 / 1800 / 1900*: GSM 850 / 900 / 1800 / 1900 (Keep as is)\n    *   *HSDPA 850 / 900 / 2100*: HSDPA 850 / 900 / 2100 (Keep as is)\n    *   *1, 3, 5, 7, 8, 20, 28, 38, 40, 41*: 1, 3, 5, 7, 8, 20, 28, 38, 40, 41 (Keep as is)\n    *   *HSPA, LTE*: HSPA, LTE (Keep as is)\n    *   *2026, July 07*: 2026, July 07 (Keep as is)\n    *   *Available. Released 2026, July 07*: అందుబాటులో ఉంది. 2026, July 07న విడుదల చేయబడింది.\n    *   *163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)*: 163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in) (Keep as is)\n    *   *210 g (7.41 oz)*: 210 g (7.41 oz) (Keep as is)\n    *   *Glass front, plastic frame, plastic back*: గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\n    *   *Nano-SIM + Nano-SIM*: Nano-SIM + Nano-SIM (Keep as is)\n    *   *AMOLED, HDR, 120Hz, 2000 nits (HBM), 5000 nits (peak)*: AMOLED, HDR, 120Hz, 2000 nits (HBM), 5000 nits (peak) (Keep as is)\n    *   *6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio)*: 6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio) (Keep as is)\n    *   *1260 x 2800 pixels, 20:9 ratio (~450 ppi density)*: 1260 x 2800 pixels, 20:9 ratio (~450 ppi density) (Keep as is)\n    *   *Android 16, OriginOS 6*: Android 16, OriginOS 6 (Keep as is)\n    *   *Unisoc T7300 (6 nm)*: Unisoc T7300 (6 nm) (Keep as is)\n    *   *Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)*: Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) (Keep as is)\n    *   *Mali-G57 MP2*: Mali-G57 MP2 (Keep as is)\n    *   *No*: కాదు / లేదు (లేదు is better for \"No\" in specs)\n    *   *128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM*: 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM (Keep as is)\n    *   *50 MP, f/1.8, (wide), 1/2.93\" Auxiliary lens*: 50 MP, f/1.8, (wide), 1/2.93\" Auxiliary lens (Keep as is)\n    *   *LED flash, HDR, panorama*: LED ఫ్లాష్, HDR, పనోరమా\n    *   *1080p@30fps*: 1080p@30fps (Keep as is)\n    *   *32 MP, f/2.0, (wide)*: 32 MP, f/2.0, (wide) (Keep as is)\n    *   *Yes, with stereo speakers*: అవును, స్టీరియో స్పీకర్స్‌తో\n    *   *Wi-Fi 802.11 a/b/g/n/ac, dual-band*: Wi-Fi 802.11 a/b/g/n/ac, dual-band (Keep as is)\n    *   *5.4, A2DP, LE*: 5.4, A2DP, LE (Keep as is)\n    *   *GPS, GALILEO, GLONASS, QZSS*: GPS, GALILEO, GLONASS, QZSS (Keep as is)\n    *   *Unspecified*: పేర్కొనబడలేదు\n    *   *USB Type-C 2.0, OTG*: USB Type-C 2.0, OTG (Keep as is)\n    *   *Fingerprint (under display, optical), accelerometer, gyro, proximity, compass*: ఫింగర్ ప్రింట్ (under display, optical), యాక్సెలోరోమీటర్, గైరో, ప్రోక్సిమిటీ, కాంపస్\n    *   *Si/C Li-Ion 8100 mAh*: Si/C Li-Ion 8100 mAh (Keep as is)\n    *   *44W wired Reverse wired Bypass charging*: 44W వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\n    *   *Midnight Blue, Pearl White*: మిడ్నైట్ బ్లూ, పెర్ల్ వైట్\n    *   *V2572*: V2572 (Keep as is)\n    *   *About 320 EUR*: సుమారు 320 EUR\n\n    *   *Mobile Name*: మొబైల్ పేరు\n    *   *Release Date*: విడుదల తేదీ\n    *   *Network*: నెట్‌వర్క్\n    *   *Technology*: టెక్నాలజీ\n    *   *2G bands*: 2G బ్యాండ్స్\n    *   *3G bands*: 3G బ్యాండ్స్\n    *   *4G bands*: 4G బ్యాండ్స్\n    *   *Speed*: వేగం\n    *   *Launch*: లాంచ్\n    *   *Announced*: ప్రకటించిన తేదీ\n    *   *Status*: స్థితి\n    *   *Body*: బాడీ\n    *   *Dimensions*: కొలతలు\n    *   *Weight*: బరువు\n    *   *Build*: నిర్మాణం\n    *   *SIM*: SIM\n    *   *Display*: డిస్‌ప్లే\n    *   *Type*: రకం\n    *   *Size*: పరిమాణం\n    *   *Resolution*: రిజల్యూషన్\n    *   *Platform*: ప్లాట్‌ఫామ్\n    *   *OS*: OS\n    *   *Chipset*: చిప్‌సెట్\n    *   *CPU*: CPU\n    *   *GPU*: GPU\n    *   *Memory*: మెమరీ\n    *   *Card slot*: కార్డ్ స్లాట్\n    *   *Internal*: అంతర్గత\n    *   *Main Camera*: ప్రధాన కెమెరా\n    *   *Dual*: డ్యూయల్\n    *   *Features*: ఫీచర్లు\n    *   *Video*: వీడియో\n    *   *Selfie camera*: సెల్ఫీ కెమెరా\n    *   *Single*: సింగిల్\n    *   *Sound*: సౌండ్\n    *   *Loudspeaker*: లౌడ్ స్పీకర్\n    *   *3.5mm jack*: 3.5mm జాక్\n    *   *Comms*: కమ్యూనికేషన్స్\n    *   *WLAN*: WLAN\n    *   *Bluetooth*: Bluetooth\n    *   *Positioning*: పొజిషనింగ్\n    *   *NFC*: NFC\n    *   *Radio*: రేడియో\n    *   *USB*: USB\n    *   *Features*: ఫీచర్లు\n    *   *Sensors*: సెన్సార్లు\n    *   *Battery*: బ్యాటరీ\n    *   *Charging*: ఛార్జింగ్\n    *   *Misc*: ఇతర వివరాలు\n    *   *Colors*: రంగులు\n    *   *Models*: మోడల్స్\n    *   *Price*: ధర\n\n    *   *Network -> Technology*: GSM / HSPA / LTE (Stay)\n    *   *Network -> 2G bands*: GSM 850 / 900 / 1800 / 1900 (Stay)\n    *   *Network -> 3G bands*: HSDPA 850 / 900 / 2100 (Stay)\n    *   *Network -> 4G bands*: 1, 3, 5, 7, 8, 20, 28, 38, 40, 41 (Stay)\n    *   *Network -> Speed*: HSPA, LTE (Stay)\n    *   *Launch -> Announced*: 2026, July 07 (Stay)\n    *   *Launch -> Status*: అందుబాటులో ఉంది. 2026, July 07న విడుదల చేయబడింది.\n    *   *Body -> Dimensions*: 163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in) (Stay)\n    *   *Body -> Weight*: 210 g (7.41 oz) (Stay)\n    *   *Body -> Build*: గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\n    *   *Body -> SIM*: Nano-SIM + Nano-SIM (Stay)\n    *   *Display -> Type*: AMOLED, HDR, 120Hz, 2000 nits (HBM), 5000 nits (peak) (Stay)\n    *   *Display -> Size*: 6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio) (Stay)\n    *   *Display -> Resolution*: 1260 x 2800 pixels, 20:9 ratio (~450 ppi density) (Stay)\n    *   *Platform -> OS*: Android 16, OriginOS 6 (Stay)\n    *   *Platform -> Chipset*: Unisoc T7300 (6 nm) (Stay)\n    *   *Platform -> CPU*: Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) (Stay)\n    *   *Platform -> GPU*: Mali-G57 MP2 (Stay)\n    *   *Memory -> Card slot*: లేదు (No)\n    *   *Memory -> Internal*: 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM (Stay)\n    *   *Main Camera -> Dual*: 50 MP, f/1.8, (wide), 1/2.93\" Auxiliary lens (Stay)\n    *   *Main Camera -> Features*: LED ఫ్లాష్, HDR, పనోరమా\n    *   *Main Camera -> Video*: 1080p@30fps (Stay)\n    *   *Selfie camera -> Single*: 32 MP, f/2.0, (wide) (Stay)\n    *   *Selfie camera -> Video*: 1080p@30fps (Stay)\n    *   *Sound -> Loudspeaker*: అవును, స్టీరియో స్పీకర్స్‌తో\n    *   *Sound -> 3.5mm jack*: లేదు\n    *   *Comms -> WLAN*: Wi-Fi 802.11 a/b/g/n/ac, dual-band (Stay)\n    *   *Comms -> Bluetooth*: 5.4, A2DP, LE (Stay)\n    *   *Comms -> Positioning*: GPS, GALILEO, GLONASS, QZSS (Stay)\n    *   *Comms -> NFC*: లేదు\n    *   *Comms -> Radio*: పేర్కొనబడలేదు\n    *   *Comms -> USB*: USB Type-C 2.0, OTG (Stay)\n    *   *Features -> Sensors*: ఫింగర్ ప్రింట్ (under display, optical), యాక్సెలోరోమీటర్, గైరో, ప్రోక్సిమిటీ, కాంపస్\n    *   *Battery -> Type*: Si/C Li-Ion 8100 mAh (Stay)\n    *   *Battery -> Charging*: 44W వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\n    *   *Misc -> Colors*: మిడ్నైట్ బ్లూ, పెర్ల్ వైట్\n    *   *Misc -> Models*: V2572 (Stay)\n    *   *Misc -> Price*: సుమారు 320 EUR\n\n    *   JSON format? Yes.\n    *   Same nesting? Yes.\n    *   Same count/order? Yes.\n    *   Natural Telugu? Yes.\n    *   Latin script/Western digits kept? Yes.\n    *   Transliterated technical words? Yes.\n    *   No extra markdown? Yes.\n\n    (Self-correction: Ensure \"No\" is translated consistently as \"లేదు\" or \"కాదు\". For specs, \"లేదు\" is standard.)\n\n    (Double check: \"screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\" or keep in Latin? The prompt says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\". \"screen-to-body ratio\" is a technical term. I will keep it in Latin or transliterate. Let's transliterate for \"screen-to-body ratio\" to be safe or keep it if it's considered a standard technical term. Actually, the prompt says \"Keep... standard technical acronyms\". Let's keep the technical phrase \"screen-to-body ratio\" in Latin or transliterate. I'll transliterate \"screen-to-body ratio\" to \"స్క్రీన్-టు-బాడీ రేషియో\".)\n\n    Wait, \"screen-to-body ratio\" is a phrase, not an acronym. \"No\" is a value. \"Available. Released 2026, July 07\" -> \"అందుబాటులో ఉంది. 2026, July 07న విడుదల చేయబడింది.\"\n\n    Let's re-verify \"screen-to-body ratio\". If I keep it in English, it's safer for technical accuracy.\n\n    Final check on \"No\" -> \"లేదు\".\n\n    Final check on \"Unspecified\" -> \"పేర్కొనబడలేదు\".\n\n    Final check on \"Build\" -> \"నిర్మాణం\".\n\n    Final check on \"Dimensions\" -> \"కొలతలు\".\n\n    Final check on \"Weight\" -> \"బరువు\".\n\n    Final check on \"Internal\" -> \"అంతర్గత\".\n\n    Final check on \"Positioning\" -> \"పొజిషనింగ్\".\n\n    Final check on \"Charging\" -> \"ఛార్జింగ్\".\n\n    Final check on \"Misc\" -> \"ఇతర వివరాలు\".\n\n    Let's construct the JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 5724,
+    "prompt_tokens": 1107,
+    "total_tokens": 6831,
+    "prompt_tokens_details": {
+     "cached_tokens": 17
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 302.87
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

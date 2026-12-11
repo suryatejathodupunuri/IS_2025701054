@@ -1,0 +1,90 @@
+{
+ "id": "test_010",
+ "back": {
+  "Mobile Name": "Xiaomi Poco M8 Power",
+  "Release Date": "2026-08-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 850 / 900 / 2100",
+   "4G Band": "LTE",
+   "5G Band": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released on August 07, 2026"
+  },
+  "Body": {
+   "Dimensions": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
+   "Weight": "225 g (7.94 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 120Hz, 1800 nits (peak)",
+   "Size": "6.99 inches, 118.7 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1080 x 2396 pixels (~375 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "OS": "Android 16, HyperOS 3, maximum 4 major OS updates",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie Camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.1, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared Port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 8000 mAh",
+   "Charging": "45W wired, PD3.0 22.5W reverse wired"
+  },
+  "Others": {
+   "Colors": "Black, Green, Blaze Orange",
+   "Model": "26021PC18I",
+   "Price": "₹ 22,447"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Xiaomi Poco M8 Power\",\n \"Release Date\": \"2026-08-07\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 850 / 900 / 2100\",\n  \"4G Band\": \"LTE\",\n  \"5G Band\": \"SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, August 04\",\n  \"Status\": \"Available. Released on August 07, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)\",\n  \"Weight\": \"225 g (7.94 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"AMOLED, 120Hz, 1800 nits (peak)\",\n  \"Size\": \"6.99 inches, 118.7 cm 2 (~88.4% screen-to-body ratio)\",\n  \"Resolution\": \"1080 x 2396 pixels (~375 ppi density)\",\n  \"Protection\": \"Corning Gorilla Glass 7i\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16, HyperOS 3, maximum 4 major OS updates\",\n  \"Chipset\": \"Qualcomm SM4450-AF Snapdragon 4 Gen 4\",\n  \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)\",\n  \"GPU\": \"Adreno 613\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"128GB 6GB RAM, 128GB 8GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"50 MP, f/1.8, 26mm (wide), 1/2.76\\\", 0.64µm, PDAF\",\n  \"Features\": \"LED flash, HDR, panorama\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"8 MP, f/2.0, (wide)\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6, dual-band\",\n  \"Bluetooth\": \"5.1, A2DP, LE\",\n  \"Positioning\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"Yes (market/region dependent)\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"No\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, optical), accelerometer, compass\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Ion 8000 mAh\",\n  \"Charging\": \"45W wired, PD3.0 22.5W reverse wired\"\n },\n \"Others\": {\n  \"Colors\": \"Black, Green, Blaze Orange\",\n  \"Model\": \"26021PC18I\",\n  \"Price\": \"₹ 22,447\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 938,
+   "prompt_tokens": 1064,
+   "total_tokens": 2002,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 45.88
+ }
+}

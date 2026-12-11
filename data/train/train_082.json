@@ -1,0 +1,237 @@
+{
+  "Mobile Name": "Lenovo Legion Y700 AI",
+  "Release Date": "2026-08-25",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 25",
+    "Status": "Available. Released 2026, August 25"
+  },
+  "Body": {
+    "Dimensions": "6.5 mm thickness",
+    "Weight": "298 g (10.51 oz)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "OLED, 68B colors, 165Hz, Dolby Vision, HDR, 4000 nits (peak)",
+    "Size": "8.4 inches, 204.6 cm 2",
+    "Resolution": "1600 x 2560 pixels, 16:10 ratio (~359 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm)",
+    "CPU": "Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+    "GPU": "Adreno 840 (1.3GHz)"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, (wide), PDAF",
+    "Features": "LED flash",
+    "Video": "Yes"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "Unspecified",
+    "NFC": "No",
+    "Radio": "Unspecified",
+    "USB": "1x USB Type-C 2.0 & 1x USB Type-C 3.2 Gen2, DisplayPort 1.4"
+  },
+  "Features": {
+    "Sensors": "Unspecified"
+  },
+  "Battery": {
+    "Type": "7470 mAh",
+    "Charging": "68W wired, 80% in 30 min, 100% in 51 min Bypass charging"
+  },
+  "Misc": {
+    "Colors": "Dark Purple, Purple, White",
+    "Models": "TB324ZC",
+    "Price": "About 700 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August 25 Status Available. Released 2026, August 25 Body Dimensions 6.5 mm thickness Weight 298 g (10.51 oz) Build Glass front, aluminum frame, aluminum back SIM Nano-SIM + Nano-SIM Stylus support RGB LED (on the back) Display Type OLED, 68B colors, 165Hz, Dolby Vision, HDR, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 6.5 mm thickness Weight 298 g (10.51 oz) Build Glass front, aluminum frame, aluminum back SIM Nano-SIM + Nano-SIM Stylus support RGB LED (on the back) Display Type OLED, 68B colors, 165Hz, Dolby Vision, HDR, 4000 nits (peak) Size 8.4 inches, 204.6 cm 2 Resolution 1600 x 2560 pixels, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 25 Status Available. Released 2026, August 25",
+        "below": "Display Type OLED, 68B colors, 165Hz, Dolby Vision, HDR, 4000 nits (peak) Size 8.4 inches, 204.6 cm 2 Resolution 1600 x 2560 pixels, 16:10 ratio (~359 ppi density) Platform OS Android 16 Chipset Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.6",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 25 Status Available. Released 2026, August 25 Body Dimensions 6.5 mm thickness Weight 298 g (10.51 oz) B",
+        "below": "Platform OS Android 16 Chipset Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 (1.3GHz) Memory Card slot microSDXC Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM UFS 4.1 Pro Main Camera Single 50",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 6.5 mm thickness Weight 298 g (10.51 oz) Build Glass front, aluminum frame, aluminum back SIM Nano-SIM + Nano-SIM Stylus support RGB LED (on the back) Display Type OLED, 68B colors, 165Hz, Dolby Vision, HDR, 4000 nits (peak) Size 8.4 inches, 204.6 cm 2 Resolution 1600 x 2560 pixels, ",
+        "below": "Memory Card slot microSDXC Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM UFS 4.1 Pro Main Camera Single 50 MP, (wide), PDAF Features LED flash Video Yes Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Wi-Fi 8",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type OLED, 68B colors, 165Hz, Dolby Vision, HDR, 4000 nits (peak) Size 8.4 inches, 204.6 cm 2 Resolution 1600 x 2560 pixels, 16:10 ratio (~359 ppi density) Platform OS Android 16 Chipset Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.6",
+        "below": "Main Camera Single 50 MP, (wide), PDAF Features LED flash Video Yes Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot Bluetooth 5.4, A2DP, LE Positioning Unspecified NFC N",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type OLED, 68B colors, 165Hz, Dolby Vision, HDR, 4000 nits (peak) Size 8.4 inches, 204.6 cm 2 Resolution 1600 x 2560 pixels, 16:10 ratio (~359 ppi density) Platform OS Android 16 Chipset Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.6",
+        "below": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot Bluetooth 5.4, A2DP, LE Positioning Unspecified NFC No Radio Unspecified USB 1x USB Type-C 2.0 & 1x USB Type-C 3.2 Gen2, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 (1.3GHz) Memory Card slot microSDXC Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM UFS 4.1 Pro Main Camera Single 50",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot Bluetooth 5.4, A2DP, LE Positioning Unspecified NFC No Radio Unspecified USB 1x USB Type-C 2.0 & 1x USB Type-C 3.2 Gen2, DisplayPort 1.4 Features Sensors Unspecified",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 (1.3GHz) Memory Card slot microSDXC Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM UFS 4.1 Pro Main Camera Single 50",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot Bluetooth 5.4, A2DP, LE Positioning Unspecified NFC No Radio Unspecified USB 1x USB Type-C 2.0 & 1x USB Type-C 3.2 Gen2, DisplayPort 1.4 Features Sensors Unspecified Battery Type 7470 mAh Charging 68W wired, 80% in 30 min, 100% in 51 min Bypa",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Qualcomm SM8850-1-AD Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.74 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 (1.3GHz) Memory Card slot microSDXC Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 24GB RAM UFS 4.1 Pro Main Camera Single 50",
+        "below": "Features Sensors Unspecified Battery Type 7470 mAh Charging 68W wired, 80% in 30 min, 100% in 51 min Bypass charging Misc Colors Dark Purple, Purple, White Models TB324ZC Price About 700 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compar",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot Bluetooth 5.4, A2DP, LE Positioning Unspecified NFC No Radio Unspecified USB 1x USB Type-C 2.0 & 1x USB Type-C 3.2 Gen2, ",
+        "below": "Battery Type 7470 mAh Charging 68W wired, 80% in 30 min, 100% in 51 min Bypass charging Misc Colors Dark Purple, Purple, White Models TB324ZC Price About 700 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lenovo Legion Y700",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot Bluetooth 5.4, A2DP, LE Positioning Unspecified NFC No Radio Unspecified USB 1x USB Type-C 2.0 & 1x USB Type-C 3.2 Gen2, ",
+        "below": "Misc Colors Dark Purple, Purple, White Models TB324ZC Price About 700 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lenovo Legion Y700 AI - user opinions and reviews H Has SqB 08 Dec 2026 They say it has GPS, no NFC Reply ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 dual-band, hotspot Bluetooth 5.4, A2DP, LE Positioning Unspecified NFC No Radio Unspecified USB 1x USB Type-C 2.0 & 1x USB Type-C 3.2 Gen2, DisplayPort 1.4 Features Sensors Unspecified Battery Type 7470 mAh Charging 68W wired, 80% in 30 min, 100% in 51 min Bypa",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lenovo Legion Y700 AI - user opinions and reviews H Has SqB 08 Dec 2026 They say it has GPS, no NFC Reply I IceCat 0Zn 05 Dec 2026 it has gps Reply ? Anonymous Kxf 25 Nov 2026 Why ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "dc8d28aec467",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/lenovo_legion_y700_ai_5g-14904.php",
+      "retrieved_at": "2026-12-10T16:16:30+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 25"
+    },
+    "release_year": 2026,
+    "family_group": "lenovo legion y700 ai",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

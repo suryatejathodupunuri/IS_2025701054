@@ -1,0 +1,235 @@
+{
+  "Mobile Name": "ZTE nubia A57",
+  "Release Date": "2026-07-30",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "LTE",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, July 30",
+    "Status": "Available. Released 2026, July 30"
+  },
+  "Body": {
+    "Dimensions": "160.1 x 70.4 x 8 mm (6.30 x 2.77 x 0.31 in)",
+    "Weight": "193 g (6.81 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 740 nits (HBM)",
+    "Size": "6.75 inches, 111.4 cm 2 (~98.8% screen-to-body ratio)",
+    "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc T7250 (12 nm)",
+    "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.2, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS",
+    "NFC": "No",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "5000 mAh",
+    "Charging": "22.5W wired Bypass charging"
+  },
+  "Misc": {
+    "Colors": "Silver, Black, Orange",
+    "Price": "About 130 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, July 30 Status Available. Released 2026, July 30 Body Dimensions 160.1 x 70.4 x 8 mm (6.30 x 2.77 x 0.31 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE Speed HSPA, LTE",
+        "below": "Body Dimensions 160.1 x 70.4 x 8 mm (6.30 x 2.77 x 0.31 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 740 nits (HBM) Size 6.75 inches, 111.4 cm 2 (~98.8% screen-to-bo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, July 30 Status Available. Released 2026, July 30",
+        "below": "Display Type IPS LCD, 120Hz, 740 nits (HBM) Size 6.75 inches, 111.4 cm 2 (~98.8% screen-to-body ratio) Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, July 30 Status Available. Released 2026, July 30 Body Dimensions 160.1 x 70.4 x 8 mm (6.30 x 2.77 x 0.31 in) Weight 193 g (6.81 oz) Buil",
+        "below": "Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Vide",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 160.1 x 70.4 x 8 mm (6.30 x 2.77 x 0.31 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 740 nits (HBM) Size 6.75 inches, 111.4 cm 2 (~98.8% screen-to-bo",
+        "below": "Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Position",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 160.1 x 70.4 x 8 mm (6.30 x 2.77 x 0.31 in) Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 740 nits (HBM) Size 6.75 inches, 111.4 cm 2 (~98.8% screen-to-bo",
+        "below": "Main Camera Single 13 MP Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 740 nits (HBM) Size 6.75 inches, 111.4 cm 2 (~98.8% screen-to-body ratio) Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory",
+        "below": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 740 nits (HBM) Size 6.75 inches, 111.4 cm 2 (~98.8% screen-to-body ratio) Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Vide",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W wired Bypass charging Misc Colors Si",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Vide",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W wired Bypass charging Misc Colors Silver, Black, Orange Price About 130 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compa",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 13 MP Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-",
+        "below": "Battery Type 5000 mAh Charging 22.5W wired Bypass charging Misc Colors Silver, Black, Orange Price About 130 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZTE nubia A57 - user opinions and reviews F Faldo 0Aw 09 Oct 2026 T",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, ",
+        "below": "Misc Colors Silver, Black, Orange Price About 130 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZTE nubia A57 - user opinions and reviews F Faldo 0Aw 09 Oct 2026 The size of this phone is 166.4 x 78.5, not 160.1 x 70.4 Rep",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZTE nubia A57 - user opinions and reviews F Faldo 0Aw 09 Oct 2026 The size of this phone is 166.4 x 78.5, not 160.1 x 70.4 Reply s sayabosanhidup XVx 14 Sep 2026 theres must be a t",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "2d725896f86f",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/zte_nubia_a57-14910.php",
+      "retrieved_at": "2026-12-10T16:16:12+05:30",
+      "release_date_evidence": "Status Available. Released 2026, July 30"
+    },
+    "release_year": 2026,
+    "family_group": "zte nubia a57",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

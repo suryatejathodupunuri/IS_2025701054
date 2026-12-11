@@ -1,0 +1,373 @@
+{
+ "id": "test_004",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Lava Smart 4 Plus",
+  "Release Date": "2026-06-25",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 900 / 1800",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "1, 3, 5, 8, 28, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, June 25",
+   "Status": "Available. Released 2026, June 25"
+  },
+  "Body": {
+   "Dimensions": "165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in)",
+   "Weight": "-",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 90Hz",
+   "Size": "6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 15 (Go edition)",
+   "Chipset": "Unisoc SC9863A (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "LED flash",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+   "Bluetooth": "4.2, A2DP",
+   "Positioning": "GPS, GLONASS",
+   "NFC": "No",
+   "Infrared port": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Nilgiri Blue, Himalayan Silver",
+   "Price": "About 90 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Lava Smart 4 Plus",
+  "रिलीज़ तारीख": "2026-06-25",
+  "जाल": {
+   "तकनीक": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 900 / 1800",
+   "3G बैंड": "HSDPA 900 / 2100",
+   "4G बैंड": "1, 3, 5, 8, 28, 40, 41",
+   "गति": "HSPA, LTE"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, 25 जून",
+   "स्थिति": "उपलब्ध। 2026, 25 जून को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "165 x 76.1 x 8.5 मिमी (6.50 x 3.00 x 0.33 इंच)",
+   "वजन": "-",
+   "SIM": "नैनो-SIM + नैनो-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 90Hz",
+   "Size": "6.75 इंच, 110.0 cm² (~87.6% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "720 x 1600 पिक्सेल, 20:9 अनुपात (~260 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 15 (Go एडिशन)",
+   "चिपसेट": "Unisoc SC9863A (28 nm)",
+   "CPU": "ऑक्टा-कोर (4x1.6 GHz Cortex-A55 और 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "64GB 4GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "13 MP",
+   "विशेषताएं": "LED फ्लैश",
+   "वीडियो": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP",
+   "Video": "Haan"
+  },
+  "ध्वनि": {
+   "लूडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+   "Bluetooth": "4.2, A2DP",
+   "स्थिति निर्धारण": "GPS, GLONASS",
+   "NFC": "नहीं",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "FM रेडियो",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Ion 5000 mAh",
+   "चार्जिंग": "10W वायरल"
+  },
+  "Misc": {
+   "Colors": "नीलगिरी ब्लू, हिमालयन सिल्वर",
+   "Price": "लगभग 90 यूरो"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Lava Smart 4 Plus\",\n \"रिलीज़ तारीख\": \"2026-06-25\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 203,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.54
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"जाल\": {\n  \"तकनीक\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 900 / 1800\",\n  \"3G बैंड\": \"HSDPA 900 / 2100\",\n  \"4G बैंड\": \"1, 3, 5, 8, 28, 40, 41\",\n  \"गति\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 279,
+    "total_tokens": 397,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.24
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"2026, 25 जून\",\n  \"स्थिति\": \"उपलब्ध। 2026, 25 जून को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 217,
+    "total_tokens": 280,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.02
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"165 x 76.1 x 8.5 मिमी (6.50 x 3.00 x 0.33 इंच)\",\n  \"वजन\": \"-\",\n  \"SIM\": \"नैनो-SIM + नैनो-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 240,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.91
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"IPS LCD, 90Hz\",\n  \"Size\": \"6.75 इंच, 110.0 cm² (~87.6% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"720 x 1600 पिक्सेल, 20:9 अनुपात (~260 ppi घनत्व)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 257,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.98
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 15 (Go एडिशन)\",\n  \"चिपसेट\": \"Unisoc SC9863A (28 nm)\",\n  \"CPU\": \"ऑक्टा-कोर (4x1.6 GHz Cortex-A55 और 4x1.2 GHz Cortex-A55)\",\n  \"GPU\": \"IMG8322\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 259,
+    "total_tokens": 370,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.63
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"microSDXC (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"64GB 4GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 209,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.08
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"एकल\": \"13 MP\",\n  \"विशेषताएं\": \"LED फ्लैश\",\n  \"वीडियो\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 216,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.33
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"5 MP\",\n  \"Video\": \"Haan\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 199,
+    "total_tokens": 230,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.16
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लूडस्पीकर\": \"हाँ\",\n  \"3.5mm जैक\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 202,
+    "total_tokens": 242,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.39
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n/ac\",\n  \"Bluetooth\": \"4.2, A2DP\",\n  \"स्थिति निर्धारण\": \"GPS, GLONASS\",\n  \"NFC\": \"नहीं\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"FM रेडियो\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 274,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.56
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 195,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.93
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Ion 5000 mAh\",\n  \"चार्जिंग\": \"10W वायरल\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 208,
+    "total_tokens": 255,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.03
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"नीलगिरी ब्लू, हिमालयन सिल्वर\",\n  \"Price\": \"लगभग 90 यूरो\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 207,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.64
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

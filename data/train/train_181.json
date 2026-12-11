@@ -1,0 +1,234 @@
+{
+  "Mobile Name": "Coolpad Cool X Wide",
+  "Release Date": "2026-11-08",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 3, 5, 7, 8, 28, 34, 38, 39, 40, 41",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, October 21",
+    "Status": "Available. Released 2026, November 08"
+  },
+  "Body": {
+    "Dimensions": "150.3 x 94.5 x 9 mm (5.92 x 3.72 x 0.35 in)",
+    "Weight": "209 g (7.37 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 90Hz",
+    "Size": "6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio)",
+    "Resolution": "720 x 1158 pixels, 16:10 ratio (~214 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Mediatek Helio G99 (6 nm)",
+    "CPU": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, (wide), AF 2 MP (macro)",
+    "Features": "LED flash",
+    "Video": "Yes"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "Yes",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+    "Type": "Li-Po 4600 mAh",
+    "Charging": "18W wired"
+  },
+  "Misc": {
+    "Colors": "White, Black, Red",
+    "Price": "About 130 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 21 Status Available. Released 2026, November 08 Body Dimensions 150.3 x 94.5 x 9 mm (5.92 x 3.72 x 0.35 in) Weight 209 g (7.37 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio) Resolution 720 x 1158 pixels",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 28, 34, 38, 39, 40, 41 Speed HSPA, LTE",
+        "below": "Body Dimensions 150.3 x 94.5 x 9 mm (5.92 x 3.72 x 0.35 in) Weight 209 g (7.37 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio) Resolution 720 x 1158 pixels, 16:10 ratio (~214 ppi density) Platform OS Android 16 Chipset Mediatek Helio ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 28, 34, 38, 39, 40, 41 Speed HSPA, LTE Launch Announced 2026, October 21 Status Available. Released 2026, November 08",
+        "below": "Display Type IPS LCD, 90Hz Size 6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio) Resolution 720 x 1158 pixels, 16:10 ratio (~214 ppi density) Platform OS Android 16 Chipset Mediatek Helio G99 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot mi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 28, 34, 38, 39, 40, 41 Speed HSPA, LTE Launch Announced 2026, October 21 Status Available. Released 2026, November 08 Body Dimensions 150.3 x 94.5 x 9 mm (5.92 x 3.72 x 0.",
+        "below": "Platform OS Android 16 Chipset Mediatek Helio G99 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, (wide), AF 2 MP (macro) Features LED flash Video Ye",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, October 21 Status Available. Released 2026, November 08 Body Dimensions 150.3 x 94.5 x 9 mm (5.92 x 3.72 x 0.35 in) Weight 209 g (7.37 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio) Resolution 720 x 1158 pixels",
+        "below": "Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, (wide), AF 2 MP (macro) Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 150.3 x 94.5 x 9 mm (5.92 x 3.72 x 0.35 in) Weight 209 g (7.37 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio) Resolution 720 x 1158 pixels, 16:10 ratio (~214 ppi density) Platform OS Android 16 Chipset Mediatek Helio ",
+        "below": "Main Camera Triple 50 MP, (wide), AF 2 MP (macro) Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C Features Sensors F",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio) Resolution 720 x 1158 pixels, 16:10 ratio (~214 ppi density) Platform OS Android 16 Chipset Mediatek Helio G99 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot mi",
+        "below": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer, proximity Battery Type Li-Po 4600 mAh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.38 inches, 117.8 cm 2 (~82.9% screen-to-body ratio) Resolution 720 x 1158 pixels, 16:10 ratio (~214 ppi density) Platform OS Android 16 Chipset Mediatek Helio G99 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot mi",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer, proximity Battery Type Li-Po 4600 mAh Charging 18W wired Misc Colors Whit",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Mediatek Helio G99 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, (wide), AF 2 MP (macro) Features LED flash Video Ye",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer, proximity Battery Type Li-Po 4600 mAh Charging 18W wired Misc Colors White, Black, Red Price About 130 EUR Dis",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Mediatek Helio G99 (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, (wide), AF 2 MP (macro) Features LED flash Video Ye",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity Battery Type Li-Po 4600 mAh Charging 18W wired Misc Colors White, Black, Red Price About 130 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 Main Camera Triple 50 MP, (wide), AF 2 MP (macro) Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes",
+        "below": "Battery Type Li-Po 4600 mAh Charging 18W wired Misc Colors White, Black, Red Price About 130 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Coolpad Cool X Wide - user opinions and reviews ? Anonymous mFd 03 Dec 2026 From wh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, (wide), AF 2 MP (macro) Features LED flash Video Yes Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C Features Sensors F",
+        "below": "Misc Colors White, Black, Red Price About 130 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Coolpad Cool X Wide - user opinions and reviews ? Anonymous mFd 03 Dec 2026 From where? Reply t tobs Kx$ 02 Dec 2026 does it lag? ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth Yes Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer, proximity Battery Type Li-Po 4600 mAh",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Coolpad Cool X Wide - user opinions and reviews ? Anonymous mFd 03 Dec 2026 From where? Reply t tobs Kx$ 02 Dec 2026 does it lag? i just ordered mine... Reply t tobs Kx$ 02 Dec 202",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "82eff76233f3",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/coolpad_cool_x_wide-15034.php",
+      "retrieved_at": "2026-12-10T16:10:31+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 08"
+    },
+    "release_year": 2026,
+    "family_group": "coolpad cool x wide",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

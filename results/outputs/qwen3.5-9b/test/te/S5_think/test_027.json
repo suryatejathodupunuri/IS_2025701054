@@ -1,0 +1,169 @@
+{
+ "id": "test_027",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "OnePlus N6 Lite",
+  "Release Date": "2026-09-22",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 22",
+   "Status": "Available. Released 2026, September 22"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 9 mm (6.56 x 3.08 x 0.35 in)",
+   "Weight": "215 g (7.58 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (HBM)",
+   "Size": "6.75 inches, 111.4 cm 2 (~85.5% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OxygenOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP, f/2.2, (wide), AF",
+   "Features": "LED flash, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "7000 mAh",
+   "Charging": "15W wired 5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Midnight Hype, Neo Green",
+   "SAR": "1.04 W/kg (head) 0.56 W/kg (body)",
+   "Price": "About 160 EUR"
+  }
+ },
+ "pred": {
+  "Mobile Name": "మొబైల్ పేరు",
+  "Release Date": "విడుదల తేదీ",
+  "Network": {
+   "Technology": "టెక్నాలజీ",
+   "2G bands": "2G బ్యాండ్స్",
+   "3G bands": "3G బ్యాండ్స్",
+   "4G bands": "4G బ్యాండ్స్",
+   "Speed": "వేగం"
+  },
+  "Launch": {
+   "Announced": "ప్రకటించబడింది",
+   "Status": "స్థితి"
+  },
+  "Body": {
+   "Dimensions": "కొలతలు",
+   "Weight": "బరువు",
+   "Build": "నిర్మాణం",
+   "SIM": "సిమ్"
+  },
+  "Display": {
+   "Type": "రకం",
+   "Size": "సైజు",
+   "Resolution": "రిజల్యూషన్"
+  },
+  "Platform": {
+   "OS": "OS",
+   "Chipset": "చిప్‌సెట్",
+   "CPU": "CPU",
+   "GPU": "GPU"
+  },
+  "Memory": {
+   "Card slot": "కార్డ్ స్లాట్",
+   "Internal": "అంతర్గత"
+  },
+  "Main Camera": {
+   "Single": "ఒకటి",
+   "Features": "లక్షణాలు",
+   "Video": "వీడియో"
+  },
+  "Selfie camera": {
+   "Single": "ఒకటి",
+   "Features": "లక్షణాలు",
+   "Video": "వీడియో"
+  },
+  "Sound": {
+   "Loudspeaker": "లౌడ్‌స్పీకర్",
+   "3.5mm jack": "3.5mm జాక్"
+  },
+  "Comms": {
+   "WLAN": "WLAN",
+   "Bluetooth": "Bluetooth",
+   "Positioning": "స్థానీకరణ",
+   "NFC": "NFC",
+   "Radio": "రేడియో",
+   "USB": "USB"
+  },
+  "Features": {
+   "Sensors": "సెన్సర్లు"
+  },
+  "Battery": {
+   "Type": "రకం",
+   "Charging": "చార్జింగ్"
+  },
+  "Misc": {
+   "Colors": "రంగులు",
+   "SAR": "SAR",
+   "Price": "ధర"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"Mobile Name\": \"మొబైల్ పేరు\",\n \"Release Date\": \"విడుదల తేదీ\",\n \"Network\": {\n  \"Technology\": \"టెక్నాలజీ\",\n  \"2G bands\": \"2G బ్యాండ్స్\",\n  \"3G bands\": \"3G బ్యాండ్స్\",\n  \"4G bands\": \"4G బ్యాండ్స్\",\n  \"Speed\": \"వేగం\"\n },\n \"Launch\": {\n  \"Announced\": \"ప్రకటించబడింది\",\n  \"Status\": \"స్థితి\"\n },\n \"Body\": {\n  \"Dimensions\": \"కొలతలు\",\n  \"Weight\": \"బరువు\",\n  \"Build\": \"నిర్మాణం\",\n  \"SIM\": \"సిమ్\"\n },\n \"Display\": {\n  \"Type\": \"రకం\",\n  \"Size\": \"సైజు\",\n  \"Resolution\": \"రిజల్యూషన్\"\n },\n \"Platform\": {\n  \"OS\": \"OS\",\n  \"Chipset\": \"చిప్‌సెట్\",\n  \"CPU\": \"CPU\",\n  \"GPU\": \"GPU\"\n },\n \"Memory\": {\n  \"Card slot\": \"కార్డ్ స్లాట్\",\n  \"Internal\": \"అంతర్గత\"\n },\n \"Main Camera\": {\n  \"Single\": \"ఒకటి\",\n  \"Features\": \"లక్షణాలు\",\n  \"Video\": \"వీడియో\"\n },\n \"Selfie camera\": {\n  \"Single\": \"ఒకటి\",\n  \"Features\": \"లక్షణాలు\",\n  \"Video\": \"వీడియో\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"లౌడ్‌స్పీకర్\",\n  \"3.5mm jack\": \"3.5mm జాక్\"\n },\n \"Comms\": {\n  \"WLAN\": \"WLAN\",\n  \"Bluetooth\": \"Bluetooth\",\n  \"Positioning\": \"స్థానీకరణ\",\n  \"NFC\": \"NFC\",\n  \"Radio\": \"రేడియో\",\n  \"USB\": \"USB\"\n },\n \"Features\": {\n  \"Sensors\": \"సెన్సర్లు\"\n },\n \"Battery\": {\n  \"Type\": \"రకం\",\n  \"Charging\": \"చార్జింగ్\"\n },\n \"Misc\": {\n  \"Colors\": \"రంగులు\",\n  \"SAR\": \"SAR\",\n  \"Price\": \"ధర\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exact same nesting, number of sections, fields, and order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words without good Telugu equivalents into Telugu script.\n        *   Output ONLY the JSON (no markdown, no explanations).\n\n2.  **Analyze the Source Data:**\n    *   It's a spec sheet for a hypothetical phone \"OnePlus N6 Lite\".\n    *   Sections: Mobile Name, Release Date, Network, Launch, Body, Display, Platform, Memory, Main Camera, Selfie camera, Sound, Comms, Features, Battery, Misc.\n    *   Fields within sections: Technology, 2G bands, 3G bands, 4G bands, Speed, Announced, Status, Dimensions, Weight, Build, SIM, Type, Size, Resolution, OS, Chipset, CPU, GPU, Card slot, Internal, Single (Main), Features (Main), Video (Main), Single (Selfie), Features (Selfie), Video (Selfie), Loudspeaker, 3.5mm jack, WLAN, Bluetooth, Positioning, NFC, Radio, USB, Sensors, Type (Battery), Charging, Colors, SAR, Price.\n\n3.  **Translation Strategy:**\n    *   **Keys (Section/Field Names):** Need to be translated to Telugu.\n    *   **Values:** Need to be translated where applicable, but numbers, units, model names, and tech specs (like \"GSM\", \"LTE\", \"Android\", \"OnePlus\", \"Unisoc\") must remain in Latin script with Western digits.\n    *   **Technical Terms:** Acronyms like GSM, LTE, USB, NFC, Wi-Fi, 4G, 2G, 3G, mAh, Hz, etc., stay as is.\n    *   **Telugu Script:** Use standard Telugu script for translated parts.\n\n4.  **Drafting Translations (Mental or Scratchpad):**\n\n    *   `Mobile Name` -> మొబైల్ పేరు (Mobile Name) or టెలిఫోన్ పేరు (Phone Name). Let's use \"మొబైల్ పేరు\".\n    *   `Release Date` -> విడుదల తేదీ (Release Date).\n    *   `Network` -> నెట్‌వర్క్ (Network).\n    *   `Technology` -> టెక్నాలజీ (Technology).\n    *   `2G bands` -> 2G బ్యాండ్స్ (2G Bands).\n    *   `3G bands` -> 3G బ్యాండ్స్ (3G Bands).\n    *   `4G bands` -> 4G బ్యాండ్స్ (4G Bands).\n    *   `Speed` -> వేగం (Speed).\n    *   `Launch` -> లాంచ్ (Launch) or విడుదల (Release). Let's use \"లాంచ్\".\n    *   `Announced` -> ప్రకటించబడింది (Announced).\n    *   `Status` -> స్థితి (Status).\n    *   `Body` -> శరీరం (Body) or కార్పస్ (Body). \"బాడీ\" is common. Let's use \"బాడీ\".\n    *   `Dimensions` -> కొలతలు (Dimensions).\n    *   `Weight` -> బరువు (Weight).\n    *   `Build` -> నిర్మాణం (Build).\n    *   `SIM` -> సిమ్ (SIM).\n    *   `Display` -> డిస్ప్లే (Display) or స్క్రీన్ (Screen). \"డిస్ప్లే\" is standard.\n    *   `Type` -> రకం (Type).\n    *   `Size` -> సైజు (Size).\n    *   `Resolution` -> రిజల్యూషన్ (Resolution).\n    *   `Platform` -> ప్లాట్‌ఫామ్ (Platform).\n    *   `OS` -> ఆపరేటింగ్ సిస్టమ్ (OS) -> Keep OS or translate? Usually \"ఓఎస్\" or \"ఆపరేటింగ్ సిస్టమ్\". Let's use \"ఓఎస్\" for brevity or \"ఆపరేటింగ్ సిస్టమ్\". Given the constraint \"Translate... into natural Telugu\", \"ఆపరేటింగ్ సిస్టమ్\" is better. But \"OS\" is a key. Let's keep \"OS\" as key if it's an acronym? No, the instruction says \"Translate section names, field names...\". So translate \"OS\" to \"ఆపరేటింగ్ సిస్టమ్\". However, often in tech specs, \"OS\" stays. Let's stick to translating field names for natural flow. \"ఆపరేటింగ్ సిస్టమ్\".\n    *   `Chipset` -> చిప్‌సెట్ (Chipset).\n    *   `CPU` -> సెంటర్ ప్రాసెసింగ్ యూనిట్ (CPU) or just keep CPU? Instruction says \"standard technical acronyms... exactly as in the source\". CPU is a technical acronym. So keep \"CPU\".\n    *   `GPU` -> Keep \"GPU\".\n    *   `Memory` -> మెమరీ (Memory) or నిల్వ (Storage). \"మెమరీ\" is common.\n    *   `Card slot` -> కార్డ్ స్లాట్ (Card Slot).\n    *   `Internal` -> అంతర్గత (Internal).\n    *   `Main Camera` -> ప్రధాన కెమెరా (Main Camera).\n    *   `Single` -> ఏకక (Single) or just keep \"Single\". In context of camera, it means one lens. \"ఏకక\" might be confusing. Let's use \"ఏకక\" or translate as \"ఒకటి\" (One). \"Single\" usually implies the configuration. Let's use \"ఒకటి\" (One).\n    *   `Features` -> లక్షణాలు (Features).\n    *   `Video` -> వీడియో (Video).\n    *   `Selfie camera` -> సెల్ఫీ కెమెరా (Selfie Camera).\n    *   `Sound` -> సౌండ్ (Sound) or శబ్దం (Sound). \"సౌండ్\" is common.\n    *   `Loudspeaker` -> లౌడ్‌స్పీకర్ (Loudspeaker).\n    *   `3.5mm jack` -> 3.5mm జాక్ (3.5mm Jack).\n    *   `Comms` -> సమకర్మలు (Comms) or కమ్యూనికేషన్ (Communication). \"కమ్యూనికేషన్\" is better understood. Let's use \"కమ్యూనికేషన్\".\n    *   `WLAN` -> Keep WLAN.\n    *   `Bluetooth` -> Keep Bluetooth.\n    *   `Positioning` -> స్థానీకరణ (Positioning) or GPS. \"స్థానీకరణ\".\n    *   `NFC` -> Keep NFC.\n    *   `Radio` -> రేడియో (Radio).\n    *   `USB` -> Keep USB.\n    *   `Features` (Sensors) -> లక్షణాలు (Features).\n    *   `Sensors` -> సెన్సర్లు (Sensors).\n    *   `Battery` -> బ్యాటరీ (Battery).\n    *   `Type` -> రకం (Type).\n    *   `Charging` -> చార్జింగ్ (Charging).\n    *   `Misc` -> మిస్కెలెనీయస్ (Misc) or వివిధ (Various). \"మిస్కెలెనీయస్\" is often used. Let's translate to \"వివిధ\".\n    *   `Colors` -> రంగులు (Colors).\n    *   `SAR` -> Keep SAR.\n    *   `Price` -> ధర (Price).\n\n    *   *Correction on Acronyms:* The prompt says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\".\n    *   So \"OS\", \"CPU\", \"GPU\", \"WLAN\", \"Bluetooth\", \"USB\", \"SAR\", \"NFC\" in keys should probably remain as they are technical acronyms or standard terms often kept in Latin in Telugu tech contexts?\n    *   Wait, \"Translate section names, field names...\". If I translate \"OS\" to \"ఆపరేటింగ్ సిస్టమ్\", does it violate \"Keep... standard technical acronyms\"? Usually, keys like \"OS\", \"CPU\", \"GPU\" are treated as acronyms. \"Mobile Name\" is a label. \"Release Date\" is a label.\n    *   Let's interpret \"standard technical acronyms\" primarily for *values* (like GSM, LTE, USB), but keys like \"OS\", \"CPU\", \"GPU\" are also acronyms. However, \"Network\", \"Body\", \"Display\" are not acronyms.\n    *   To be safe and natural, I will translate descriptive keys (Mobile Name, Release Date, Network, Body, etc.) but keep technical acronyms as keys if they are strictly acronyms (OS, CPU, GPU, WLAN, Bluetooth, NFC, SAR, USB). Wait, \"Comms\" is not an acronym. \"Features\" is not.\n    *   Let's check the constraint again: \"Keep... standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\". This applies to values mostly, but implies keys too if they are acronyms.\n    *   However, translating \"OS\" to \"ఆపరేటింగ్ సిస్టమ్\" makes it more natural Telugu for a spec sheet. But keeping \"OS\" is safer for technical accuracy. Let's look at similar tasks. Usually, field names like \"OS\", \"CPU\", \"GPU\" are kept in English/Latin in Telugu translations of spec sheets for clarity. But \"Mobile Name\", \"Release Date\", \"Network\" should be translated.\n    *   Decision: Translate descriptive names (Network, Body, Display, etc.). Keep Acronyms (OS, CPU, GPU, WLAN, Bluetooth, USB, SAR, NFC) as they are in the source (Latin script).\n    *   Wait, \"Comms\" -> \"కమ్యూనికేషన్\". \"Features\" -> \"లక్షణాలు\". \"Misc\" -> \"వివిధ\".\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n    *   \"2G bands\", \"3G bands\", \"4G bands\" -> These contain acronyms. Translate \"bands\" -> \"బ్యాండ్స్\". So \"2G బ్యాండ్స్\".\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\".\n    *   \"Internal\" -> \"అంతర్గత\".\n    *   \"Single\" -> \"ఒకటి\".\n\n    *   *Values:*\n        *   \"OnePlus N6 Lite\" -> Keep.\n        *   \"2026-09-22\" -> Keep.\n        *   \"GSM / HSPA / LTE\" -> Keep.\n        *   \"HSPA, LTE\" -> Keep.\n        *   \"166.5 x 78.2 x 9 mm\" -> Keep numbers/units.\n        *   \"215 g\" -> Keep.\n        *   \"Nano-SIM\" -> Keep.\n        *   \"IPS LCD\" -> Keep (Technical term).\n        *   \"720 x 1570 pixels\" -> Keep numbers/units.\n        *   \"Android 16\" -> Keep.\n        *   \"Unisoc T7250\" -> Keep.\n        *   \"Mali-G57 MP1\" -> Keep.\n        *   \"microSDXC\" -> Keep.\n        *   \"13 MP, f/2.2\" -> Keep.\n        *   \"LED flash\" -> Keep LED.\n        *   \"1080p@30fps\" -> Keep.\n        *   \"Wi-Fi\" -> Keep.\n        *   \"aptX HD\" -> Keep.\n        *   \"Fingerprint\" -> Keep (Standard term).\n        *   \"7000 mAh\" -> Keep.\n        *   \"15W wired\" -> Keep.\n        *   \"Midnight Hype\" -> Keep (Color name).\n        *   \"1.04 W/kg\" -> Keep.\n\n    *   *Refinement on Keys:*\n        *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Name)\n        *   \"Release Date\" -> \"విడుదల తేదీ\" (Release Date)\n        *   \"Network\" -> \"నెట్‌వర్క్\" (Network)\n        *   \"Technology\" -> \"టెక్నాలజీ\" (Technology)\n        *   \"2G bands\" -> \"2G బ్యాండ్స్\" (2G Bands)\n        *   \"3G bands\" -> \"3G బ్యాండ్స్\" (3G Bands)\n        *   \"4G bands\" -> \"4G బ్యాండ్స్\" (4G Bands)\n        *   \"Speed\" -> \"వేగం\" (Speed)\n        *   \"Launch\" -> \"లాంచ్\" (Launch)\n        *   \"Announced\" -> \"ప్రకటించబడింది\" (Announced)\n        *   \"Status\" -> \"స్థితి\" (Status)\n        *   \"Body\" -> \"బాడీ\" (Body)\n        *   \"Dimensions\" -> \"కొలతలు\" (Dimensions)\n        *   \"Weight\" -> \"బరువు\" (Weight)\n        *   \"Build\" -> \"నిర్మాణం\" (Build)\n        *   \"SIM\" -> \"సిమ్\" (SIM)\n        *   \"Display\" -> \"డిస్ప్లే\" (Display)\n        *   \"Type\" -> \"రకం\" (Type)\n        *   \"Size\" -> \"సైజు\" (Size)\n        *   \"Resolution\" -> \"రిజల్యూషన్\" (Resolution)\n        *   \"Platform\" -> \"ప్లాట్‌ఫామ్\" (Platform)\n        *   \"OS\" -> Keep \"OS\" (Acronym)\n        *   \"Chipset\" -> \"చిప్‌సెట్\" (Chipset)\n        *   \"CPU\" -> Keep \"CPU\" (Acronym)\n        *   \"GPU\" -> Keep \"GPU\" (Acronym)\n        *   \"Memory\" -> \"మెమరీ\" (Memory)\n        *   \"Card slot\" -> \"కార్డ్ స్లాట్\" (Card Slot)\n        *   \"Internal\" -> \"అంతర్గత\" (Internal)\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\" (Main Camera)\n        *   \"Single\" -> \"ఒకటి\" (Single)\n        *   \"Features\" -> \"లక్షణాలు\" (Features)\n        *   \"Video\" -> \"వీడియో\" (Video)\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\" (Selfie Camera)\n        *   \"Sound\" -> \"సౌండ్\" (Sound)\n        *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\" (Loudspeaker)\n        *   \"3.5mm jack\" -> \"3.5mm జాక్\" (3.5mm Jack)\n        *   \"Comms\" -> \"కమ్యూనికేషన్\" (Comms)\n        *   \"WLAN\" -> Keep \"WLAN\" (Acronym)\n        *   \"Bluetooth\" -> Keep \"Bluetooth\" (Brand/Standard)\n        *   \"Positioning\" -> \"స్థానీకరణ\" (Positioning)\n        *   \"NFC\" -> Keep \"NFC\" (Acronym)\n        *   \"Radio\" -> \"రేడియో\" (Radio)\n        *   \"USB\" -> Keep \"USB\" (Acronym)\n        *   \"Features\" -> \"లక్షణాలు\" (Features)\n        *   \"Sensors\" -> \"సెన్సర్లు\" (Sensors)\n        *   \"Battery\" -> \"బ్యాటరీ\" (Battery)\n        *   \"Type\" -> \"రకం\" (Type)\n        *   \"Charging\" -> \"చార్జింగ్\" (Charging)\n        *   \"Misc\" -> \"వివిధ\" (Misc)\n        *   \"Colors\" -> \"రంగులు\" (Colors)\n        *   \"SAR\" -> Keep \"SAR\" (Acronym)\n        *   \"Price\" -> \"ధర\" (Price)\n\n    *   *Values Translation:*\n        *   \"Available. Released 2026, September 22\" -> \"అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 22 విడుదలైంది\"\n        *   \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\" (Keep technical material names).\n        *   \"6.56 x 3.08 x 0.35 in\" -> Keep numbers/units.\n        *   \"7.58 oz\" -> Keep.\n        *   \"IPS LCD, 120Hz, 900 nits (HBM)\" -> Keep technical specs.\n        *   \"111.4 cm 2\" -> Keep.\n        *   \"19.5:9 ratio\" -> Keep.\n        *   \"256 ppi density\" -> Keep.\n        *   \"12 nm\" -> Keep.\n        *   \"Octa-core...\" -> Keep.\n        *   \"dedicated slot\" -> \"అమర్చిన స్లాట్\" (dedicated slot).\n        *   \"LED flash, panorama\" -> Keep LED, translate panorama? \"పానోరామా\" is common.\n        *   \"Side-mounted\" -> \"సైడ్-మౌంట్డ్\".\n        *   \"Midnight Hype, Neo Green\" -> Keep.\n        *   \"About 160 EUR\" -> Keep.\n\n5.  **Final Review of Constraints:**\n    *   JSON format.\n    *   Same nesting and order.\n    *   Natural Telugu for translations.\n    *   Latin script for numbers, units, models, acronyms.\n    *   No markdown outside JSON.\n\n6.  **Constructing the JSON:**\n    *   Ensure proper escaping of quotes if any (none expected in values).\n    *   Ensure Telugu text is correct Unicode.\n\n    *   Specific check on \"OS\": If I translate it to \"ఆపరేటింగ్ సిస్టమ్\", it's safer for \"Translate field names\". If I keep \"OS\", it's safer for \"Keep... standard technical acronyms\". Given \"OS\" is listed in the example of acronyms to keep (GSM, LTE, USB, NFC), I should probably keep \"OS\", \"CPU\", \"GPU\", \"WLAN\", \"Bluetooth\", \"USB\", \"SAR\", \"NFC\".\n    *   Wait, \"Bluetooth\" is a brand/standard name. \"WLAN\" is an acronym. \"USB\" is an acronym. \"NFC\" is an acronym. \"SAR\" is an acronym. \"OS\", \"CPU\", \"GPU\" are acronyms.\n    *   I will keep these keys as \"OS\", \"CPU\", \"GPU\", \"WLAN\", \"Bluetooth\", \"USB\", \"SAR\", \"NFC\".\n    *   I will translate descriptive keys like \"Mobile Name\", \"Network\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   For \"Chipset\", \"Card slot\", \"Internal\", \"Type\", \"Charging\", \"Colors\", \"Price\", \"Dimensions\", \"Weight\", \"Build\", \"SIM\", \"Launch\", \"Announced\", \"Status\", \"Technology\", \"Speed\", \"Positioning\", \"Radio\", \"Single\", \"Features\", \"Video\".\n    *   \"Single\" in camera context -> \"ఒకటి\" (One).\n    *   \"Features\" -> \"లక్షణాలు\".\n    *   \"Video\" -> \"వీడియో\".\n    *   \"Sound\" -> \"సౌండ్\".\n    *   \"Comms\" -> \"కమ్యూనికేషన్\".\n    *   \"Misc\" -> \"వివిధ\".\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n    *   \"Platform\" -> \"ప్లాట్‌ఫామ్\".\n    *   \"Memory\" -> \"మెమరీ\".\n    *   \"Display\" -> \"డిస్ప్లే\".\n    *   \"Body\" -> \"బాడీ\".\n    *   \"Launch\" -> \"లాంచ్\".\n    *   \"Network\" -> \"నెట్‌వర్క్\".\n    *   \"Release Date\" -> \"విడుదల తేదీ\".\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\".\n\n    *   Wait, \"2G bands\", \"3G bands\", \"4G bands\". \"2G\", \"3G\", \"4G\" are acronyms. \"bands\" is a common word. I will translate \"bands\" to \"బ్యాండ్స్\".\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\".\n    *   \"Internal\" -> \"అంతర్గత\".\n    *   \"Type\" (under Display/Battery/Misc) -> \"రకం\".\n    *   \"Charging\" -> \"చార్జింగ్\".\n    *   \"Features\" (under Camera) -> \"లక్షణాలు\".\n    *   \"Sensors\" -> \"సెన్సర్లు\".\n    *   \"Colors\" -> \"రంగులు\".\n    *   \"Price\" -> \"ధర\".\n    *   \"Positioning\" -> \"స్థానీకరణ\".\n    *   \"Radio\" -> \"రేడియో\".\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\".\n    *   \"Single\" -> \"ఒకటి\".\n    *   \"Build\" -> \"నిర్మాణం\".\n    *   \"Dimensions\" -> \"కొలతలు\".\n    *   \"Weight\" -> \"బరువు\".\n    *   \"SIM\" -> \"సిమ్\".\n    *   \"Announced\" -> \"ప్రకటించబడింది\".\n    *   \"Status\" -> \"స్థితి\".\n\n    *   Let's check the values again.\n    *   \"Available. Released 2026, September 22\" -> \"అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 22 విడుదలైంది\".\n    *   \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\".\n    *   \"Nano-SIM\" -> Keep.\n    *   \"microSDXC (dedicated slot)\" -> \"microSDXC (అమర్చిన స్లాట్)\". \"dedicated slot\" is \"అమర్చిన స్లాట్\" or \"విడిగా ఉండే స్లాట్\". \"అమర్చిన\" might mean installed. \"విడిగా\" means separate. \"dedicated\" means specific. \"వినియోగానికి అమర్చిన\". Let's use \"విడిగా ఉండే స్లాట్\" or just \"అమర్చిన స్లాట్\". \"dedicated slot\" -> \"అమర్చిన స్లాట్\" is okay. Or \"కేవలం కోసం అమర్చిన స్లాట్\". Let's keep it simple: \"అమర్చిన స్లాట్\". Actually, \"dedicated\" implies it's not shared. \"విడిగా ఉండే స్లాట్\". Let's use \"విడిగా ఉండే స్లాట్\".\n    *   \"Fingerprint (side-mounted)\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్)\".\n    *   \"LED flash, panorama\" -> \"LED ఫ్లాష్, పానోరామా\".\n    *   \"1080p@30fps\" -> Keep.\n    *   \"720p@30fps\" -> Keep.\n    *   \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\" -> Keep.\n    *   \"Bluetooth 5.2...\" -> Keep.\n    *   \"GPS, GALILEO...\" -> Keep.\n    *   \"Yes\" -> \"అవును\" (Yes).\n    *   \"No\" -> \"లేదు\" (No).\n    *   \"Unspecified\" -> \"నిర్వచించబడలేదు\" (Unspecified).\n    *   \"About 160 EUR\" -> Keep.\n\n    *   One detail: \"2G bands\", \"3G bands\", \"4G bands\".\n    *   Source: \"2G bands\".\n    *   Translation: \"2G బ్యాండ్స్\".\n    *   Source: \"Single\".\n    *   Translation: \"ఒకటి\".\n    *   Source: \"Features\".\n    *   Translation: \"లక్షణాలు\".\n    *   Source: \"Video\".\n    *   Translation: \"వీడియో\".\n\n    *   Wait, \"Features\" appears twice (Camera and General). \"Features\" -> \"లక్షణాలు\".\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n\n    *   Check \"OS\" key again. If I translate it to \"ఆపరేటింగ్ సిస్టమ్\", it's better Telugu. But \"OS\" is an acronym. I will keep \"OS\" as per \"standard technical acronyms\". Same for \"CPU\", \"GPU\".\n    *   \"Chipset\" -> \"చిప్‌సెట్\".\n    *   \"Memory\" -> \"మెమరీ\".\n    *   \"Platform\" -> \"ప్లాట్‌ఫామ్\".\n    *   \"Display\" -> \"డిస్ప్లే\".\n    *   \"Body\" -> \"బాడీ\".\n    *   \"Network\" -> \"నెట్‌వర్క్\".\n    *   \"Launch\" -> \"లాంచ్\".\n    *   \"Sound\" -> \"సౌండ్\".\n    *   \"Comms\" -> \"కమ్యూనికేషన్\".\n    *   \"Battery\" -> \"బ్యాటరీ\".\n    *   \"Misc\" -> \"వివిధ\".\n\n    *   Wait, \"Features\" (General) -> \"లక్షణాలు\".\n    *   \"Features\" (Camera) -> \"లక్షణాలు\".\n    *   \"Positioning\" -> \"స్థానీకరణ\".\n\n    *   Final check on JSON structure.\n    *   Keys must be quoted strings.\n    *   No trailing commas.\n\n    *   Wait, \"2026-09-22\" in Release Date. Keep as is.\n    *   \"2026, September 22\" in Announced. Keep numbers, translate month? \"2026, సెప్టెంబర్ 22\".\n    *   \"Available. Released 2026, September 22\". \"అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 22 విడుదలైంది\".\n    *   \"166.5 x 78.2 x 9 mm (6.56 x 3.08 x 0.35 in)\". Keep numbers/units.\n    *   \"215 g (7.58 oz)\". Keep.\n    *   \"111.4 cm 2\". Keep.\n    *   \"19.5:9 ratio\". Keep.\n    *   \"256 ppi density\". Keep.\n    *   \"12 nm\". Keep.\n    *   \"13 MP, f/2.2\". Keep.\n    *   \"5 MP, f/2.2\". Keep.\n    *   \"1080p@30fps\". Keep.\n    *   \"720p@30fps\". Keep.\n    *   \"15W wired 5W reverse wired\". Keep.\n    *   \"1.04 W/kg (head) 0.56 W/kg (body)\". Keep.\n\n    *   Wait, \"Single\" in Camera section. \"Single\": \"13 MP...\".\n    *   Translation: \"ఒకటి\": \"13 MP...\".\n    *   \"Features\": \"LED flash...\".\n    *   \"Video\": \"1080p...\".\n\n    *   Wait, \"Sensors\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\".\n    *   Translation: \"సెన్సర్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), యాక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్\".\n    *   Wait, \"accelerometer\" is a technical term. Keep as is or transliterate? \"యాక్సలెరోమీటర్\". \"proximity\" -> \"ప్రాక్సిమిటీ\" or \"దగ్గరితనం\". \"ప్రాక్సిమిటీ\" is common. \"compass\" -> \"కాంప్యాస్\" or \"నిర్దేశక\". \"కాంప్యాస్\" is standard.\n\n    *   \"Positioning\": \"GPS, GALILEO, GLONASS, BDS, QZSS\". Keep acronyms.\n    *   \"Radio\": \"Unspecified\". Translation: \"నిర్వచించబడలేదు\".\n\n    *   \"Charging\": \"15W wired 5W reverse wired\". Translation: \"చార్జింగ్\": \"15W వైర్డ్ 5W రివర్స్ వైర్డ్\".\n    *   \"Type\" (Battery): \"7000 mAh\". Translation: \"రకం\": \"7000 mAh\".\n    *   \"Type\" (Display): \"IPS LCD...\". Translation: \"రకం\": \"IPS LCD...\".\n    *   \"Type\" (SIM): \"Nano-SIM...\". Translation: \"సిమ్\": \"Nano-SIM...\". Wait, \"SIM\" key value is \"Nano-SIM + Nano-SIM\". So key is \"SIM\".\n    *   \"Type\" (Battery) key -> \"రకం\". Value -> \"7000 mAh\".\n    *   \"Type\" (Display) key -> \"రకం\". Value -> \"IPS LCD...\".\n\n    *   \"Colors\": \"Midnight Hype, Neo Green\". Translation: \"రంగులు\": \"Midnight Hype, Neo Green\".\n    *   \"Price\": \"About 160 EUR\". Translation: \"ధర\": \"About 160 EUR\".\n\n    *   Wait, \"Mobile Name\" value: \"OnePlus N6 Lite\". Keep.\n    *   \"Release Date\" value: \"2026-09-22\". Keep.\n\n    *   \"Comms\" -> \"కమ్యూనికేషన్\".\n    *   \"WLAN\" key -> Keep \"WLAN\".\n    *   \"Bluetooth\" key -> Keep \"Bluetooth\".\n    *   \"Positioning\" key -> \"స్థానీకరణ\".\n    *   \"NFC\" key -> Keep \"NFC\".\n    *   \"Radio\" key -> \"రేడియో\".\n    *   \"USB\" key -> Keep \"USB\".\n\n    *   \"Features\" (General) -> \"లక్షణాలు\".\n    *   \"Sensors\" -> \"సెన్సర్లు\".\n\n    *   Let's assemble.\n\n    *   One more check: \"Translate section names, field names and field values into natural Telugu.\"\n    *   \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   So \"2026\" in values stays \"2026\". \"September\" in values -> \"సెప్టెంబర్\".\n    *   \"Available. Released 2026, September 22\". \"అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 22 విడుదలైంది\".\n    *   \"Glass front, plastic frame, plastic back\". \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\".\n    *   \"Nano-SIM + Nano-SIM\". Keep \"Nano-SIM\".\n    *   \"IPS LCD\". Keep.\n    *   \"120Hz\". Keep.\n    *   \"900 nits\". Keep.\n    *   \"HBM\". Keep.\n    *   \"111.4 cm 2\". Keep.\n    *   \"~85.5%\". Keep.\n    *   \"720 x 1570 pixels\". Keep.\n    *   \"19.5:9\". Keep.\n    *   \"~256 ppi\". Keep.\n    *   \"Android 16\". Keep.\n    *   \"OxygenOS 16\". Keep.\n    *   \"Unisoc T7250\". Keep.\n    *   \"(12 nm)\". Keep.\n    *   \"Octa-core\". Keep.\n    *   \"Cortex-A75\". Keep.\n    *   \"Cortex-A55\". Keep.\n    *   \"Mali-G57 MP1\". Keep.\n    *   \"microSDXC\". Keep.\n    *   \"(dedicated slot)\". Translate \"dedicated slot\" -> \"(అమర్చిన స్లాట్)\".\n    *   \"64GB 4GB RAM\". Keep.\n    *   \"13 MP, f/2.2, (wide), AF\". Keep.\n    *   \"LED flash, panorama\". \"LED ఫ్లాష్, పానోరామా\".\n    *   \"1080p@30fps\". Keep.\n    *   \"5 MP, f/2.2, (wide)\". Keep.\n    *   \"Panorama\". Keep \"పానోరామా\".\n    *   \"720p@30fps\". Keep.\n    *   \"Yes\". Translate to \"అవును\".\n    *   \"No\". Translate to \"లేదు\".\n    *   \"Unspecified\". Translate to \"నిర్వచించబడలేదు\".\n    *   \"Wi-Fi 802.11...\". Keep.\n    *   \"Bluetooth 5.2...\". Keep.\n    *   \"GPS...\". Keep.\n    *   \"Fingerprint (side-mounted)...\". \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్)...\".\n    *   \"7000 mAh\". Keep.\n    *   \"15W wired...\". Keep.\n    *   \"Midnight Hype...\". Keep.\n    *   \"1.04 W/kg...\". Keep.\n    *   \"About 160 EUR\". Keep.\n\n    *   Wait, \"Features\" (General) -> \"లక్షణాలు\".\n    *   \"Sensors\" -> \"సెన్సర్లు\".\n    *   \"accelerometer\" -> \"యాక్సలెరోమీటర్\".\n    *   \"proximity\" -> \"ప్రాక్సిమిటీ\".\n    *   \"compass\" -> \"కాంప్యాస్\".\n\n    *   \"Positioning\" -> \"స్థానీకరణ\".\n    *   \"Radio\" -> \"రేడియో\".\n\n    *   \"Comms\" -> \"కమ్యూనికేషన్\".\n    *   \"WLAN\" -> Keep.\n    *   \"Bluetooth\" -> Keep.\n    *   \"Positioning\" -> \"స్థానీకరణ\".\n    *   \"NFC\" -> Keep.\n    *   \"Radio\" -> \"రేడియో\".\n    *   \"USB\" -> Keep.\n\n    *   Okay, ready to generate JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 9268,
+    "prompt_tokens": 1067,
+    "total_tokens": 10335,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 260.44
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

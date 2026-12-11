@@ -1,0 +1,175 @@
+{
+ "id": "test_009",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus",
+  "Release Date": "2026-07-28",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, July 28",
+   "Status": "Available. Released 2026, July 28"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "216.5 g (7.65 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Gold",
+   "Models": "MRK-NX1",
+   "Price": "About 220 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor X7e Plus",
+  "रिलीज़ तारीख": "2026-07-28",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, जुलाई 28",
+   "स्थिति": "उपलब्ध। रिलीज़ 2026, जुलाई 28"
+  },
+  "शरीर": {
+   "आयाम": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "वजन": "216.5 g (7.65 oz)",
+   "निर्माण": "ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "आकार": "6.87 inches, 114.3 cm 2 (~86.5% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "720 x 1592 पिक्सेल (~254 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, MagicOS 10",
+   "चिपसेट": "Qualcomm SM4450-AF Snapdragon 4 जन 4",
+   "CPU": "ऑक्टा-कोर (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ड्यूल": "50 MP, f/1.8, (वाइड), AF सहायक लेंस",
+   "विशेषताएं": "LED फ्लैश, पैनोरामा, HDR",
+   "वीडियो": "1080p@30fps"
+  },
+  "स्वैफ़ी कैमरा": {
+   "सिंगल": "5 MP, f/2.2, (वाइड)",
+   "वीडियो": "1080p@30fps"
+  },
+  "साउंड": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, ड्यूल-बैंड, Wi-Fi डायरेक्ट",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "पोजीशनिंग": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "हाँ (बाजार/क्षेत्र पर निर्भर)",
+   "रेडियो": "अनिर्दिष्ट",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सिमिटी"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Po 8100 mAh",
+   "चार्जिंग": "45W वायर्ड 7.5W रिवर्स वायर्ड"
+  },
+  "मिक्स": {
+   "रंग": "काला, चांदी, सोना",
+   "मॉडल": "MRK-NX1",
+   "मूल्य": "लगभग 220 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n },\n \"लांच\": {\n  \"घोषित\": \"[[T12]], जुलाई [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ [[T14]], जुलाई [[T15]]\"\n },\n \"शरीर\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"निर्माण\": \"ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T20]]\",\n  \"आकार\": \"[[T21]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T22]] पिक्सेल ([[T23]] घनत्व)\"\n },\n \"प्लेटफॉर्म\": {\n  \"[[T24]]\": \"[[T25]]\",\n  \"चिपसेट\": \"[[T26]] जन [[T27]]\",\n  \"[[T28]]\": \"ऑक्टा-कोर ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"[[T32]]\"\n },\n \"मुख्य कैमरा\": {\n  \"ड्यूल\": \"[[T33]], (वाइड), [[T34]] सहायक लेंस\",\n  \"विशेषताएं\": \"[[T35]] फ्लैश, पैनोरामा, [[T36]]\",\n  \"वीडियो\": \"[[T37]]\"\n },\n \"स्वैफ़ी कैमरा\": {\n  \"सिंगल\": \"[[T38]], (वाइड)\",\n  \"वीडियो\": \"[[T39]]\"\n },\n \"साउंड\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T40]] जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"[[T41]]\": \"[[T42]] a/b/g/n/ac, ड्यूल-बैंड, [[T43]] डायरेक्ट\",\n  \"[[T44]]\": \"[[T45]]\",\n  \"पोजीशनिंग\": \"[[T46]]\",\n  \"[[T47]]\": \"हाँ (बाजार/क्षेत्र पर निर्भर)\",\n  \"रेडियो\": \"अनिर्दिष्ट\",\n  \"[[T48]]\": \"[[T49]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सिमिटी\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Po [[T50]]\",\n  \"चार्जिंग\": \"[[T51]] वायर्ड [[T52]] रिवर्स वायर्ड\"\n },\n \"मिक्स\": {\n  \"रंग\": \"काला, चांदी, सोना\",\n  \"मॉडल\": \"[[T53]]\",\n  \"मूल्य\": \"लगभग [[T54]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 970,
+    "prompt_tokens": 941,
+    "total_tokens": 1911,
+    "prompt_tokens_details": {
+     "cached_tokens": 318
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 27.55
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 55,
+  "restored": 55,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,383 @@
+{
+ "id": "test_017",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Pova 8 Pro",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 13",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)",
+   "Weight": "189 g (6.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (peak)",
+   "Size": "6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio)",
+   "Resolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7400 Ultimate (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "Unspecified",
+   "Internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS 8 MP (ultrawide)",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "13 MP (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired, 50% in 27 min, 100% in 60 min 10W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Tundra Green, Tonino Lamborghini Black",
+   "Models": "LK7"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Pova 8 Pro",
+  "మోతాదు తేదీ": "2026-08-18",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన": "2026, ఆగస్టు 13",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడిన 2026, ఆగస్టు 18"
+  },
+  "శరీరం": {
+   "మాపాలు": "162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)",
+   "భారం": "189 g (6.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B రంగులు, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (పీక్)",
+   "Size": "6.78 inches, 112.1 cm 2 (~89.2% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "1208 x 2644 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~429 ppi సాంద్రత)",
+   "Protection": "Corning Gorilla గ్లాస్ 7i"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "మెడియాటెక్ Dimensity 7400 అల్టిమేట్ (4 nm)",
+   "CPU": "ఆక్టా-కోర్ (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "నిర్దిష్టం కాదు",
+   "అంతర్గతం": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "50 MP, f/1.8, (వైడ్), 1/1.56\", 1.0µm, డ్యూయల్ పిక్సల్ PDAF, OIS 8 MP (అల్ట్రావైడ్)",
+   "ఫీచర్స్": "LED ఫ్లాష్",
+   "వీడియో": "అవును"
+  },
+  "స్వీఫ్ కెమెరా": {
+   "సింగిల్": "13 MP (వైడ్)",
+   "వీడియో": "అవును"
+  },
+  "ధ్వని": {
+   "స్పీకర్": "అవును, స్టీరియో స్పీకర్లతో (Dolby Atmos)తో)",
+   "3.5mm జాక్": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, ద్వి-బ్యాండ్",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "అవును",
+   "Infrared port": "అవును",
+   "Radio": "నిర్ధారించలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, ఆప్టికల్), అక్సలెరోమీటర్, జైరో, ప్రాక్సిమిటీ, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "6500 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్, 50% in 27 min, 100% in 60 min 10W రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "Misc": {
+   "Colors": "ఆర్క్ వైట్, గ్రాఫైట్ బ్లాక్, టండ్రా గ్రీన్, టోనినో లాంబోర్గిని బ్లాక్",
+   "Models": "LK7"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"మోతాదు తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 233,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 229
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.0
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 302,
+    "total_tokens": 437,
+    "prompt_tokens_details": {
+     "cached_tokens": 298
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.49
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన\": \"[[T12]], ఆగస్టు [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడిన [[T14]], ఆగస్టు [[T15]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 258,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.57
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"శరీరం\": {\n  \"మాపాలు\": \"[[T16]]\",\n  \"భారం\": \"[[T17]]\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 258,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.3
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T20]] రంగులు, [[T21]] (పీక్)\",\n  \"Size\": \"[[T22]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"[[T23]] పిక్సెల్స్, [[T24]] నిష్పత్తి ([[T25]] సాంద్రత)\",\n  \"Protection\": \"[[T26]] గ్లాస్ [[T27]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 127,
+    "prompt_tokens": 299,
+    "total_tokens": 426,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.58
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T28]]\": \"[[T29]]\",\n  \"చిప్‌సెట్\": \"మెడియాటెక్ [[T30]] అల్టిమేట్ ([[T31]]\",\n  \"[[T32]]\": \"ఆక్టా-కోర్ ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 291,
+    "total_tokens": 399,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.69
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"నిర్దిష్టం కాదు\",\n  \"అంతర్గతం\": \"[[T36]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 240,
+    "total_tokens": 292,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.34
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"[[T37]], (వైడ్), [[T38]], డ్యూయల్ పిక్సల్ [[T39]] (అల్ట్రావైడ్)\",\n  \"ఫీచర్స్\": \"[[T40]] ఫ్లాష్\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 272,
+    "total_tokens": 377,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.36
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"స్వీఫ్ కెమెరా\": {\n  \"సింగిల్\": \"[[T41]] (వైడ్)\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 242,
+    "total_tokens": 295,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.65
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"స్పీకర్\": \"అవును, స్టీరియో స్పీకర్లతో ([[T42]]తో)\",\n  \"[[T43]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 252,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.36
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T44]]\": \"[[T45]], ద్వి-బ్యాండ్\",\n  \"[[T46]]\": \"[[T47]]\",\n  \"Positioning\": \"[[T48]]\",\n  \"[[T49]]\": \"అవును\",\n  \"Infrared port\": \"అవును\",\n  \"Radio\": \"నిర్ధారించలేదు\",\n  \"[[T50]]\": \"[[T51]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 313,
+    "total_tokens": 434,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.99
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, ఆప్టికల్), అక్సలెరోమీటర్, జైరో, ప్రాక్సిమిటీ, కాంప్యాస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 241,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.03
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T52]]\",\n  \"ఛార్జింగ్\": \"[[T53]] వైర్డ్, [[T54]] రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 255,
+    "total_tokens": 333,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.77
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"ఆర్క్ వైట్, గ్రాఫైట్ బ్లాక్, టండ్రా గ్రీన్, టోనినో లాంబోర్గిని బ్లాక్\",\n  \"Models\": \"[[T55]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 252,
+    "total_tokens": 329,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.83
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 56,
+  "restored": 56,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

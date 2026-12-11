@@ -1,0 +1,147 @@
+{
+ "id": "test_012",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Nokia 215 4G (2026)",
+  "Release Date": "2026-08-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, July 03",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)",
+   "Weight": "104 g (3.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD",
+   "Size": "2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "128MB 64MB RAM"
+  },
+  "Selfie camera": {
+   "Single": "0.3 MP",
+   "Features": "Video calls"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Wireless FM radio",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Sensors": "No",
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "Li-Ion 1450 mAh, removable"
+  },
+  "Misc": {
+   "Colors": "Black, Red"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Nokia 215 4G (2026)",
+  "విడుదల తేదీ": "2026-08-10",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడింది": "2026, July 03",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)",
+   "బరువు": "104 g (3.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్‌ప్లే": {
+   "రకం": "TFT LCD",
+   "పరిమాణం": "2.8 inches, 24.3 cm 2 (~34.3% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDHC",
+   "ఫోన్ బుక్": "అవును",
+   "కాల్ రికార్డులు": "అవును",
+   "ఇంటర్నల్": "128MB 64MB RAM"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "0.3 MP",
+   "ఫీచర్లు": "వీడియో కాల్స్"
+  },
+  "శబ్దం": {
+   "లౌడ్ స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "కాదు",
+   "Bluetooth": "5.0, A2DP, LE",
+   "పొజిషనింగ్": "కాదు",
+   "NFC": "కాదు",
+   "రేడియో": "వైర్‌లెస్ FM రేడియో",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "కాదు",
+   "మెసేజింగ్": "SMS",
+   "గేమ్స్": "అవును",
+   "Java": "కాదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 1450 mAh, తొలగించదగినది"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "నలుపు, ఎరుపు"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Nokia 215 4G (2026)\",\n \"విడుదల తేదీ\": \"2026-08-10\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"ప్రారంభం\": {\n  \"ప్రకటించబడింది\": \"2026, July 03\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)\",\n  \"బరువు\": \"104 g (3.67 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్‌ప్లే\": {\n  \"రకం\": \"TFT LCD\",\n  \"పరిమాణం\": \"2.8 inches, 24.3 cm 2 (~34.3% స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDHC\",\n  \"ఫోన్ బుక్\": \"అవును\",\n  \"కాల్ రికార్డులు\": \"అవును\",\n  \"ఇంటర్నల్\": \"128MB 64MB RAM\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"0.3 MP\",\n  \"ఫీచర్లు\": \"వీడియో కాల్స్\"\n },\n \"శబ్దం\": {\n  \"లౌడ్ స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"కాదు\",\n  \"Bluetooth\": \"5.0, A2DP, LE\",\n  \"పొజిషనింగ్\": \"కాదు\",\n  \"NFC\": \"కాదు\",\n  \"రేడియో\": \"వైర్‌లెస్ FM రేడియో\",\n  \"USB\": \"USB Type-C\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"కాదు\",\n  \"మెసేజింగ్\": \"SMS\",\n  \"గేమ్స్\": \"అవును\",\n  \"Java\": \"కాదు\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion 1450 mAh, తొలగించదగినది\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"నలుపు, ఎరుపు\"\n }\n}",
+   "reasoning": "*   Source: English mobile phone specification table.\n    *   Target: Telugu.\n    *   Format: JSON (identical nesting, order, and count).\n    *   Rules:\n        *   Translate section names, field names, and values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipsets, brands, and technical acronyms (GSM, LTE, USB, NFC) in Latin script with Western digits.\n        *   Transliterate common technical words without good Telugu equivalents.\n        *   No explanations or markdown.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Peru)\n    *   \"Release Date\" -> \"విడుదల తేదీ\" (Vidula Tedhi)\n    *   \"Network\" -> \"నెట్‌వర్క్\" (Network)\n    *   \"Technology\" -> \"సాంకేతికత\" (Sankethikatha)\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\" (2G Band-lu)\n    *   \"3G bands\" -> \"3G బ్యాండ్‌లు\" (3G Band-lu)\n    *   \"4G bands\" -> \"4G బ్యాండ్‌లు\" (4G Band-lu)\n    *   \"Speed\" -> \"వేగం\" (Vegam)\n    *   \"Launch\" -> \"ప్రారంభం\" (Prarambham)\n    *   \"Announced\" -> \"ప్రకటించబడింది\" (Prakatinchabadindi)\n    *   \"Status\" -> \"స్థితి\" (Sthiti)\n    *   \"Available. Released 2026, August\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n    *   \"Body\" -> \"బాడీ\" (Body)\n    *   \"Dimensions\" -> \"కొలతలు\" (Kolatalu)\n    *   \"Weight\" -> \"బరువు\" (Baruvu)\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్‌ప్లే\" (Display)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Size\" -> \"పరిమాణం\" (Parimanam)\n    *   \"Resolution\" -> \"Реజల్యూషన్\" -> \"Реజల్యూషన్\" (Transliterated: రిజల్యూషన్)\n    *   \"Memory\" -> \"మెమరీ\" (Memory)\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\" (Card Slot)\n    *   \"Phonebook\" -> \"ఫోన్ బుక్\" (Phone Book)\n    *   \"Call records\" -> \"కాల్ రికార్డులు\" (Call Records)\n    *   \"Internal\" -> \"ఇంటర్నల్\" (Internal)\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\" (Selfie Camera)\n    *   \"Single\" -> \"సింగిల్\" (Single)\n    *   \"Features\" -> \"ఫీచర్లు\" (Features)\n    *   \"Video calls\" -> \"వీడియో కాల్స్\" (Video Calls)\n    *   \"Sound\" -> \"శబ్దం\" (Shabdam)\n    *   \"Loudspeaker\" -> \"లౌడ్ స్పీకర్\" (Loudspeaker)\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\" (3.5mm Jack)\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\" (Communications)\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\" (Positioning)\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\" (Radio)\n    *   \"Wireless FM radio\" -> \"వైర్‌లెస్ FM రేడియో\" (Wireless FM Radio)\n    *   \"USB\" -> \"USB\"\n    *   \"Sensors\" -> \"సెన్సార్లు\" (Sensors)\n    *   \"Messaging\" -> \"మెసేజింగ్\" (Messaging)\n    *   \"Games\" -> \"గేమ్స్\" (Games)\n    *   \"Java\" -> \"Java\"\n    *   \"Battery\" -> \"బ్యాటరీ\" (Battery)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Li-Ion 1450 mAh, removable\" -> \"Li-Ion 1450 mAh, తొలగించదగినది\" (removable -> తొలగించదగినది)\n    *   \"Misc\" -> \"ఇతరాలు\" (Itharalu)\n    *   \"Colors\" -> \"రంగులు\" (Rangulu)\n    *   \"Black, Red\" -> \"నలుపు, ఎరుపు\" (Nalupu, Erupu)\n\n    *   \"Nokia 215 4G (2026)\" -> \"Nokia 215 4G (2026)\"\n    *   \"2026-08-10\" -> \"2026-08-10\"\n    *   \"GSM / HSPA / LTE\" -> \"GSM / HSPA / LTE\"\n    *   \"GSM 850 / 900 / 1800 / 1900\" -> \"GSM 850 / 900 / 1800 / 1900\"\n    *   \"HSDPA 850 / 900 / 2100\" -> \"HSDPA 850 / 900 / 2100\"\n    *   \"1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41\" -> \"1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41\"\n    *   \"HSPA, LTE\" -> \"HSPA, LTE\"\n    *   \"2026, July 03\" -> \"2026, July 03\"\n    *   \"128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)\" -> \"128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)\"\n    *   \"104 g (3.67 oz)\" -> \"104 g (3.67 oz)\"\n    *   \"Nano-SIM + Nano-SIM\" -> \"Nano-SIM + Nano-SIM\"\n    *   \"TFT LCD\" -> \"TFT LCD\"\n    *   \"2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)\" -> \"2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)\"\n    *   \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\" -> \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\"\n    *   \"microSDHC\" -> \"microSDHC\"\n    *   \"Yes\" -> \"అవును\" (Avunu)\n    *   \"128MB 64MB RAM\" -> \"128MB 64MB RAM\"\n    *   \"0.3 MP\" -> \"0.3 MP\"\n    *   \"5.0, A2DP, LE\" -> \"5.0, A2DP, LE\"\n    *   \"No\" -> \"కాదు\" (Kaadu)\n    *   \"USB Type-C\" -> \"USB Type-C\"\n    *   \"SMS\" -> \"SMS\"\n    *   \"Li-Ion 1450 mAh, removable\" -> \"Li-Ion 1450 mAh, తొలగించదగినది\"\n    *   \"Black, Red\" -> \"నలుపు, ఎరుపు\"\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   \"Release Date\" -> \"విడుదల తేదీ\"\n    *   \"Network\" -> \"నెట్‌వర్క్\"\n    *   \"Technology\" -> \"సాంకేతికత\"\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\"\n    *   \"3G bands\" -> \"3G బ్యాండ్‌లు\"\n    *   \"4G bands\" -> \"4G బ్యాండ్‌లు\"\n    *   \"Speed\" -> \"వేగం\"\n    *   \"Launch\" -> \"ప్రారంభం\"\n    *   \"Announced\" -> \"ప్రకటించబడింది\"\n    *   \"Status\" -> \"స్థితి\"\n    *   \"Body\" -> \"బాడీ\"\n    *   \"Dimensions\" -> \"కొలతలు\"\n    *   \"Weight\" -> \"బరువు\"\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్‌ప్లే\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Size\" -> \"పరిమాణం\"\n    *   \"Resolution\" -> \"రిజల్యూషన్\"\n    *   \"Memory\" -> \"మెమరీ\"\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    *   \"Phonebook\" -> \"ఫోన్ బుక్\"\n    *   \"Call records\" -> \"కాల్ రికార్డులు\"\n    *   \"Internal\" -> \"ఇంటర్నల్\"\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    *   \"Single\" -> \"సింగిల్\"\n    *   \"Features\" -> \"ఫీచర్లు\"\n    *   \"Sound\" -> \"శబ్దం\"\n    *   \"Loudspeaker\" -> \"లౌడ్ స్పీకర్\"\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\"\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\"\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\"\n    *   \"USB\" -> \"USB\"\n    *   \"Sensors\" -> \"సెన్సార్లు\"\n    *   \"Messaging\" -> \"మెసేజింగ్\"\n    *   \"Games\" -> \"గేమ్స్\"\n    *   \"Java\" -> \"Java\"\n    *   \"Battery\" -> \"బ్యాటరీ\"\n    *   \"Misc\" -> \"ఇతరాలు\"\n    *   \"Colors\" -> \"రంగులు\"\n\n    *Self-Correction during construction:*\n    - \"Available. Released 2026, August\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n    - \"Yes\" -> \"అవును\"\n    - \"No\" -> \"కాదు\"\n    - \"removable\" -> \"తొలగించదగినది\"\n\n    - \"Mobile Name\": \"Nokia 215 4G (2026)\"\n    - \"Release Date\": \"2026-08-10\"\n    - \"Network\": {\n        \"Technology\": \"GSM / HSPA / LTE\",\n        \"2G bands\": \"GSM 850 / 900 / 1800 / 1900\",\n        \"3G bands\": \"HSDPA 850 / 900 / 2100\",\n        \"4G bands\": \"1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41\",\n        \"Speed\": \"HSPA, LTE\"\n    }\n    - \"Launch\": {\n        \"Announced\": \"2026, July 03\",\n        \"Status\": \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n    }\n    - \"Body\": {\n        \"Dimensions\": \"128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)\",\n        \"Weight\": \"104 g (3.67 oz)\",\n        \"SIM\": \"Nano-SIM + Nano-SIM\"\n    }\n    - \"Display\": {\n        \"Type\": \"TFT LCD\",\n        \"Size\": \"2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)\",\n        \"Resolution\": \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\"\n    }\n    - \"Memory\": {\n        \"Card slot\": \"microSDHC\",\n        \"Phonebook\": \"అవును\",\n        \"Call records\": \"అవును\",\n        \"Internal\": \"128MB 64MB RAM\"\n    }\n    - \"Selfie camera\": {\n        \"Single\": \"0.3 MP\",\n        \"Features\": \"వీడియో కాల్స్\"\n    }\n    - \"Sound\": {\n        \"Loudspeaker\": \"అవును\",\n        \"3.5mm jack\": \"అవును\"\n    }\n    - \"Comms\": {\n        \"WLAN\": \"కాదు\",\n        \"Bluetooth\": \"5.0, A2DP, LE\",\n        \"Positioning\": \"కాదు\",\n        \"NFC\": \"కాదు\",\n        \"Radio\": \"వైర్‌లెస్ FM రేడియో\",\n        \"USB\": \"USB Type-C\"\n    }\n    - \"Features\": {\n        \"Sensors\": \"కాదు\",\n        \"Messaging\": \"SMS\",\n        \"Games\": \"అవును\",\n        \"Java\": \"కాదు\"\n    }\n    - \"Battery\": {\n        \"Type\": \"Li-Ion 1450 mAh, తొలగించదగినది\"\n    }\n    - \"Misc\": {\n        \"Colors\": \"నలుపు, ఎరుపు\"\n    }\n\n    - JSON object? Yes.\n    - Same nesting/order/count? Yes.\n    - Natural Telugu? Yes.\n    - Keep numbers/units/model/acronyms in Latin? Yes.\n    - Transliterate technical terms? Yes (e.g., రిజల్యూషన్, బ్యాండ్‌లు).\n    - No explanations/markdown? Yes.\n\n    *Wait, let me double check \"Speed\": \"HSPA, LTE\" -> \"HSPA, LTE\" (Keep as is).*\n    *Wait, let me double check \"Resolution\": \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\" -> \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\" (Keep numbers/units/acronyms).*\n    *Wait, \"Screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\" (Transliterated).*\n\n    Revised \"Display\" fields:\n    \"Size\": \"2.8 inches, 24.3 cm 2 (~34.3% స్క్రీన్-టు-బాడీ రేషియో)\"\n    \"Resolution\": \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\"\n\n    Revised \"Status\": \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\" (Available. Released 2026, August)\n\n    Revised \"Comms\" -> \"కమ్యూనికేషన్స్\"\n\n    Revised \"Misc\" -> \"ఇతరాలు\"\n\n    Let's finalize.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 4449,
+    "prompt_tokens": 808,
+    "total_tokens": 5257,
+    "prompt_tokens_details": {
+     "cached_tokens": 17
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 199.2
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

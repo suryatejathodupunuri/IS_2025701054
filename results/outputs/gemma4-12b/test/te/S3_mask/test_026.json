@@ -1,0 +1,159 @@
+{
+ "id": "test_026",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Apple Watch Series 12",
+  "Release Date": "2026-09-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71",
+   "5G bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, September 09",
+   "Status": "Available. Released 2026, September 18"
+  },
+  "Body": {
+   "Dimensions": "46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic",
+   "Weight": "36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)",
+   "Build": "Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "Retina LTPO3 OLED, 2000 nits (peak)",
+   "Size": "1.96 inches",
+   "Resolution": "496 x 416 pixels (~326 ppi density)",
+   "Protection": "Sapphire crystal"
+  },
+  "Platform": {
+   "OS": "watchOS 27, upgradable to watchOS 27.2",
+   "Chipset": "Apple S11",
+   "CPU": "Dual-core",
+   "GPU": "PowerVR"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "64GB"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)"
+  },
+  "Battery": {
+   "Type": "Li-Ion 377 mAh",
+   "Charging": "Wireless, 0-80% in 30 min"
+  },
+  "Misc": {
+   "Colors": "Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès only), Pearl White Ceramic, Night Blue Ceramic",
+   "Models": "A3582, A3587",
+   "Price": "€ 444.00"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Apple Watch Series 12",
+  "విడుదల తేదీ": "2026-09-18",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71",
+   "5G బ్యాండ్‌లు": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, సెప్టెంబర్ 09",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, సెప్టెంబర్ 18"
+  },
+  "బాడీ": {
+   "కొలతలు": "46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic",
+   "బరువు": "36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)",
+   "నిర్మాణం": "Sapphire crystal front, zirconia back, titanium case (grade 5) లేదా ceramic case",
+   "SIM": "eSIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "Retina LTPO3 OLED, 2000 nits (peak)",
+   "పరిమాణం": "1.96 inches",
+   "రిజల్యూషన్": "496 x 416 pixels (~326 ppi density)",
+   "రక్షణ": "Sapphire crystal"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "watchOS 27, watchOS 27.2 వరకు అప్‌గ్రేడ్ చేయవచ్చు",
+   "Chipset": "Apple S11",
+   "CPU": "Dual-core",
+   "GPU": "PowerVR"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "64GB"
+  },
+  "సౌండ్": {
+   "Loudspeaker": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 b/g/n, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+   "NFC": "అవును",
+   "Radio": "లేదు",
+   "USB": "లేదు"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 377 mAh",
+   "ఛార్జింగ్": "Wireless, 0-80% in 30 min"
+  },
+  "ఇతరాలు": {
+   "రంకులు": "Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès మాత్రమే), Pearl White Ceramic, Night Blue Ceramic",
+   "మోడల్స్": "A3582, A3587",
+   "ధర": "€ 444.00"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"[[T12]], సెప్టెంబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T14]], సెప్టెంబర్ [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]] - titanium [[T17]] - ceramic\",\n  \"బరువు\": \"[[T18]]\",\n  \"నిర్మాణం\": \"Sapphire crystal front, zirconia back, titanium case (grade [[T19]] లేదా ceramic case\",\n  \"[[T20]]\": \"[[T21]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"Retina [[T22]] (peak)\",\n  \"పరిమాణం\": \"[[T23]]\",\n  \"రిజల్యూషన్\": \"[[T24]] pixels ([[T25]] density)\",\n  \"రక్షణ\": \"Sapphire crystal\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T26]]\": \"watchOS [[T27]], watchOS [[T28]] వరకు అప్‌గ్రేడ్ చేయవచ్చు\",\n  \"Chipset\": \"[[T29]]\",\n  \"[[T30]]\": \"Dual-core\",\n  \"[[T31]]\": \"[[T32]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T33]]\"\n },\n \"సౌండ్\": {\n  \"Loudspeaker\": \"అవును\",\n  \"[[T34]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T35]]\": \"[[T36]] b/g/n, dual-band\",\n  \"[[T37]]\": \"[[T38]]\",\n  \"Positioning\": \"[[T39]]\",\n  \"[[T40]]\": \"అవును\",\n  \"Radio\": \"లేదు\",\n  \"[[T41]]\": \"లేదు\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, [[T42]], temperature (body), temperature (water)\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion [[T43]]\",\n  \"ఛార్జింగ్\": \"Wireless, [[T44]]\"\n },\n \"ఇతరాలు\": {\n  \"రంకులు\": \"Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès మాత్రమే), Pearl White Ceramic, Night Blue Ceramic\",\n  \"మోడల్స్\": \"[[T45]]\",\n  \"ధర\": \"[[T46]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 797,
+    "prompt_tokens": 889,
+    "total_tokens": 1686,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 35.3
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 47,
+  "restored": 47,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

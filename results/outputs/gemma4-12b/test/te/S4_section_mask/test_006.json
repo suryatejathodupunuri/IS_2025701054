@@ -1,0 +1,383 @@
+{
+ "id": "test_006",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus N6",
+  "Release Date": "2026-07-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, June 30",
+   "Status": "Available. Released 2026, July 04"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "Weight": "224 g (7.90 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "Size": "6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OxygenOS 16, up to 2 major OS updates",
+   "Chipset": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), PDAF",
+   "Features": "LED flash, panorama",
+   "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Features": "Panorama",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Unspecified"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 47 min 5W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Fresh Mint, Midnight Green",
+   "Models": "CPH2955",
+   "Price": "₹ 24,999"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "OnePlus N6",
+  "విడుదల తేదీ": "2026-07-04",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, జూన్ 30",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, జూలై 04"
+  },
+  "బాడీ": {
+   "కొలతలు": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "బరువు": "224 g (7.90 oz)",
+   "నిర్మాణం": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "పరిమాణం": "6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OxygenOS 16, 2 వరకు ప్రధాన OS అప్‌డేట్‌లతో",
+   "Chipset": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (షేర్డ్ SIM స్లాట్‌ను ఉపయోగిస్తుంది)",
+   "ఇంటర్నల్": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, (wide), PDAF",
+   "ఫీచర్లు": "LED flash, panorama",
+   "వీడియో": "1080p@30/60fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "ఫీచర్లు": "Panorama",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "అవును",
+   "Bluetooth": "అవును",
+   "పొజిషనింగ్": "GPS",
+   "NFC": "కాదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "నిర్దేశించబడలేదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "8000 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్, 50% in 47 min 5W రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Fresh Mint, Midnight Green",
+   "మోడల్స్": "CPH2955",
+   "ధర": "₹ 24,999"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.32
+  },
+  {
+   "unit": "Network",
+   "content": "```json\n{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 283,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.57
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T10]], జూన్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T12]], జూలై [[T13]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 256,
+    "total_tokens": 330,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.12
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T14]]\",\n  \"బరువు\": \"[[T15]]\",\n  \"నిర్మాణం\": \"Glass front, plastic frame, plastic back\",\n  \"[[T16]]\": \"[[T17]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 271,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.34
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T18]] (typ), [[T19]]\",\n  \"పరిమాణం\": \"[[T20]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T21]] pixels, [[T22]] ratio ([[T23]] density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 280,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.48
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"Platform\": {\n  \"[[T24]]\": \"[[T25]], [[T26]] వరకు ప్రధాన [[T27]] అప్‌డేట్‌లతో\",\n  \"Chipset\": \"Mediatek [[T28]] Apex ([[T29]]\",\n  \"[[T30]]\": \"Octa-core ([[T31]]\",\n  \"[[T32]]\": \"[[T33]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 304,
+    "total_tokens": 411,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.99
+  },
+  {
+   "unit": "Memory",
+   "content": "```json\n{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T34]] (షేర్డ్ [[T35]] స్లాట్‌ను ఉపయోగిస్తుంది)\",\n  \"ఇంటర్నల్\": \"[[T36]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 250,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.09
+  },
+  {
+   "unit": "Main Camera",
+   "content": "```json\n{\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"[[T37]], (wide), [[T38]]\",\n  \"ఫీచర్లు\": \"[[T39]] flash, panorama\",\n  \"వీడియో\": \"[[T40]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 264,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.27
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T41]], (wide)\",\n  \"ఫీచర్లు\": \"Panorama\",\n  \"వీడియో\": \"[[T42]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 252,
+    "total_tokens": 312,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.39
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"[[T43]] jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 239,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.81
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"[[T44]]\": \"అవును\",\n  \"[[T45]]\": \"అవును\",\n  \"పొజిషనింగ్\": \"[[T46]]\",\n  \"[[T47]]\": \"కాదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"[[T48]]\": \"[[T49]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 291,
+    "total_tokens": 397,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.75
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"నిర్దేశించబడలేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 226,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.98
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T50]]\",\n  \"ఛార్జింగ్\": \"[[T51]] వైర్డ్, [[T52]] రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 251,
+    "total_tokens": 319,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.84
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Fresh Mint, Midnight Green\",\n  \"మోడల్స్\": \"[[T53]]\",\n  \"ధర\": \"[[T54]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 252,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.06
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 55,
+  "restored": 55,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

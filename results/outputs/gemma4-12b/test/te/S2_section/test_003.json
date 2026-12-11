@@ -1,0 +1,371 @@
+{
+ "id": "test_003",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Philips S7210",
+  "Release Date": "2026-06-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G bands": "1, 28, 41, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, June",
+   "Status": "Available. Released 2026, June"
+  },
+  "Body": {
+   "Dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "Weight": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD",
+   "Size": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted)"
+  },
+  "Battery": {
+   "Type": "Li-Po 5700 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Titan",
+   "Price": "About 150 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Philips S7210",
+  "విడుదల తేదీ": "2026-06-20",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G బ్యాండ్‌లు": "1, 28, 41, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, June",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, June"
+  },
+  "బాడీ": {
+   "కొలతలు": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "బరువు": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD",
+   "పరిమాణం": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC",
+   "ఇంటర్నల్": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, AF",
+   "ఫీచర్లు": "LED ఫ్లాష్",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP",
+   "వీడియో": "అవును"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "అవును",
+   "Positioning": "GPS",
+   "NFC": "లేదు",
+   "Radio": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted)"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5700 mAh"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Black, Titan",
+   "ధర": "సుమారుగా 150 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"Philips S7210\",\n \"విడుదల తేదీ\": \"2026-06-20\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 205,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 11.04
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66\",\n  \"5G బ్యాండ్‌లు\": \"1, 28, 41, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 221,
+    "prompt_tokens": 372,
+    "total_tokens": 593,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 9.99
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, June\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, June\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 213,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.83
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)\",\n  \"బరువు\": \"203 g (7.16 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 253,
+    "total_tokens": 339,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.6
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD\",\n  \"పరిమాణం\": \"6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1612 pixels, 20:9 ratio (~262 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 256,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.82
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Unisoc T765 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 261,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.1
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC\",\n  \"ఇంటర్నల్\": \"128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 228,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.21
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"50 MP, AF\",\n  \"ఫీచర్లు\": \"LED ఫ్లాష్\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 212,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.54
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 201,
+    "total_tokens": 239,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.8
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"3.5mm jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 204,
+    "total_tokens": 241,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.38
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్\",\n  \"Bluetooth\": \"అవును\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"లేదు\",\n  \"Radio\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C 2.0\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 264,
+    "total_tokens": 373,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.16
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 196,
+    "total_tokens": 225,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.77
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 5700 mAh\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 198,
+    "total_tokens": 228,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.25
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Black, Titan\",\n  \"ధర\": \"సుమారుగా 150 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 205,
+    "total_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.66
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

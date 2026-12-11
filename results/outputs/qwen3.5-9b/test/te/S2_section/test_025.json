@@ -1,0 +1,323 @@
+{
+ "id": "test_025",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Motorola Watch Ultra",
+  "Release Date": "2026-09-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 03",
+   "Status": "Available. Released 2026, September 10"
+  },
+  "Body": {
+   "Dimensions": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+   "Weight": "51 g (1.80 oz)",
+   "Build": "Glass front, stainless steel case",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "LTPO pOLED, 2700 nits (peak)",
+   "Size": "1.5 inches",
+   "Resolution": "466 x 466 pixels (~439 ppi density)",
+   "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+   "OS": "Android Wear OS 6",
+   "Chipset": "Qualcomm Snapdragon W5+ Gen 1 (4 nm)",
+   "CPU": "Quad-core (4x1.7 GHz Cortex-A53)",
+   "GPU": "Adreno 702"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "32GB 2GB RAM"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS (L1+L5)",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, heart rate, compass, barometer, SpO2"
+  },
+  "Battery": {
+   "Type": "550 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Price": "About 430 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "మోటోరోలా వాచ్ అల్ట్రా",
+  "మోతాదు తేదీ": "2026-09-10",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన తేదీ": "2026, సెప్టెంబర్ 03",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 10 న విడుదలైంది"
+  },
+  "Body": {
+   "Dimensions": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+   "Weight": "51 g (1.80 oz)",
+   "Build": "ముందు భాగం గాజు, స్టెయిన్‌లెస్ స్టీల్ కేస్",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "LTPO pOLED, 2700 nits (peak)",
+   "Size": "1.5 inches",
+   "Resolution": "466 x 466 pixels (~439 ppi density)",
+   "Protection": "Corning Gorilla Glass 3"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "ఆపరేటింగ్ సిస్టమ్": "Android Wear OS 6",
+   "చిప్‌సెట్": "Qualcomm Snapdragon W5+ Gen 1 (4 nm)",
+   "CPU": "క్వాడ్-కోర్ (4x1.7 GHz Cortex-A53)",
+   "GPU": "Adreno 702"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గతం": "32GB 2GB RAM"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంభాషణలు": {
+   "వై-ఫై": "Wi-Fi 802.11 a/b/g/n",
+   "బ్లూటూత్": "5.3, A2DP, LE",
+   "స్థాన నిర్ధారణ": "GPS (L1+L5)",
+   "ఎన్‌ఎఫ్‌సీ": "అవును",
+   "రేడియో": "లేదు",
+   "యూఎస్‌బీ": "లేదు"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "అక్సలరోమీటర్, జైరో, హార్ట్ రేట్, కాంప్యాస్, బారోమీటర్, SpO2"
+  },
+  "బ్యాటరీ": {
+   "రకం": "550 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Price": "సుమారు 430 యూరో"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"మోటోరోలా వాచ్ అల్ట్రా\",\n \"మోతాదు తేదీ\": \"2026-09-10\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 205,
+    "total_tokens": 260,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.08
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"వేగం\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 155,
+    "prompt_tokens": 293,
+    "total_tokens": 448,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.75
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన తేదీ\": \"2026, సెప్టెంబర్ 03\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 10 న విడుదలైంది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 221,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.84
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"Body\": {\n  \"Dimensions\": \"46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)\",\n  \"Weight\": \"51 g (1.80 oz)\",\n  \"Build\": \"ముందు భాగం గాజు, స్టెయిన్‌లెస్ స్టీల్ కేస్\",\n  \"SIM\": \"eSIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 264,
+    "total_tokens": 376,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.82
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"LTPO pOLED, 2700 nits (peak)\",\n  \"Size\": \"1.5 inches\",\n  \"Resolution\": \"466 x 466 pixels (~439 ppi density)\",\n  \"Protection\": \"Corning Gorilla Glass 3\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 253,
+    "total_tokens": 333,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.02
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫామ్\": {\n  \"ఆపరేటింగ్ సిస్టమ్\": \"Android Wear OS 6\",\n  \"చిప్‌సెట్\": \"Qualcomm Snapdragon W5+ Gen 1 (4 nm)\",\n  \"CPU\": \"క్వాడ్-కోర్ (4x1.7 GHz Cortex-A53)\",\n  \"GPU\": \"Adreno 702\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 249,
+    "total_tokens": 350,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.74
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గతం\": \"32GB 2GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 207,
+    "total_tokens": 255,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.61
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 206,
+    "total_tokens": 253,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.47
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణలు\": {\n  \"వై-ఫై\": \"Wi-Fi 802.11 a/b/g/n\",\n  \"బ్లూటూత్\": \"5.3, A2DP, LE\",\n  \"స్థాన నిర్ధారణ\": \"GPS (L1+L5)\",\n  \"ఎన్‌ఎఫ్‌సీ\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"యూఎస్‌బీ\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 262,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.0
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"అక్సలరోమీటర్, జైరో, హార్ట్ రేట్, కాంప్యాస్, బారోమీటర్, SpO2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 208,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.43
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"550 mAh\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 28,
+    "prompt_tokens": 195,
+    "total_tokens": 223,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.06
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Black, Silver\",\n  \"Price\": \"సుమారు 430 యూరో\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 207,
+    "total_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.35
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

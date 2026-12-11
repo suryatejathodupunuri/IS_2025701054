@@ -1,0 +1,216 @@
+{
+  "Mobile Name": "Nokia 215 4G (2026)",
+  "Release Date": "2026-08-10",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, July 03",
+    "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+    "Dimensions": "128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)",
+    "Weight": "104 g (3.67 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "TFT LCD",
+    "Size": "2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)",
+    "Resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+  },
+  "Memory": {
+    "Card slot": "microSDHC",
+    "Phonebook": "Yes",
+    "Call records": "Yes",
+    "Internal": "128MB 64MB RAM"
+  },
+  "Selfie camera": {
+    "Single": "0.3 MP",
+    "Features": "Video calls"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "Wireless FM radio",
+    "USB": "USB Type-C"
+  },
+  "Features": {
+    "Sensors": "No",
+    "Messaging": "SMS",
+    "Games": "Yes",
+    "Java": "No"
+  },
+  "Battery": {
+    "Type": "Li-Ion 1450 mAh, removable"
+  },
+  "Misc": {
+    "Colors": "Black, Red"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Nokia 215 4G 2nd Edition",
+        "below": "Launch Announced 2026, July 03 Status Available. Released 2026, August Body Dimensions 128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in) Weight 104 g (3.67 oz) SIM Nano-SIM + Nano-SIM Flashlight Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Nokia 215 4G 2nd Edition Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41 Speed HSPA, LTE",
+        "below": "Body Dimensions 128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in) Weight 104 g (3.67 oz) SIM Nano-SIM + Nano-SIM Flashlight Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Nokia 215 4G 2nd Edition Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41 Speed HSPA, LTE Launch Announced 2026, July 03 Status Available. Released 2026, August",
+        "below": "Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeak",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41 Speed HSPA, LTE Launch Announced 2026, July 03 Status Available. Released 2026, August Body Dimensions 128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in) ",
+        "below": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, July 03 Status Available. Released 2026, August Body Dimensions 128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in) Weight 104 g (3.67 oz) SIM Nano-SIM + Nano-SIM Flashlight Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3",
+        "below": "Main Camera Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in) Weight 104 g (3.67 oz) SIM Nano-SIM + Nano-SIM Flashlight Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call",
+        "below": "Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Batter",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in) Weight 104 g (3.67 oz) SIM Nano-SIM + Nano-SIM Flashlight Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in) Weight 104 g (3.67 oz) SIM Nano-SIM + Nano-SIM Flashlight Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call",
+        "below": "Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Red Disclaimer. We can not guarantee th",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeak",
+        "below": "Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Red Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C",
+        "below": "Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Red Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assi",
+        "below": "Misc Colors Black, Red Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Batter",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "5b12e7d52a89",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/nokia_215_4g_2nd_edition-14774.php",
+      "retrieved_at": "2026-12-10T16:22:29+05:30",
+      "release_date_evidence": "Released 2026, August 10"
+    },
+    "release_year": 2026,
+    "family_group": "nokia 215",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

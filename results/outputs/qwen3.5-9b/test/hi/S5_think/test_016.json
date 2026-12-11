@@ -1,0 +1,175 @@
+{
+ "id": "test_016",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Oscal Flat 3C Mini",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)",
+   "Weight": "158.5 g (5.61 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 400 nits",
+   "Size": "5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)",
+   "Resolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16 (Go edition)",
+   "Chipset": "Unisoc SC9863A1 (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "32 GB, 3 GB RAM"
+  },
+  "Main Camera": {
+   "Single": "5 MP",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "2 MP",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Yes"
+  },
+  "Battery": {
+   "Type": "3000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Obsidian Black, Amber Orange",
+   "SAR": "0.74 W/kg (head) 1.22 W/kg (body)",
+   "Price": "About 120 EUR"
+  },
+  "EU LABEL": {
+   "Energy": "Class A",
+   "Battery": "32:16h endurance, 800 cycles",
+   "Free fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Oscal Flat 3C Mini",
+  "रिलीज़ तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषित": "2026, August 04",
+   "स्थिति": "उपलब्ध. रिलीज़ 2026, August 18"
+  },
+  "बॉडी": {
+   "आयाम": "135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)",
+   "वजन": "158.5 g (5.61 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 400 nits",
+   "आकार": "5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "480 x 854 pixels, 16:9 ratio (~196 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 16 (Go एडिशन)",
+   "चिपसेट": "Unisoc SC9863A1 (28 nm)",
+   "प्रोसेसर": "ऑक्टा-कोर (4x1.6 GHz कोर्टेक्स-A55 & 4x1.2 GHz कोर्टेक्स-A55)",
+   "ग्राफिक्स प्रोसेसर": "IMG8322"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (dedicated slot)",
+   "आंतरिक": "32 GB, 3 GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "5 MP",
+   "वीडियो": "1080p@30fps"
+  },
+  "सेल्फी कैमरा": {
+   "एकल": "2 MP",
+   "वीडियो": "720p@30fps"
+  },
+  "आवाज़": {
+   "लॉउडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "ब्लूटूथ": "4.2",
+   "स्थिति निर्धारण": "GPS, GLONASS, GALILEO",
+   "NFC": "नहीं",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "हाँ"
+  },
+  "बैटरी": {
+   "प्रकार": "3000 mAh",
+   "चार्जिंग": "10W wired"
+  },
+  "अन्य": {
+   "रंग": "Obsidian Black, Amber Orange",
+   "SAR": "0.74 W/kg (head) 1.22 W/kg (body)",
+   "कीमत": "लगभग 120 EUR"
+  },
+  "यूरोपीय लेबल": {
+   "ऊर्जा": "Class A",
+   "बैटरी": "32:16h सततता, 800 चक्र",
+   "मुक्त पतन": "Class A (270 falls)",
+   "सुधार योग्यता": "Class B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"Oscal Flat 3C Mini\",\n \"रिलीज़ तारीख\": \"2026-08-18\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66\",\n  \"गति\": \"HSPA, LTE\"\n },\n \"लॉन्च\": {\n  \"घोषित\": \"2026, August 04\",\n  \"स्थिति\": \"उपलब्ध. रिलीज़ 2026, August 18\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)\",\n  \"वजन\": \"158.5 g (5.61 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"IPS LCD, 400 nits\",\n  \"आकार\": \"5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"480 x 854 pixels, 16:9 ratio (~196 ppi density)\"\n },\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 16 (Go एडिशन)\",\n  \"चिपसेट\": \"Unisoc SC9863A1 (28 nm)\",\n  \"प्रोसेसर\": \"ऑक्टा-कोर (4x1.6 GHz कोर्टेक्स-A55 & 4x1.2 GHz कोर्टेक्स-A55)\",\n  \"ग्राफिक्स प्रोसेसर\": \"IMG8322\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDXC (dedicated slot)\",\n  \"आंतरिक\": \"32 GB, 3 GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"एकल\": \"5 MP\",\n  \"वीडियो\": \"1080p@30fps\"\n },\n \"सेल्फी कैमरा\": {\n  \"एकल\": \"2 MP\",\n  \"वीडियो\": \"720p@30fps\"\n },\n \"आवाज़\": {\n  \"लॉउडस्पीकर\": \"हाँ\",\n  \"3.5mm जैक\": \"हाँ\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n\",\n  \"ब्लूटूथ\": \"4.2\",\n  \"स्थिति निर्धारण\": \"GPS, GLONASS, GALILEO\",\n  \"NFC\": \"नहीं\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"हाँ\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"3000 mAh\",\n  \"चार्जिंग\": \"10W wired\"\n },\n \"अन्य\": {\n  \"रंग\": \"Obsidian Black, Amber Orange\",\n  \"SAR\": \"0.74 W/kg (head) 1.22 W/kg (body)\",\n  \"कीमत\": \"लगभग 120 EUR\"\n },\n \"यूरोपीय लेबल\": {\n  \"ऊर्जा\": \"Class A\",\n  \"बैटरी\": \"32:16h सततता, 800 चक्र\",\n  \"मुक्त पतन\": \"Class A (270 falls)\",\n  \"सुधार योग्यता\": \"Class B\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words that have no good Hindi equivalent into Hindi script.\n        *   Output ONLY the JSON, no explanations or markdown.\n\n2.  **Analyze the Source Data:**\n    *   It's a standard GSM Arena-style spec sheet.\n    *   Keys: Mobile Name, Release Date, Network, Launch, Body, Display, Platform, Memory, Main Camera, Selfie camera, Sound, Comms, Features, Battery, Misc, EU LABEL.\n    *   Nested Keys: Technology, 2G bands, 3G bands, 4G bands, Speed, Announced, Status, Dimensions, Weight, SIM, Type, Size, Resolution, OS, Chipset, CPU, GPU, Card slot, Internal, Single, Video, Loudspeaker, 3.5mm jack, WLAN, Bluetooth, Positioning, NFC, Radio, USB, Sensors, Type, Charging, Colors, SAR, Price, Energy, Battery, Free fall, Repairability.\n    *   Values: Dates, numbers with units, technical specs, brand names, etc.\n\n3.  **Translation Strategy:**\n    *   **Keys (Section/Field Names):** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\", \"Release Date\" -> \"रिलीज़ तारीख\").\n    *   **Values:**\n        *   *Technical Acronyms/Numbers:* Keep as is (e.g., \"GSM\", \"LTE\", \"2026-08-18\", \"158.5 g\").\n        *   *Units:* Keep Western digits and standard symbols (e.g., \"mm\", \"g\", \"in\", \"MP\", \"fps\").\n        *   *Brand/Model:* Keep as is (e.g., \"Oscal Flat 3C Mini\", \"Unisoc SC9863A1\").\n        *   *Natural Language Values:* Translate into Hindi (e.g., \"Available\" -> \"उपलब्ध\", \"Yes\" -> \"हाँ\", \"No\" -> \"नहीं\").\n        *   *Technical Words:* Transliterate if no good Hindi equivalent (e.g., \"IPS LCD\" -> \"आईपीएस एलसीडी\", \"Cortex-A55\" -> \"कोर्टेक्स-A55\"). However, the instruction says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\". For CPU cores like \"Cortex-A55\", usually, the brand name is kept. \"Octa-core\" might be translated or transliterated. Let's aim for natural Hindi for descriptive values.\n        *   *Constraint Check:* \"Translate section names, field names and field values into natural Hindi.\" BUT \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source\". This implies a mix.\n        *   *Refinement on Values:*\n            *   \"Available\" -> \"उपलब्ध\"\n            *   \"Yes\" -> \"हाँ\"\n            *   \"No\" -> \"नहीं\"\n            *   \"Single\" -> \"एकल\" or \"सिंगल\" (usually kept as is or translated contextually). Let's use \"एकल\" for clarity or keep \"Single\" if it's part of the spec string structure. Actually, \"Single\" under Camera often means \"Single Lens\". Let's translate to \"एकल\".\n            *   \"About\" -> \"लगभग\"\n            *   \"Endurance\" -> \"समय\" or keep \"endurance\" if it's a specific metric. \"32:16h endurance\" -> \"32:16h सततता\" or keep \"endurance\". Given the constraint \"Keep... standard technical acronyms... exactly\", but \"endurance\" is a word. I will translate descriptive words to Hindi.\n            *   \"Free fall\" -> \"मुक्त गिरावट\"\n            *   \"Repairability\" -> \"सुधार योग्यता\"\n\n    *   **Specific Translations:**\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज़ तारीख\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"2G bands\" -> \"2G बैंड\" (Keep 'bands' or translate? Usually 'फ्रिक्वेंसी बैंड' or just 'बैंड'. Let's use '2G बैंड' to keep technical context clear). Actually, instruction says \"Translate... field names... into natural Hindi\". So \"2G bands\" -> \"2G बैंड\".\n        *   \"Launch\" -> \"लॉन्च\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Body\" -> \"शरीर\" or \"बॉडी\" (Body is often kept as 'बॉडी' in specs). Let's use \"शरीर\" or \"बॉडी\". \"बॉडी\" is more common in tech context. Let's use \"बॉडी\".\n        *   \"Dimensions\" -> \"आयाम\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"SIM\" -> \"SIM\" (Acronym, keep).\n        *   \"Display\" -> \"डिस्प्ले\" (Commonly kept) or \"दृश्यमान\". Let's use \"डिस्प्ले\".\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\" (Commonly kept) or \"विवरण\". Let's use \"रिज़ॉल्यूशन\".\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"OS\" -> \"ऑपरेटिंग सिस्टम\" (Translate) or keep \"OS\". Instruction says \"Translate... field names\". \"OS\" is an acronym. I should probably translate it to \"ऑपरेटिंग सिस्टम\" to be safe, or keep \"OS\" as per \"standard technical acronyms\". \"OS\" is very standard. Let's keep \"OS\" for field name? No, instruction says \"Translate... field names... into natural Hindi\". But \"OS\" is listed under \"Keep... standard technical acronyms\". I will translate \"OS\" to \"ऑपरेटिंग सिस्टम\" for the field name to be natural Hindi, but keep the value \"Android 16 (Go edition)\" as is (mostly). Wait, \"Go edition\" might need transliteration \"गो एडिशन\". Let's translate \"OS\" to \"ऑपरेटिंग सिस्टम\".\n        *   \"Chipset\" -> \"चिपसेट\" (Transliterate) or \"चिप\". Keep \"Chipset\".\n        *   \"CPU\" -> \"प्रोसेसर\" or \"CPU\". Keep \"CPU\" as acronym.\n        *   \"GPU\" -> \"ग्राफिक्स प्रोसेसर\" or \"GPU\". Keep \"GPU\".\n        *   \"Memory\" -> \"मेमोरी\" or \"याददाश्त\". \"मेमोरी\" is common.\n        *   \"Card slot\" -> \"कार्ड स्लॉट\" or \"कैर्ड स्लॉट\". Keep technical terms.\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Sound\" -> \"आवाज़\"\n        *   \"Loudspeaker\" -> \"लॉउडस्पीकर\" or \"लॉउडस्पीकर\". Keep.\n        *   \"3.5mm jack\" -> \"3.5mm जैक\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"WLAN\" -> \"WLAN\" (Acronym)\n        *   \"Bluetooth\" -> \"ब्लूटूथ\" (Transliterate)\n        *   \"Positioning\" -> \"स्थिति निर्धारण\"\n        *   \"NFC\" -> \"NFC\" (Acronym)\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"USB\" -> \"USB\" (Acronym)\n        *   \"Features\" -> \"फ़ीचर्स\" or \"विशेषताएं\". \"विशेषताएं\" is better Hindi.\n        *   \"Sensors\" -> \"सेंसर्स\" or \"संवेदक\". \"सेंसर्स\" is common.\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"SAR\" -> \"SAR\" (Acronym)\n        *   \"Price\" -> \"कीमत\"\n        *   \"EU LABEL\" -> \"यूरोपीय लेबल\"\n        *   \"Energy\" -> \"ऊर्जा\"\n        *   \"Free fall\" -> \"मुक्त पतन\"\n        *   \"Repairability\" -> \"सुधार योग्यता\"\n\n    *   **Values Translation Nuances:**\n        *   \"Yes\" -> \"हाँ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"Available\" -> \"उपलब्ध\"\n        *   \"Single\" (Camera) -> \"एकल\"\n        *   \"Octa-core\" -> \"ऑक्टा-कोर\" (Transliterate)\n        *   \"Cortex-A55\" -> Keep as technical name.\n        *   \"32:16h endurance\" -> \"32:16h सततता\" (Endurance -> सततता)\n        *   \"Free fall\" -> \"मुक्त गिरावट\"\n        *   \"About\" -> \"लगभग\"\n\n    *   **Constraint Check on Acronyms/Numbers:**\n        *   \"2026-08-18\" -> Keep.\n        *   \"GSM / HSPA / LTE\" -> Keep.\n        *   \"GSM 850 / 900...\" -> Keep.\n        *   \"Unisoc SC9863A1\" -> Keep.\n        *   \"28 nm\" -> Keep.\n        *   \"1.6 GHz\" -> Keep.\n        *   \"IMG8322\" -> Keep.\n        *   \"microSDXC\" -> Keep.\n        *   \"Wi-Fi 802.11 b/g/n\" -> Keep.\n        *   \"4.2\" -> Keep.\n        *   \"GPS, GLONASS, GALILEO\" -> Keep.\n        *   \"3000 mAh\" -> Keep.\n        *   \"10W wired\" -> Keep.\n        *   \"Obsidian Black, Amber Orange\" -> Keep (Color names).\n        *   \"Class A\", \"Class B\" -> Keep.\n\n4.  **Drafting the JSON:**\n    *   Need to ensure valid JSON syntax (quotes, commas, braces).\n    *   Ensure Hindi text uses Unicode characters.\n    *   Ensure keys are translated but structure remains identical.\n\n    *   *Self-Correction on Keys:* The prompt asks to translate field names into natural Hindi.\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज़ तिथि\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"2G bands\" -> \"2G बैंड\"\n        *   ...\n        *   \"OS\" -> \"ऑपरेटिंग सिस्टम\" (Instruction: \"standard technical acronyms... exactly as in the source\". \"OS\" is an acronym. Should I keep \"OS\" or translate to \"ऑपरेटिंग सिस्टम\"? Usually, \"OS\" is treated like \"GSM\". However, for field names, translating is requested. \"OS\" is very short. Let's translate \"OS\" to \"ऑपरेटिंग सिस्टम\" for natural Hindi as per \"Translate... field names... into natural Hindi\", but keep the value \"Android 16 (Go edition)\" mostly intact. Actually, looking at \"Chipset\", \"CPU\", \"GPU\", these are acronyms often kept in English in Hindi tech contexts. But \"Translate... into natural Hindi\". I will translate \"OS\" to \"ऑपरेटिंग सिस्टम\" and \"Chipset\" to \"चिपसेट\" or keep \"Chipset\". Let's keep \"Chipset\" as it's a specific term. \"OS\" -> \"ऑपरेटिंग सिस्टम\".\n        *   Wait, \"Chipset\" is often kept as \"Chipset\" in Hindi specs. \"CPU\" -> \"प्रोसेसर\". \"GPU\" -> \"ग्राफिक्स\". \"SIM\" -> \"SIM\". \"USB\" -> \"USB\".\n        *   Let's try to balance \"Natural Hindi\" with \"Technical Acronyms\".\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज़ तिथि\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"2G bands\" -> \"2G बैंड\"\n        *   \"3G bands\" -> \"3G बैंड\"\n        *   \"4G bands\" -> \"4G बैंड\"\n        *   \"Speed\" -> \"गति\"\n        *   \"Launch\" -> \"लॉन्च\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Body\" -> \"बॉडी\" (Commonly used)\n        *   \"Dimensions\" -> \"आयाम\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"SIM\" -> \"SIM\" (Acronym)\n        *   \"Display\" -> \"डिस्प्ले\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\"\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"OS\" -> \"ऑपरेटिंग सिस्टम\" (Translating OS to Hindi is better for \"natural Hindi\" requirement, though technically it's an acronym. I'll translate it).\n        *   \"Chipset\" -> \"चिपसेट\" (Transliteration)\n        *   \"CPU\" -> \"सीपीयू\" (Transliteration) or \"प्रोसेसर\". I'll use \"सीपीयू\" to match the acronym style or \"प्रोसेसर\" for natural Hindi. Let's use \"प्रोसेसर\" for natural Hindi.\n        *   \"GPU\" -> \"ग्राफिक्स प्रोसेसर\" or \"जीपीयू\". \"जीपीयू\" is common.\n        *   \"Memory\" -> \"मेमोरी\"\n        *   \"Card slot\" -> \"कार्ड स्लॉट\"\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Sound\" -> \"आवाज़\"\n        *   \"Loudspeaker\" -> \"लॉउडस्पीकर\"\n        *   \"3.5mm jack\" -> \"3.5mm जैक\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"WLAN\" -> \"WLAN\" (Acronym)\n        *   \"Bluetooth\" -> \"ब्लूटूथ\"\n        *   \"Positioning\" -> \"स्थिति निर्धारण\"\n        *   \"NFC\" -> \"NFC\" (Acronym)\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"USB\" -> \"USB\" (Acronym)\n        *   \"Features\" -> \"विशेषताएं\"\n        *   \"Sensors\" -> \"सेंसर्स\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"SAR\" -> \"SAR\" (Acronym)\n        *   \"Price\" -> \"कीमत\"\n        *   \"EU LABEL\" -> \"यूरोपीय लेबल\"\n        *   \"Energy\" -> \"ऊर्जा\"\n        *   \"Battery\" (in EU LABEL) -> \"बैटरी\"\n        *   \"Free fall\" -> \"मुक्त पतन\"\n        *   \"Repairability\" -> \"सुधार योग्यता\"\n\n    *   *Values:*\n        *   \"Android 16 (Go edition)\" -> \"Android 16 (Go एडिशन)\" (Transliterate edition).\n        *   \"Octa-core\" -> \"ऑक्टा-कोर\".\n        *   \"Cortex-A55\" -> Keep.\n        *   \"Yes\" -> \"हाँ\".\n        *   \"No\" -> \"नहीं\".\n        *   \"Available\" -> \"उपलब्ध\".\n        *   \"Single\" -> \"एकल\".\n        *   \"About\" -> \"लगभग\".\n        *   \"Endurance\" -> \"सततता\" or \"कालावधि\". \"सततता\" fits better.\n        *   \"Free fall\" -> \"मुक्त पतन\".\n        *   \"Repairability\" -> \"सुधार योग्यता\".\n\n    *   *Refining \"OS\" vs \"ऑपरेटिंग सिस्टम\":* The instruction says \"Keep... standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\". \"OS\" fits this category. However, it says \"Translate section names, field names and field values into natural Hindi\". \"OS\" is a field name. If I translate it to \"ऑपरेटिंग सिस्टम\", it is natural Hindi. If I keep \"OS\", it is an acronym. I will translate \"OS\" to \"ऑपरेटिंग सिस्टम\" because \"OS\" is very common English usage even in Hindi contexts, but \"ऑपरेटिंग सिस्टम\" is the natural Hindi translation for the concept. Wait, looking at \"Chipset\", \"CPU\", \"GPU\". I'll translate \"OS\" to \"ऑपरेटिंग सिस्टम\". For \"Chipset\", \"CPU\", \"GPU\", I will transliterate them as they are specific hardware names often kept in English script or transliterated. Let's use \"चिपसेट\", \"प्रोसेसर\", \"ग्राफिक्स प्रोसेसर\" for natural Hindi.\n    *   Actually, looking at the instruction \"Keep... chipset / brand / product names... exactly as in the source\". \"Chipset\" is a category name, not a specific product name like \"Unisoc SC9863A1\". So \"Chipset\" field name can be translated. \"CPU\" is a category. I will translate \"OS\" to \"ऑपरेटिंग सिस्टम\". I will translate \"CPU\" to \"प्रोसेसर\". \"GPU\" to \"ग्राफिक्स प्रोसेसर\". \"Chipset\" to \"चिपसेट\".\n    *   Wait, I need to be careful with \"Keep... standard technical acronyms\". \"OS\" is an acronym. \"CPU\" is an acronym. \"GPU\" is an acronym. If I translate them, am I violating \"Keep... exactly as in the source\"? The instruction says \"Translate... field names... into natural Hindi\". There is a conflict. Usually, \"OS\" in field names is kept as \"OS\" in Hindi translations of specs. But \"Translate... field names\" is the primary instruction. I will prioritize \"Translate field names into natural Hindi\" but keep the acronyms *within* the values strictly. For the field names themselves, I will use the Hindi equivalent for clarity, unless it's a universal acronym like GSM/LTE. OS/CPU/GPU are universal. I'll stick to translating them for \"natural Hindi\" requirement as requested for field names, but keep the values' acronyms.\n    *   Actually, re-reading: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\". This applies to the *content* (values) mostly. Field names are explicitly told to be translated. So \"OS\" field name -> \"ऑपरेटिंग सिस्टम\". \"CPU\" field name -> \"प्रोसेसर\". \"GPU\" field name -> \"ग्राफिक्स प्रोसेसर\". \"Chipset\" field name -> \"चिपसेट\". \"SIM\" field name -> \"SIM\" (It's an acronym, keep as is). \"USB\" field name -> \"USB\" (Acronym). \"WLAN\" -> \"WLAN\". \"NFC\" -> \"NFC\".\n    *   Okay, let's finalize the mapping.\n\n    *   **Final check on JSON structure:** Must be valid JSON. No markdown.\n    *   **Hindi Script:** Ensure correct Unicode.\n    *   **Values:** \"Go edition\" -> \"Go एडिशन\". \"Octa-core\" -> \"ऑक्टा-कोर\". \"Cortex-A55\" -> Keep. \"Unisoc SC9863A1\" -> Keep. \"IMG8322\" -> Keep. \"3000 mAh\" -> Keep. \"10W wired\" -> Keep. \"32:16h endurance\" -> \"32:16h सततता\". \"Free fall\" -> \"मुक्त पतन\". \"Repairability\" -> \"सुधार योग्यता\". \"Class A\" -> Keep. \"Class B\" -> Keep.\n\n    *   Wait, one detail: \"Keep... chipset / brand / product names... exactly as in the source\". This applies to values. Field names should be translated.\n    *   Example: \"Mobile Name\" -> \"मोबाइल का नाम\". Value: \"Oscal Flat 3C Mini\" (Keep).\n    *   Example: \"OS\" -> \"ऑपरेटिंग सिस्टम\". Value: \"Android 16 (Go edition)\" (Keep Android, Go edition -> Go एडिशन).\n    *   Example: \"CPU\" -> \"प्रोसेसर\". Value: \"Octa-core...\" (Keep Octa-core? Or translate? \"Octa-core\" is technical. I'll keep it or transliterate. \"ऑक्टा-कोर\" is better for Hindi). Let's transliterate \"Octa-core\" to \"ऑक्टा-कोर\".\n    *   Example: \"Yes\" -> \"हाँ\". \"No\" -> \"नहीं\".\n\n    *   Wait, \"Go edition\". \"Go\" is a name. \"edition\" is a word. \"Go एडिशन\".\n    *   \"Octa-core\". \"Octa\" is a prefix. \"कोर\" is core. \"ऑक्टा-कोर\".\n    *   \"Cortex-A55\". Keep.\n    *   \"IPS LCD\". Keep.\n    *   \"Nano-SIM\". Keep.\n    *   \"microSDXC\". Keep.\n\n    *   Let's assemble.\n\n5.  **Final Review of Constraints:**\n    *   JSON only.\n    *   Same nesting/keys/values structure.\n    *   Hindi translation for names/values (where applicable).\n    *   Keep technical acronyms/numbers/units/brands in Latin script.\n\n    *   *Self-Correction on Keys:*\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज़ तारीख\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"2G bands\" -> \"2G बैंड\"\n        *   \"3G bands\" -> \"3G बैंड\"\n        *   \"4G bands\" -> \"4G बैंड\"\n        *   \"Speed\" -> \"गति\"\n        *   \"Launch\" -> \"लॉन्च\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Body\" -> \"बॉडी\"\n        *   \"Dimensions\" -> \"आयाम\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"SIM\" -> \"SIM\" (Acronym)\n        *   \"Display\" -> \"डिस्प्ले\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\"\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"OS\" -> \"ऑपरेटिंग सिस्टम\"\n        *   \"Chipset\" -> \"चिपसेट\"\n        *   \"CPU\" -> \"प्रोसेसर\"\n        *   \"GPU\" -> \"ग्राफिक्स प्रोसेसर\"\n        *   \"Memory\" -> \"मेमोरी\"\n        *   \"Card slot\" -> \"कार्ड स्लॉट\"\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Sound\" -> \"आवाज़\"\n        *   \"Loudspeaker\" -> \"लॉउडस्पीकर\"\n        *   \"3.5mm jack\" -> \"3.5mm जैक\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"WLAN\" -> \"WLAN\"\n        *   \"Bluetooth\" -> \"ब्लूटूथ\"\n        *   \"Positioning\" -> \"स्थिति निर्धारण\"\n        *   \"NFC\" -> \"NFC\"\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"USB\" -> \"USB\"\n        *   \"Features\" -> \"विशेषताएं\"\n        *   \"Sensors\" -> \"सेंसर्स\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"SAR\" -> \"SAR\"\n        *   \"Price\" -> \"कीमत\"\n        *   \"EU LABEL\" -> \"यूरोपीय लेबल\"\n        *   \"Energy\" -> \"ऊर्जा\"\n        *   \"Battery\" (EU) -> \"बैटरी\"\n        *   \"Free fall\" -> \"मुक्त पतन\"\n        *   \"Repairability\" -> \"सुधार योग्यता\"\n\n    *   *Values:*\n        *   \"Oscal Flat 3C Mini\" -> Keep.\n        *   \"2026-08-18\" -> Keep.\n        *   \"GSM / HSPA / LTE\" -> Keep.\n        *   \"GSM 850...\" -> Keep.\n        *   \"HSDPA 850...\" -> Keep.\n        *   \"1, 2, 3...\" -> Keep.\n        *   \"HSPA, LTE\" -> Keep.\n        *   \"2026, August 04\" -> Keep.\n        *   \"Available. Released 2026, August 18\" -> \"उपलब्ध. रिलीज़ 2026, 18 अगस्त\". (Translate 'Available', 'Released').\n        *   \"135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)\" -> Keep.\n        *   \"158.5 g (5.61 oz)\" -> Keep.\n        *   \"Nano-SIM + Nano-SIM\" -> Keep.\n        *   \"IPS LCD, 400 nits\" -> Keep.\n        *   \"5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)\" -> Keep.\n        *   \"480 x 854 pixels, 16:9 ratio (~196 ppi density)\" -> Keep.\n        *   \"Android 16 (Go edition)\" -> \"Android 16 (Go एडिशन)\".\n        *   \"Unisoc SC9863A1 (28 nm)\" -> Keep.\n        *   \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\" -> \"ऑक्टा-कोर (4x1.6 GHz कोर्टेक्स-A55 & 4x1.2 GHz कोर्टेक्स-A55)\". (Transliterate Octa-core, Cortex).\n        *   \"IMG8322\" -> Keep.\n        *   \"microSDXC (dedicated slot)\" -> Keep.\n        *   \"32 GB, 3 GB RAM\" -> Keep.\n        *   \"5 MP\" -> Keep.\n        *   \"1080p@30fps\" -> Keep.\n        *   \"2 MP\" -> Keep.\n        *   \"720p@30fps\" -> Keep.\n        *   \"Yes\" -> \"हाँ\".\n        *   \"Yes\" -> \"हाँ\".\n        *   \"Wi-Fi 802.11 b/g/n\" -> Keep.\n        *   \"4.2\" -> Keep.\n        *   \"GPS, GLONASS, GALILEO\" -> Keep.\n        *   \"No\" -> \"नहीं\".\n        *   \"No\" -> \"नहीं\".\n        *   \"USB Type-C 2.0\" -> Keep.\n        *   \"Yes\" -> \"हाँ\".\n        *   \"3000 mAh\" -> Keep.\n        *   \"10W wired\" -> Keep.\n        *   \"Obsidian Black, Amber Orange\" -> Keep.\n        *   \"0.74 W/kg (head) 1.22 W/kg (body)\" -> Keep.\n        *   \"About 120 EUR\" -> \"लगभग 120 EUR\".\n        *   \"Class A\" -> Keep.\n        *   \"32:16h endurance, 800 cycles\" -> \"32:16h सततता, 800 चक्र\".\n        *   \"Class A (270 falls)\" -> Keep.\n        *   \"Class B\" -> Keep.\n\n    *   Wait, \"Go edition\" -> \"Go एडिशन\". \"Edition\" is transliterated.\n    *   \"Octa-core\" -> \"ऑक्टा-कोर\". \"Cortex-A55\" -> \"कोर्टेक्स-A55\".\n    *   \"Released\" in Status -> \"रिलीज़\".\n    *   \"Free fall\" -> \"मुक्त पतन\".\n    *   \"Repairability\" -> \"सुधार योग्यता\".\n\n    *   Wait, one more check on \"OS\". If I translate \"OS\" to \"ऑपरेटिंग सिस्टम\", is it consistent with \"Keep... standard technical acronyms\"? The instruction says \"Keep... standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script\". \"OS\" is not explicitly listed in the examples, but it is a standard acronym. However, the instruction also says \"Translate... field names... into natural Hindi\". I will prioritize translating the field name to \"ऑपरेटिंग सिस्टम\" for natural Hindi, as \"OS\" in a key might be considered English. But to be safe on the \"Keep... acronyms\" rule, maybe I should keep \"OS\". Let's look at \"CPU\". I will translate \"OS\" to \"ऑपरेटिंग सिस्टम\" because \"OS\" is often considered a field label in English, but \"Operating System\" is the natural Hindi term. I'll translate it. For \"Chipset\", \"CPU\", \"GPU\", I will also translate them to Hindi equivalents for natural Hindi.\n    *   Actually, to be safer with the \"Keep acronyms\" constraint which might apply to values, but field names are explicitly told to be translated. I will translate field names.\n    *   Wait, I need to make sure I don't change the nesting.\n    *   \"Release Date\": \"2026-08-18\" -> \"रिलीज़ तारीख\": \"2026-08-18\".\n    *   Okay, ready to generate JSON.\n\n    *   Wait, \"3.5mm jack\". \"3.5mm\" is technical. \"jack\" -> \"जैक\".\n    *   \"Positioning\". \"स्थिति निर्धारण\".\n    *   \"Features\". \"विशेषताएं\".\n    *   \"Sensors\". \"सेंसर्स\".\n    *   \"Misc\". \"अन्य\".\n    *   \"EU LABEL\". \"यूरोपीय लेबल\".\n    *   \"Energy\". \"ऊर्जा\".\n    *   \"Free fall\". \"मुक्त पतन\".\n    *   \"Repairability\". \"सुधार योग्यता\".\n\n    *   One detail: \"Go edition\". \"edition\" -> \"एडिशन\".\n    *   \"Octa-core\". \"ऑक्टा-कोर\".\n    *   \"Cortex-A55\". \"कोर्टेक्स-A55\".\n    *   \"HSPA\". Keep.\n    *   \"LTE\". Keep.\n    *   \"GSM\". Keep.\n    *   \"HSDPA\". Keep.\n    *   \"IPS LCD\". Keep.\n    *   \"Nano-SIM\". Keep.\n    *   \"microSDXC\". Keep.\n    *   \"RAM\". Keep.\n    *   \"MP\". Keep.\n    *   \"fps\". Keep.\n    *   \"MHz\". Keep.\n    *   \"GHz\". Keep.\n    *   \"nm\". Keep.\n    *   \"in\". Keep.\n    *   \"mm\". Keep.\n    *   \"g\". Keep.\n    *   \"oz\". Keep.\n    *   \"EUR\". Keep.\n    *   \"W/kg\". Keep.\n    *   \"mAh\". Keep.\n    *   \"W\". Keep.\n    *   \"Class\". Keep.\n    *   \"cycles\". Keep (or \"चक्र\"? Instruction says keep units, but \"cycles\" is a unit of count. I'll translate \"cycles\" to \"चक्र\" for natural Hindi, but keep \"800\".) Wait, \"Keep... units... exactly as in the source\". \"cycles\" is not a unit like \"mm\". It's a count. I'll translate \"cycles\" to \"चक्र\".\n    *   \"falls\". \"गिरावट\".\n    *   \"Available\". \"उपलब्ध\".\n    *   \"Released\". \"रिलीज़\".\n\n    *   Wait, \"3.5mm jack\". \"jack\" is a technical term. \"जैक\" is common.\n    *   \"Positioning\". \"स्थिति निर्धारण\".\n    *   \"Features\". \"विशेषताएं\".\n    *   \"Sensors\". \"सेंसर्स\".\n\n    *   Okay, let's construct the JSON.\n\n    *   Wait, I need to check the \"OS\" field again. \"OS\" is an acronym. \"Standard technical acronyms... exactly as in the source\". If I translate \"OS\" to \"ऑपरेटिंग सिस्टम\", I am not keeping it as an acronym in Latin script. But the instruction says \"Translate... field names... into natural Hindi\". \"OS\" is a field name. The constraint \"Keep... standard technical acronyms\" likely refers to values (like GSM, LTE). Field names are explicitly told to be translated. I will translate \"OS\" to \"ऑपरेटिंग सिस्टम\".\n    *   However, \"OS\" is very commonly kept as \"OS\" in Hindi specs. But I must follow \"Translate... field names... into natural Hindi\". I'll translate it.\n    *   Actually, to be consistent with \"Chipset\" and \"CPU\", I will translate them too.\n    *   Wait, \"Chipset\" is a brand/model category. \"CPU\" is a component. \"OS\" is software.\n    *   Okay, I will translate them.\n\n    *   Wait, one more check: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   This constraint applies to the *content* (values).\n    *   For Field Names: \"Translate section names, field names and field values into natural Hindi.\"\n    *   So Field Name \"OS\" -> \"ऑपरेटिंग सिस्टम\".\n    *   Value \"Android 16 (Go edition)\" -> \"Android 16 (Go एडिशन)\".\n    *   Field Name \"Chipset\" -> \"चिपसेट\".\n    *   Value \"Unisoc SC9863A1 (28 nm)\" -> Keep.\n    *   Field Name \"CPU\" -> \"प्रोसेसर\".\n    *   Value \"Octa-core...\" -> \"ऑक्टा-कोर (4x1.6 GHz कोर्टेक्स-A55 & 4x1.2 GHz कोर्टेक्स-A55)\".\n    *   Field Name \"GPU\" -> \"ग्राफिक्स प्रोसेसर\".\n    *   Value \"IMG8322\" -> Keep.\n\n    *   Okay, I'm confident.\n\n    *   Wait, \"2G bands\". \"2G\" is acronym. \"bands\" is word. \"2G बैंड\".\n    *   \"3G bands\". \"3G बैंड\".\n    *   \"4G bands\". \"4G बैंड\".\n    *   \"WLAN\". Keep.\n    *   \"Bluetooth\". Transliterate \"ब्लूटूथ\".\n    *   \"Positioning\". \"स्थिति निर्धारण\".\n    *   \"NFC\". Keep.\n    *   \"Radio\". \"रेडियो\".\n    *   \"USB\". Keep.\n    *   \"Comms\". \"संचार\".\n\n    *   Final check on \"Yes\" and \"No\".\n    *   \"Loudspeaker\": \"Yes\" -> \"हाँ\".\n    *   \"3.5mm jack\": \"Yes\" -> \"हाँ\".\n    *   \"NFC\": \"No\" -> \"नहीं\".\n    *   \"Radio\": \"No\" -> \"नहीं\".\n\n    *   One detail: \"About 120 EUR\". \"About\" -> \"लगभग\". \"120 EUR\" -> Keep.\n    *   \"32:16h endurance\". \"endurance\" -> \"सततता\".\n    *   \"Free fall\". \"मुक्त पतन\".\n    *   \"Repairability\". \"सुधार योग्यता\".\n\n    *   Okay, generating JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 10292,
+    "prompt_tokens": 1063,
+    "total_tokens": 11355,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 294.04
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

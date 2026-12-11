@@ -1,0 +1,399 @@
+{
+ "id": "test_016",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Oscal Flat 3C Mini",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)",
+   "Weight": "158.5 g (5.61 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 400 nits",
+   "Size": "5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)",
+   "Resolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16 (Go edition)",
+   "Chipset": "Unisoc SC9863A1 (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "32 GB, 3 GB RAM"
+  },
+  "Main Camera": {
+   "Single": "5 MP",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "2 MP",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Yes"
+  },
+  "Battery": {
+   "Type": "3000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Obsidian Black, Amber Orange",
+   "SAR": "0.74 W/kg (head) 1.22 W/kg (body)",
+   "Price": "About 120 EUR"
+  },
+  "EU LABEL": {
+   "Energy": "Class A",
+   "Battery": "32:16h endurance, 800 cycles",
+   "Free fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Oscal Flat 3C Mini",
+  "रिलीज़ की तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, August 04",
+   "स्थिति": "उपलब्ध। 2026, August 18 को जारी किया गया"
+  },
+  "बॉडी": {
+   "आयाम": "135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)",
+   "वजन": "158.5 g (5.61 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 400 nits",
+   "आकार": "5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "480 x 854 pixels, 16:9 ratio (~196 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16 (Go edition)",
+   "चिपसेट": "Unisoc SC9863A1 (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (dedicated slot)",
+   "इंटरनल": "32 GB, 3 GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "सिंगल": "5 MP",
+   "वीडियो": "1080p@30fps"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "2 MP",
+   "वीडियो": "720p@30fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ",
+   "3.5mm jack": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2",
+   "पोजीशनिंग": "GPS, GLONASS, GALILEO",
+   "NFC": "नहीं",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "हाँ"
+  },
+  "बैटरी": {
+   "प्रकार": "3000 mAh",
+   "चार्जिंग": "10W वायर्ड"
+  },
+  "विविध": {
+   "रंग": "Obsidian Black, Amber Orange",
+   "SAR": "0.74 W/kg (head) 1.22 W/kg (body)",
+   "कीमत": "लगभग 120 EUR"
+  },
+  "EU लेबल": {
+   "ऊर्जा": "Class A",
+   "बैटरी": "32:16h एंड्योरेंस, 800 साइकल",
+   "फ्री फॉल": "Class A (270 फॉल्स)",
+   "मरम्मत योग्यता": "Class B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Oscal Flat 3C Mini\",\n \"रिलीज़ की तारीख\": \"2026-08-18\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 206,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.6
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66\",\n  \"गति\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 183,
+    "prompt_tokens": 351,
+    "total_tokens": 534,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 11.29
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, August 04\",\n  \"स्थिति\": \"उपलब्ध। 2026, August 18 को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 219,
+    "total_tokens": 276,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.13
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)\",\n  \"वजन\": \"158.5 g (5.61 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 258,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.8
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"IPS LCD, 400 nits\",\n  \"आकार\": \"5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"480 x 854 pixels, 16:9 ratio (~196 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 260,
+    "total_tokens": 356,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.38
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 16 (Go edition)\",\n  \"चिपसेट\": \"Unisoc SC9863A1 (28 nm)\",\n  \"CPU\": \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\",\n  \"GPU\": \"IMG8322\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 265,
+    "total_tokens": 363,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.88
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDXC (dedicated slot)\",\n  \"इंटरनल\": \"32 GB, 3 GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 211,
+    "total_tokens": 254,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.65
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"सिंगल\": \"5 MP\",\n  \"वीडियो\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 208,
+    "total_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.03
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"2 MP\",\n  \"वीडियो\": \"720p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 208,
+    "total_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.88
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ\",\n  \"3.5mm jack\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 204,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.68
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n\",\n  \"Bluetooth\": \"4.2\",\n  \"पोजीशनिंग\": \"GPS, GLONASS, GALILEO\",\n  \"NFC\": \"नहीं\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 2.0\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 265,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.8
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 23,
+    "prompt_tokens": 191,
+    "total_tokens": 214,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.79
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"3000 mAh\",\n  \"चार्जिंग\": \"10W वायर्ड\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 205,
+    "total_tokens": 244,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.34
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Obsidian Black, Amber Orange\",\n  \"SAR\": \"0.74 W/kg (head) 1.22 W/kg (body)\",\n  \"कीमत\": \"लगभग 120 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 235,
+    "total_tokens": 304,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.4
+  },
+  {
+   "unit": "EU LABEL",
+   "content": "{\n \"EU लेबल\": {\n  \"ऊर्जा\": \"Class A\",\n  \"बैटरी\": \"32:16h एंड्योरेंस, 800 साइकल\",\n  \"फ्री फॉल\": \"Class A (270 फॉल्स)\",\n  \"मरम्मत योग्यता\": \"Class B\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 237,
+    "total_tokens": 313,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.58
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

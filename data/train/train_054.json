@@ -1,0 +1,253 @@
+{
+  "Mobile Name": "TCL Tab A1 Plus NxtPaper",
+  "Release Date": "2026-08-03",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, August 03",
+    "Status": "Available. Released 2026, August 03"
+  },
+  "Body": {
+    "Dimensions": "275.6 x 189.3 x 6.7 mm (10.85 x 7.45 x 0.26 in)",
+    "Weight": "556 g (1.23 lb)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 500 nits (HBM)",
+    "Size": "12.2 inches, 443.2 cm 2 (~85.0% screen-to-body ratio)",
+    "Resolution": "2400 x 1600 pixels, 3:2 ratio (~236 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, planned upgrade to Android 17",
+    "Chipset": "Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm)",
+    "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+    "GPU": "Adreno 613"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "256GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF",
+    "Features": "LED flash",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (4 speakers)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, proximity (accessories only)"
+  },
+  "Battery": {
+    "Type": "10000 mAh",
+    "Charging": "33W wired"
+  },
+  "Misc": {
+    "Colors": "Aerolite Grey",
+    "Models": "9445X",
+    "Price": "About 350 EUR"
+  },
+  "EU LABEL": {
+    "Energy": "Class E",
+    "Battery": "99:01h endurance, 1000 cycles",
+    "Free fall": "Class E (51 falls)",
+    "Repairability": "Class C"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August 03 Status Available. Released 2026, August 03 Body Dimensions 275.6 x 189.3 x 6.7 mm (10.85 x 7.45 x 0.26 in) Weight 556 g (1.23 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support IP54 dust protected and water resistant (water splashes) Display T",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 275.6 x 189.3 x 6.7 mm (10.85 x 7.45 x 0.26 in) Weight 556 g (1.23 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support IP54 dust protected and water resistant (water splashes) Display Type IPS LCD, 120Hz, 500 nits (HBM) Size 12.2 inches, 443.2 cm 2 (~85.0% scre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, August 03 Status Available. Released 2026, August 03",
+        "below": "Display Type IPS LCD, 120Hz, 500 nits (HBM) Size 12.2 inches, 443.2 cm 2 (~85.0% screen-to-body ratio) Resolution 2400 x 1600 pixels, 3:2 ratio (~236 ppi density) NxtPaper technology Platform OS Android 16, planned upgrade to Android 17 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, August 03 Status Available. Released 2026, August 03 Body Dimensions 275.6 x 189.3 x 6.7 mm (10.85 x 7.45 x 0.26 in) Weight 556 g (1.23 lb) Build Glass front, aluminum frame, alu",
+        "below": "Platform OS Android 16, planned upgrade to Android 17 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot microSDXC (dedicated slot) Internal 256GB 6GB RAM Main Camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 275.6 x 189.3 x 6.7 mm (10.85 x 7.45 x 0.26 in) Weight 556 g (1.23 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support IP54 dust protected and water resistant (water splashes) Display Type IPS LCD, 120Hz, 500 nits (HBM) Size 12.2 inches, 443.2 cm 2 (~85.0% scre",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 256GB 6GB RAM Main Camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 500 nits (HBM) Size 12.2 inches, 443.2 cm 2 (~85.0% screen-to-body ratio) Resolution 2400 x 1600 pixels, 3:2 ratio (~236 ppi density) NxtPaper technology Platform OS Android 16, planned upgrade to Android 17 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core",
+        "below": "Main Camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 500 nits (HBM) Size 12.2 inches, 443.2 cm 2 (~85.0% screen-to-body ratio) Resolution 2400 x 1600 pixels, 3:2 ratio (~236 ppi density) NxtPaper technology Platform OS Android 16, planned upgrade to Android 17 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core",
+        "below": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories o",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, planned upgrade to Android 17 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot microSDXC (dedicated slot) Internal 256GB 6GB RAM Main Camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µ",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories only) Battery Type 10000 mAh Charging 33W wir",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, planned upgrade to Android 17 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot microSDXC (dedicated slot) Internal 256GB 6GB RAM Main Camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories only) Battery Type 10000 mAh Charging 33W wired Misc Colors Aerolite Grey Models 9445X Price About 350 EUR EU LABEL ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, planned upgrade to Android 17 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot microSDXC (dedicated slot) Internal 256GB 6GB RAM Main Camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µ",
+        "below": "Features Sensors Accelerometer, proximity (accessories only) Battery Type 10000 mAh Charging 33W wired Misc Colors Aerolite Grey Models 9445X Price About 350 EUR EU LABEL Energy Class E Battery 99:01h endurance, 1000 cycles Free fall Class E (51 falls) Repairability Class C Disclaimer. We can not gu",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm, AF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC ",
+        "below": "Battery Type 10000 mAh Charging 33W wired Misc Colors Aerolite Grey Models 9445X Price About 350 EUR EU LABEL Energy Class E Battery 99:01h endurance, 1000 cycles Free fall Class E (51 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories o",
+        "below": "Misc Colors Aerolite Grey Models 9445X Price About 350 EUR EU LABEL Energy Class E Battery 99:01h endurance, 1000 cycles Free fall Class E (51 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories o",
+        "below": "EU LABEL Energy Class E Battery 99:01h endurance, 1000 cycles Free fall Class E (51 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories only) Battery Type 10000 mAh Charging 33W wir",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "7a64db7a58d3",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/tcl_tab_a1_plus_nxtpaper-14862.php",
+      "retrieved_at": "2026-12-10T16:18:20+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 03"
+    },
+    "release_year": 2026,
+    "family_group": "tcl tab a1 nxtpaper",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

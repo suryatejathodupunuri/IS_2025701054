@@ -1,0 +1,323 @@
+{
+ "id": "test_012",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Nokia 215 4G (2026)",
+  "Release Date": "2026-08-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, July 03",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)",
+   "Weight": "104 g (3.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD",
+   "Size": "2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "128MB 64MB RAM"
+  },
+  "Selfie camera": {
+   "Single": "0.3 MP",
+   "Features": "Video calls"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Wireless FM radio",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Sensors": "No",
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "Li-Ion 1450 mAh, removable"
+  },
+  "Misc": {
+   "Colors": "Black, Red"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Nokia 215 4G (2026)",
+  "रिलीज़ की तारीख": "2026-08-10",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, July 03",
+   "स्थिति": "उपलब्ध। 2026, August में जारी किया गया"
+  },
+  "बॉडी": {
+   "आयाम": "128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)",
+   "वजन": "104 g (3.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "TFT LCD",
+   "आकार": "2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDHC",
+   "फोनबुक": "हाँ",
+   "कॉल रिकॉर्ड": "हाँ",
+   "इंटरनल": "128MB 64MB RAM"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "0.3 MP",
+   "विशेषताएं": "वीडियो कॉल"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ",
+   "3.5mm jack": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "नहीं",
+   "Bluetooth": "5.0, A2DP, LE",
+   "पोजीशनिंग": "नहीं",
+   "NFC": "नहीं",
+   "रेडियो": "वायरलेस FM रेडियो",
+   "USB": "USB Type-C"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "नहीं",
+   "मैसेजिंग": "SMS",
+   "गेम्स": "हाँ",
+   "Java": "नहीं"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Ion 1450 mAh, रिमूवेबल"
+  },
+  "विविध": {
+   "रंग": "Black, Red"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Nokia 215 4G (2026)\",\n \"रिलीज़ की तारीख\": \"2026-08-10\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 213,
+    "total_tokens": 259,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.31
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 2100\",\n  \"4G बैंड\": \"1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41\",\n  \"गति\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 142,
+    "prompt_tokens": 310,
+    "total_tokens": 452,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.7
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, July 03\",\n  \"स्थिति\": \"उपलब्ध। 2026, August में जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 216,
+    "total_tokens": 270,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.26
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"128.8 x 55 x 12.8 mm (5.07 x 2.17 x 0.50 in)\",\n  \"वजन\": \"104 g (3.67 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 254,
+    "total_tokens": 339,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.34
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"TFT LCD\",\n  \"आकार\": \"2.8 inches, 24.3 cm 2 (~34.3% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"240 x 320 pixels, 4:3 ratio (~143 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 253,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.89
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDHC\",\n  \"फोनबुक\": \"हाँ\",\n  \"कॉल रिकॉर्ड\": \"हाँ\",\n  \"इंटरनल\": \"128MB 64MB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 227,
+    "total_tokens": 287,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.2
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"0.3 MP\",\n  \"विशेषताएं\": \"वीडियो कॉल\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 204,
+    "total_tokens": 239,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.77
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ\",\n  \"3.5mm jack\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 204,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.79
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"नहीं\",\n  \"Bluetooth\": \"5.0, A2DP, LE\",\n  \"पोजीशनिंग\": \"नहीं\",\n  \"NFC\": \"नहीं\",\n  \"रेडियो\": \"वायरलेस FM रेडियो\",\n  \"USB\": \"USB Type-C\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 247,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.32
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"नहीं\",\n  \"मैसेजिंग\": \"SMS\",\n  \"गेम्स\": \"हाँ\",\n  \"Java\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 215,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.54
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Ion 1450 mAh, रिमूवेबल\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 200,
+    "total_tokens": 235,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.85
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Black, Red\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 192,
+    "total_tokens": 216,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.94
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,371 @@
+{
+ "id": "test_021",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus 4G",
+  "Release Date": "2026-08-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "218.5 g (7.72 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor X7e Plus 4G",
+  "విడుదల తేదీ": "2026-08-21",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, August",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, August"
+  },
+  "బాడీ": {
+   "కొలతలు": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "బరువు": "218.5 g (7.72 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "పరిమాణం": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, MagicOS 10",
+   "చిప్‌సెట్": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "ఫీచర్లు": "LED flash, panorama, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP, f/2.2, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును, stereo speakers తో",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)",
+   "Radio": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 8100 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్ 7.5W రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"Honor X7e Plus 4G\",\n \"విడుదల తేదీ\": \"2026-08-21\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 207,
+    "total_tokens": 249,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.11
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"వేగం\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 280,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 10.2
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, August\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, August\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 213,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.59
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)\",\n  \"బరువు\": \"218.5 g (7.72 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 123,
+    "prompt_tokens": 272,
+    "total_tokens": 395,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.8
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"TFT LCD, 120Hz, 1020 nits (HBM)\",\n  \"పరిమాణం\": \"6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1592 pixels (~254 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 267,
+    "total_tokens": 373,
+    "prompt_tokens_details": {
+     "cached_tokens": 262
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.69
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, MagicOS 10\",\n  \"చిప్‌సెట్\": \"Qualcomm SM6225 Snapdragon 685 (6 nm)\",\n  \"CPU\": \"Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)\",\n  \"GPU\": \"Adreno 610\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 271,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.49
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"256GB 6GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 206,
+    "total_tokens": 250,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.81
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"108 MP, f/1.8, (wide), AF Auxiliary Lens\",\n  \"ఫీచర్లు\": \"LED flash, panorama, HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 236,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.44
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"5 MP, f/2.2, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 218,
+    "total_tokens": 271,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.58
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును, stereo speakers తో\",\n  \"3.5mm jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 208,
+    "total_tokens": 249,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.95
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"4.2, A2DP, LE, aptX HD, LHDC 5.0\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\",\n  \"NFC\": \"అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)\",\n  \"Radio\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 164,
+    "prompt_tokens": 314,
+    "total_tokens": 478,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 7.83
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 202,
+    "total_tokens": 237,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.86
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 8100 mAh\",\n  \"ఛార్జింగ్\": \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 216,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.09
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Sunrise Orange, Desert Gold, Velvet Black\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 197,
+    "total_tokens": 227,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.77
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

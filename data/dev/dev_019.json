@@ -1,0 +1,221 @@
+{
+  "Mobile Name": "Nokia 235 4G (2026)",
+  "Release Date": "2026-08-10",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, July 03",
+    "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+    "Dimensions": "128.9 x 55.8 x 12.9 mm (5.07 x 2.20 x 0.51 in)",
+    "Weight": "106 g (3.74 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "TFT LCD",
+    "Size": "2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio)",
+    "Resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+  },
+  "Memory": {
+    "Card slot": "microSDHC",
+    "Phonebook": "Yes",
+    "Call records": "Yes",
+    "Internal": "128MB 64MB RAM"
+  },
+  "Main Camera": {
+    "Single": "2 MP",
+    "Features": "LED flash",
+    "Video": "Yes"
+  },
+  "Selfie camera": {
+    "Single": "0.3 MP",
+    "Features": "Video calls"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "Wireless FM radio",
+    "USB": "USB Type-C"
+  },
+  "Features": {
+    "Sensors": "No",
+    "Messaging": "SMS",
+    "Games": "Yes",
+    "Java": "No"
+  },
+  "Battery": {
+    "Type": "Li-Ion 1450 mAh, removable"
+  },
+  "Misc": {
+    "Colors": "Black, Blue"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Nokia 235 4G 2nd Edition",
+        "below": "Launch Announced 2026, July 03 Status Available. Released 2026, August Body Dimensions 128.9 x 55.8 x 12.9 mm (5.07 x 2.20 x 0.51 in) Weight 106 g (3.74 oz) SIM Nano-SIM + Nano-SIM Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Nokia 235 4G 2nd Edition Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41 Speed HSPA, LTE",
+        "below": "Body Dimensions 128.9 x 55.8 x 12.9 mm (5.07 x 2.20 x 0.51 in) Weight 106 g (3.74 oz) SIM Nano-SIM + Nano-SIM Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Nokia 235 4G 2nd Edition Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41 Speed HSPA, LTE Launch Announced 2026, July 03 Status Available. Released 2026, August",
+        "below": "Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Single 2 MP Features LED flash Video Yes Selfie camera Single 0.3 MP F",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 39, 40, 41 Speed HSPA, LTE Launch Announced 2026, July 03 Status Available. Released 2026, August Body Dimensions 128.9 x 55.8 x 12.9 mm (5.07 x 2.20 x 0.51 in",
+        "below": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Single 2 MP Features LED flash Video Yes Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireles",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, July 03 Status Available. Released 2026, August Body Dimensions 128.9 x 55.8 x 12.9 mm (5.07 x 2.20 x 0.51 in) Weight 106 g (3.74 oz) SIM Nano-SIM + Nano-SIM Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~",
+        "below": "Main Camera Single 2 MP Features LED flash Video Yes Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 128.9 x 55.8 x 12.9 mm (5.07 x 2.20 x 0.51 in) Weight 106 g (3.74 oz) SIM Nano-SIM + Nano-SIM Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records ",
+        "below": "Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Batter",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 128.9 x 55.8 x 12.9 mm (5.07 x 2.20 x 0.51 in) Weight 106 g (3.74 oz) SIM Nano-SIM + Nano-SIM Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Bl",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Single 2 MP Features LED flash Video Yes Selfie camera Single 0.3 MP F",
+        "below": "Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Blue Disclaimer. We can not guarantee t",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD Size 2.8 inches, 24.3 cm 2 (~33.8% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Single 2 MP Features LED flash Video Yes Selfie camera Single 0.3 MP F",
+        "below": "Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Blue Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 128MB 64MB RAM Main Camera Single 2 MP Features LED flash Video Yes Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireles",
+        "below": "Battery Type Li-Ion 1450 mAh, removable Misc Colors Black, Blue Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 235 4G (2026) - user opinions and reviews ? Anonymous mpe 17 Nov 2026 if ur in the EU the ttfone 290 is a much",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 2 MP Features LED flash Video Yes Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 ",
+        "below": "Misc Colors Black, Blue Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 235 4G (2026) - user opinions and reviews ? Anonymous mpe 17 Nov 2026 if ur in the EU the ttfone 290 is a much better purchase if you need a small can",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 0.3 MP Features Video calls Video Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio Wireless FM radio USB USB Type-C Features Sensors No Messaging SMS Games Yes Java No MP3 player Cloud Apps portal Smart voice assistant Batter",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 235 4G (2026) - user opinions and reviews ? Anonymous mpe 17 Nov 2026 if ur in the EU the ttfone 290 is a much better purchase if you need a small candybar phone. android 13 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "dbb2510cc4ab",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/nokia_235_4g_2nd_edition-14773.php",
+      "retrieved_at": "2026-12-10T16:22:32+05:30",
+      "release_date_evidence": "Released 2026, August 10"
+    },
+    "release_year": 2026,
+    "family_group": "nokia 235",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

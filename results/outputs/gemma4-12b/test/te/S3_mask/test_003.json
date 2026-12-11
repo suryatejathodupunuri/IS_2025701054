@@ -1,0 +1,169 @@
+{
+ "id": "test_003",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Philips S7210",
+  "Release Date": "2026-06-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G bands": "1, 28, 41, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, June",
+   "Status": "Available. Released 2026, June"
+  },
+  "Body": {
+   "Dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "Weight": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD",
+   "Size": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted)"
+  },
+  "Battery": {
+   "Type": "Li-Po 5700 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Titan",
+   "Price": "About 150 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Philips S7210",
+  "విడుదల తేదీ": "2026-06-20",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G బ్యాండ్‌లు": "1, 28, 41, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, June",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, Juneన విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "బరువు": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్‌ప్లే": {
+   "రకం": "IPS LCD",
+   "పరిమాణం": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC",
+   "ఇంటర్నల్": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, AF",
+   "ఫీచర్లు": "LED flash",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP",
+   "వీడియో": "అవును"
+  },
+  "సౌండ్": {
+   "Loudspeaker": "అవును",
+   "3.5mm జాక్": "కాదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "అవును",
+   "పొజిషనింగ్": "GPS",
+   "NFC": "కాదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted)"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5700 mAh"
+  },
+  "ఇతర": {
+   "రంగులు": "Black, Titan",
+   "ధర": "సుమారుగా 150 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"[[T12]], June\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. [[T13]], Juneన విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T14]]\",\n  \"బరువు\": \"[[T15]]\",\n  \"[[T16]]\": \"[[T17]]\"\n },\n \"డిస్‌ప్లే\": {\n  \"రకం\": \"[[T18]]\",\n  \"పరిమాణం\": \"[[T19]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T20]] pixels, [[T21]] ratio ([[T22]] density)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T23]]\": \"[[T24]]\",\n  \"Chipset\": \"[[T25]]\",\n  \"[[T26]]\": \"Octa-core ([[T27]]\",\n  \"[[T28]]\": \"[[T29]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T30]]\",\n  \"ఇంటర్నల్\": \"[[T31]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"[[T32]]\",\n  \"ఫీచర్లు\": \"[[T33]] flash\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T34]]\",\n  \"వీడియో\": \"అవును\"\n },\n \"సౌండ్\": {\n  \"Loudspeaker\": \"అవును\",\n  \"[[T35]] జాక్\": \"కాదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T36]]\": \"[[T37]] a/b/g/n/ac, dual-band\",\n  \"[[T38]]\": \"అవును\",\n  \"పొజిషనింగ్\": \"[[T39]]\",\n  \"[[T40]]\": \"కాదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"[[T41]]\": \"[[T42]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted)\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po [[T43]]\"\n },\n \"ఇతర\": {\n  \"రంగులు\": \"Black, Titan\",\n  \"ధర\": \"సుమారుగా [[T44]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 763,
+    "prompt_tokens": 845,
+    "total_tokens": 1608,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 36.55
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 45,
+  "restored": 45,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

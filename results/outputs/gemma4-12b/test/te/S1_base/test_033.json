@@ -1,0 +1,169 @@
+{
+ "id": "test_033",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Realme C01",
+  "Release Date": "2026-10-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 8, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, October 20",
+   "Status": "Available. Released 2026, October"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)",
+   "Weight": "210 g (7.41 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (peak)",
+   "Size": "6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)",
+   "Resolution": "720 x 1520 pixels, 19:9 ratio (~247 ppi density)",
+   "Protection": "Panda MN228"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP, f/2.0, (wide), AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "15W wired, 15W PD, QC Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Midnight Black, Skyline Silver, Orange",
+   "Price": "About 210 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Realme C01",
+  "విడుదల తేదీ": "2026-10-21",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్స్": "1, 3, 5, 8, 28, 38, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటన": "2026, October 20",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, October"
+  },
+  "బాడీ": {
+   "డైమెన్షన్స్": "166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)",
+   "బరువు": "210 g (7.41 oz)",
+   "నిర్మాణం": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 900 nits (peak)",
+   "పరిమాణం": "6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1520 pixels, 19:9 ratio (~247 ppi density)",
+   "రక్షణ": "Panda MN228"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC",
+   "ఇంటర్నల్": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide), AF",
+   "ఫీచర్లు": "LED flash, HDR, panorama",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP, f/2.2, (wide)",
+   "ఫీచర్లు": "Panorama",
+   "వీడియో": "720p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "6500 mAh",
+   "ఛార్జింగ్": "15W wired, 15W PD, QC Reverse wired"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "Midnight Black, Skyline Silver, Orange",
+   "ధర": "సుమారుగా 210 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Realme C01\",\n \"విడుదల తేదీ\": \"2026-10-21\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"1, 3, 5, 8, 28, 38, 40, 41\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటన\": \"2026, October 20\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, October\"\n },\n \"బాడీ\": {\n  \"డైమెన్షన్స్\": \"166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)\",\n  \"బరువు\": \"210 g (7.41 oz)\",\n  \"నిర్మాణం\": \"Glass front, plastic frame, plastic back\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz, 900 nits (peak)\",\n  \"పరిమాణం\": \"6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1520 pixels, 19:9 ratio (~247 ppi density)\",\n  \"రక్షణ\": \"Panda MN228\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC\",\n  \"ఇంటర్నల్\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide), AF\",\n  \"ఫీచర్లు\": \"LED flash, HDR, panorama\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"5 MP, f/2.2, (wide)\",\n  \"ఫీచర్లు\": \"Panorama\",\n  \"వీడియో\": \"720p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.2, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"6500 mAh\",\n  \"ఛార్జింగ్\": \"15W wired, 15W PD, QC Reverse wired\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"Midnight Black, Skyline Silver, Orange\",\n  \"ధర\": \"సుమారుగా 210 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1002,
+    "prompt_tokens": 1050,
+    "total_tokens": 2052,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 56.19
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

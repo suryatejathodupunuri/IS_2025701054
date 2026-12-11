@@ -1,0 +1,151 @@
+{
+ "id": "test_013",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Release Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announced": "2026, August 21",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, removable",
+   "Charging": "10W wired 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "About 50 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Nokia 300 Charge",
+  "విడుదల తేదీ": "2026-08-13",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM",
+   "2G బ్యాండ్‌లు": "GSM 900 / 1800",
+   "GPRS": "అవును",
+   "EDGE": "అవును"
+  },
+  "లాంచ్": {
+   "ప్రకటన": "2026, August 21",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, August"
+  },
+  "బాడీ": {
+   "కొలతలు": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "బరువు": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "డిస్‌ప్లే": {
+   "రకం": "TFT",
+   "పరిమాణం": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "రిజల్యూషన్": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDHC",
+   "ఫోన్ బుక్": "అవును",
+   "కాల్ రికార్డ్స్": "అవును",
+   "ఇంటర్నల్": "4 MB 4 MB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సంఖ్య": "QVGA"
+  },
+  "సౌండ్": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "కాదు",
+   "Bluetooth": "నిర్దేశించబడలేదు",
+   "Positioning": "కాదు",
+   "NFC": "కాదు",
+   "Radio": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్లు": {
+   "మెసేజింగ్": "SMS",
+   "గేమ్స్": "అవును",
+   "Java": "కాదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "3700 mAh, removable",
+   "ఛార్జింగ్": "10W wired 10W reverse wired"
+  },
+  "ఇతరములు": {
+   "రంకులు": "Green, Sandstone, Black",
+   "ధర": "సుమారుగా 50 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Nokia 300 Charge\",\n \"విడుదల తేదీ\": \"2026-08-13\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM\",\n  \"2G బ్యాండ్‌లు\": \"GSM 900 / 1800\",\n  \"GPRS\": \"అవును\",\n  \"EDGE\": \"అవును\"\n },\n \"లాంచ్\": {\n  \"ప్రకటన\": \"2026, August 21\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, August\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n  \"బరువు\": \"138 g (4.87 oz)\",\n  \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\"\n },\n \"డిస్‌ప్లే\": {\n  \"రకం\": \"TFT\",\n  \"పరిమాణం\": \"2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"Chipset\": \"Unisoc SC6531E\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDHC\",\n  \"ఫోన్ బుక్\": \"అవును\",\n  \"కాల్ రికార్డ్స్\": \"అవును\",\n  \"ఇంటర్నల్\": \"4 MB 4 MB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సంఖ్య\": \"QVGA\"\n },\n \"సౌండ్\": {\n  \"Loudspeaker\": \"అవును\",\n  \"3.5mm jack\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"కాదు\",\n  \"Bluetooth\": \"నిర్దేశించబడలేదు\",\n  \"Positioning\": \"కాదు\",\n  \"NFC\": \"కాదు\",\n  \"Radio\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C\"\n },\n \"ఫీచర్లు\": {\n  \"మెసేజింగ్\": \"SMS\",\n  \"గేమ్స్\": \"అవును\",\n  \"Java\": \"కాదు\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"3700 mAh, removable\",\n  \"ఛార్జింగ్\": \"10W wired 10W reverse wired\"\n },\n \"ఇతరములు\": {\n  \"రంకులు\": \"Green, Sandstone, Black\",\n  \"ధర\": \"సుమారుగా 50 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 685,
+    "prompt_tokens": 740,
+    "total_tokens": 1425,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 33.55
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

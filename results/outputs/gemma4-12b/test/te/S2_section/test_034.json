@@ -1,0 +1,383 @@
+{
+ "id": "test_034",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus Ace 7 Pro",
+  "Release Date": "2026-10-29",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 29",
+   "Status": "Available. Released 2026, October 29"
+  },
+  "Body": {
+   "Dimensions": "162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)",
+   "Weight": "218 g or 225 g (7.69 oz)",
+   "Build": "Glass front (Crystal Shield Glass), aluminum frame, glass back or glass-fiber reinforced plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+   "Size": "6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.4, 23mm (wide), 1/3\", 1.0µm",
+   "Features": "Panorama",
+   "Video": "1080p@30fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W wired, 44W/100W UFCS, 55W PPS, 18W PD/QC, 60% in 30 min Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "PMS110",
+   "Price": "About 650 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "OnePlus Ace 7 Pro",
+  "విడుదల తేదీ": "2026-10-29",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G బ్యాండ్‌లు": "1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, October 29",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, October 29న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)",
+   "బరువు": "218 g లేదా 225 g (7.69 oz)",
+   "నిర్మాణం": "Glass ఫ్రంట్ (Crystal Shield Glass), aluminum ఫ్రేమ్, glass బ్యాక్ లేదా glass-fiber reinforced plastic బ్యాక్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+   "పరిమాణం": "6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)",
+   "రిజల్యూషన్": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "రక్షణ": "Crystal Shield Glass"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 17, ColorOS 17",
+   "చిప్‌సెట్": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom",
+   "ఫీచర్లు": "Color spectrum sensor, LED flash, HDR, panorama",
+   "వీడియో": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "16 MP, f/2.4, 23mm (wide), 1/3\", 1.0µm",
+   "ఫీచర్లు": "Panorama",
+   "వీడియో": "1080p@30fps, gyro-EIS"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును, stereo speakers తో",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "పొజిషనింగ్": "GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+   "NFC": "అవును",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 2.0"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 9000 mAh",
+   "ఛార్జింగ్": "100W వైర్డ్, 44W/100W UFCS, 55W PPS, 18W PD/QC, 30 నిమిషాల్లో 60% బైపాస్ ఛార్జింగ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Black, White, Blue",
+   "మోడల్స్": "PMS110",
+   "ధర": "సుమారుగా 650 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"OnePlus Ace 7 Pro\",\n \"విడుదల తేదీ\": \"2026-10-29\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 205,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.11
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G బ్యాండ్‌లు\": \"1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 265,
+    "prompt_tokens": 416,
+    "total_tokens": 681,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 12.86
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, October 29\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, October 29న విడుదల చేయబడింది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 219,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.61
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)\",\n  \"బరువు\": \"218 g లేదా 225 g (7.69 oz)\",\n  \"నిర్మాణం\": \"Glass ఫ్రంట్ (Crystal Shield Glass), aluminum ఫ్రేమ్, glass బ్యాక్ లేదా glass-fiber reinforced plastic బ్యాక్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 287,
+    "total_tokens": 416,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.82
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)\",\n  \"పరిమాణం\": \"6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)\",\n  \"రక్షణ\": \"Crystal Shield Glass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 157,
+    "prompt_tokens": 317,
+    "total_tokens": 474,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 8.06
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 17, ColorOS 17\",\n  \"చిప్‌సెట్\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 278,
+    "total_tokens": 392,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.22
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 249,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.66
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"200 MP, f/1.8, 23mm (wide), 1/1.56\\\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom\",\n  \"ఫీచర్లు\": \"Color spectrum sensor, LED flash, HDR, panorama\",\n  \"వీడియో\": \"8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 174,
+    "prompt_tokens": 336,
+    "total_tokens": 510,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.26
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"16 MP, f/2.4, 23mm (wide), 1/3\\\", 1.0µm\",\n  \"ఫీచర్లు\": \"Panorama\",\n  \"వీడియో\": \"1080p@30fps, gyro-EIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 247,
+    "total_tokens": 331,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.9
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును, stereo speakers తో\",\n  \"3.5mm jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 208,
+    "total_tokens": 249,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.94
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్\",\n  \"Bluetooth\": \"5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5\",\n  \"పొజిషనింగ్\": \"GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)\",\n  \"NFC\": \"అవును\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 2.0\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 202,
+    "prompt_tokens": 349,
+    "total_tokens": 551,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 9.57
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 205,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.01
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion 9000 mAh\",\n  \"ఛార్జింగ్\": \"100W వైర్డ్, 44W/100W UFCS, 55W PPS, 18W PD/QC, 30 నిమిషాల్లో 60% బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 251,
+    "total_tokens": 346,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.93
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Black, White, Blue\",\n  \"మోడల్స్\": \"PMS110\",\n  \"ధర\": \"సుమారుగా 650 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 218,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.09
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

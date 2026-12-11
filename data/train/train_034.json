@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Motorola Moto G77 Power",
+  "Release Date": "2026-07-13",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "1, 2, 3, 5, 8, 28, 38, 40, 41, 48",
+    "5G bands": "1, 2, 3, 5, 8, 28, 38, 40, 41, 48, 77, 78 SA/NSA/Sub6",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, July 08",
+    "Status": "Available. Released 2026, July 13"
+  },
+  "Body": {
+    "Dimensions": "166.2 x 76.5 x 8.9 mm (6.54 x 3.01 x 0.35 in)",
+    "Weight": "215 g (7.58 oz)",
+    "Build": "Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather) back, plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 1050 nits (HBM)",
+    "Size": "6.72 inches, 89.8 cm 2 (~70.6% screen-to-body ratio)",
+    "Resolution": "1080 x 2400 pixels, 20:9 ratio (~432 ppi density)",
+    "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+    "OS": "Android 16, up to 1 major OS updates",
+    "Chipset": "Mediatek Dimensity 6400 (6 nm)",
+    "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "128GB 4GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, (wide), 1/1.95\", 0.8µm, PDAF 8 MP, f/2.2, 120˚ (ultrawide), 1.12µm",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1440p@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, f/2.2, (wide), 0.7µm",
+    "Features": "HDR",
+    "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+    "NFC": "No",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "7000 mAh",
+    "Charging": "30W wired 6W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Impenetrable Gray, Nautical Blue, Fuchsia Red, Laurel Green",
+    "Models": "XT2625-12",
+    "Price": "₹ 18,899"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, July 08 Status Available. Released 2026, July 13 Body Dimensions 166.2 x 76.5 x 8.9 mm (6.54 x 3.01 x 0.35 in) Weight 215 g (7.58 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather) back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tigh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands 1, 2, 3, 5, 8, 28, 38, 40, 41, 48 5G bands 1, 2, 3, 5, 8, 28, 38, 40, 41, 48, 77, 78 SA/NSA/Sub6 Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 166.2 x 76.5 x 8.9 mm (6.54 x 3.01 x 0.35 in) Weight 215 g (7.58 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather) back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) MIL-STD-810H compliant* * does no",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands 1, 2, 3, 5, 8, 28, 38, 40, 41, 48 5G bands 1, 2, 3, 5, 8, 28, 38, 40, 41, 48, 77, 78 SA/NSA/Sub6 Speed HSPA, LTE, 5G Launch Announced 2026, July 08 Status Available. Released",
+        "below": "Display Type IPS LCD, 120Hz, 1050 nits (HBM) Size 6.72 inches, 89.8 cm 2 (~70.6% screen-to-body ratio) Resolution 1080 x 2400 pixels, 20:9 ratio (~432 ppi density) Protection Corning Gorilla Glass 7i Platform OS Android 16, up to 1 major OS updates Chipset Mediatek Dimensity 6400 (6 nm) CPU Octa-cor",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 166.2 x 76.5 x 8.9 mm (6.54 x 3.01 x 0.35 in) Weight 215 g (7.58 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather) back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) MIL-STD-810H compliant* * does no",
+        "below": "Platform OS Android 16, up to 1 major OS updates Chipset Mediatek Dimensity 6400 (6 nm) CPU Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (wide), ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 166.2 x 76.5 x 8.9 mm (6.54 x 3.01 x 0.35 in) Weight 215 g (7.58 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather) back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) MIL-STD-810H compliant* * does no",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (wide), 1/1.95\", 0.8µm, PDAF 8 MP, f/2.2, 120˚ (ultrawide), 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 32 MP, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 1050 nits (HBM) Size 6.72 inches, 89.8 cm 2 (~70.6% screen-to-body ratio) Resolution 1080 x 2400 pixels, 20:9 ratio (~432 ppi density) Protection Corning Gorilla Glass 7i Platform OS Android 16, up to 1 major OS updates Chipset Mediatek Dimensity 6400 (6 nm) CPU Octa-cor",
+        "below": "Main Camera Dual 50 MP, f/1.8, (wide), 1/1.95\", 0.8µm, PDAF 8 MP, f/2.2, 120˚ (ultrawide), 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 32 MP, f/2.2, (wide), 0.7µm Features HDR Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with ste",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 1050 nits (HBM) Size 6.72 inches, 89.8 cm 2 (~70.6% screen-to-body ratio) Resolution 1080 x 2400 pixels, 20:9 ratio (~432 ppi density) Protection Corning Gorilla Glass 7i Platform OS Android 16, up to 1 major OS updates Chipset Mediatek Dimensity 6400 (6 nm) CPU Octa-cor",
+        "below": "Selfie camera Single 32 MP, f/2.2, (wide), 0.7µm Features HDR Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONAS",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, up to 1 major OS updates Chipset Mediatek Dimensity 6400 (6 nm) CPU Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (wide), ",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM, 128GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (wide), 1/1.95\", 0.8µm, PDAF 8 MP, f/2.2, 120˚ (ultrawide), 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 32 MP, ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 7000 mAh Charging 30W wired 6W reverse wi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.8, (wide), 1/1.95\", 0.8µm, PDAF 8 MP, f/2.2, 120˚ (ultrawide), 1.12µm Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 32 MP, f/2.2, (wide), 0.7µm Features HDR Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with ste",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 7000 mAh Charging 30W wired 6W reverse wired Misc Colors Impenetrable Gray, Nautical Blue, Fuchsia Red, Laurel Green Models XT2625-12 Price ₹ 18,899 Disclaimer. We can not guarantee that the information",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 32 MP, f/2.2, (wide), 0.7µm Features HDR Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONAS",
+        "below": "Battery Type 7000 mAh Charging 30W wired 6W reverse wired Misc Colors Impenetrable Gray, Nautical Blue, Fuchsia Red, Laurel Green Models XT2625-12 Price ₹ 18,899 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side",
+        "below": "Misc Colors Impenetrable Gray, Nautical Blue, Fuchsia Red, Laurel Green Models XT2625-12 Price ₹ 18,899 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 7000 mAh Charging 30W wired 6W reverse wi",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "9c2ba1cc8c79",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/motorola_moto_g77_power_5g-14772.php",
+      "retrieved_at": "2026-12-10T16:22:35+05:30",
+      "release_date_evidence": "Status Available. Released 2026, July 13"
+    },
+    "release_year": 2026,
+    "family_group": "motorola moto g77 power",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

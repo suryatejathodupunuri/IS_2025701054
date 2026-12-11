@@ -1,0 +1,381 @@
+{
+ "id": "test_038",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "ZEED Z-Pro",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "168 x 77.8 x 8.7 mm (6.61 x 3.06 x 0.34 in)",
+   "Weight": "208 g (7.34 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 500 nits (typ)",
+   "Size": "6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+   "Protection": "Oleophobic coating"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T8200 (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), 1/2.5\", AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "4K@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+   "Type": "Li-Po 6000 mAh",
+   "Charging": "18W wired, PD2.0"
+  },
+  "Misc": {
+   "Colors": "Black, Green, Blue, Pink",
+   "SAR": "1.19 W/kg (head) 1.44 W/kg (body)",
+   "Price": "About 340 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "ZEED Z-Pro",
+  "మోతాదు తేదీ": "2026-11-03",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G బ్యాండ్‌లు": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన తేదీ": "2026, నవంబర్ 03",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, నవంబర్ 03 తేదీన విడుదలైంది"
+  },
+  "Body": {
+   "Dimensions": "168 x 77.8 x 8.7 mm (6.61 x 3.06 x 0.34 in)",
+   "Weight": "208 g (7.34 oz)",
+   "Build": "ముందు భాగం గ్లాస్, వెనుక భాగం ప్లాస్టిక్, ఫ్రేమ్ ప్లాస్టిక్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 500 nits (typ)",
+   "Size": "6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+   "Protection": "Oleophobic coating"
+  },
+  "ప్లాట్‌ఫారం": {
+   "ఆపరేటింగ్ సిస్టమ్": "Android 16",
+   "చిప్‌సెట్": "Unisoc T8200 (6 nm)",
+   "CPU": "ఆక్టా-కోర్ (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (అంశాత్మక స్లాట్)",
+   "అంతర్గతం": "128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "50 MP, f/1.8, (వైడ్), 1/2.5\", AF",
+   "విశేషాలు": "LED ఫ్లాష్, HDR, పానోరామా",
+   "వీడియో": "4K@30fps, 1080p@30fps"
+  },
+  "స్వీఫ్ కెమెరా": {
+   "ఒక్కటి": "8 MP, f/2.0, (వైడ్), 1/4.0\"",
+   "లక్షణాలు": "HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "సంభాషణలు": {
+   "వై-ఫై": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్, Wi-Fi Direct",
+   "బ్లూటూత్": "5.0, A2DP, LE",
+   "స్థానీయీకరణం": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "రేడియో": "FM రేడియో",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (వైపున ఉండేది), అక్సలెరోమీటర్, ప్రాక్సిమిటీ"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 6000 mAh",
+   "ఛార్జింగ్": "18W వైర్డ్, PD2.0"
+  },
+  "Misc": {
+   "Colors": "Black, Green, Blue, Pink",
+   "SAR": "1.19 W/kg (head) 1.44 W/kg (body)",
+   "Price": "About 340 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"ZEED Z-Pro\",\n \"మోతాదు తేదీ\": \"2026-11-03\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 205,
+    "total_tokens": 250,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.55
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43\",\n  \"5G బ్యాండ్‌లు\": \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 253,
+    "prompt_tokens": 386,
+    "total_tokens": 639,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.96
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన తేదీ\": \"2026, నవంబర్ 03\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, నవంబర్ 03 తేదీన విడుదలైంది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 221,
+    "total_tokens": 312,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.21
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"Body\": {\n  \"Dimensions\": \"168 x 77.8 x 8.7 mm (6.61 x 3.06 x 0.34 in)\",\n  \"Weight\": \"208 g (7.34 oz)\",\n  \"Build\": \"ముందు భాగం గ్లాస్, వెనుక భాగం ప్లాస్టిక్, ఫ్రేమ్ ప్లాస్టిక్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 124,
+    "prompt_tokens": 270,
+    "total_tokens": 394,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.28
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"IPS LCD, 120Hz, 500 nits (typ)\",\n  \"Size\": \"6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1600 pixels, 20:9 ratio (~260 ppi density)\",\n  \"Protection\": \"Oleophobic coating\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 282,
+    "total_tokens": 391,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.36
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారం\": {\n  \"ఆపరేటింగ్ సిస్టమ్\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Unisoc T8200 (6 nm)\",\n  \"CPU\": \"ఆక్టా-కోర్ (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 260,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.25
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (అంశాత్మక స్లాట్)\",\n  \"అంతర్గతం\": \"128GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 214,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.38
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"50 MP, f/1.8, (వైడ్), 1/2.5\\\", AF\",\n  \"విశేషాలు\": \"LED ఫ్లాష్, HDR, పానోరామా\",\n  \"వీడియో\": \"4K@30fps, 1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 250,
+    "total_tokens": 355,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.87
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"స్వీఫ్ కెమెరా\": {\n  \"ఒక్కటి\": \"8 MP, f/2.0, (వైడ్), 1/4.0\\\"\",\n  \"లక్షణాలు\": \"HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 235,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.2
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 206,
+    "total_tokens": 254,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.71
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణలు\": {\n  \"వై-ఫై\": \"Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్, Wi-Fi Direct\",\n  \"బ్లూటూత్\": \"5.0, A2DP, LE\",\n  \"స్థానీయీకరణం\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"FM రేడియో\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 153,
+    "prompt_tokens": 284,
+    "total_tokens": 437,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.79
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (వైపున ఉండేది), అక్సలెరోమీటర్, ప్రాక్సిమిటీ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 201,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.23
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 6000 mAh\",\n  \"ఛార్జింగ్\": \"18W వైర్డ్, PD2.0\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 217,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.36
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Black, Green, Blue, Pink\",\n  \"SAR\": \"1.19 W/kg (head) 1.44 W/kg (body)\",\n  \"Price\": \"About 340 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 237,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.15
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

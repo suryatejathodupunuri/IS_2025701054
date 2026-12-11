@@ -1,0 +1,234 @@
+{
+  "Mobile Name": "Oukitel C72",
+  "Release Date": "2026-06-22",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, March",
+    "Status": "Available. Released 2026, June"
+  },
+  "Body": {
+    "Dimensions": "170.7 x 79.6 x 9.5 mm (6.72 x 3.13 x 0.37 in)",
+    "Weight": "220 g (7.76 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 90Hz, 450 nits",
+    "Size": "6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio)",
+    "Resolution": "720 x 1640 pixels (~260 ppi density)",
+    "Protection": "Corning Gorilla Glass 5"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc T615 (12 nm)",
+    "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "128GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Single": "64 MP, (wide), 1/3.06\", AF",
+    "Features": "LED flash",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.2, (wide), 1/5.0\"",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Li-Po 5150 mAh",
+    "Charging": "18W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Gold, Purple, Orange"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, March Status Available. Released 2026, June Body Dimensions 170.7 x 79.6 x 9.5 mm (6.72 x 3.13 x 0.37 in) Weight 220 g (7.76 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz, 450 nits Size 6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio) Resolution 720 x 1640 pixels",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66 Speed HSPA, LTE",
+        "below": "Body Dimensions 170.7 x 79.6 x 9.5 mm (6.72 x 3.13 x 0.37 in) Weight 220 g (7.76 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz, 450 nits Size 6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio) Resolution 720 x 1640 pixels (~260 ppi density) Protection Corning Gorilla Glass 5 Rear display",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, March Status Available. Released 2026, June",
+        "below": "Display Type IPS LCD, 90Hz, 450 nits Size 6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio) Resolution 720 x 1640 pixels (~260 ppi density) Protection Corning Gorilla Glass 5 Rear display: IPS LCD, 1.81\", 240 x 284 pixels, 205 PPI, 450 nits Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, March Status Available. Released 2026, June Body Dim",
+        "below": "Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM UFS 2.2 Main Camera Single 64 MP, (wide), 1/3.06\", AF Features LED flash Video 1080p@30fps Selfie c",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 170.7 x 79.6 x 9.5 mm (6.72 x 3.13 x 0.37 in) Weight 220 g (7.76 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz, 450 nits Size 6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio) Resolution 720 x 1640 pixels (~260 ppi density) Protection Corning Gorilla Glass 5 Rear display",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM UFS 2.2 Main Camera Single 64 MP, (wide), 1/3.06\", AF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2, (wide), 1/5.0\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/a",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz, 450 nits Size 6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio) Resolution 720 x 1640 pixels (~260 ppi density) Protection Corning Gorilla Glass 5 Rear display: IPS LCD, 1.81\", 240 x 284 pixels, 205 PPI, 450 nits Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU ",
+        "below": "Main Camera Single 64 MP, (wide), 1/3.06\", AF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2, (wide), 1/5.0\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC N",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz, 450 nits Size 6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio) Resolution 720 x 1640 pixels (~260 ppi density) Protection Corning Gorilla Glass 5 Rear display: IPS LCD, 1.81\", 240 x 284 pixels, 205 PPI, 450 nits Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU ",
+        "below": "Selfie camera Single 8 MP, f/2.2, (wide), 1/5.0\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), acc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz, 450 nits Size 6.88 inches, 112.4 cm 2 (~82.7% screen-to-body ratio) Resolution 720 x 1640 pixels (~260 ppi density) Protection Corning Gorilla Glass 5 Rear display: IPS LCD, 1.81\", 240 x 284 pixels, 205 PPI, 450 nits Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5150 mAh Charging",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM UFS 2.2 Main Camera Single 64 MP, (wide), 1/3.06\", AF Features LED flash Video 1080p@30fps Selfie c",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5150 mAh Charging 18W wired Reverse wired Misc Colors",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 4GB RAM UFS 2.2 Main Camera Single 64 MP, (wide), 1/3.06\", AF Features LED flash Video 1080p@30fps Selfie c",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5150 mAh Charging 18W wired Reverse wired Misc Colors Black, Gold, Purple, Orange Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 64 MP, (wide), 1/3.06\", AF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2, (wide), 1/5.0\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC N",
+        "below": "Battery Type Li-Po 5150 mAh Charging 18W wired Reverse wired Misc Colors Black, Gold, Purple, Orange Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP, f/2.2, (wide), 1/5.0\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), acc",
+        "below": "Misc Colors Black, Gold, Purple, Orange Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5150 mAh Charging",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "3d09c6222954",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oukitel_c72-14759.php",
+      "retrieved_at": "2026-12-10T16:23:16+05:30",
+      "release_date_evidence": "Released 2026, June 22"
+    },
+    "release_year": 2026,
+    "family_group": "oukitel c72",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

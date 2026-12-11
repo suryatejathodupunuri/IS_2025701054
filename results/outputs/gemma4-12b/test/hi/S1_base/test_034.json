@@ -1,0 +1,175 @@
+{
+ "id": "test_034",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus Ace 7 Pro",
+  "Release Date": "2026-10-29",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 29",
+   "Status": "Available. Released 2026, October 29"
+  },
+  "Body": {
+   "Dimensions": "162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)",
+   "Weight": "218 g or 225 g (7.69 oz)",
+   "Build": "Glass front (Crystal Shield Glass), aluminum frame, glass back or glass-fiber reinforced plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+   "Size": "6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.4, 23mm (wide), 1/3\", 1.0µm",
+   "Features": "Panorama",
+   "Video": "1080p@30fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W wired, 44W/100W UFCS, 55W PPS, 18W PD/QC, 60% in 30 min Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "PMS110",
+   "Price": "About 650 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "OnePlus Ace 7 Pro",
+  "रिलीज़ की तारीख": "2026-10-29",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G बैंड": "1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, October 29",
+   "स्थिति": "उपलब्ध। 2026, October 29 को रिलीज़ किया गया"
+  },
+  "बॉडी": {
+   "आयाम": "162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)",
+   "वजन": "218 g या 225 g (7.69 oz)",
+   "बनावट": "ग्लास फ्रंट (Crystal Shield Glass), एल्युमीनियम फ्रेम, ग्लास बैक या ग्लास-फाइबर प्रबलित प्लास्टिक बैक",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+   "आकार": "6.78 inches, 112.4 cm 2 (~89.5% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1272 x 2772 pixels, 19.5:9 अनुपात (~450 ppi घनत्व)",
+   "सुरक्षा": "Crystal Shield Glass"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 17, ColorOS 17",
+   "चिपसेट": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "डुअल": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x ऑप्टिकल ज़ूम",
+   "विशेषताएं": "कलर स्पेक्ट्रम सेंसर, LED फ्लैश, HDR, पैनोरमा",
+   "वीडियो": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "16 MP, f/2.4, 23mm (wide), 1/3\", 1.0µm",
+   "विशेषताएं": "पैनोरमा",
+   "वीडियो": "1080p@30fps, gyro-EIS"
+  },
+  "ध्वनि": {
+   "लउडस्पीकर": "हाँ, स्टीरियो स्पीकर्स के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "पोजीशनिंग": "GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0"
+  },
+  "विशेषताएं": {
+   "सेंसर": "फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, जाइरो, प्रॉक्सिमिटी, कंपास"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 9000 mAh",
+   "चार्जिंग": "100W वायर्ड, 44W/100W UFCS, 55W PPS, 18W PD/QC, 30 मिनट में 60% बाईपास चार्जिंग"
+  },
+  "विविध": {
+   "रंग": "Black, White, Blue",
+   "मॉडल": "PMS110",
+   "कीमत": "लगभग 650 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"OnePlus Ace 7 Pro\",\n \"रिलीज़ की तारीख\": \"2026-10-29\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 2100\",\n  \"4G बैंड\": \"1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G बैंड\": \"1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, October 29\",\n  \"स्थिति\": \"उपलब्ध। 2026, October 29 को रिलीज़ किया गया\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)\",\n  \"वजन\": \"218 g या 225 g (7.69 oz)\",\n  \"बनावट\": \"ग्लास फ्रंट (Crystal Shield Glass), एल्युमीनियम फ्रेम, ग्लास बैक या ग्लास-फाइबर प्रबलित प्लास्टिक बैक\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)\",\n  \"आकार\": \"6.78 inches, 112.4 cm 2 (~89.5% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"1272 x 2772 pixels, 19.5:9 अनुपात (~450 ppi घनत्व)\",\n  \"सुरक्षा\": \"Crystal Shield Glass\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 17, ColorOS 17\",\n  \"चिपसेट\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"डुअल\": \"200 MP, f/1.8, 23mm (wide), 1/1.56\\\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x ऑप्टिकल ज़ूम\",\n  \"विशेषताएं\": \"कलर स्पेक्ट्रम सेंसर, LED फ्लैश, HDR, पैनोरमा\",\n  \"वीडियो\": \"8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"16 MP, f/2.4, 23mm (wide), 1/3\\\", 1.0µm\",\n  \"विशेषताएं\": \"पैनोरमा\",\n  \"वीडियो\": \"1080p@30fps, gyro-EIS\"\n },\n \"ध्वनि\": {\n  \"लउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर्स के साथ\",\n  \"3.5mm जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5\",\n  \"पोजीशनिंग\": \"GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)\",\n  \"NFC\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, जाइरो, प्रॉक्सिमिटी, कंपास\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion 9000 mAh\",\n  \"चार्जिंग\": \"100W वायर्ड, 44W/100W UFCS, 55W PPS, 18W PD/QC, 30 मिनट में 60% बाईपास चार्जिंग\"\n },\n \"विविध\": {\n  \"रंग\": \"Black, White, Blue\",\n  \"मॉडल\": \"PMS110\",\n  \"कीमत\": \"लगभग 650 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1441,
+    "prompt_tokens": 1510,
+    "total_tokens": 2951,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 68.53
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

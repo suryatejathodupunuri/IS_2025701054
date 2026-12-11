@@ -1,0 +1,252 @@
+{
+  "Mobile Name": "Oukitel WP66",
+  "Release Date": "2026-03-30",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 34, 38, 39, 40, 41, 48, 66, 71, 77, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, January 15",
+    "Status": "Available. Released 2026, March 30"
+  },
+  "Body": {
+    "Dimensions": "172.2 x 81 x 15.8 mm (6.78 x 3.19 x 0.62 in)",
+    "Weight": "359 g (12.66 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 450 nits",
+    "Size": "6.6 inches, 104.9 cm 2 (~75.2% screen-to-body ratio)",
+    "Resolution": "1080 x 2408 pixels, 20:9 ratio (~400 ppi density)",
+    "Protection": "Corning Gorilla Glass 5"
+  },
+  "Platform": {
+    "OS": "Android 15",
+    "Chipset": "Mediatek Dimensity 7025 (6 nm)",
+    "CPU": "Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "IMG BXM-8-256"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro)",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, f/2.2, (wide), 1/2.74\"",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.2, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS",
+    "NFC": "Yes",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Li-Po 11000 mAh",
+    "Charging": "33W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Orange",
+    "Price": "About 410 EUR"
+  },
+  "EU LABEL": {
+    "Energy": "Class A",
+    "Battery": "107:19h endurance, 1000 cycles",
+    "Free fall": "Class A (282 falls)",
+    "Repairability": "Class C"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, January 15 Status Available. Released 2026, March 30 Body Dimensions 172.2 x 81 x 15.8 mm (6.78 x 3.19 x 0.62 in) Weight 359 g (12.66 oz) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Drop resista",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71 5G bands 1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 34, 38, 39, 40, 41, 48, 66, 7",
+        "below": "Body Dimensions 172.2 x 81 x 15.8 mm (6.78 x 3.19 x 0.62 in) Weight 359 g (12.66 oz) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Drop resistant up to 1.5m MIL-STD-810H compliant Display Type IPS LCD, 120Hz, 450 nits S",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71 5G bands 1, 2, 3, 5, 7, 8, 12, 20, 25, 28, 34, 38, 39, 40, 41, 48, 66, 7",
+        "below": "Display Type IPS LCD, 120Hz, 450 nits Size 6.6 inches, 104.9 cm 2 (~75.2% screen-to-body ratio) Resolution 1080 x 2408 pixels, 20:9 ratio (~400 ppi density) Protection Corning Gorilla Glass 5 Rear display: IPS LCD, 1.81\", 240 x 284 pixels, 205 PPI, 450 nits Platform OS Android 15 Chipset Mediatek Di",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, January 15 Status Available. Released 2026, March 30 Body Dimensions 172.2 x 81 x 15.8 mm (6.78 x 3.19 x 0.62 in) Weight 359 g (12.66 oz) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Drop resista",
+        "below": "Platform OS Android 15 Chipset Mediatek Dimensity 7025 (6 nm) CPU Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU IMG BXM-8-256 Memory Card slot microSDXC (uses shared SIM slot) Internal 256GB 12GB RAM Main Camera Dual 108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro) Features LED flash, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 172.2 x 81 x 15.8 mm (6.78 x 3.19 x 0.62 in) Weight 359 g (12.66 oz) SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Drop resistant up to 1.5m MIL-STD-810H compliant Display Type IPS LCD, 120Hz, 450 nits S",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 256GB 12GB RAM Main Camera Dual 108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro) Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.2, (wide), 1/2.74\" Video 1080p@30fps Sound Loudspeaker Yes 3.5m",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 450 nits Size 6.6 inches, 104.9 cm 2 (~75.2% screen-to-body ratio) Resolution 1080 x 2408 pixels, 20:9 ratio (~400 ppi density) Protection Corning Gorilla Glass 5 Rear display: IPS LCD, 1.81\", 240 x 284 pixels, 205 PPI, 450 nits Platform OS Android 15 Chipset Mediatek Di",
+        "below": "Main Camera Dual 108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro) Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.2, (wide), 1/2.74\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2D",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 450 nits Size 6.6 inches, 104.9 cm 2 (~75.2% screen-to-body ratio) Resolution 1080 x 2408 pixels, 20:9 ratio (~400 ppi density) Protection Corning Gorilla Glass 5 Rear display: IPS LCD, 1.81\", 240 x 284 pixels, 205 PPI, 450 nits Platform OS Android 15 Chipset Mediatek Di",
+        "below": "Selfie camera Single 32 MP, f/2.2, (wide), 1/2.74\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-moun",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15 Chipset Mediatek Dimensity 7025 (6 nm) CPU Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU IMG BXM-8-256 Memory Card slot microSDXC (uses shared SIM slot) Internal 256GB 12GB RAM Main Camera Dual 108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro) Features LED flash, ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 1100",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15 Chipset Mediatek Dimensity 7025 (6 nm) CPU Octa-core (2x2.5 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU IMG BXM-8-256 Memory Card slot microSDXC (uses shared SIM slot) Internal 256GB 12GB RAM Main Camera Dual 108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro) Features LED flash, ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 11000 mAh Charging 33W wired Reverse wir",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 256GB 12GB RAM Main Camera Dual 108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro) Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.2, (wide), 1/2.74\" Video 1080p@30fps Sound Loudspeaker Yes 3.5m",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 11000 mAh Charging 33W wired Reverse wired Misc Colors Black, Orange Price About 410 EUR EU LABEL Energy Class A Battery 107:19h endurance, 1000 cycles Free fall Class A (282 falls) Repairability ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 108 MP, f/1.9, (wide), 1/1.8\", PDAF 2 MP (macro) Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.2, (wide), 1/2.74\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2D",
+        "below": "Battery Type Li-Po 11000 mAh Charging 33W wired Reverse wired Misc Colors Black, Orange Price About 410 EUR EU LABEL Energy Class A Battery 107:19h endurance, 1000 cycles Free fall Class A (282 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% co",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 32 MP, f/2.2, (wide), 1/2.74\" Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-moun",
+        "below": "Misc Colors Black, Orange Price About 410 EUR EU LABEL Energy Class A Battery 107:19h endurance, 1000 cycles Free fall Class A (282 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel WP66 - user",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 11000 mAh Charging 33W wired Reverse wir",
+        "below": "EU LABEL Energy Class A Battery 107:19h endurance, 1000 cycles Free fall Class A (282 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel WP66 - user opinions and reviews D DaBestOne 0@Y 21 Jun 2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 11000 mAh Charging 33W wired Reverse wir",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel WP66 - user opinions and reviews D DaBestOne 0@Y 21 Jun 2026 \"Exynos is bad\" in the big 2026 Reply p prussia L1q 19 Jun 2026 samsung's rugged phone use snapdragon's chipset",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "8d621adba451",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oukitel_wp66_5g-14730.php",
+      "retrieved_at": "2026-12-10T16:24:41+05:30",
+      "release_date_evidence": "Status Available. Released 2026, March 30"
+    },
+    "release_year": 2026,
+    "family_group": "oukitel wp66",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

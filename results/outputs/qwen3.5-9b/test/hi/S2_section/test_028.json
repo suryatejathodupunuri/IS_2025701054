@@ -1,0 +1,319 @@
+{
+ "id": "test_028",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "Speed": "No",
+   "GPRS": "No",
+   "EDGE": "No"
+  },
+  "Launch": {
+   "Announced": "2026, September 02",
+   "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, aluminum frame, plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "Unspecified"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "Battery": {
+   "Charging": "5W wireless"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Models": "RIV-B10, RIV-B12"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Huawei Watch D3",
+  "रिलीज तारीख": "2026-09-23",
+  "जाल": {
+   "तकनीक": "कोई सेलुलर कनेक्टिविटी नहीं",
+   "2G बैंड": "अनुपलब्ध",
+   "3G बैंड": "अनुपलब्ध",
+   "4G बैंड": "अनुपलब्ध",
+   "गति": "नहीं",
+   "GPRS": "नहीं",
+   "EDGE": "नहीं"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, सितंबर 02",
+   "स्थिति": "उपलब्ध। 2026, सितंबर 23 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "46.5 x 41 x 11.3 मिमी (1.83 x 1.61 x 0.44 इंच)",
+   "वजन": "40 ग्राम (1.41 औंस)",
+   "निर्माण": "ग्लास फ्रंट, एल्युमीनियम फ्रेम, प्लास्टिक बैक",
+   "SIM": "नहीं"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "HarmonyOS"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "अनिर्दिष्ट"
+  },
+  "ध्वनि": {
+   "लूडस्पीकर": "हाँ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "नहीं",
+   "Bluetooth": "6.0, A2DP, LE",
+   "स्थिति निर्धारण": "GPS",
+   "NFC": "हाँ (बाजार/क्षेत्र पर निर्भर)",
+   "रेडियो": "नहीं",
+   "USB": "नहीं"
+  },
+  "विशेषताएं": {
+   "संवेदक": "एक्सेलेरोमीटर, जिरॉ, कंपास, हृदय गति, SpO2, थर्मामीटर (त्वचा का तापमान), डिफरेंशियल प्रेशर सेंसर, बैरोमीटर"
+  },
+  "बैटरी": {
+   "चार्जिंग": "5W वायरलेस"
+  },
+  "अन्य": {
+   "रंग": "काला, सोना",
+   "मॉडल": "RIV-B10, RIV-B12"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Huawei Watch D3\",\n \"रिलीज तारीख\": \"2026-09-23\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 202,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.48
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"जाल\": {\n  \"तकनीक\": \"कोई सेलुलर कनेक्टिविटी नहीं\",\n  \"2G बैंड\": \"अनुपलब्ध\",\n  \"3G बैंड\": \"अनुपलब्ध\",\n  \"4G बैंड\": \"अनुपलब्ध\",\n  \"गति\": \"नहीं\",\n  \"GPRS\": \"नहीं\",\n  \"EDGE\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 248,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.59
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"2026, सितंबर 02\",\n  \"स्थिति\": \"उपलब्ध। 2026, सितंबर 23 को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 217,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.0
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"46.5 x 41 x 11.3 मिमी (1.83 x 1.61 x 0.44 इंच)\",\n  \"वजन\": \"40 ग्राम (1.41 औंस)\",\n  \"निर्माण\": \"ग्लास फ्रंट, एल्युमीनियम फ्रेम, प्लास्टिक बैक\",\n  \"SIM\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 119,
+    "prompt_tokens": 259,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.3
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"AMOLED, 3000 nits (peak)\",\n  \"Size\": \"1.92 inches\",\n  \"Resolution\": \"480 x 408 pixels (~328 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 234,
+    "total_tokens": 299,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.07
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"HarmonyOS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 190,
+    "total_tokens": 223,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.11
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"अनिर्दिष्ट\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 198,
+    "total_tokens": 241,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.72
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लूडस्पीकर\": \"हाँ\",\n  \"3.5mm जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 202,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.37
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"नहीं\",\n  \"Bluetooth\": \"6.0, A2DP, LE\",\n  \"स्थिति निर्धारण\": \"GPS\",\n  \"NFC\": \"हाँ (बाजार/क्षेत्र पर निर्भर)\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 245,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.36
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"एक्सेलेरोमीटर, जिरॉ, कंपास, हृदय गति, SpO2, थर्मामीटर (त्वचा का तापमान), डिफरेंशियल प्रेशर सेंसर, बैरोमीटर\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 213,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.03
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"चार्जिंग\": \"5W वायरलेस\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 191,
+    "total_tokens": 221,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.15
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"अन्य\": {\n  \"रंग\": \"काला, सोना\",\n  \"मॉडल\": \"RIV-B10, RIV-B12\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 208,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.78
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

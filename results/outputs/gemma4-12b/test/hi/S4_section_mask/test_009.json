@@ -1,0 +1,383 @@
+{
+ "id": "test_009",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus",
+  "Release Date": "2026-07-28",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, July 28",
+   "Status": "Available. Released 2026, July 28"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "216.5 g (7.65 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Gold",
+   "Models": "MRK-NX1",
+   "Price": "About 220 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor X7e Plus",
+  "रिलीज़ की तारीख": "2026-07-28",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, जुलाई 28",
+   "स्थिति": "उपलब्ध। रिलीज़ किया गया 2026, जुलाई 28"
+  },
+  "बॉडी": {
+   "आयाम": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "वजन": "216.5 g (7.65 oz)",
+   "बनावट": "ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "आकार": "6.87 inches, 114.3 cm 2 (~86.5% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "720 x 1592 पिक्सल (~254 ppi डेंसिटी)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, MagicOS 10",
+   "चिपसेट": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "डुअल": "50 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "विशेषताएं": "LED flash, panorama, HDR",
+   "वीडियो": "1080p@30fps"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "5 MP, f/2.2, (wide)",
+   "वीडियो": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, स्टीरियो स्पीकर्स के साथ",
+   "3.5mm jack": "नहीं"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "Positioning": "स्थिति निर्धारण",
+   "NFC": "हाँ (बाज़ार/क्षेत्र पर निर्भर)",
+   "Radio": "रेडियो",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Po 8100 mAh",
+   "चार्जिंग": "45W वायर्ड 7.5W रिवर्स वायर्ड"
+  },
+  "विविध": {
+   "रंग": "Black, Silver, Gold",
+   "मॉडल": "MRK-NX1",
+   "कीमत": "लगभग 220 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "```json\n{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\"\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 231,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.12
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 300,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 295
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.57
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T12]], जुलाई [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ किया गया [[T14]], जुलाई [[T15]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 256,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.62
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"बनावट\": \"ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 271,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.16
+  },
+  {
+   "unit": "Display",
+   "content": "```json\n{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T20]]\",\n  \"आकार\": \"[[T21]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T22]] पिक्सल ([[T23]] डेंसिटी)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 265,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.31
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"प्लेटफ़ॉर्म\": {\n  \"[[T24]]\": \"[[T25]]\",\n  \"चिपसेट\": \"[[T26]] Gen [[T27]]\",\n  \"[[T28]]\": \"Octa-core ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 287,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.92
+  },
+  {
+   "unit": "Memory",
+   "content": "```json\n{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"[[T32]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 237,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.23
+  },
+  {
+   "unit": "Main Camera",
+   "content": "```json\n{\n \"मुख्य कैमरा\": {\n  \"डुअल\": \"[[T33]], (wide), [[T34]] Auxiliary Lens\",\n  \"विशेषताएं\": \"[[T35]] flash, panorama, [[T36]]\",\n  \"वीडियो\": \"[[T37]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 272,
+    "total_tokens": 346,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.14
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"[[T38]], (wide)\",\n  \"वीडियो\": \"[[T39]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 244,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.42
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, स्टीरियो स्पीकर्स के साथ\",\n  \"[[T40]] jack\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 243,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.32
+  },
+  {
+   "unit": "Comms",
+   "content": "```json\n{\n \"Comms\": {\n  \"[[T41]]\": \"[[T42]] a/b/g/n/ac, dual-band, [[T43]] Direct\",\n  \"[[T44]]\": \"[[T45]]\",\n  \"Positioning\": \"स्थिति निर्धारण\",\n  \"[[T47]]\": \"हाँ (बाज़ार/क्षेत्र पर निर्भर)\",\n  \"Radio\": \"रेडियो\",\n  \"[[T48]]\": \"[[T49]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 123,
+    "prompt_tokens": 324,
+    "total_tokens": 447,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.39
+  },
+  {
+   "unit": "Features",
+   "content": "```json\n{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Fingerprint (side-mounted), accelerometer, proximity\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 234,
+    "total_tokens": 271,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.57
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Po [[T50]]\",\n  \"चार्जिंग\": \"[[T51]] वायर्ड [[T52]] रिवर्स वायर्ड\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 251,
+    "total_tokens": 308,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.6
+  },
+  {
+   "unit": "Misc",
+   "content": "```json\n{\n \"विविध\": {\n  \"रंग\": \"Black, Silver, Gold\",\n  \"मॉडल\": \"[[T53]]\",\n  \"कीमत\": \"लगभग [[T54]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 253,
+    "total_tokens": 311,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.53
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 55,
+  "restored": 54,
+  "missing": 1,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

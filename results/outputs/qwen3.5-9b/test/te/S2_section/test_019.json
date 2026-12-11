@@ -1,0 +1,437 @@
+{
+ "id": "test_019",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Google Pixel 11 Pro XL",
+  "Release Date": "2026-08-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International",
+   "5G bands": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 20"
+  },
+  "Body": {
+   "Dimensions": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+   "Weight": "226 g (7.97 oz)",
+   "Build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+   "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 at a time; USA)"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+   "Size": "6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)",
+   "Resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+   "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "Platform": {
+   "OS": "Android 17, up to 7 major OS updates",
+   "Chipset": "Google Tensor G6 (3 nm)",
+   "CPU": "7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+   "GPU": "IMG CXTP-48-1536"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+   "Features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+   "Video": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+  },
+  "Selfie camera": {
+   "Single": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD",
+   "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5115 mAh",
+   "Charging": "45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Canyon, Olive, Fog, Obsidian",
+   "Models": "G4HCD, GBC0H",
+   "Price": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+   "Display": "2333 nits max brightness (measured)",
+   "Loudspeaker": "-25.0 LUFS (Very good)",
+   "Battery": "Active use score 16:45h"
+  },
+  "EU LABEL": {
+   "Energy": "Class B",
+   "Battery": "50:10h endurance, 1000 cycles",
+   "Free fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Google Pixel 11 Pro XL",
+  "మోతాదు తేదీ": "2026-08-20",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - అంతర్జాతీయ",
+   "5G బ్యాండ్‌లు": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - అంతర్జాతీయ",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన తేదీ": "2026, ఆగస్టు 12",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టు 20న విడుదలైంది"
+  },
+  "Body": {
+   "Dimensions": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+   "Weight": "226 g (7.97 oz)",
+   "Build": "ముందు భాగం గాజు (Gorilla Glass Victus 2), వెనుక భాగం గాజు (Gorilla Glass Victus 2), అల్యూమినియం ఫ్రేమ్",
+   "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 లేదా అంతకంటే ఎక్కువ, ఒకేసారి గరిష్టంగా 2; USA)"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+   "Size": "6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)",
+   "Resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+   "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "ఆపరేటింగ్ సిస్టమ్": "Android 17, గరిష్టంగా 7 మెజర్ ఆపరేటింగ్ సిస్టమ్ అప్డేట్లు",
+   "చిప్‌సెట్": "Google Tensor G6 (3 nm)",
+   "CPU": "7-కోర్ (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+   "GPU": "IMG CXTP-48-1536"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గతం": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "త్రైపుల్": "50 MP, f/1.7, 24mm (వైడ్), 1/1.3\", 1.2µm, డ్యూయల్ పిక్సెల్ PDAF, OIS 48 MP, f/2.8, 105mm (పెరిస్కోప్ టెలిఫోటో), 1/1.95\", 0.8µm, బహుదిశా PDAF, OIS, 5x ఆప్టికల్ జూమ్ 48 MP, f/1.7, 12mm, 123˚ (అల్ట్రావైడ్), 1/2.51\", 0.7µm, బహుదిశా PDAF",
+   "ఫీచర్స్": "మల్టీ-జోన్ లేజర్ AF, LED ఫ్లాష్, పిక్సెల్ షిఫ్ట్, అల్ట్రా-HDR, పానోరామా, బెస్ట్ టేక్, జూమ్ ఎన్హాన్స్",
+   "వీడియో": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; జైరో-EIS, OIS, 10-bit HDR"
+  },
+  "Selfie camera": {
+   "Single": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టీరియో స్పీకర్‌లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంభాషణలు": {
+   "వై-ఫై": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, త్రి-బ్యాండ్",
+   "బ్లూటూత్": "6.0, A2DP, LE, aptX HD",
+   "స్థాన నిర్ధారణ": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 3.2"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, అల్ట్రాసానిక్), అక్సలెరోమీటర్, జైరో, ప్రాక్సిమిటీ, కాంప్యాస్, బారోమీటర్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 5115 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్, PD3.0, PPS, 30 నిమిషాల్లో 75%, 25W వైర్‌లెస్ (మ్యాగ్నెటిక్), Qi2.2 రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "Misc": {
+   "Colors": "కానియన్, ఒలివ్, ఫాగ్, ఒబ్సిడియన్",
+   "Models": "G4HCD, GBC0H",
+   "Price": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "నా పరీక్షలు": {
+   "ప్రదర్శనం": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+   "దృశ్యం": "2333 నైట్స్ గరిష్ట ప్రకాశం (పరిశీలించబడినది)",
+   "లౌడ్‌స్పీకర్": "-25.0 LUFS (చాలా మంచిది)",
+   "బ్యాటరీ": "సక్రియ ఉపయోగం స్కోర్ 16:45 గంటలు"
+  },
+  "యూరోపియన్ లేబుల్": {
+   "శక్తి": "క్లాస్ B",
+   "బ్యాటరీ": "50:10h నిరంతరత, 1000 చక్రాలు",
+   "స్వేచ్ఛా పతనం": "క్లాస్ A (270 పతనాలు)",
+   "రిపేర్ చేయగల సామర్థ్యం": "క్లాస్ B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"Google Pixel 11 Pro XL\",\n \"మోతాదు తేదీ\": \"2026-08-20\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 208,
+    "total_tokens": 256,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.25
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - అంతర్జాతీయ\",\n  \"5G బ్యాండ్‌లు\": \"1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - అంతర్జాతీయ\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 400,
+    "prompt_tokens": 519,
+    "total_tokens": 919,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 11.65
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన తేదీ\": \"2026, ఆగస్టు 12\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టు 20న విడుదలైంది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 221,
+    "total_tokens": 306,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.48
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"Body\": {\n  \"Dimensions\": \"162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)\",\n  \"Weight\": \"226 g (7.97 oz)\",\n  \"Build\": \"ముందు భాగం గాజు (Gorilla Glass Victus 2), వెనుక భాగం గాజు (Gorilla Glass Victus 2), అల్యూమినియం ఫ్రేమ్\",\n  \"SIM\": \"· Nano-SIM + eSIM · eSIM + eSIM (8 లేదా అంతకంటే ఎక్కువ, ఒకేసారి గరిష్టంగా 2; USA)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 180,
+    "prompt_tokens": 309,
+    "total_tokens": 489,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.0
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)\",\n  \"Size\": \"6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)\",\n  \"Resolution\": \"1344 x 2992 pixels, 20:9 ratio (~486 ppi density)\",\n  \"Protection\": \"Corning Gorilla Glass Victus 2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 131,
+    "prompt_tokens": 304,
+    "total_tokens": 435,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.15
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫామ్\": {\n  \"ఆపరేటింగ్ సిస్టమ్\": \"Android 17, గరిష్టంగా 7 మెజర్ ఆపరేటింగ్ సిస్టమ్ అప్డేట్లు\",\n  \"చిప్‌సెట్\": \"Google Tensor G6 (3 nm)\",\n  \"CPU\": \"7-కోర్ (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)\",\n  \"GPU\": \"IMG CXTP-48-1536\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 153,
+    "prompt_tokens": 282,
+    "total_tokens": 435,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.11
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గతం\": \"256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 229,
+    "total_tokens": 299,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.14
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"త్రైపుల్\": \"50 MP, f/1.7, 24mm (వైడ్), 1/1.3\\\", 1.2µm, డ్యూయల్ పిక్సెల్ PDAF, OIS 48 MP, f/2.8, 105mm (పెరిస్కోప్ టెలిఫోటో), 1/1.95\\\", 0.8µm, బహుదిశా PDAF, OIS, 5x ఆప్టికల్ జూమ్ 48 MP, f/1.7, 12mm, 123˚ (అల్ట్రావైడ్), 1/2.51\\\", 0.7µm, బహుదిశా PDAF\",\n  \"ఫీచర్స్\": \"మల్టీ-జోన్ లేజర్ AF, LED ఫ్లాష్, పిక్సెల్ షిఫ్ట్, అల్ట్రా-HDR, పానోరామా, బెస్ట్ టేక్, జూమ్ ఎన్హాన్స్\",\n  \"వీడియో\": \"8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; జైరో-EIS, OIS, 10-bit HDR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 358,
+    "prompt_tokens": 431,
+    "total_tokens": 789,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 11.53
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF\",\n  \"Features\": \"HDR, panorama\",\n  \"Video\": \"4K@30/60fps, 1080p@30/60fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 272,
+    "total_tokens": 371,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.07
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో\",\n  \"3.5mm జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 210,
+    "total_tokens": 271,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.05
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణలు\": {\n  \"వై-ఫై\": \"Wi-Fi 802.11 a/b/g/n/ac/6e/7, త్రి-బ్యాండ్\",\n  \"బ్లూటూత్\": \"6.0, A2DP, LE, aptX HD\",\n  \"స్థాన నిర్ధారణ\": \"GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 3.2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 159,
+    "prompt_tokens": 298,
+    "total_tokens": 457,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.99
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, అల్ట్రాసానిక్), అక్సలెరోమీటర్, జైరో, ప్రాక్సిమిటీ, కాంప్యాస్, బారోమీటర్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 211,
+    "total_tokens": 304,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.37
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion 5115 mAh\",\n  \"ఛార్జింగ్\": \"45W వైర్డ్, PD3.0, PPS, 30 నిమిషాల్లో 75%, 25W వైర్‌లెస్ (మ్యాగ్నెటిక్), Qi2.2 రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 248,
+    "total_tokens": 370,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.35
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"కానియన్, ఒలివ్, ఫాగ్, ఒబ్సిడియన్\",\n  \"Models\": \"G4HCD, GBC0H\",\n  \"Price\": \"₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 262,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.23
+  },
+  {
+   "unit": "Our Tests",
+   "content": "{\n \"నా పరీక్షలు\": {\n  \"ప్రదర్శనం\": \"AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)\",\n  \"దృశ్యం\": \"2333 నైట్స్ గరిష్ట ప్రకాశం (పరిశీలించబడినది)\",\n  \"లౌడ్‌స్పీకర్\": \"-25.0 LUFS (చాలా మంచిది)\",\n  \"బ్యాటరీ\": \"సక్రియ ఉపయోగం స్కోర్ 16:45 గంటలు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 198,
+    "prompt_tokens": 311,
+    "total_tokens": 509,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 9.16
+  },
+  {
+   "unit": "EU LABEL",
+   "content": "{\n \"యూరోపియన్ లేబుల్\": {\n  \"శక్తి\": \"క్లాస్ B\",\n  \"బ్యాటరీ\": \"50:10h నిరంతరత, 1000 చక్రాలు\",\n  \"స్వేచ్ఛా పతనం\": \"క్లాస్ A (270 పతనాలు)\",\n  \"రిపేర్ చేయగల సామర్థ్యం\": \"క్లాస్ B\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 240,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.69
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

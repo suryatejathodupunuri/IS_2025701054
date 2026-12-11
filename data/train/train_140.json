@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "vivo iQOO Pad Ultra",
+  "Release Date": "2026-10-05",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, September 29",
+    "Status": "Available. Released 2026, October 05"
+  },
+  "Body": {
+    "Dimensions": "197.4 x 126.3 x 5.7 mm (7.77 x 4.97 x 0.22 in)",
+    "Weight": "298 g (10.51 oz)",
+    "Build": "Glass front, aluminum back, aluminum frame",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 165Hz, HDR10+, 1600 nits (HBM), 4500 nits (peak)",
+    "Size": "8.8 inches, 224.5 cm 2 (~90.1% screen-to-body ratio)",
+    "Resolution": "1440 x 2304 pixels, 16:10 ratio (~309 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, OriginOS 7 HD",
+    "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+    "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+    "GPU": "Adreno 850"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP",
+    "Video": "4K, 1080p"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2 Gen2, OTG, video output"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, proximity (accessories only)"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 9020 mAh",
+    "Charging": "66W wired, PD 5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Silver",
+    "Models": "iPA2691",
+    "Price": "About 860 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 29 Status Available. Released 2026, October 05 Body Dimensions 197.4 x 126.3 x 5.7 mm (7.77 x 4.97 x 0.22 in) Weight 298 g (10.51 oz) Build Glass front, aluminum back, aluminum frame SIM No Built-in bi-directional cooling fan Display Type AMOLED, 1B colors, 165Hz, HD",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 197.4 x 126.3 x 5.7 mm (7.77 x 4.97 x 0.22 in) Weight 298 g (10.51 oz) Build Glass front, aluminum back, aluminum frame SIM No Built-in bi-directional cooling fan Display Type AMOLED, 1B colors, 165Hz, HDR10+, 1600 nits (HBM), 4500 nits (peak) Size 8.8 inches, 224.5 cm 2 (~90.1% scre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, September 29 Status Available. Released 2026, October 05",
+        "below": "Display Type AMOLED, 1B colors, 165Hz, HDR10+, 1600 nits (HBM), 4500 nits (peak) Size 8.8 inches, 224.5 cm 2 (~90.1% screen-to-body ratio) Resolution 1440 x 2304 pixels, 16:10 ratio (~309 ppi density) Platform OS Android 17, OriginOS 7 HD Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 n",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, September 29 Status Available. Released 2026, October 05 Body Dimensions 197.4 x 126.3 x 5.7 mm (7.77 x 4.97 x 0.22 in) Weight 298 g (10.51 oz) Build Glass front, aluminum back, ",
+        "below": "Platform OS Android 17, OriginOS 7 HD Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm) CPU Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance) GPU Adreno 850 Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Ma",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 197.4 x 126.3 x 5.7 mm (7.77 x 4.97 x 0.22 in) Weight 298 g (10.51 oz) Build Glass front, aluminum back, aluminum frame SIM No Built-in bi-directional cooling fan Display Type AMOLED, 1B colors, 165Hz, HDR10+, 1600 nits (HBM), 4500 nits (peak) Size 8.8 inches, 224.5 cm 2 (~90.1% scre",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Single 13 MP Video 4K, 1080p Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 165Hz, HDR10+, 1600 nits (HBM), 4500 nits (peak) Size 8.8 inches, 224.5 cm 2 (~90.1% screen-to-body ratio) Resolution 1440 x 2304 pixels, 16:10 ratio (~309 ppi density) Platform OS Android 17, OriginOS 7 HD Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 n",
+        "below": "Main Camera Single 13 MP Video 4K, 1080p Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2 Gen2, OTG, video output Features ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 165Hz, HDR10+, 1600 nits (HBM), 4500 nits (peak) Size 8.8 inches, 224.5 cm 2 (~90.1% screen-to-body ratio) Resolution 1440 x 2304 pixels, 16:10 ratio (~309 ppi density) Platform OS Android 17, OriginOS 7 HD Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 n",
+        "below": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2 Gen2, OTG, video output Features Sensors Accelerometer, gyro, proximity (a",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, OriginOS 7 HD Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm) CPU Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance) GPU Adreno 850 Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Ma",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2 Gen2, OTG, video output Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Si/C Li-Ion 90",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, OriginOS 7 HD Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm) CPU Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance) GPU Adreno 850 Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Ma",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2 Gen2, OTG, video output Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Si/C Li-Ion 9020 mAh Charging 66W wired, PD 5W reverse wired Misc Colors",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, OriginOS 7 HD Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm) CPU Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance) GPU Adreno 850 Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Ma",
+        "below": "Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Si/C Li-Ion 9020 mAh Charging 66W wired, PD 5W reverse wired Misc Colors Black, Silver Models iPA2691 Price About 860 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pict",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Single 13 MP Video 4K, 1080p Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth",
+        "below": "Battery Type Si/C Li-Ion 9020 mAh Charging 66W wired, PD 5W reverse wired Misc Colors Black, Silver Models iPA2691 Price About 860 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions vivo iQOO Pad Ultra - user opinions and revie",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2 Gen2, OTG, video output Features Sensors Accelerometer, gyro, proximity (a",
+        "below": "Misc Colors Black, Silver Models iPA2691 Price About 860 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions vivo iQOO Pad Ultra - user opinions and reviews C Catman99 KSA 28 Nov 2026 It looks good but it's so phenomenally expen",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2 Gen2, OTG, video output Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Si/C Li-Ion 90",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions vivo iQOO Pad Ultra - user opinions and reviews C Catman99 KSA 28 Nov 2026 It looks good but it's so phenomenally expensive......almost twice as much as the new iPad Mini Reply L L",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "3c3eaae276d6",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/vivo_iqoo_pad_ultra-14978.php",
+      "retrieved_at": "2026-12-10T16:12:49+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 05"
+    },
+    "release_year": 2026,
+    "family_group": "vivo iqoo pad",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

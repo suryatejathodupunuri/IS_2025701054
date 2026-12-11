@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "vivo Y600",
+  "Release Date": "2026-10-30",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, October 26",
+    "Status": "Available. Released 2026, October 30"
+  },
+  "Body": {
+    "Dimensions": "163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in)",
+    "Weight": "224 g (7.90 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM)",
+    "Size": "6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio)",
+    "Resolution": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)",
+    "Protection": "Schott glass"
+  },
+  "Platform": {
+    "OS": "Android 16, OriginOS 6",
+    "Chipset": "Mediatek Dimensity 7300e (6 nm)",
+    "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G610"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, f/1.8, (wide), 1/2.93\", PDAF",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.1, (wide)",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+    "Bluetooth": "5.4, A2DP, LE, aptX HD",
+    "Positioning": "GPS, GALILEO, GLONASS, QZSS, BDS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 10000 mAh",
+    "Charging": "44W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "White, Blue, Black",
+    "Models": "V2626, V2607A",
+    "Price": "About 270 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 26 Status Available. Released 2026, October 30 Body Dimensions 163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in) Weight 224 g (7.90 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in) Weight 224 g (7.90 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 20 min) Drop resistant up to 1.2m MIL-STD-810H com",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, October 26 Status Available. Released 2026, October 30",
+        "below": "Display Type AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM) Size 6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio) Resolution 1260 x 2800 pixels, 20:9 ratio (~450 ppi density) Protection Schott glass Platform OS Android 16, OriginOS 6 Chipset Mediatek Dimensity 7300e (6 nm) CPU Oct",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in) Weight 224 g (7.90 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 20 min) Drop resistant up to 1.2m MIL-STD-810H com",
+        "below": "Platform OS Android 16, OriginOS 6 Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 3.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.93\", PDAF ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in) Weight 224 g (7.90 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 20 min) Drop resistant up to 1.2m MIL-STD-810H com",
+        "below": "Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 3.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.93\", PDAF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo spe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM) Size 6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio) Resolution 1260 x 2800 pixels, 20:9 ratio (~450 ppi density) Protection Schott glass Platform OS Android 16, OriginOS 6 Chipset Mediatek Dimensity 7300e (6 nm) CPU Oct",
+        "below": "Main Camera Single 50 MP, f/1.8, (wide), 1/2.93\", PDAF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, apt",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM) Size 6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio) Resolution 1260 x 2800 pixels, 20:9 ratio (~450 ppi density) Protection Schott glass Platform OS Android 16, OriginOS 6 Chipset Mediatek Dimensity 7300e (6 nm) CPU Oct",
+        "below": "Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, OriginOS 6 Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 3.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.93\", PDAF ",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), ac",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, OriginOS 6 Chipset Mediatek Dimensity 7300e (6 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 3.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.93\", PDAF ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, proximity, compass Battery Type Si/C Li-Ion 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 3.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.93\", PDAF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo spe",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, proximity, compass Battery Type Si/C Li-Ion 10000 mAh Charging 44W wired Reverse wired Misc Colors White, Blue, Black Models V2626, V2607A Price About 270 EUR Disclaimer. We can not guarantee that the information on this page is 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 50 MP, f/1.8, (wide), 1/2.93\", PDAF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, apt",
+        "below": "Battery Type Si/C Li-Ion 10000 mAh Charging 44W wired Reverse wired Misc Colors White, Blue, Black Models V2626, V2607A Price About 270 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), ac",
+        "below": "Misc Colors White, Blue, Black Models V2626, V2607A Price About 270 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, QZSS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, proximity, compass Battery Type Si/C Li-Ion 1",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "29aaf8ee0fff",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/vivo_y600_5g-15030.php",
+      "retrieved_at": "2026-12-10T16:10:44+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 30"
+    },
+    "release_year": 2026,
+    "family_group": "vivo y600",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

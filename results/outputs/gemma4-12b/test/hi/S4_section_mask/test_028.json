@@ -1,0 +1,325 @@
+{
+ "id": "test_028",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "Speed": "No",
+   "GPRS": "No",
+   "EDGE": "No"
+  },
+  "Launch": {
+   "Announced": "2026, September 02",
+   "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, aluminum frame, plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "Unspecified"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "Battery": {
+   "Charging": "5W wireless"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Models": "RIV-B10, RIV-B12"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Huawei Watch D3",
+  "रिलीज़ की तारीख": "2026-09-23",
+  "नेटवर्क": {
+   "तकनीकी": "कोई सेलुलर कनेक्टिविटी नहीं",
+   "2G बैंड": "N/A",
+   "3G बैंड": "N/A",
+   "4G बैंड": "N/A",
+   "गति": "नहीं",
+   "GPRS": "नहीं",
+   "EDGE": "नहीं"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, सितंबर 02",
+   "स्थिति": "उपलब्ध। रिलीज़ किया गया 2026, सितंबर 23"
+  },
+  "बॉडी": {
+   "आयाम": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "वजन": "40 g (1.41 oz)",
+   "बनावट": "ग्लास फ्रंट, एल्युमीनियम फ्रेम, प्लास्टिक बैक",
+   "SIM": "नहीं"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 3000 nits (peak)",
+   "आकार": "1.92 inches",
+   "रिज़ॉल्यूशन": "480 x 408 पिक्सेल (~328 ppi घनत्व)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "HarmonyOS"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "अनिर्दिष्ट"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ",
+   "3.5mm jack": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "नहीं",
+   "Bluetooth": "6.0, A2DP, LE",
+   "पोजीशनिंग": "GPS",
+   "NFC": "हाँ (बाज़ार/क्षेत्र पर निर्भर)",
+   "रेडियो": "नहीं",
+   "USB": "नहीं"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "बैटरी": {
+   "चार्जिंग": "5W वायरलेस"
+  },
+  "विविध": {
+   "रंग": "Black, Gold",
+   "मॉडल": "RIV-B10, RIV-B12"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "```json\n{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\"\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 231,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.06
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"कोई सेलुलर कनेक्टिविटी नहीं\",\n  \"[[T2]] बैंड\": \"[[T3]]\",\n  \"[[T4]] बैंड\": \"[[T5]]\",\n  \"[[T6]] बैंड\": \"[[T7]]\",\n  \"गति\": \"नहीं\",\n  \"[[T8]]\": \"नहीं\",\n  \"[[T9]]\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 101,
+    "prompt_tokens": 301,
+    "total_tokens": 402,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.29
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T10]], सितंबर [[T11]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ किया गया [[T12]], सितंबर [[T13]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 256,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.3
+  },
+  {
+   "unit": "Body",
+   "content": "```json\n{\n \"बॉडी\": {\n  \"आयाम\": \"[[T14]]\",\n  \"वजन\": \"[[T15]]\",\n  \"बनावट\": \"ग्लास फ्रंट, एल्युमीनियम फ्रेम, प्लास्टिक बैक\",\n  \"[[T16]]\": \"नहीं\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 267,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.7
+  },
+  {
+   "unit": "Display",
+   "content": "```json\n{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T17]] (peak)\",\n  \"आकार\": \"[[T18]]\",\n  \"रिज़ॉल्यूशन\": \"[[T19]] पिक्सेल ([[T20]] घनत्व)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 261,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.64
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"प्लेटफ़ॉर्म\": {\n  \"[[T21]]\": \"[[T22]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 232,
+    "total_tokens": 267,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.06
+  },
+  {
+   "unit": "Memory",
+   "content": "```json\n{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"अनिर्दिष्ट\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 234,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.94
+  },
+  {
+   "unit": "Sound",
+   "content": "```json\n{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ\",\n  \"[[T23]] jack\": \"नहीं\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 239,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.02
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"[[T24]]\": \"नहीं\",\n  \"[[T25]]\": \"[[T26]]\",\n  \"पोजीशनिंग\": \"[[T27]]\",\n  \"[[T28]]\": \"हाँ (बाज़ार/क्षेत्र पर निर्भर)\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T29]]\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 295,
+    "total_tokens": 388,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.2
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Accelerometer, gyro, compass, heart rate, [[T30]], thermometer (skin temperature), differential pressure sensor, barometer\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 248,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.97
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"बैटरी\": {\n  \"चार्जिंग\": \"[[T31]] वायरलेस\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 229,
+    "total_tokens": 261,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.47
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Black, Gold\",\n  \"मॉडल\": \"[[T32]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 238,
+    "total_tokens": 274,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.0
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 33,
+  "restored": 33,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

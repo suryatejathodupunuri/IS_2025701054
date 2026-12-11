@@ -1,0 +1,377 @@
+{
+ "id": "test_002",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Oukitel C67",
+  "Release Date": "2026-05-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, April 04",
+   "Status": "Available. Released 2026, May 10"
+  },
+  "Body": {
+   "Dimensions": "163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)",
+   "Weight": "240 g (8.47 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.73 inches, 111.2 cm 2 (~86.4% screen-to-body ratio)",
+   "Resolution": "720 x 1560 pixels, 19.5:9 ratio (~255 ppi density)",
+   "Protection": "Panda glass"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T615 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "64 MP, f/1.8, (wide), 1/2.0\", AF",
+   "Features": "LED flash, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 5000 mAh",
+   "Charging": "18W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Gray, Gold, Black, Orange"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Oukitel C67",
+  "మోడల్ విడుదల తేదీ": "2026-05-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడినది": "2026, ఏప్రిల్ 04",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడినది 2026, మే 10"
+  },
+  "శరీరం": {
+   "మాపాలు": "163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)",
+   "భారం": "240 g (8.47 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.73 inches, 111.2 cm 2 (~86.4% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "720 x 1560 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~255 ppi సాంద్రత)",
+   "Protection": "పాండా గ్లాస్"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T615 (12 nm)",
+   "CPU": "ఆక్టా-కోర్ (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (సాధారణంగా SIM స్లాట్‌ను పంచుకుంటుంది)",
+   "అంతర్గతం": "128GB 4GB RAM, 256GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "64 MP, f/1.8, (వైడ్), 1/2.0\", AF",
+   "సామర్థ్యాలు": "LED ఫ్లాష్, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Video": "720p@30fps"
+  },
+  "ధ్వని": {
+   "స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, ద్వి-బ్యాండ్",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "Radio": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5000 mAh",
+   "ఛార్జింగ్": "18W వైర్డ్ రివర్స్ వైర్డ్"
+  },
+  "Misc": {
+   "Colors": "గ్రే, గోల్డ్, బ్లాక్, ఆరంజ్"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"మోడల్ విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 233,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.18
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"Network\": {\n  \"Technology\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"Speed\": \"[[T9]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 285,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.34
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడినది\": \"[[T10]], ఏప్రిల్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడినది [[T12]], మే [[T13]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 258,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.62
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"శరీరం\": {\n  \"మాపాలు\": \"[[T14]]\",\n  \"భారం\": \"[[T15]]\",\n  \"[[T16]]\": \"[[T17]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 258,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.24
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T18]]\",\n  \"Size\": \"[[T19]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"[[T20]] పిక్సెల్స్, [[T21]] నిష్పత్తి ([[T22]] సాంద్రత)\",\n  \"Protection\": \"పాండా గ్లాస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 282,
+    "total_tokens": 389,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.53
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T23]]\": \"[[T24]]\",\n  \"చిప్‌సెట్\": \"[[T25]]\",\n  \"[[T26]]\": \"ఆక్టా-కోర్ ([[T27]]\",\n  \"[[T28]]\": \"[[T29]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 282,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.12
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T30]] (సాధారణంగా [[T31]] స్లాట్‌ను పంచుకుంటుంది)\",\n  \"అంతర్గతం\": \"[[T32]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 252,
+    "total_tokens": 325,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.93
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"[[T33]], (వైడ్), [[T34]]\",\n  \"సామర్థ్యాలు\": \"[[T35]] ఫ్లాష్, [[T36]]\",\n  \"వీడియో\": \"[[T37]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 270,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.06
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T38]], (wide), [[T39]]\",\n  \"Video\": \"[[T40]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 252,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.54
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"స్పీకర్\": \"అవును\",\n  \"[[T41]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 241,
+    "total_tokens": 284,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.47
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T42]]\": \"[[T43]] a/b/g/n/ac, ద్వి-బ్యాండ్\",\n  \"[[T44]]\": \"[[T45]]\",\n  \"Positioning\": \"[[T46]]\",\n  \"[[T47]]\": \"అవును\",\n  \"Radio\": \"లేదు\",\n  \"[[T48]]\": \"[[T49]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 308,
+    "total_tokens": 418,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.09
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 237,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.32
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po [[T50]]\",\n  \"ఛార్జింగ్\": \"[[T51]] వైర్డ్ రివర్స్ వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 249,
+    "total_tokens": 312,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.55
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"గ్రే, గోల్డ్, బ్లాక్, ఆరంజ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 232,
+    "total_tokens": 269,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.1
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 52,
+  "restored": 52,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,203 @@
+{
+ "id": "test_019",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Google Pixel 11 Pro XL",
+  "Release Date": "2026-08-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International",
+   "5G bands": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 20"
+  },
+  "Body": {
+   "Dimensions": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+   "Weight": "226 g (7.97 oz)",
+   "Build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+   "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 at a time; USA)"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+   "Size": "6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)",
+   "Resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+   "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "Platform": {
+   "OS": "Android 17, up to 7 major OS updates",
+   "Chipset": "Google Tensor G6 (3 nm)",
+   "CPU": "7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+   "GPU": "IMG CXTP-48-1536"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+   "Features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+   "Video": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+  },
+  "Selfie camera": {
+   "Single": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD",
+   "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5115 mAh",
+   "Charging": "45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Canyon, Olive, Fog, Obsidian",
+   "Models": "G4HCD, GBC0H",
+   "Price": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+   "Display": "2333 nits max brightness (measured)",
+   "Loudspeaker": "-25.0 LUFS (Very good)",
+   "Battery": "Active use score 16:45h"
+  },
+  "EU LABEL": {
+   "Energy": "Class B",
+   "Battery": "50:10h endurance, 1000 cycles",
+   "Free fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Google Pixel 11 Pro XL",
+  "విడుదల తేదీ": "2026-08-20",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International",
+   "5G బ్యాండ్‌లు": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, ఆగస్టు 12",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల 2026, ఆగస్టు 20"
+  },
+  "బాడీ": {
+   "కొలతలు": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+   "బరువు": "226 g (7.97 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్ (Gorilla గ్లాస్ Victus 2), గ్లాస్ బ్యాక్ (Gorilla గ్లాస్ Victus 2), అల్యూమినియం ఫ్రేమ్",
+   "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 లేదా అంతకంటే ఎక్కువ, గరిష్టంగా ఒకేసారి 2; USA)"
+  },
+  "డిస్ప్లే": {
+   "రకం": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+   "పరిమాణం": "6.8 inches, 109.7 cm 2 (~88.1% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "1344 x 2992 పిక్సెల్స్, 20:9 రేషియో (~486 ppi డెన్సిటీ)",
+   "రక్షణ": "Corning Gorilla గ్లాస్ Victus 2"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 17, గరిష్టంగా 7 ప్రధాన OS అప్‌డేట్‌లు",
+   "చిప్‌సెట్": "Google Tensor G6 (3 nm)",
+   "CPU": "7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+   "GPU": "IMG CXTP-48-1536"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ట్రిపుల్": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, డ్యూయల్ పిక్సెల్ PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, మల్టీ-డైరెక్షనల్ PDAF, OIS, 5x ఆప్టికల్ జూమ్ 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, మల్టీ-డైరెక్షనల్ PDAF",
+   "ఫీచర్లు": "మల్టీ-జోన్ లేజర్ AF, LED ఫ్లాష్, పిక్సెల్ షిఫ్ట్, అల్ట్రా-HDR, పనోరమా, బెస్ట్ టేక్, జూమ్ ఎన్‌హెన్స్",
+   "వీడియో": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; గైరో-EIS, OIS, 10-bit HDR"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, డ్యూయల్ పిక్సెల్ PDAF",
+   "ఫీచర్లు": "HDR, పనోరమా",
+   "వీడియో": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "సౌండ్": {
+   "లౌడ్స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, ట్రై-బ్యాండ్",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD",
+   "పొజిషనింగ్": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 3.2"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (డిస్ప్లే కింద, అల్ట్రాసోనిక్), యాక్సిలెరోమీటర్, గైరో, ప్రాక్సిమిటీ, కాంపస్, బారోమీటర్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 5115 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్, PD3.0, PPS, 75% in 30 min 25W వైర్‌లెస్ (మాగ్నెటిక్), Qi2.2 రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "ఇతర": {
+   "రంగులు": "Canyon, Olive, Fog, Obsidian",
+   "మోడల్స్": "G4HCD, GBC0H",
+   "ధర": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "మా పరీక్షలు": {
+   "పెర్ఫార్మెన్స్": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+   "డిస్ప్లే": "2333 nits గరిష్ట ప్రకాశం (కొలత)",
+   "లౌడ్స్పీకర్": "-25.0 LUFS (చాలా బాగుంది)",
+   "బ్యాటరీ": "యాక్టివ్ యూజ్ స్కోర్ 16:45h"
+  },
+  "EU LABEL": {
+   "శక్తి": "క్లాస్ B",
+   "బ్యాటరీ": "50:10h ఎండ్యూరెన్స్, 1000 సైకిల్స్",
+   "ఫ్రీ ఫాల్": "క్లాస్ A (270 పడుతున్నప్పుడు)",
+   "రిపేరబిలిటీ": "క్లాస్ B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "```json\n{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]] - International\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]] - International\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"[[T12]], ఆగస్టు [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల [[T14]], ఆగస్టు [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్ ([[T18]] గ్లాస్ [[T19]], గ్లాస్ బ్యాక్ ([[T20]] గ్లాస్ [[T21]], అల్యూమినియం ఫ్రేమ్\",\n  \"[[T22]]\": \"· [[T23]] · [[T24]] లేదా అంతకంటే ఎక్కువ, గరిష్టంగా ఒకేసారి [[T25]]; [[T26]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T27]] (peak)\",\n  \"పరిమాణం\": \"[[T28]] స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"[[T29]] పిక్సెల్స్, [[T30]] రేషియో ([[T31]] డెన్సిటీ)\",\n  \"రక్షణ\": \"[[T32]] గ్లాస్ [[T33]]\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"[[T34]]\": \"[[T35]], గరిష్టంగా [[T36]] ప్రధాన [[T37]] అప్‌డేట్‌లు\",\n  \"చిప్‌సెట్\": \"[[T38]]\",\n  \"[[T39]]\": \"[[T40]]\",\n  \"[[T41]]\": \"[[T42]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T43]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ట్రిపుల్\": \"[[T44]] (wide), [[T45]], డ్యూయల్ పిక్సెల్ [[T46]] (periscope telephoto), [[T47]], మల్టీ-డైరెక్షనల్ [[T48]] ఆప్టికల్ జూమ్ [[T49]] (ultrawide), [[T50]], మల్టీ-డైరెక్షనల్ [[T51]]\",\n  \"ఫీచర్లు\": \"మల్టీ-జోన్ లేజర్ [[T52]] ఫ్లాష్, పిక్సెల్ షిఫ్ట్, అల్ట్రా-HDR, పనోరమా, బెస్ట్ టేక్, జూమ్ ఎన్‌హెన్స్\",\n  \"వీడియో\": \"[[T53]]; గైరో-EIS, [[T54]]\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T55]] (ultrawide), [[T56]], డ్యూయల్ పిక్సెల్ [[T57]]\",\n  \"ఫీచర్లు\": \"[[T58]], పనోరమా\",\n  \"వీడియో\": \"[[T59]]\"\n },\n \"సౌండ్\": {\n  \"లౌడ్స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"[[T60]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T61]]\": \"[[T62]], ట్రై-బ్యాండ్\",\n  \"[[T63]]\": \"[[T64]]\",\n  \"పొజిషనింగ్\": \"[[T65]]\",\n  \"[[T66]]\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"[[T67]]\": \"[[T68]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (డిస్ప్లే కింద, అల్ట్రాసోనిక్), యాక్సిలెరోమీటర్, గైరో, ప్రాక్సిమిటీ, కాంపస్, బారోమీటర్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion [[T69]]\",\n  \"ఛార్జింగ్\": \"[[T70]] వైర్డ్, [[T71]] వైర్‌లెస్ (మాగ్నెటిక్), [[T72]] రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n },\n \"ఇతర\": {\n  \"రంగులు\": \"Canyon, Olive, Fog, Obsidian\",\n  \"మోడల్స్\": \"[[T73]]\",\n  \"ధర\": \"[[T74]]\"\n },\n \"మా పరీక్షలు\": {\n  \"పెర్ఫార్మెన్స్\": \"AnTuTu: [[T75]] GeekBench: [[T76]] (Wild Life Extreme)\",\n  \"డిస్ప్లే\": \"[[T77]] గరిష్ట ప్రకాశం (కొలత)\",\n  \"లౌడ్స్పీకర్\": \"[[T78]] (చాలా బాగుంది)\",\n  \"బ్యాటరీ\": \"యాక్టివ్ యూజ్ స్కోర్ [[T79]]\"\n },\n \"[[T80]]\": {\n  \"శక్తి\": \"క్లాస్ [[T81]]\",\n  \"బ్యాటరీ\": \"[[T82]] ఎండ్యూరెన్స్, [[T83]] సైకిల్స్\",\n  \"ఫ్రీ ఫాల్\": \"క్లాస్ [[T84]] పడుతున్నప్పుడు)\",\n  \"రిపేరబిలిటీ\": \"క్లాస్ [[T85]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1428,
+    "prompt_tokens": 1283,
+    "total_tokens": 2711,
+    "prompt_tokens_details": {
+     "cached_tokens": 233
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 65.91
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 86,
+  "restored": 86,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

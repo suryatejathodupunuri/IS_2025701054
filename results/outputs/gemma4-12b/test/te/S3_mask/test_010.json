@@ -1,0 +1,177 @@
+{
+ "id": "test_010",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Xiaomi Poco M8 Power",
+  "Release Date": "2026-08-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released 2026, August 07"
+  },
+  "Body": {
+   "Dimensions": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
+   "Weight": "225 g (7.94 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 120Hz, 1800 nits (peak)",
+   "Size": "6.99 inches, 118.7 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1080 x 2396 pixels (~375 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "OS": "Android 16, HyperOS 3, up to 4 major OS updates",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.1, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 8000 mAh",
+   "Charging": "45W wired, PD3.0 22.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Green, Blaze Orange",
+   "Models": "26021PC18I",
+   "Price": "₹ 22,447"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Xiaomi Poco M8 Power",
+  "విడుదల తేదీ": "2026-08-07",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, ఆగస్టు 04",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదలైన తేదీ 2026, ఆగస్టు 07"
+  },
+  "బాడీ": {
+   "కొలతలు": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
+   "బరువు": "225 g (7.94 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 120Hz, 1800 nits (peak)",
+   "పరిమాణం": "6.99 inches, 118.7 cm 2 (~88.4% screen-to-body ratio)",
+   "రిజల్యూషన్": "1080 x 2396 pixels (~375 ppi density)",
+   "రక్షణ": "Corning Gorilla Glass 7i"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, HyperOS 3, గరిష్టంగా 4 ప్రధాన OS అప్‌డేట్‌లు",
+   "చిప్‌సెట్": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (dedicated slot)",
+   "ఇంటర్నల్": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF",
+   "ఫీచర్లు": "LED ఫ్లాష్, HDR, పనోరమా",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును, stereo స్పీకర్లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.1, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం ఆధారంగా)",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, optical), accelerometer, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 8000 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్, PD3.0 22.5W రివర్స్ వైర్డ్"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "Black, Green, Blaze Orange",
+   "మోడల్స్": "26021PC18I",
+   "ధర": "₹ 22,447"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"[[T12]], ఆగస్టు [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదలైన తేదీ [[T14]], ఆగస్టు [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T20]] (peak)\",\n  \"పరిమాణం\": \"[[T21]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T22]] pixels ([[T23]] density)\",\n  \"రక్షణ\": \"[[T24]] Glass [[T25]]\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T26]]\": \"[[T27]], గరిష్టంగా [[T28]] ప్రధాన [[T29]] అప్‌డేట్‌లు\",\n  \"చిప్‌సెట్\": \"[[T30]] Gen [[T31]]\",\n  \"[[T32]]\": \"Octa-core ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T36]] (dedicated slot)\",\n  \"ఇంటర్నల్\": \"[[T37]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"[[T38]] (wide), [[T39]]\",\n  \"ఫీచర్లు\": \"[[T40]] ఫ్లాష్, [[T41]], పనోరమా\",\n  \"వీడియో\": \"[[T42]]\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T43]], (wide)\",\n  \"వీడియో\": \"[[T44]]\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, stereo స్పీకర్లతో\",\n  \"[[T45]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T46]]\": \"[[T47]], dual-band\",\n  \"[[T48]]\": \"[[T49]]\",\n  \"పొజిషనింగ్\": \"[[T50]]\",\n  \"[[T51]]\": \"అవును (మార్కెట్/ప్రాంతం ఆధారంగా)\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"[[T52]]\": \"[[T53]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, optical), accelerometer, compass\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion [[T54]]\",\n  \"ఛార్జింగ్\": \"[[T55]] వైర్డ్, [[T56]] రివర్స్ వైర్డ్\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"Black, Green, Blaze Orange\",\n  \"మోడల్స్\": \"[[T57]]\",\n  \"ధర\": \"[[T58]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 921,
+    "prompt_tokens": 971,
+    "total_tokens": 1892,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 42.52
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 59,
+  "restored": 59,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,169 @@
+{
+ "id": "test_009",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus",
+  "Release Date": "2026-07-28",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, July 28",
+   "Status": "Available. Released 2026, July 28"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "216.5 g (7.65 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Gold",
+   "Models": "MRK-NX1",
+   "Price": "About 220 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor X7e Plus",
+  "విడుదల తేదీ": "2026-07-28",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, July 28",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, July 28న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "డైమెన్షన్స్": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "బరువు": "216.5 g (7.65 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్‌ప్లే": {
+   "రకం": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "పరిమాణం": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "OS": "Android 16, MagicOS 10",
+   "చిప్‌సెట్": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "50 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "ఫీచర్లు": "LED flash, panorama, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP, f/2.2, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "పొజిషనింగ్": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "అవును (మార్కెట్/ప్రాంతాన్ని బట్టి)",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 8100 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్ 7.5W రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంగులు": "నలుపు, వెండి, బంగారం",
+   "మోడల్స్": "MRK-NX1",
+   "ధర": "సుమారు 220 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Honor X7e Plus\",\n \"విడుదల తేదీ\": \"2026-07-28\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"5G బ్యాండ్‌లు\": \"SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"2026, July 28\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, July 28న విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"డైమెన్షన్స్\": \"168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)\",\n  \"బరువు\": \"216.5 g (7.65 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్‌ప్లే\": {\n  \"రకం\": \"TFT LCD, 120Hz, 1020 nits (HBM)\",\n  \"పరిమాణం\": \"6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1592 pixels (~254 ppi density)\"\n },\n \"ప్లాట్‌ఫామ్\": {\n  \"OS\": \"Android 16, MagicOS 10\",\n  \"చిప్‌సెట్\": \"Qualcomm SM4450-AF Snapdragon 4 Gen 4\",\n  \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)\",\n  \"GPU\": \"Adreno 613\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"50 MP, f/1.8, (wide), AF Auxiliary Lens\",\n  \"ఫీచర్లు\": \"LED flash, panorama, HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"5 MP, f/2.2, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"5.1, A2DP, LE, aptX HD\",\n  \"పొజిషనింగ్\": \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\",\n  \"NFC\": \"అవును (మార్కెట్/ప్రాంతాన్ని బట్టి)\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 8100 mAh\",\n  \"ఛార్జింగ్\": \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\"\n },\n \"ఇతర వివరాలు\": {\n  \"రంగులు\": \"నలుపు, వెండి, బంగారం\",\n  \"మోడల్స్\": \"MRK-NX1\",\n  \"ధర\": \"సుమారు 220 EUR\"\n }\n}",
+   "reasoning": "*   Source: English mobile phone specification table.\n    *   Target: Telugu.\n    *   Format: JSON (strict nesting, same order, same number of fields).\n    *   Constraints:\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and technical acronyms (GSM, LTE, USB, NFC, etc.) in Latin script with Western digits.\n        *   Transliterate common technical words without good Telugu equivalents.\n        *   No explanations or markdown.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Peru)\n    *   \"Release Date\" -> \"విడుదల తేదీ\" (Vidula Tedhi)\n    *   \"Network\" -> \"నెట్‌వర్క్\" (Network)\n    *   \"Technology\" -> \"టెక్నాలజీ\" (Technology)\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\" (2G Band-lu)\n    *   \"3G bands\" -> \"3G బ్యాండ్‌లు\" (3G Band-lu)\n    *   \"4G bands\" -> \"4G బ్యాండ్‌లు\" (4G Band-lu)\n    *   \"5G bands\" -> \"5G బ్యాండ్‌లు\" (5G Band-lu)\n    *   \"Speed\" -> \"వేగం\" (Vegam)\n    *   \"Launch\" -> \"లాంచ్\" (Launch)\n    *   \"Announced\" -> \"ప్రకటించబడింది\" (Prakatinchabadindi)\n    *   \"Status\" -> \"స్థితి\" (Sthiti)\n    *   \"Available. Released 2026, July 28\" -> \"అందుబాటులో ఉంది. 2026, July 28న విడుదల చేయబడింది\"\n    *   \"Body\" -> \"బాడీ\" (Body)\n    *   \"Dimensions\" -> \"డైమెన్షన్స్\" (Dimensions)\n    *   \"Weight\" -> \"బరువు\" (Baruvu)\n    *   \"Build\" -> \"నిర్మాణం\" (Nirmanam)\n    *   \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\"\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్‌ప్లే\" (Display)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Size\" -> \"పరిమాణం\" (Parimanam)\n    *   \"Resolution\" -> \"రిజల్యూషన్\" (Resolution)\n    *   \"Platform\" -> \"ప్లాట్‌ఫామ్\" (Platform)\n    *   \"OS\" -> \"OS\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\" (Chipset)\n    *   \"CPU\" -> \"CPU\"\n    *   \"GPU\" -> \"GPU\"\n    *   \"Memory\" -> \"మెమరీ\" (Memory)\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\" (Card Slot)\n    *   \"Internal\" -> \"ఇంటర్నల్\" (Internal)\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\" (Pradhana Camera)\n    *   \"Dual\" -> \"డ్యూయల్\" (Dual)\n    *   \"Features\" -> \"ఫీచర్లు\" (Features)\n    *   \"Video\" -> \"వీడియో\" (Video)\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\" (Selfie Camera)\n    *   \"Single\" -> \"సింగిల్\" (Single)\n    *   \"Sound\" -> \"సౌండ్\" (Sound)\n    *   \"Loudspeaker\" -> \"లౌడ్ స్పీకర్\" (Loudspeaker)\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\" (3.5mm Jack)\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\" (Communications)\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\" (Positioning)\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\" (Radio)\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" -> \"ఫీచర్లు\" (Features)\n    *   \"Sensors\" -> \"సెన్సార్లు\" (Sensors)\n    *   \"Fingerprint (side-mounted), accelerometer, proximity\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ\"\n    *   \"Battery\" -> \"బ్యాటరీ\" (Battery)\n    *   \"Type\" -> \"రకం\" (Type)\n    *   \"Charging\" -> \"ఛార్జింగ్\" (Charging)\n    *   \"Misc\" -> \"ఇతర వివరాలు\" (Ithara Vivaralu)\n    *   \"Colors\" -> \"రంగులు\" (Rangulu)\n    *   \"Models\" -> \"మోడల్స్\" (Models)\n    *   \"Price\" -> \"ధర\" (Dhara)\n\n    *   \"Available. Released 2026, July 28\" -> \"అందుబాటులో ఉంది. 2026, July 28న విడుదల చేయబడింది\"\n    *   \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\"\n    *   \"No\" -> \"లేదు\"\n    *   \"Yes, with stereo speakers\" -> \"అవును, స్టీరియో స్పీకర్స్‌తో\"\n    *   \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n    *   \"About 220 EUR\" -> \"సుమారు 220 EUR\"\n\n    *   \"Mobile Name\": \"Honor X7e Plus\" (Keep Latin)\n    *   \"Release Date\": \"2026-07-28\" (Keep Latin)\n    *   \"Technology\": \"GSM / HSPA / LTE / 5G\" (Keep Latin)\n    *   \"2G bands\": \"GSM 850 / 900 / 1800 / 1900\" (Keep Latin)\n    *   ... and so on.\n\n    ```json\n    {\n     \"మొబైల్ పేరు\": \"Honor X7e Plus\",\n     \"విడుదల తేదీ\": \"2026-07-28\",\n     \"నెట్‌వర్క్\": {\n      \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n      \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n      \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1900 / 2100\",\n      \"4G బ్యాండ్‌లు\": \"LTE\",\n      \"5G బ్యాండ్‌లు\": \"SA/NSA\",\n      \"వేగం\": \"HSPA, LTE, 5G\"\n     },\n     \"లాంచ్\": {\n      \"ప్రకటించబడింది\": \"2026, July 28\",\n      \"స్థితి\": \"అందుబాటులో ఉంది. 2026, July 28న విడుదల చేయబడింది\"\n     },\n     \"బాడీ\": {\n      \"డైమెన్షన్స్\": \"168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)\",\n      \"బరువు\": \"216.5 g (7.65 oz)\",\n      \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\",\n      \"SIM\": \"Nano-SIM + Nano-SIM\"\n     },\n     \"డిస్‌ప్లే\": {\n      \"రకం\": \"TFT LCD, 120Hz, 1020 nits (HBM)\",\n      \"పరిమాణం\": \"6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)\",\n      \"రిజల్యూషన్\": \"720 x 1592 pixels (~254 ppi density)\"\n     },\n     \"ప్లాట్‌ఫామ్\": {\n      \"OS\": \"Android 16, MagicOS 10\",\n      \"చిప్‌సెట్\": \"Qualcomm SM4450-AF Snapdragon 4 Gen 4\",\n      \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)\",\n      \"GPU\": \"Adreno 613\"\n     },\n     \"మెమరీ\": {\n      \"కార్డ్ స్లాట్\": \"లేదు\",\n      \"ఇంటర్నల్\": \"128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM\"\n     },\n     \"ప్రధాన కెమెరా\": {\n      \"డ్యూయల్\": \"50 MP, f/1.8, (wide), AF Auxiliary Lens\",\n      \"ఫీచర్లు\": \"LED flash, panorama, HDR\",\n      \"వీడియో\": \"1080p@30fps\"\n     },\n     \"సెల్ఫీ కెమెరా\": {\n      \"సింగిల్\": \"5 MP, f/2.2, (wide)\",\n      \"వీడియో\": \"1080p@30fps\"\n     },\n     \"సౌండ్\": {\n      \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n      \"3.5mm జాక్\": \"లేదు\"\n     },\n     \"కమ్యూనికేషన్స్\": {\n      \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\",\n      \"Bluetooth\": \"5.1, A2DP, LE, aptX HD\",\n      \"పొజిషనింగ్\": \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\",\n      \"NFC\": \"అవును (మార్కెట్/ప్రాంతాన్ని బట్టి)\",\n      \"రేడియో\": \"నిర్దేశించబడలేదు\",\n      \"USB\": \"USB Type-C 2.0, OTG\"\n     },\n     \"ఫీచర్లు\": {\n      \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ\"\n     },\n     \"బ్యాటరీ\": {\n      \"రకం\": \"Li-Po 8100 mAh\",\n      \"ఛార్జింగ్\": \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\"\n     },\n     \"ఇతర వివరాలు\": {\n      \"రంగులు\": \"Black, Silver, Gold\",\n      \"మోడల్స్\": \"MRK-NX1\",\n      \"ధర\": \"సుమారు 220 EUR\"\n     }\n    }\n    ```\n\n    *   \"Available. Released 2026, July 28\" -> \"అందుబాటులో ఉంది. 2026, July 28న విడుదల చేయబడింది\" (Good)\n    *   \"market/region dependent\" -> \"మార్కెట్/ప్రాంతాన్ని బట్టి\" (Good)\n    *   \"Unspecified\" -> \"నిర్దేశించబడలేదు\" (Good)\n    *   \"wired\" -> \"వైర్డ్\" (Transliterated as per instructions for technical terms without good equivalents).\n    *   \"reverse wired\" -> \"రివర్స్ వైర్డ్\"\n    *   \"screen-to-body ratio\" -> \"screen-to-body ratio\" (Actually, it's better to keep the technical term as is or transliterate. Let's keep it as part of the value string).\n    *   Wait, the instructions say: \"Translate section names, field names and field values into natural Telugu.\"\n    *   \"screen-to-body ratio\" -> \"screen-to-body ratio\" is very technical. I will keep the whole value string mostly as is but translate the surrounding text.\n    *   \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\" (Transliterated).\n    *   \"About 220 EUR\" -> \"సుమారు 220 EUR\".\n\n    *   JSON object? Yes.\n    *   Same nesting? Yes.\n    *   Same number of sections/fields? Yes.\n    *   Same order? Yes.\n    *   Natural Telugu? Yes.\n    *   Numbers/Units/Model numbers/Brand names in Latin? Yes.\n    *   Technical words transliterated? Yes.\n    *   No extra markdown? Yes.\n\n    *Self-correction during review:*\n    \"Type\" (in Display) vs \"Type\" (in Battery).\n    Display Type -> రకం\n    Battery Type -> రకం\n    Both are \"రకం\".\n\n    \"Comms\" -> \"కమ్యూనికేషన్స్\" (Transliterated).\n    \"Misc\" -> \"ఇతర వివరాలు\" (Natural Telugu).\n\n    \"Positioning\" -> \"పొజిషనింగ్\" (Transliterated).\n\n    \"NFC\": \"Yes (market/region dependent)\" -> \"అవును (మార్కెట్/ప్రాంతాన్ని బట్టి)\"\n\n    \"Speed\" -> \"వేగం\"\n\n    \"Dimensions\" -> \"డైమెన్షన్స్\"\n\n    \"Weight\" -> \"బరువు\"\n\n    \"Build\" -> \"నిర్మాణం\"\n\n    \"Resolution\" -> \"రిజల్యూషన్\"\n\n    \"Internal\" -> \"ఇంటర్నల్\"\n\n    \"Dual\" -> \"డ్యూయల్\"\n\n    \"Single\" -> \"సింగిల్\"\n\n    \"Loudspeaker\" -> \"లౌడ్ స్పీకర్\"\n\n    \"Sensors\" -> \"సెన్సార్లు\"\n\n    \"Colors\" -> \"రంగులు\"\n\n    \"Models\" -> \"మోడల్స్\"\n\n    \"Price\" -> \"ధర\"\n\n    One detail: \"screen-to-body ratio\"\n    The instruction says \"Translate... field values into natural Telugu.\"\n    \"~86.5% screen-to-body ratio\"\n    Maybe \"సుమారు 86.5% screen-to-body ratio\".\n    I will keep \"screen-to-body ratio\" in Latin as it's a technical term.\n\n    Final check on JSON structure:\n    Mobile Name\n    Release Date\n    Network (Technology, 2G bands, 3G bands, 4G bands, 5G bands, Speed)\n    Launch (Announced, Status)\n    Body (Dimensions, Weight, Build, SIM)\n    Display (Type, Size, Resolution)\n    Platform (OS, Chipset, CPU, GPU)\n    Memory (Card slot, Internal)\n    Main Camera (Dual, Features, Video)\n    Selfie camera (Single, Video)\n    Sound (Loudspeaker, 3.5mm jack)\n    Comms (WLAN, Bluetooth, Positioning, NFC, Radio, USB)\n    Features (Sensors)\n    Battery (Type, Charging)\n    Misc (Colors, Models, Price)\n\n    All fields accounted for.\n\n    *Wait, \"45W wired 7.5W reverse wired\"*\n    Translation: \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\"\n\n    *Wait, \"Glass front, plastic frame, plastic back\"*\n    Translation: \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\"\n\n    *Wait, \"Available. Released 2026, July 28\"*\n    Translation: \"అందుబాటులో ఉంది. 2026, July 28న విడుదల చేయబడింది\"\n\n    *Wait, \"Unspecified\"*\n    Translation: \"నిర్దేశించబడలేదు\"\n\n    *Wait, \"No\"*\n    Translation: \"లేదు\"\n\n    *Wait, \"Yes, with stereo speakers\"*\n    Translation: \"అవును, స్టీరియో స్పీకర్స్‌తో\"\n\n    *Wait, \"About 220 EUR\"*\n    Translation: \"సుమారు 220 EUR\"\n\n    *Wait, \"market/region dependent\"*\n    Translation: \"మార్కెట్/ప్రాంతాన్ని బట్టి\"\n\n    *Wait, \"Size\" (Display)*\n    Translation: \"పరిమాణం\"\n\n    *Wait, \"Resolution\"*\n    Translation: \"రిజల్యూషన్\"\n\n    *Wait, \"Dimensions\"*\n    Translation: \"డైమెన్షన్స్\"\n\n    *Wait, \"Weight\"*\n    Translation: \"బరువు\"\n\n    *Wait, \"Build\"*\n    Translation: \"నిర్మాణం\"\n\n    *Wait, \"SIM\"*\n    Translation: \"SIM\"\n\n    *Wait, \"Type\" (Battery)*\n    Translation: \"రకం\"\n\n    *Wait, \"Charging\"*\n    Translation: \"ఛార్జింగ్\"\n\n    *Wait, \"Misc\"*\n    Translation: \"ఇతర వివరాలు\"\n\n    *Wait, \"Colors\"*\n    Translation: \"రంగులు\"\n\n    *Wait, \"Models\"*\n    Translation: \"మోడల్స్\"\n\n    *Wait, \"Price\"*\n    Translation: \"ధర\"\n\n    *Wait, \"Speed\"*\n    Translation: \"వేగం\"\n\n    *Wait, \"Technology\"*\n    Translation: \"టెక్నాలజీ\"\n\n    *Wait, \"2G bands\"*\n    Translation: \"2G బ్యాండ్‌లు\"\n\n    *Wait, \"3G bands\"*\n    Translation: \"3G బ్యాండ్‌లు\"\n\n    *Wait, \"4G bands\"*\n    Translation: \"4G బ్యాండ్‌లు\"\n\n    *Wait, \"5G bands\"*\n    Translation: \"5G బ్యాండ్‌లు\"\n\n    *Wait, \"Announced\"*\n    Translation: \"ప్రకటించబడింది\"\n\n    *Wait, \"Status\"*\n    Translation: \"స్థితి\"\n\n    *Wait, \"OS\"*\n    Translation: \"OS\"\n\n    *Wait, \"Chipset\"*\n    Translation: \"చిప్‌సెట్\"\n\n    *Wait, \"CPU\"*\n    Translation: \"CPU\"\n\n    *Wait, \"GPU\"*\n    Translation: \"GPU\"\n\n    *Wait, \"Card slot\"*\n    Translation: \"కార్డ్ స్లాట్\"\n\n    *Wait, \"Internal\"*\n    Translation: \"ఇంటర్నల్\"\n\n    *Wait, \"Dual\"*\n    Translation: \"డ్యూయల్\"\n\n    *Wait, \"Features\"*\n    Translation: \"ఫీచర్లు\"\n\n    *Wait, \"Video\"*\n    Translation: \"వీడియో\"\n\n    *Wait, \"Single\"*\n    Translation: \"సింగిల్\"\n\n    *Wait, \"Loudspeaker\"*\n    Translation: \"లౌడ్ స్పీకర్\"\n\n    *Wait, \"3.5mm jack\"*\n    Translation: \"3.5mm జాక్\"\n\n    *Wait, \"WLAN\"*\n    Translation: \"WLAN\"\n\n    *Wait, \"Bluetooth\"*\n    Translation: \"Bluetooth\"\n\n    *Wait, \"Positioning\"*\n    Translation: \"పొజిషనింగ్\"\n\n    *Wait, \"NFC\"*\n    Translation: \"NFC\"\n\n    *Wait, \"Radio\"*\n    Translation: \"రేడియో\"\n\n    *Wait, \"USB\"*\n    Translation: \"USB\"\n\n    *Wait, \"Sensors\"*\n    Translation: \"సెన్సార్లు\"\n\n    *Wait, \"Fingerprint (side-mounted), accelerometer, proximity\"*\n    Translation: \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ\"\n\n    *Wait, \"Li-Po 8100 mAh\"*\n    Keep as is.\n\n    *Wait, \"45W wired 7.5W reverse wired\"*\n    Translation: \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\"\n\n    *Wait, \"Black, Silver, Gold\"*\n    Translation: \"Black, Silver, Gold\" (The prompt says keep colors as in source? No, it says translate field values. But \"Black, Silver, Gold\" are standard. I'll use \"Black, Silver, Gold\" or \"నలుపు, వెండి, బంగారం\". Actually, usually, for tech specs, keeping them or transliterating is safer. Let's transliterate/keep: \"Black, Silver, Gold\").\n    Actually, \"Black, Silver, Gold\" are values. I will translate them to \"నలుపు, వెండి, బంగారం\" to be safe with \"translate field values\". Or just \"Black, Silver, Gold\" since they are common. Let's go with \"నలుపు, వెండి, బంగారం\". No, the prompt says \"Keep ... brand / product names ... exactly as in the source\". Colors aren't brands. I'll translate them.\n\n    Wait, \"Price\": \"About 220 EUR\" -> \"సుమారు 220 EUR\".\n\n    One more check: \"screen-to-body ratio\"\n    I'll keep it as \"screen-to-body ratio\" or transliterate. Let's keep it as \"screen-to-body ratio\".\n\n    Final JSON structure check:\n    Mobile Name\n    Release Date\n    Network\n    Launch\n    Body\n    Display\n    Platform\n    Memory\n    Main Camera\n    Selfie camera\n    Sound\n    Comms\n    Features\n    Battery\n    Misc\n\n    All good.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 6105,
+    "prompt_tokens": 1086,
+    "total_tokens": 7191,
+    "prompt_tokens_details": {
+     "cached_tokens": 17
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 316.31
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

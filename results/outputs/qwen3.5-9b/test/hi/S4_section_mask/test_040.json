@@ -1,0 +1,387 @@
+{
+ "id": "test_040",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "ZEED Z-Pro Plus",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "167.9 x 77.9 x 8.5 mm (6.61 x 3.07 x 0.33 in)",
+   "Weight": "206 g (7.27 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 500 nits (typ), 600 nits (HBM)",
+   "Size": "6.75 inches, 110.0 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+   "Protection": "Oleophobic coating"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Mediatek Dimensity 6300 (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "48 MP, f/1.8, (wide), 1/2.0\", PDAF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+   "Type": "Li-Po 6000 mAh",
+   "Charging": "18W wired, PD2.0, QC3.0"
+  },
+  "Misc": {
+   "Colors": "Black, Blue, Red, Green, Orange",
+   "SAR": "1.30 W/kg (head) 1.49 W/kg (body)",
+   "Price": "About 360 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "ZEED Z-Pro Plus",
+  "रिलीज़ तारीख": "2026-11-03",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G बैंड": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, नवंबर 03",
+   "स्थिति": "उपलब्ध। 2026, नवंबर 03 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "167.9 x 77.9 x 8.5 mm (6.61 x 3.07 x 0.33 in)",
+   "वजन": "206 g (7.27 oz)",
+   "निर्माण": "ग्लास सामने, प्लास्टिक पीछा, प्लास्टिक फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 500 nits (typ), 600 nits (HBM)",
+   "Size": "6.75 inches, 110.0 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)",
+   "Protection": "Oleophobic coating"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16",
+   "चिपसेट": "Mediatek Dimensity 6300 (6 nm)",
+   "CPU": "ऑक्टा-कोर (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "128GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "48 MP, f/1.8, (वाइड), 1/2.0\", PDAF",
+   "विशेषताएं": "LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, ड्युअल-बैंड, Wi-Fi सीधा",
+   "Bluetooth": "5.2, A2DP, LE",
+   "स्थिति निर्धारण": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "हाँ",
+   "रेडियो": "FM रेडियो",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सीमिटी"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Po 6000 mAh",
+   "चार्जिंग": "18W तार द्वारा, PD2.0, QC3.0"
+  },
+  "Misc": {
+   "Colors": "काला, नीला, लाल, हरा, नारंगी",
+   "SAR": "1.30 W/kg (head) 1.49 W/kg (body)",
+   "Price": "लगभग 360 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 229,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.46
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 298,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.65
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"[[T12]], नवंबर [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। [[T14]], नवंबर [[T15]] को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 254,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 250
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.37
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"निर्माण\": \"ग्लास सामने, प्लास्टिक पीछा, प्लास्टिक फ्रेम\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 269,
+    "total_tokens": 355,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.32
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T20]] (typ), [[T21]]\",\n  \"Size\": \"[[T22]] screen-to-body ratio)\",\n  \"Resolution\": \"[[T23]] pixels, [[T24]] ratio ([[T25]] density)\",\n  \"Protection\": \"Oleophobic coating\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 287,
+    "total_tokens": 371,
+    "prompt_tokens_details": {
+     "cached_tokens": 283
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.02
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"[[T26]]\": \"[[T27]]\",\n  \"चिपसेट\": \"Mediatek [[T28]]\",\n  \"[[T29]]\": \"ऑक्टा-कोर ([[T30]]\",\n  \"[[T31]]\": \"[[T32]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 281,
+    "total_tokens": 370,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.82
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"[[T33]] (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"[[T34]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 243,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.01
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"एकल\": \"[[T35]], (वाइड), [[T36]]\",\n  \"विशेषताएं\": \"[[T37]] फ्लैश, [[T38]], पैनोरामा\",\n  \"वीडियो\": \"[[T39]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 267,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.61
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T40]], (wide), [[T41]]\",\n  \"Features\": \"[[T42]]\",\n  \"Video\": \"[[T43]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 260,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.32
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ\",\n  \"[[T44]] जैक\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 237,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.2
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"[[T45]]\": \"[[T46]] a/b/g/n/ac, ड्युअल-बैंड, [[T47]] सीधा\",\n  \"[[T48]]\": \"[[T49]]\",\n  \"स्थिति निर्धारण\": \"[[T50]]\",\n  \"[[T51]]\": \"हाँ\",\n  \"रेडियो\": \"[[T52]] रेडियो\",\n  \"[[T53]]\": \"[[T54]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 129,
+    "prompt_tokens": 316,
+    "total_tokens": 445,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.27
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सीमिटी\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 231,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.69
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Po [[T55]]\",\n  \"चार्जिंग\": \"[[T56]] तार द्वारा, [[T57]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 249,
+    "total_tokens": 303,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.8
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"काला, नीला, लाल, हरा, नारंगी\",\n  \"[[T58]]\": \"[[T59]] W/kg (head) [[T60]] W/kg (body)\",\n  \"Price\": \"लगभग [[T61]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 273,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.93
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 62,
+  "restored": 62,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

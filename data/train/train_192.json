@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "Oppo Pad Air6",
+  "Release Date": "2026-11-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900 - cellular model only",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100 - cellular model only",
+    "4G bands": "LTE - cellular model only",
+    "5G bands": "SA/NSA - cellular model only",
+    "Speed": "HSPA, LTE, 5G - cellular model only"
+  },
+  "Launch": {
+    "Announced": "2026, November 09",
+    "Status": "Available. Released 2026, November 20"
+  },
+  "Body": {
+    "Dimensions": "266 x 192.8 x 6.9 mm (10.47 x 7.59 x 0.27 in)",
+    "Weight": "603 g (1.33 lb)",
+    "SIM": "Nano-SIM - cellular model only"
+  },
+  "Display": {
+    "Type": "IPS LCD, 68B colors, 120Hz, 600 nits (typ), 900 nits (HBM)",
+    "Size": "12.1 inches, 445.3 cm 2 (~86.8% screen-to-body ratio)",
+    "Resolution": "1980 x 2800 pixels (~283 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, ColorOS 17",
+    "Chipset": "Mediatek Dimensity 7360 Super (4 nm)",
+    "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC - cellular model only",
+    "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Single": "8 MP, f/2.0, (wide), PDAF",
+    "Features": "Color spectrum sensor",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.0, (wide)",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (4 speakers)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+    "Bluetooth": "5.4, A2DP, LE, aptX HD",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS - cellular model only",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, proximity (accessories only), compass (cellular model only)"
+  },
+  "Battery": {
+    "Type": "10050 mAh",
+    "Charging": "33W wired, 33W UFCS, 33W PPS, 13.5W PD"
+  },
+  "Misc": {
+    "Colors": "Blue, Silver",
+    "Models": "OPD2613, OPD2614",
+    "Price": "About 420 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Versions: Wi-Fi only (OPD2613); Wi-Fi/LTE/5G (OPD2614) Also known as Oppo Pad 6, Oppo Pad6 Matte Display Edition for the Global market",
+        "below": "Launch Announced 2026, November 09 Status Available. Released 2026, November 20 Body Dimensions 266 x 192.8 x 6.9 mm (10.47 x 7.59 x 0.27 in) Weight 603 g (1.33 lb) SIM Nano-SIM - cellular model only Stylus support Display Type IPS LCD, 68B colors, 120Hz, 600 nits (typ), 900 nits (HBM) Size 12.1 inc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Versions: Wi-Fi only (OPD2613); Wi-Fi/LTE/5G (OPD2614) Also known as Oppo Pad 6, Oppo Pad6 Matte Display Edition for the Global market Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 - cellular model only 3G bands HSDPA 850 / 900 / 1900 / 2100 - cellular model only 4G b",
+        "below": "Body Dimensions 266 x 192.8 x 6.9 mm (10.47 x 7.59 x 0.27 in) Weight 603 g (1.33 lb) SIM Nano-SIM - cellular model only Stylus support Display Type IPS LCD, 68B colors, 120Hz, 600 nits (typ), 900 nits (HBM) Size 12.1 inches, 445.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1980 x 2800 pixels (~28",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 - cellular model only 3G bands HSDPA 850 / 900 / 1900 / 2100 - cellular model only 4G bands LTE - cellular model only 5G bands SA/NSA - cellular model only Speed HSPA, LTE, 5G - cellular model only Launch Announced 2026, N",
+        "below": "Display Type IPS LCD, 68B colors, 120Hz, 600 nits (typ), 900 nits (HBM) Size 12.1 inches, 445.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1980 x 2800 pixels (~283 ppi density) Matte display (optional) Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 7360 Super (4 nm) CPU Octa-core (",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 - cellular model only 3G bands HSDPA 850 / 900 / 1900 / 2100 - cellular model only 4G bands LTE - cellular model only 5G bands SA/NSA - cellular model only Speed HSPA, LTE, 5G - cellular model only Launch Announced 2026, N",
+        "below": "Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 7360 Super (4 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G615 MC2 Memory Card slot microSDXC - cellular model only Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 3.1 Main Camera Single 8 MP, f/2.0,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 266 x 192.8 x 6.9 mm (10.47 x 7.59 x 0.27 in) Weight 603 g (1.33 lb) SIM Nano-SIM - cellular model only Stylus support Display Type IPS LCD, 68B colors, 120Hz, 600 nits (typ), 900 nits (HBM) Size 12.1 inches, 445.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1980 x 2800 pixels (~28",
+        "below": "Memory Card slot microSDXC - cellular model only Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 3.1 Main Camera Single 8 MP, f/2.0, (wide), PDAF Features Color spectrum sensor Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo s",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 68B colors, 120Hz, 600 nits (typ), 900 nits (HBM) Size 12.1 inches, 445.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1980 x 2800 pixels (~283 ppi density) Matte display (optional) Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 7360 Super (4 nm) CPU Octa-core (",
+        "below": "Main Camera Single 8 MP, f/2.0, (wide), PDAF Features Color spectrum sensor Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, apt",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 68B colors, 120Hz, 600 nits (typ), 900 nits (HBM) Size 12.1 inches, 445.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1980 x 2800 pixels (~283 ppi density) Matte display (optional) Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 7360 Super (4 nm) CPU Octa-core (",
+        "below": "Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GLONASS, GALILEO, BDS, QZSS - cellular model only NFC No Radio No USB US",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 7360 Super (4 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G615 MC2 Memory Card slot microSDXC - cellular model only Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 3.1 Main Camera Single 8 MP, f/2.0,",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GLONASS, GALILEO, BDS, QZSS - cellular model only NFC No Radio No USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (acc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 7360 Super (4 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G615 MC2 Memory Card slot microSDXC - cellular model only Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 3.1 Main Camera Single 8 MP, f/2.0,",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GLONASS, GALILEO, BDS, QZSS - cellular model only NFC No Radio No USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories only), compass (cellular model only) Battery Type 10050 mAh Ch",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC - cellular model only Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 3.1 Main Camera Single 8 MP, f/2.0, (wide), PDAF Features Color spectrum sensor Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo s",
+        "below": "Features Sensors Accelerometer, proximity (accessories only), compass (cellular model only) Battery Type 10050 mAh Charging 33W wired, 33W UFCS, 33W PPS, 13.5W PD Misc Colors Blue, Silver Models OPD2613, OPD2614 Price About 420 EUR Disclaimer. We can not guarantee that the information on this page i",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP, f/2.0, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GLONASS, GALILEO, BDS, QZSS - cellular model only NFC No Radio No USB US",
+        "below": "Battery Type 10050 mAh Charging 33W wired, 33W UFCS, 33W PPS, 13.5W PD Misc Colors Blue, Silver Models OPD2613, OPD2614 Price About 420 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oppo Pad Air6 - user opinions and review",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (4 speakers) 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GLONASS, GALILEO, BDS, QZSS - cellular model only NFC No Radio No USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (acc",
+        "below": "Misc Colors Blue, Silver Models OPD2613, OPD2614 Price About 420 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oppo Pad Air6 - user opinions and reviews A Anouymous IVS 23 Nov 2026 When it will release to global or it is n",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GLONASS, GALILEO, BDS, QZSS - cellular model only NFC No Radio No USB USB Type-C 2.0 Features Sensors Accelerometer, proximity (accessories only), compass (cellular model only) Battery Type 10050 mAh Ch",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oppo Pad Air6 - user opinions and reviews A Anouymous IVS 23 Nov 2026 When it will release to global or it is never? Reply Read all opinions Post your opinion Total user opinions: ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "27d8863a8360",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oppo_pad_air6-15072.php",
+      "retrieved_at": "2026-12-10T16:08:50+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 20"
+    },
+    "release_year": 2026,
+    "family_group": "oppo pad air6",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

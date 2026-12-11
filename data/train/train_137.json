@@ -1,0 +1,240 @@
+{
+  "Mobile Name": "Huawei Mate 90 Pro Max",
+  "Release Date": "2026-10-01",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, October 01",
+    "Status": "Available. Released 2026, October 01"
+  },
+  "Body": {
+    "Dimensions": "164.5 x 78.7 x 8.2 mm (6.48 x 3.10 x 0.32 in)",
+    "Weight": "234 g (8.25 oz)",
+    "Build": "Glass front (Kunlun Glass 3), aluminum frame, glass-fiber reinforced plastic back",
+    "SIM": "Nano-SIM + Nano-SIM + eSIM + eSIM (max 3 at a time)"
+  },
+  "Display": {
+    "Type": "Dual-layer LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, BT.2020, 12000 nits (local HDR peak)",
+    "Size": "6.9 inches, 117.2 cm 2 (~90.5% screen-to-body ratio)",
+    "Resolution": "1320 x 2848 pixels, 19.5:9 ratio (~455 ppi density)",
+    "Protection": "Huawei Kunlun Glass 3"
+  },
+  "Platform": {
+    "OS": "HarmonyOS 7.0",
+    "Chipset": "Kirin 9050 or Kirin 9050 Pro (5 nm)",
+    "CPU": "9-core (1x3.10 GHz & 2x2.70 GHz & 4x2.20 GHz & 2x1.75 GHz) - 9050 Pro",
+    "GPU": "Maleoon 955"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.4-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS 200 MP, f/2.6, 89mm (periscope telephoto), 1/1.28\", PDAF, OIS, 4x optical zoom 40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF",
+    "Features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+    "Video": "4K, 1080p, gyro-EIS, OIS, HDR Vivid"
+  },
+  "Selfie camera": {
+    "Single": "13 MP, f/2.0, 18mm (ultrawide), AF TOF 3D, (depth/biometrics sensor)",
+    "Features": "HDR, panorama",
+    "Video": "4K, 1080p@30/240fps, HDR Vivid, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, L2HC",
+    "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.1, OTG, DisplayPort 1.2"
+  },
+  "Features": {
+    "Sensors": "Face ID, fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer, altimeter"
+  },
+  "Battery": {
+    "Type": "6800 mAh",
+    "Charging": "100W wired 50W wireless Reverse wireless 18W reverse wired"
+  },
+  "Misc": {
+    "Colors": "White, Green, Black, Gold",
+    "Models": "CMM-AL00, CMM-AL10",
+    "Price": "About 1260 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Versions: Huawei Mate 90 Pro Max Collector’s Edition with snap-on Ruiying Z10 camera lens (no case req.) 50MP, f/2.0–4.5, 24–240mm, 1-inch type, PDAF, OIS, 10x continuous optical zoom",
+        "below": "Launch Announced 2026, October 01 Status Available. Released 2026, October 01 Body Dimensions 164.5 x 78.7 x 8.2 mm (6.48 x 3.10 x 0.32 in) Weight 234 g (8.25 oz) Build Glass front (Kunlun Glass 3), aluminum frame, glass-fiber reinforced plastic back SIM Nano-SIM + Nano-SIM + eSIM + eSIM (max 3 at a",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Versions: Huawei Mate 90 Pro Max Collector’s Edition with snap-on Ruiying Z10 camera lens (no case req.) 50MP, f/2.0–4.5, 24–240mm, 1-inch type, PDAF, OIS, 10x continuous optical zoom Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(",
+        "below": "Body Dimensions 164.5 x 78.7 x 8.2 mm (6.48 x 3.10 x 0.32 in) Weight 234 g (8.25 oz) Build Glass front (Kunlun Glass 3), aluminum frame, glass-fiber reinforced plastic back SIM Nano-SIM + Nano-SIM + eSIM + eSIM (max 3 at a time) IP68/IP69 dust tight and water resistant (high pressure water jets; imm",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Versions: Huawei Mate 90 Pro Max Collector’s Edition with snap-on Ruiying Z10 camera lens (no case req.) 50MP, f/2.0–4.5, 24–240mm, 1-inch type, PDAF, OIS, 10x continuous optical zoom Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(",
+        "below": "Display Type Dual-layer LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, BT.2020, 12000 nits (local HDR peak) Size 6.9 inches, 117.2 cm 2 (~90.5% screen-to-body ratio) Resolution 1320 x 2848 pixels, 19.5:9 ratio (~455 ppi density) Protection Huawei Kunlun Glass 3 Platform OS HarmonyOS 7.0 Chipset",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 164.5 x 78.7 x 8.2 mm (6.48 x 3.10 x 0.32 in) Weight 234 g (8.25 oz) Build Glass front (Kunlun Glass 3), aluminum frame, glass-fiber reinforced plastic back SIM Nano-SIM + Nano-SIM + eSIM + eSIM (max 3 at a time) IP68/IP69 dust tight and water resistant (high pressure water jets; imm",
+        "below": "Platform OS HarmonyOS 7.0 Chipset Kirin 9050 or Kirin 9050 Pro (5 nm) CPU 9-core (1x3.10 GHz & 2x2.70 GHz & 4x2.20 GHz & 2x1.75 GHz) - 9050 Pro GPU Maleoon 955 Memory Card slot No Internal 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM Main Camera Triple 50 MP, f/1.4-f/4.0, 24mm (wide), 1/1.28\", PDAF,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 164.5 x 78.7 x 8.2 mm (6.48 x 3.10 x 0.32 in) Weight 234 g (8.25 oz) Build Glass front (Kunlun Glass 3), aluminum frame, glass-fiber reinforced plastic back SIM Nano-SIM + Nano-SIM + eSIM + eSIM (max 3 at a time) IP68/IP69 dust tight and water resistant (high pressure water jets; imm",
+        "below": "Memory Card slot No Internal 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM Main Camera Triple 50 MP, f/1.4-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS 200 MP, f/2.6, 89mm (periscope telephoto), 1/1.28\", PDAF, OIS, 4x optical zoom 40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF Features Laser AF, color spectrum",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type Dual-layer LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, BT.2020, 12000 nits (local HDR peak) Size 6.9 inches, 117.2 cm 2 (~90.5% screen-to-body ratio) Resolution 1320 x 2848 pixels, 19.5:9 ratio (~455 ppi density) Protection Huawei Kunlun Glass 3 Platform OS HarmonyOS 7.0 Chipset",
+        "below": "Main Camera Triple 50 MP, f/1.4-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS 200 MP, f/2.6, 89mm (periscope telephoto), 1/1.28\", PDAF, OIS, 4x optical zoom 40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, OIS, HDR Vivi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type Dual-layer LTPO OLED, 1B colors, 120Hz, 1440Hz PWM, HDR Vivid, BT.2020, 12000 nits (local HDR peak) Size 6.9 inches, 117.2 cm 2 (~90.5% screen-to-body ratio) Resolution 1320 x 2848 pixels, 19.5:9 ratio (~455 ppi density) Protection Huawei Kunlun Glass 3 Platform OS HarmonyOS 7.0 Chipset",
+        "below": "Selfie camera Single 13 MP, f/2.0, 18mm (ultrawide), AF TOF 3D, (depth/biometrics sensor) Features HDR, panorama Video 4K, 1080p@30/240fps, HDR Vivid, gyro-EIS Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No High-definition audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Dir",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.4-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS 200 MP, f/2.6, 89mm (periscope telephoto), 1/1.28\", PDAF, OIS, 4x optical zoom 40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, OIS, HDR Vivi",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No High-definition audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.4-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS 200 MP, f/2.6, 89mm (periscope telephoto), 1/1.28\", PDAF, OIS, 4x optical zoom 40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, OIS, HDR Vivi",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 3.1, OTG, DisplayPort 1.2 Features Sensors Face ID, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.4-f/4.0, 24mm (wide), 1/1.28\", PDAF, OIS 200 MP, f/2.6, 89mm (periscope telephoto), 1/1.28\", PDAF, OIS, 4x optical zoom 40 MP, f/2.2, 13mm, 120˚ (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, OIS, HDR Vivi",
+        "below": "Features Sensors Face ID, fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer, altimeter BDS Satellite Calling and Messaging - China only Battery Type 6800 mAh Charging 100W wired 50W wireless Reverse wireless 18W reverse wired Misc Colors White, Green, Black, Gold Models ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No High-definition audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port ",
+        "below": "Battery Type 6800 mAh Charging 100W wired 50W wireless Reverse wireless 18W reverse wired Misc Colors White, Green, Black, Gold Models CMM-AL00, CMM-AL10 Price About 1260 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 3.1, OTG, DisplayPort 1.2 Features Sensors Face ID, ",
+        "below": "Misc Colors White, Green, Black, Gold Models CMM-AL00, CMM-AL10 Price About 1260 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Mate 90 Pro Max - user opinions and reviews ? Anonymous XRx 05 Dec 2026 it just needs ap",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 3.1, OTG, DisplayPort 1.2 Features Sensors Face ID, ",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Mate 90 Pro Max - user opinions and reviews ? Anonymous XRx 05 Dec 2026 it just needs apps? do you have any idea how hard it is to attract devs to a niche operating system? ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "467fa14434a5",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_mate_90_pro_max_5g-14982.php",
+      "retrieved_at": "2026-12-10T16:12:40+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 01"
+    },
+    "release_year": 2026,
+    "family_group": "huawei mate 90",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

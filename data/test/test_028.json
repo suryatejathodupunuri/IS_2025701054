@@ -1,0 +1,214 @@
+{
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "Speed": "No",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, September 02",
+    "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+    "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+    "Weight": "40 g (1.41 oz)",
+    "Build": "Glass front, aluminum frame, plastic back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "AMOLED, 3000 nits (peak)",
+    "Size": "1.92 inches",
+    "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+    "OS": "HarmonyOS"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "Unspecified"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "6.0, A2DP, LE",
+    "Positioning": "GPS",
+    "NFC": "Yes (market/region dependent)",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "Battery": {
+    "Charging": "5W wireless"
+  },
+  "Misc": {
+    "Colors": "Black, Gold",
+    "Models": "RIV-B10, RIV-B12"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 02 Status Available. Released 2026, September 23 Body Dimensions 46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in) Weight 40 g (1.41 oz) Build Glass front, aluminum frame, plastic back SIM No Not water-resistant Blood Pressure Measurement & ECG with built-in pump & inflata",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No",
+        "below": "Body Dimensions 46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in) Weight 40 g (1.41 oz) Build Glass front, aluminum frame, plastic back SIM No Not water-resistant Blood Pressure Measurement & ECG with built-in pump & inflatable strap ECG certified Medical-grade and ambulatory blood pressure monitoring Dis",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, September 02 Status Available. Released 2026, September 23",
+        "below": "Display Type AMOLED, 3000 nits (peak) Size 1.92 inches Resolution 480 x 408 pixels (~328 ppi density) Platform OS HarmonyOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, September 02 Status Available. Released 2026, September 23 Body Dimensions 46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in) Weight 40 g (1.41 oz) Build Glass front, aluminum frame, plastic back SIM No Not water-resistant Blood Pressure Measurement & ECG with built-in pump & inflata",
+        "below": "Platform OS HarmonyOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in) Weight 40 g (1.41 oz) Build Glass front, aluminum frame, plastic back SIM No Not water-resistant Blood Pressure Measurement & ECG with built-in pump & inflatable strap ECG certified Medical-grade and ambulatory blood pressure monitoring Dis",
+        "below": "Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in) Weight 40 g (1.41 oz) Build Glass front, aluminum frame, plastic back SIM No Not water-resistant Blood Pressure Measurement & ECG with built-in pump & inflatable strap ECG certified Medical-grade and ambulatory blood pressure monitoring Dis",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer Battery Type ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in) Weight 40 g (1.41 oz) Build Glass front, aluminum frame, plastic back SIM No Not water-resistant Blood Pressure Measurement & ECG with built-in pump & inflatable strap ECG certified Medical-grade and ambulatory blood pressure monitoring Dis",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer Battery Type Charging 5",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in) Weight 40 g (1.41 oz) Build Glass front, aluminum frame, plastic back SIM No Not water-resistant Blood Pressure Measurement & ECG with built-in pump & inflatable strap ECG certified Medical-grade and ambulatory blood pressure monitoring Dis",
+        "below": "Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer Battery Type Charging 5W wireless Misc Colors Black, Gold M",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 3000 nits (peak) Size 1.92 inches Resolution 480 x 408 pixels (~328 ppi density) Platform OS HarmonyOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer Battery Type Charging 5W wireless Misc Colors Black, Gold Models RIV-B10, RIV-B12 Disclaimer. We can not guarantee that the information on this page is 100% correc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS HarmonyOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No",
+        "below": "Battery Type Charging 5W wireless Misc Colors Black, Gold Models RIV-B10, RIV-B12 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch D3 - user opinions and reviews ? Anonymous p4s 31 Oct 2026 The print in the paper man",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential",
+        "below": "Misc Colors Black, Gold Models RIV-B10, RIV-B12 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch D3 - user opinions and reviews ? Anonymous p4s 31 Oct 2026 The print in the paper manual is tiny. It’s as though the si",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer Battery Type Charging 5",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch D3 - user opinions and reviews ? Anonymous p4s 31 Oct 2026 The print in the paper manual is tiny. It’s as though the size of the manual was determined by the desire to",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "51f174d85c28",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_watch_d3-14926.php",
+      "retrieved_at": "2026-12-10T16:15:24+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 23"
+    },
+    "release_year": 2026,
+    "family_group": "huawei watch d3",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

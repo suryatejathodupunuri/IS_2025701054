@@ -1,0 +1,377 @@
+{
+ "id": "test_006",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus N6",
+  "Release Date": "2026-07-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, June 30",
+   "Status": "Available. Released 2026, July 04"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "Weight": "224 g (7.90 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "Size": "6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OxygenOS 16, up to 2 major OS updates",
+   "Chipset": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), PDAF",
+   "Features": "LED flash, panorama",
+   "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Features": "Panorama",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Unspecified"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 47 min 5W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Fresh Mint, Midnight Green",
+   "Models": "CPH2955",
+   "Price": "₹ 24,999"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "OnePlus N6",
+  "విడుదల తేదీ": "2026-07-04",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, June 30",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, July 04"
+  },
+  "బాడీ": {
+   "కొలతలు": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "బరువు": "224 g (7.90 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "పరిమాణం": "6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, OxygenOS 16, 2 వరకు ప్రధాన OS అప్‌డేట్‌లు",
+   "Chipset": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (shared SIM slotని ఉపయోగిస్తుంది)",
+   "ఇంటర్నల్": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, (wide), PDAF",
+   "ఫీచర్లు": "LED flash, panorama",
+   "వీడియో": "1080p@30/60fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "ఫీచర్లు": "Panorama",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "అవును",
+   "Bluetooth": "అవును",
+   "పొజిషనింగ్": "GPS",
+   "NFC": "కాదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "నిర్దేశించబడలేదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "8000 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్, 47 నిమిషాల్లో 50% , 5W రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Fresh Mint, Midnight Green",
+   "మోడల్స్": "CPH2955",
+   "ధర": "₹ 24,999"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"OnePlus N6\",\n \"విడుదల తేదీ\": \"2026-07-04\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 203,
+    "total_tokens": 241,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.11
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"వేగం\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 269,
+    "total_tokens": 383,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.18
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, June 30\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, July 04\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 219,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.47
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)\",\n  \"బరువు\": \"224 g (7.90 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 270,
+    "total_tokens": 391,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.36
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)\",\n  \"పరిమాణం\": \"6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 122,
+    "prompt_tokens": 283,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.92
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, OxygenOS 16, 2 వరకు ప్రధాన OS అప్‌డేట్‌లు\",\n  \"Chipset\": \"Mediatek Dimensity 6360 Apex (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 280,
+    "total_tokens": 397,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.32
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (shared SIM slotని ఉపయోగిస్తుంది)\",\n  \"ఇంటర్నల్\": \"128GB 4GB RAM, 128GB 6GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 223,
+    "total_tokens": 288,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.31
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/1.8, (wide), PDAF\",\n  \"ఫీచర్లు\": \"LED flash, panorama\",\n  \"వీడియో\": \"1080p@30/60fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 235,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.54
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide)\",\n  \"ఫీచర్లు\": \"Panorama\",\n  \"వీడియో\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 226,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.12
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"3.5mm jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 204,
+    "total_tokens": 241,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.01
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"అవును\",\n  \"Bluetooth\": \"అవును\",\n  \"పొజిషనింగ్\": \"GPS\",\n  \"NFC\": \"కాదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 245,
+    "total_tokens": 339,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.65
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"నిర్దేశించబడలేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 192,
+    "total_tokens": 222,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.23
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"8000 mAh\",\n  \"ఛార్జింగ్\": \"45W వైర్డ్, 47 నిమిషాల్లో 50% , 5W రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 222,
+    "total_tokens": 293,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.49
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Fresh Mint, Midnight Green\",\n  \"మోడల్స్\": \"CPH2955\",\n  \"ధర\": \"₹ 24,999\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 222,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.92
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

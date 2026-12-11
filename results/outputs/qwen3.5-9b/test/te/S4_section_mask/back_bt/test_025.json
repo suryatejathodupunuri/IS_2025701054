@@ -1,0 +1,78 @@
+{
+ "id": "test_025",
+ "back": {
+  "Mobile Name": "Motorola Watch Ultra",
+  "Release Date": "2026-09-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 03",
+   "Status": "Available. Released 2026, September 10"
+  },
+  "Body": {
+   "Dimensions": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+   "Weight": "51 g (1.80 oz)",
+   "Build": "Glass front, Stainless steel case",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "LTPO pOLED, 2700 nits (peak)",
+   "Size": "1.5 inches",
+   "Resolution": "466 x 466 pixels (~439 ppi density)",
+   "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+   "OS": "Android Wear OS 6",
+   "Chipset": "Qualcomm Snapdragon W5+ Generation 1 (4 nm)",
+   "CPU": "Quad-core (4x1.7 GHz Cortex-A53)",
+   "GPU": "Adreno 702"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "32GB 2GB RAM"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS (L1+L5)",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, heartbeat, compass, barometer, SpO2"
+  },
+  "Battery": {
+   "Type": "550 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Price": "Approx 430 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Motorola Watch Ultra\",\n \"Release Date\": \"2026-09-10\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Bands\": \"LTE\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, September 03\",\n  \"Status\": \"Available. Released 2026, September 10\"\n },\n \"Body\": {\n  \"Dimensions\": \"46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)\",\n  \"Weight\": \"51 g (1.80 oz)\",\n  \"Build\": \"Glass front, Stainless steel case\",\n  \"SIM\": \"eSIM\"\n },\n \"Display\": {\n  \"Type\": \"LTPO pOLED, 2700 nits (peak)\",\n  \"Size\": \"1.5 inches\",\n  \"Resolution\": \"466 x 466 pixels (~439 ppi density)\",\n  \"Protection\": \"Corning Gorilla Glass 3\"\n },\n \"Platform\": {\n  \"OS\": \"Android Wear OS 6\",\n  \"Chipset\": \"Qualcomm Snapdragon W5+ Generation 1 (4 nm)\",\n  \"CPU\": \"Quad-core (4x1.7 GHz Cortex-A53)\",\n  \"GPU\": \"Adreno 702\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"32GB 2GB RAM\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Comms\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n\",\n  \"Bluetooth\": \"5.3, A2DP, LE\",\n  \"Positioning\": \"GPS (L1+L5)\",\n  \"NFC\": \"Yes\",\n  \"Radio\": \"No\",\n  \"USB\": \"No\"\n },\n \"Features\": {\n  \"Sensors\": \"Accelerometer, gyro, heartbeat, compass, barometer, SpO2\"\n },\n \"Battery\": {\n  \"Type\": \"550 mAh\"\n },\n \"Misc\": {\n  \"Colors\": \"Black, Silver\",\n  \"Price\": \"Approx 430 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 651,
+   "prompt_tokens": 844,
+   "total_tokens": 1495,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 34.8
+ }
+}

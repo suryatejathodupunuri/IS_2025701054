@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "Honor Pad X10 Mini",
+  "Release Date": "2026-10-23",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, October 15",
+    "Status": "Available. Released 2026, October 23"
+  },
+  "Body": {
+    "Dimensions": "235.4 x 141.4 x 8.5 mm (9.27 x 5.57 x 0.33 in)",
+    "Weight": "447 g (15.77 oz)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "TFT LCD, 90Hz, 500 nits",
+    "Size": "9.7 inches, 259.1 cm 2 (~77.8% screen-to-body ratio)",
+    "Resolution": "1152 x 2052 pixels, 16:9 ratio (~243 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, MagicOS 10",
+    "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+    "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+    "GPU": "Adreno 610"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Single": "5 MP, f/2.2, AF",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP, f/2.2",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+    "Sensors": "Accelerometer"
+  },
+  "Battery": {
+    "Type": "Li-Ion 8000 mAh",
+    "Charging": "15W wired"
+  },
+  "Misc": {
+    "Colors": "Gray",
+    "Models": "ONL-W09",
+    "Price": "About 150 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 15 Status Available. Released 2026, October 23 Body Dimensions 235.4 x 141.4 x 8.5 mm (9.27 x 5.57 x 0.33 in) Weight 447 g (15.77 oz) Build Glass front, aluminum frame, aluminum back SIM No MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme condi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 235.4 x 141.4 x 8.5 mm (9.27 x 5.57 x 0.33 in) Weight 447 g (15.77 oz) Build Glass front, aluminum frame, aluminum back SIM No MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Drop resistant up to 1.6m Display Type TFT LCD, 90Hz, 500 nits Size 9.7 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, October 15 Status Available. Released 2026, October 23",
+        "below": "Display Type TFT LCD, 90Hz, 500 nits Size 9.7 inches, 259.1 cm 2 (~77.8% screen-to-body ratio) Resolution 1152 x 2052 pixels, 16:9 ratio (~243 ppi density) Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6225 Snapdragon 685 (6 nm) CPU Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53) GPU",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, October 15 Status Available. Released 2026, October 23 Body Dimensions 235.4 x 141.4 x 8.5 mm (9.27 x 5.57 x 0.33 in) Weight 447 g (15.77 oz) Build Glass front, aluminum frame, aluminum back SIM No MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme condi",
+        "below": "Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6225 Snapdragon 685 (6 nm) CPU Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53) GPU Adreno 610 Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM Main Camera Single 5 MP, f/2.2, AF Video 1080p@30fps Selfie ca",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 235.4 x 141.4 x 8.5 mm (9.27 x 5.57 x 0.33 in) Weight 447 g (15.77 oz) Build Glass front, aluminum frame, aluminum back SIM No MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Drop resistant up to 1.6m Display Type TFT LCD, 90Hz, 500 nits Size 9.7 ",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM Main Camera Single 5 MP, f/2.2, AF Video 1080p@30fps Selfie camera Single 5 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD, 90Hz, 500 nits Size 9.7 inches, 259.1 cm 2 (~77.8% screen-to-body ratio) Resolution 1152 x 2052 pixels, 16:9 ratio (~243 ppi density) Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6225 Snapdragon 685 (6 nm) CPU Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53) GPU",
+        "below": "Main Camera Single 5 MP, f/2.2, AF Video 1080p@30fps Selfie camera Single 5 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No R",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD, 90Hz, 500 nits Size 9.7 inches, 259.1 cm 2 (~77.8% screen-to-body ratio) Resolution 1152 x 2052 pixels, 16:9 ratio (~243 ppi density) Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6225 Snapdragon 685 (6 nm) CPU Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53) GPU",
+        "below": "Selfie camera Single 5 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C, OTG Features Sensors Accelero",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD, 90Hz, 500 nits Size 9.7 inches, 259.1 cm 2 (~77.8% screen-to-body ratio) Resolution 1152 x 2052 pixels, 16:9 ratio (~243 ppi density) Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6225 Snapdragon 685 (6 nm) CPU Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53) GPU",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C, OTG Features Sensors Accelerometer Battery Type Li-Ion 8000 mAh Charging 15W wir",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6225 Snapdragon 685 (6 nm) CPU Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53) GPU Adreno 610 Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM Main Camera Single 5 MP, f/2.2, AF Video 1080p@30fps Selfie ca",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C, OTG Features Sensors Accelerometer Battery Type Li-Ion 8000 mAh Charging 15W wired Misc Colors Gray Models ONL-W09 Price About 150 EUR Disclaimer. We can not guarantee that the inform",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, MagicOS 10 Chipset Qualcomm SM6225 Snapdragon 685 (6 nm) CPU Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53) GPU Adreno 610 Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM Main Camera Single 5 MP, f/2.2, AF Video 1080p@30fps Selfie ca",
+        "below": "Features Sensors Accelerometer Battery Type Li-Ion 8000 mAh Charging 15W wired Misc Colors Gray Models ONL-W09 Price About 150 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 5 MP, f/2.2, AF Video 1080p@30fps Selfie camera Single 5 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No R",
+        "below": "Battery Type Li-Ion 8000 mAh Charging 15W wired Misc Colors Gray Models ONL-W09 Price About 150 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C, OTG Features Sensors Accelero",
+        "below": "Misc Colors Gray Models ONL-W09 Price About 150 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C, OTG Features Sensors Accelero",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "d40bbd71fa9a",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_pad_x10_mini-15094.php",
+      "retrieved_at": "2026-12-10T16:07:52+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 23"
+    },
+    "release_year": 2026,
+    "family_group": "honor pad x10",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

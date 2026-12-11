@@ -1,0 +1,256 @@
+{
+  "Mobile Name": "Oppo A7 Pro",
+  "Release Date": "2026-09-11",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100 - Global",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 39, 40, 41, 42, 48, 66 - Global",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA - Global",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 08",
+    "Status": "Available. Released 2026, September 11"
+  },
+  "Body": {
+    "Dimensions": "159.1 x 75.8 x 8.8 mm (6.26 x 2.98 x 0.35 in)",
+    "Weight": "200 g or 205 g (7.05 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "· Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 120Hz, 800 nits (typ), 1400 nits (peak)",
+    "Size": "6.57 inches, 105.0 cm 2 (~87.1% screen-to-body ratio)",
+    "Resolution": "1080 x 2372 pixels (~397 ppi density)",
+    "Protection": "Crystal Guard"
+  },
+  "Platform": {
+    "OS": "Android 16, ColorOS 16",
+    "Chipset": "Mediatek Dimensity 6360 Max (6 nm)",
+    "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.9, 25mm (wide), PDAF, OIS Auxiliary lens",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30/60fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "50 MP, f/2.1, 18mm (ultrawide), AF - Global model 8 MP, f/2.1, 25mm (wide) - China model",
+    "Features": "Panorama",
+    "Video": "1080p@30fps, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.4, A2DP, LE, aptX HD",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 7400 mAh - EU Si/C Li-Ion 8000 mAh - Global",
+    "Charging": "80W wired, 55W PD - EU 45W wired, 45W UFCS, 45W PPS, 13.5W PD - Global 10W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Surfing Blue, Shine Titanium, Bloom Pink",
+    "Models": "CPH2931, PYE110",
+    "Price": "About 430 EUR"
+  },
+  "EU LABEL": {
+    "Energy": "Class A",
+    "Battery": "79:06h endurance, 1800 cycles",
+    "Free fall": "Class A (300 falls)",
+    "Repairability": "Class B"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Oppo A7 Pro 5G",
+        "below": "Launch Announced 2026, September 08 Status Available. Released 2026, September 11 Body Dimensions 159.1 x 75.8 x 8.8 mm (6.26 x 2.98 x 0.35 in) Weight 200 g or 205 g (7.05 oz) Build Glass front, plastic frame, plastic back SIM · Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM IP68/IP69K dust",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100 - Global HSDPA 850 / 900 / 2100 - China HSDPA 900 / 2100 - version 3 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 39, 40, 41, 42, 48, 66 - Gl",
+        "below": "Body Dimensions 159.1 x 75.8 x 8.8 mm (6.26 x 2.98 x 0.35 in) Weight 200 g or 205 g (7.05 oz) Build Glass front, plastic frame, plastic back SIM · Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100 - Global HSDPA 850 / 900 / 2100 - China HSDPA 900 / 2100 - version 3 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 39, 40, 41, 42, 48, 66 - Gl",
+        "below": "Display Type AMOLED, 1B colors, 120Hz, 800 nits (typ), 1400 nits (peak) Size 6.57 inches, 105.0 cm 2 (~87.1% screen-to-body ratio) Resolution 1080 x 2372 pixels (~397 ppi density) Protection Crystal Guard Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6360 Max (6 nm) CPU Octa-core (2x",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 159.1 x 75.8 x 8.8 mm (6.26 x 2.98 x 0.35 in) Weight 200 g or 205 g (7.05 oz) Build Glass front, plastic frame, plastic back SIM · Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30",
+        "below": "Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6360 Max (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.9, 25mm (wide)",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 159.1 x 75.8 x 8.8 mm (6.26 x 2.98 x 0.35 in) Weight 200 g or 205 g (7.05 oz) Build Glass front, plastic frame, plastic back SIM · Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30",
+        "below": "Memory Card slot microSDXC Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.9, 25mm (wide), PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps, gyro-EIS Selfie camera Single 50 MP, f/2.1, 18mm (ultrawide), AF - Globa",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 800 nits (typ), 1400 nits (peak) Size 6.57 inches, 105.0 cm 2 (~87.1% screen-to-body ratio) Resolution 1080 x 2372 pixels (~397 ppi density) Protection Crystal Guard Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6360 Max (6 nm) CPU Octa-core (2x",
+        "below": "Main Camera Dual 50 MP, f/1.9, 25mm (wide), PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps, gyro-EIS Selfie camera Single 50 MP, f/2.1, 18mm (ultrawide), AF - Global model 8 MP, f/2.1, 25mm (wide) - China model Features Panorama Video 1080p@30fps, gyro-EIS Sound Loud",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 800 nits (typ), 1400 nits (peak) Size 6.57 inches, 105.0 cm 2 (~87.1% screen-to-body ratio) Resolution 1080 x 2372 pixels (~397 ppi density) Protection Crystal Guard Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6360 Max (6 nm) CPU Octa-core (2x",
+        "below": "Selfie camera Single 50 MP, f/2.1, 18mm (ultrawide), AF - Global model 8 MP, f/2.1, 25mm (wide) - China model Features Panorama Video 1080p@30fps, gyro-EIS Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLO",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, ColorOS 16 Chipset Mediatek Dimensity 6360 Max (6 nm) CPU Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.9, 25mm (wide)",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, gyro, proxi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.9, 25mm (wide), PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps, gyro-EIS Selfie camera Single 50 MP, f/2.1, 18mm (ultrawide), AF - Globa",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, gyro, proximity, compass Battery Type Si/C Li-I",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.9, 25mm (wide), PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30/60fps, gyro-EIS Selfie camera Single 50 MP, f/2.1, 18mm (ultrawide), AF - Global model 8 MP, f/2.1, 25mm (wide) - China model Features Panorama Video 1080p@30fps, gyro-EIS Sound Loud",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, gyro, proximity, compass Battery Type Si/C Li-Ion 7400 mAh - EU Si/C Li-Ion 8000 mAh - Global Charging 80W wired, 55W PD - EU 45W wired, 45W UFCS, 45W PPS, 13.5W PD - Global 10W reverse wired Misc Colors Surfing Blue, Shine Titani",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 50 MP, f/2.1, 18mm (ultrawide), AF - Global model 8 MP, f/2.1, 25mm (wide) - China model Features Panorama Video 1080p@30fps, gyro-EIS Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLO",
+        "below": "Battery Type Si/C Li-Ion 7400 mAh - EU Si/C Li-Ion 8000 mAh - Global Charging 80W wired, 55W PD - EU 45W wired, 45W UFCS, 45W PPS, 13.5W PD - Global 10W reverse wired Misc Colors Surfing Blue, Shine Titanium, Bloom Pink Models CPH2931, PYE110 Price About 430 EUR EU LABEL Energy Class A Battery 79:06",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, gyro, proxi",
+        "below": "Misc Colors Surfing Blue, Shine Titanium, Bloom Pink Models CPH2931, PYE110 Price About 430 EUR EU LABEL Energy Class A Battery 79:06h endurance, 1800 cycles Free fall Class A (300 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read m",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.4, A2DP, LE, aptX HD Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, gyro, proximity, compass Battery Type Si/C Li-I",
+        "below": "EU LABEL Energy Class A Battery 79:06h endurance, 1800 cycles Free fall Class A (300 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oppo A7 Pro - user opinions and reviews S Shohel apW 22 hours ago ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (under display, optical), accelerometer, gyro, proximity, compass Battery Type Si/C Li-Ion 7400 mAh - EU Si/C Li-Ion 8000 mAh - Global Charging 80W wired, 55W PD - EU 45W wired, 45W UFCS, 45W PPS, 13.5W PD - Global 10W reverse wired Misc Colors Surfing Blue, Shine Titani",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oppo A7 Pro - user opinions and reviews S Shohel apW 22 hours ago this phone cpu not good Reply D DaBestOne g5h 02 Dec 2026 Yeah right whatever Reply I Imtiaz0479 waU 29 Nov 2026 J",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "ade00a7f7c57",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oppo_a7_pro_5g-14928.php",
+      "retrieved_at": "2026-12-10T16:15:18+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 11"
+    },
+    "release_year": 2026,
+    "family_group": "oppo a7",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

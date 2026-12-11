@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "ZEED Z-Pro Max",
+  "Release Date": "2026-11-03",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+    "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, November 03",
+    "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+    "Dimensions": "169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in)",
+    "Weight": "221 g (7.80 oz)",
+    "Build": "Glass front, plastic back, plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM)",
+    "Size": "6.9 inches, 116.9 cm 2 (~85.7% screen-to-body ratio)",
+    "Resolution": "1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density)",
+    "Protection": "Oleophobic coating"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Mediatek Dimensity 7100 (6 nm)",
+    "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G610 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\"",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1440p@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "13 MP, f/2.2, (wide), 1/3.0\"",
+    "Features": "HDR",
+    "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS",
+    "NFC": "Yes",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Li-Po 6000 mAh",
+    "Charging": "40W wired, PD, PPS, PE2.0, UFCS"
+  },
+  "Misc": {
+    "Colors": "Orange, Black",
+    "SAR": "1.44 W/kg (head) 1.79 W/kg (body)",
+    "Price": "About 410 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, November 03 Status Available. Released 2026, November 03 Body Dimensions 169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in) Weight 221 g (7.80 oz) Build Glass front, plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Di",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43 5G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in) Weight 221 g (7.80 oz) Build Glass front, plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Display Type IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM) Size 6.9 inches, 116.9",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43 5G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, November 03 Status Available. R",
+        "below": "Display Type IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM) Size 6.9 inches, 116.9 cm 2 (~85.7% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density) Protection Oleophobic coating Platform OS Android 16 Chipset Mediatek Dimensity 7100 (6 nm) CPU Octa-core (4x2.4 GHz Co",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43 5G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, November 03 Status Available. R",
+        "below": "Platform OS Android 16 Chipset Mediatek Dimensity 7100 (6 nm) CPU Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 MC2 Memory Card slot microSDXC (dedicated slot) Internal 256GB 8GB RAM UFS Main Camera Dual 48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\" Feat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in) Weight 221 g (7.80 oz) Build Glass front, plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Display Type IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM) Size 6.9 inches, 116.9",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 256GB 8GB RAM UFS Main Camera Dual 48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\" Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 13 MP, f/2.2, (wide), 1/3.0\" Features HDR Vid",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM) Size 6.9 inches, 116.9 cm 2 (~85.7% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density) Protection Oleophobic coating Platform OS Android 16 Chipset Mediatek Dimensity 7100 (6 nm) CPU Octa-core (4x2.4 GHz Co",
+        "below": "Main Camera Dual 48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\" Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 13 MP, f/2.2, (wide), 1/3.0\" Features HDR Video 1440p@30fps, 1080p@30/60fps Sound Loudspeaker Yes, with stereo speak",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM) Size 6.9 inches, 116.9 cm 2 (~85.7% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density) Protection Oleophobic coating Platform OS Android 16 Chipset Mediatek Dimensity 7100 (6 nm) CPU Octa-core (4x2.4 GHz Co",
+        "below": "Selfie camera Single 13 MP, f/2.2, (wide), 1/3.0\" Features HDR Video 1440p@30fps, 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes Radio FM ra",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Mediatek Dimensity 7100 (6 nm) CPU Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G610 MC2 Memory Card slot microSDXC (dedicated slot) Internal 256GB 8GB RAM UFS Main Camera Dual 48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\" Feat",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, pro",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 256GB 8GB RAM UFS Main Camera Dual 48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\" Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 13 MP, f/2.2, (wide), 1/3.0\" Features HDR Vid",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 6000 mAh Charging 40W wi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\" Features LED flash, HDR, panorama Video 1440p@30fps, 1080p@30/60fps, gyro-EIS Selfie camera Single 13 MP, f/2.2, (wide), 1/3.0\" Features HDR Video 1440p@30fps, 1080p@30/60fps Sound Loudspeaker Yes, with stereo speak",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 6000 mAh Charging 40W wired, PD, PPS, PE2.0, UFCS Misc Colors Orange, Black SAR 1.44 W/kg (head) 1.79 W/kg (body) Price About 410 EUR Disclaimer. We can not guarantee that the information on this ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 13 MP, f/2.2, (wide), 1/3.0\" Features HDR Video 1440p@30fps, 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes Radio FM ra",
+        "below": "Battery Type Li-Po 6000 mAh Charging 40W wired, PD, PPS, PE2.0, UFCS Misc Colors Orange, Black SAR 1.44 W/kg (head) 1.79 W/kg (body) Price About 410 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZEED Z-Pro Max - user opini",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, pro",
+        "below": "Misc Colors Orange, Black SAR 1.44 W/kg (head) 1.79 W/kg (body) Price About 410 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZEED Z-Pro Max - user opinions and reviews n nothinga DWe 04 Nov 2026 no bra its a turkish Reply",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Po 6000 mAh Charging 40W wi",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions ZEED Z-Pro Max - user opinions and reviews n nothinga DWe 04 Nov 2026 no bra its a turkish Reply M Mister No prN 02 Nov 2026 It's manufactured and sold in Narnia only. Reply d dant",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "3df7bee50c2c",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/zeed_z_pro_max_5g-15050.php",
+      "retrieved_at": "2026-12-10T16:09:53+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 03"
+    },
+    "release_year": 2026,
+    "family_group": "zeed z",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

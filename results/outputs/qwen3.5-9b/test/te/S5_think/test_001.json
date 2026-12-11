@@ -1,0 +1,175 @@
+{
+ "id": "test_001",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Blackview Wave 7C",
+  "Release Date": "2026-04-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, April",
+   "Status": "Available. Released 2026, April"
+  },
+  "Body": {
+   "Dimensions": "165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)",
+   "Weight": "202 g (7.13 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 430 nits",
+   "Size": "6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, DokeOS 5",
+   "Chipset": "Unisoc Tiger T310 (12 nm)",
+   "CPU": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+   "GPU": "PowerVR GE8300"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "32 MP, f/2.0, (wide), 1/3.0\", AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Accelerometer"
+  },
+  "Battery": {
+   "Type": "5000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Vitality Orange, Phantom Black, Arctic Blue"
+  },
+  "EU LABEL": {
+   "Energy": "Class B",
+   "Battery": "47:45h endurance, 800 cycles",
+   "Free fall": "Class C (90 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "మొబైల్ నేమ్": "Blackview Wave 7C",
+  "రిలీజ్ తేదీ": "2026-04-20",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్స్": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "స్పీడ్": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "అనౌన్స్ చేయబడింది": "2026, ఏప్రిల్",
+   "స్టేటస్": "అందుబాటులో ఉంది. 2026, ఏప్రిల్ విడుదల"
+  },
+  "బాడీ": {
+   "డైమెన్షన్స్": "165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)",
+   "వెయిట్": "202 g (7.13 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డైస్‌ప్లే": {
+   "టైప్": "IPS LCD, 430 nits",
+   "సైజ్": "6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)",
+   "రెజల్యూషన్": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, DokeOS 5",
+   "చిప్‌సెట్": "Unisoc Tiger T310 (12 nm)",
+   "CPU": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+   "GPU": "PowerVR GE8300"
+  },
+  "మెమరీ": {
+   "క్యాడ్ స్లోట్": "microSDXC (dedicated slot)",
+   "ఇంటర్నల్": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "32 MP, f/2.0, (wide), 1/3.0\", AF",
+   "ఫీచర్స్": "LED flash, HDR, panorama",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "13 MP, f/2.0, (wide), 1/4.0\"",
+   "ఫీచర్స్": "HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కామస్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "బ్లూటూత్": "5.0, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GLONASS, GALILEO",
+   "NFC": "లేదు",
+   "రేడియో": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "ఫీచర్స్": {
+   "సెన్సర్స్": "అక్సలెరోమీటర్"
+  },
+  "బ్యాటరీ": {
+   "టైప్": "5000 mAh",
+   "చార్జింగ్": "10W wired"
+  },
+  "మిస్క్": {
+   "కలర్స్": "Vitality Orange, Phantom Black, Arctic Blue"
+  },
+  "EU లాబల్": {
+   "ఎనర్జీ": "క్లాస్ B",
+   "బ్యాటరీ": "47:45h endurance, 800 cycles",
+   "ఫ్రీ ఫాల్": "క్లాస్ C (90 falls)",
+   "రిపైర్‌బిలిటీ": "క్లాస్ B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ నేమ్\": \"Blackview Wave 7C\",\n \"రిలీజ్ తేదీ\": \"2026-04-20\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్స్\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66\",\n  \"స్పీడ్\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"అనౌన్స్ చేయబడింది\": \"2026, ఏప్రిల్\",\n  \"స్టేటస్\": \"అందుబాటులో ఉంది. 2026, ఏప్రిల్ విడుదల\"\n },\n \"బాడీ\": {\n  \"డైమెన్షన్స్\": \"165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)\",\n  \"వెయిట్\": \"202 g (7.13 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డైస్‌ప్లే\": {\n  \"టైప్\": \"IPS LCD, 430 nits\",\n  \"సైజ్\": \"6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)\",\n  \"రెజల్యూషన్\": \"720 x 1612 pixels, 20:9 ratio (~269 ppi density)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, DokeOS 5\",\n  \"చిప్‌సెట్\": \"Unisoc Tiger T310 (12 nm)\",\n  \"CPU\": \"Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)\",\n  \"GPU\": \"PowerVR GE8300\"\n },\n \"మెమరీ\": {\n  \"క్యాడ్ స్లోట్\": \"microSDXC (dedicated slot)\",\n  \"ఇంటర్నల్\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"32 MP, f/2.0, (wide), 1/3.0\\\", AF\",\n  \"ఫీచర్స్\": \"LED flash, HDR, panorama\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"13 MP, f/2.0, (wide), 1/4.0\\\"\",\n  \"ఫీచర్స్\": \"HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కామస్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"బ్లూటూత్\": \"5.0, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GLONASS, GALILEO\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"FM radio\",\n  \"USB\": \"USB Type-C, OTG\"\n },\n \"ఫీచర్స్\": {\n  \"సెన్సర్స్\": \"అక్సలెరోమీటర్\"\n },\n \"బ్యాటరీ\": {\n  \"టైప్\": \"5000 mAh\",\n  \"చార్జింగ్\": \"10W wired\"\n },\n \"మిస్క్\": {\n  \"కలర్స్\": \"Vitality Orange, Phantom Black, Arctic Blue\"\n },\n \"EU లాబల్\": {\n  \"ఎనర్జీ\": \"క్లాస్ B\",\n  \"బ్యాటరీ\": \"47:45h endurance, 800 cycles\",\n  \"ఫ్రీ ఫాల్\": \"క్లాస్ C (90 falls)\",\n  \"రిపైర్‌బిలిటీ\": \"క్లాస్ B\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exact same nesting, number of sections, fields, and order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words without good Telugu equivalents into Telugu script.\n        *   Output ONLY the JSON (no markdown, no explanations).\n\n2.  **Analyze the Source Data:**\n    *   Root keys: Mobile Name, Release Date, Network, Launch, Body, Display, Platform, Memory, Main Camera, Selfie camera, Sound, Comms, Features, Battery, Misc, EU LABEL.\n    *   Nested keys vary per section (e.g., Network -> Technology, 2G bands, etc.).\n    *   Values contain technical specs, numbers, units, model names.\n\n3.  **Translation Strategy:**\n    *   **Keys (Section/Field Names):** Translate to Telugu.\n        *   \"Mobile Name\" -> \"మొబైల్ నేమ్\" (Mobile Name) or \"ఫోన్ నేమ్\" (Phone Name). \"మొబైల్ నేమ్\" is common. Let's use \"మొబైల్ నేమ్\".\n        *   \"Release Date\" -> \"రిలీజ్ తేదీ\" (Release Date) or \"విడుదల తేదీ\". \"రిలీజ్ తేదీ\" is clearer for tech specs.\n        *   \"Network\" -> \"నెట్‌వర్క్\"\n        *   \"Launch\" -> \"లాంచ్\"\n        *   \"Body\" -> \"బాడీ\"\n        *   \"Display\" -> \"డైస్‌ప్లే\"\n        *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n        *   \"Memory\" -> \"మెమరీ\"\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n        *   \"Sound\" -> \"సౌండ్\"\n        *   \"Comms\" -> \"కామస్\" or \"సంభాషణ\". \"కామస్\" is often used for communication specs. Let's use \"కామస్\".\n        *   \"Features\" -> \"ఫీచర్స్\" or \"విశేషాలు\". \"ఫీచర్స్\" is common in specs.\n        *   \"Battery\" -> \"బ్యాటరీ\"\n        *   \"Misc\" -> \"మిస్క్\" or \"ఇతర\". \"మిస్క్\" is common for misc.\n        *   \"EU LABEL\" -> \"యూరప్ లాబల్\" or \"ఇయూ లాబల్\". Keep as \"EU LABEL\" or transliterate? Usually, labels like EU are kept or transliterated. \"యూ లాబల్\" fits.\n    *   **Values:**\n        *   Keep technical terms (GSM, LTE, HSPA, USB, etc.) in Latin script.\n        *   Keep numbers (2026, 165.3, 64GB, etc.) in Western digits.\n        *   Translate descriptive parts of values.\n        *   Example: \"Available. Released 2026, April\" -> \"అందుబాటులో ఉంది. 2026, ఏప్రిల్ విడుదల\" (Available. Released 2026, April).\n        *   Example: \"Nano-SIM + Nano-SIM\" -> Keep as is.\n        *   Example: \"IPS LCD, 430 nits\" -> Keep \"IPS LCD, 430 nits\".\n        *   Example: \"720 x 1612 pixels\" -> Keep as is.\n        *   Example: \"Unisoc Tiger T310\" -> Keep as is.\n        *   Example: \"1080p@30fps\" -> Keep as is.\n        *   Example: \"Class B\" -> \"క్లాస్ B\" (Transliterate Class).\n        *   Example: \"10W wired\" -> \"10W వైర్డ్\" (10W wired).\n        *   Example: \"Vitality Orange, Phantom Black, Arctic Blue\" -> Keep color names as is (proper nouns).\n\n    *   **Specific Translations:**\n        *   \"Mobile Name\": \"మొబైల్ నేమ్\"\n        *   \"Release Date\": \"రిలీజ్ తేదీ\"\n        *   \"Network\": \"నెట్‌వర్క్\"\n        *   \"Technology\": \"తెక్నాలజీ\"\n        *   \"2G bands\": \"2G బ్యాండ్స్\"\n        *   \"3G bands\": \"3G బ్యాండ్స్\"\n        *   \"4G bands\": \"4G బ్యాండ్స్\"\n        *   \"Speed\": \"స్పీడ్\"\n        *   \"Launch\": \"లాంచ్\"\n        *   \"Announced\": \"అనౌన్స్ చేయబడింది\"\n        *   \"Status\": \"స్టేటస్\"\n        *   \"Body\": \"బాడీ\"\n        *   \"Dimensions\": \"డైమెన్షన్స్\"\n        *   \"Weight\": \"వెయిట్\"\n        *   \"SIM\": \"సిమ్\"\n        *   \"Display\": \"డైస్‌ప్లే\"\n        *   \"Type\": \"టైప్\"\n        *   \"Size\": \"సైజ్\"\n        *   \"Resolution\": \"రెజల్యూషన్\"\n        *   \"Platform\": \"ప్లాట్‌ఫారమ్\"\n        *   \"OS\": \"ఓఎస్\" (Keep OS as is usually, but instruction says translate field names. OS is an acronym. Let's keep OS or translate to \"ఆపరేటింగ్ సిస్టమ్\". The instruction says \"standard technical acronyms... exactly as in the source\". OS is an acronym. Let's keep \"OS\".)\n        *   \"Chipset\": \"చిప్‌సెట్\"\n        *   \"CPU\": \"CPU\" (Acronym)\n        *   \"GPU\": \"GPU\" (Acronym)\n        *   \"Memory\": \"మెమరీ\"\n        *   \"Card slot\": \"క్యాడ్ స్లోట్\"\n        *   \"Internal\": \"ఇంటర్నల్\"\n        *   \"Main Camera\": \"ప్రధాన కెమెరా\"\n        *   \"Single\": \"సింగిల్\"\n        *   \"Features\": \"ఫీచర్స్\"\n        *   \"Video\": \"వీడియో\"\n        *   \"Selfie camera\": \"సెల్ఫీ కెమెరా\"\n        *   \"Sound\": \"సౌండ్\"\n        *   \"Loudspeaker\": \"లౌడ్‌స్పీకర్\"\n        *   \"3.5mm jack\": \"3.5mm జాక్\"\n        *   \"Comms\": \"కామస్\"\n        *   \"WLAN\": \"WLAN\" (Acronym)\n        *   \"Bluetooth\": \"బ్లూటూత్\"\n        *   \"Positioning\": \"పొజిషనింగ్\"\n        *   \"NFC\": \"NFC\" (Acronym)\n        *   \"Radio\": \"రేడియో\"\n        *   \"USB\": \"USB\" (Acronym)\n        *   \"Features\": \"ఫీచర్స్\"\n        *   \"Sensors\": \"సెన్సర్స్\"\n        *   \"Battery\": \"బ్యాటరీ\"\n        *   \"Type\": \"టైప్\"\n        *   \"Charging\": \"చార్జింగ్\"\n        *   \"Misc\": \"మిస్క్\"\n        *   \"Colors\": \"కలర్స్\"\n        *   \"EU LABEL\": \"EU లాబల్\" (Keep EU as is, translate Label). Or \"యూ లాబల్\". Let's use \"EU లాబల్\".\n        *   \"Energy\": \"ఎనర్జీ\"\n        *   \"Battery\": \"బ్యాటరీ\"\n        *   \"Free fall\": \"ఫ్రీ ఫాల్\"\n        *   \"Repairability\": \"రిపైర్‌బిలిటీ\"\n\n    *   **Refinement on Values:**\n        *   \"Available. Released 2026, April\" -> \"అందుబాటులో ఉంది. 2026, ఏప్రిల్ విడుదల\"\n        *   \"Yes\" -> \"అవును\" (Yes)\n        *   \"No\" -> \"లేదు\" (No)\n        *   \"Quad-core\" -> \"క్వాడ్-కోర్\"\n        *   \"Cortex-A75\" -> Keep as is.\n        *   \"PowerVR GE8300\" -> Keep as is.\n        *   \"microSDXC\" -> Keep as is.\n        *   \"Class B\" -> \"క్లాస్ B\"\n        *   \"10W wired\" -> \"10W వైర్డ్\"\n        *   \"Accelerometer\" -> \"అక్సలెరోమీటర్\"\n\n4.  **Formatting Check:**\n    *   Ensure valid JSON.\n    *   Ensure no markdown code blocks (```json ... ```). Just raw JSON text.\n    *   Ensure keys and values match the structure exactly.\n\n5.  **Drafting the JSON:**\n\n    *   \"Mobile Name\": \"Blackview Wave 7C\" -> \"Blackview Wave 7C\" (Model name)\n    *   \"Release Date\": \"2026-04-20\" -> \"2026-04-20\"\n    *   \"Network\": { ... }\n    *   \"Launch\": { ... }\n    *   \"Body\": { ... }\n    *   \"Display\": { ... }\n    *   \"Platform\": { ... }\n    *   \"Memory\": { ... }\n    *   \"Main Camera\": { ... }\n    *   \"Selfie camera\": { ... }\n    *   \"Sound\": { ... }\n    *   \"Comms\": { ... }\n    *   \"Features\": { ... }\n    *   \"Battery\": { ... }\n    *   \"Misc\": { ... }\n    *   \"EU LABEL\": { ... }\n\n    *   *Self-Correction on Translation:*\n        *   Instruction: \"Translate section names, field names and field values into natural Telugu.\"\n        *   Instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n        *   Instruction: \"For common technical words that have no good Telugu equivalent, transliterate them into Telugu script.\"\n        *   So, \"Mobile Name\" -> \"మొబైల్ నేమ్\". \"Network\" -> \"నెట్‌వర్క్\".\n        *   \"OS\" -> \"ఓఎస్\" (Transliterate) or \"OS\" (Acronym). OS is listed as acronym in example. I will transliterate it to \"ఓఎస్\" to follow the \"natural Telugu\" instruction for field names, but keep the acronym in values like \"Android 16\". Actually, \"OS\" is a field name. \"Android 16\" is a value. \"Android 16\" contains OS info.\n        *   \"OS\" field name: \"ఓఎస్\"\n        *   \"CPU\" field name: \"CPU\" (It's a standard acronym, instruction says keep standard technical acronyms exactly). But it says \"Translate section names, field names...\". There's a conflict. Usually, acronyms like CPU, GPU, USB are kept as is in Telugu context specs. The instruction says \"Keep ... standard technical acronyms ... exactly as in the source\". This overrides the translation instruction for acronyms specifically. So \"CPU\", \"GPU\", \"OS\", \"USB\", \"NFC\" etc. in field names should probably remain as is if they are standard acronyms. However, \"OS\" is often written as \"ఓఎస్\" in Telugu specs. \"CPU\" is often \"CPU\". \"GPU\" is \"GPU\". \"USB\" is \"USB\". \"NFC\" is \"NFC\". \"WLAN\" is \"WLAN\". \"Bluetooth\" is \"బ్లూటూత్\". \"SIM\" is \"సిమ్\".\n        *   Let's check the instruction again: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script...\".\n        *   This applies to the *content* (values) primarily, but also implies how to treat acronyms in field names. However, field names like \"Main Camera\" are not acronyms. \"OS\" is an acronym. I will keep \"OS\", \"CPU\", \"GPU\", \"USB\", \"NFC\", \"WLAN\", \"Bluetooth\" (as Bluetooth is a brand/name), \"SIM\", \"GSM\", \"LTE\", \"HSPA\", \"IP\", \"4G\", \"2G\", \"3G\" as they are standard technical acronyms/names.\n        *   Wait, \"Bluetooth\" is a brand name/acronym. \"USB\" is standard. \"NFC\" is standard. \"SIM\" is standard.\n        *   What about \"Mobile Name\"? \"మొబైల్ నేమ్\".\n        *   \"Release Date\"? \"రిలీజ్ తేదీ\".\n        *   \"Network\"? \"నెట్‌వర్క్\".\n        *   \"Launch\"? \"లాంచ్\".\n        *   \"Body\"? \"బాడీ\".\n        *   \"Display\"? \"డైస్‌ప్లే\".\n        *   \"Platform\"? \"ప్లాట్‌ఫారమ్\".\n        *   \"Memory\"? \"మెమరీ\".\n        *   \"Main Camera\"? \"ప్రధాన కెమెరా\".\n        *   \"Selfie camera\"? \"సెల్ఫీ కెమెరా\".\n        *   \"Sound\"? \"సౌండ్\".\n        *   \"Comms\"? \"కామస్\".\n        *   \"Features\"? \"ఫీచర్స్\".\n        *   \"Battery\"? \"బ్యాటరీ\".\n        *   \"Misc\"? \"మిస్క్\".\n        *   \"EU LABEL\"? \"EU లాబల్\".\n        *   \"Technology\"? \"తెక్నాలజీ\".\n        *   \"2G bands\"? \"2G బ్యాండ్స్\".\n        *   \"3G bands\"? \"3G బ్యాండ్స్\".\n        *   \"4G bands\"? \"4G బ్యాండ్స్\".\n        *   \"Speed\"? \"స్పీడ్\".\n        *   \"Announced\"? \"అనౌన్స్ చేయబడింది\".\n        *   \"Status\"? \"స్టేటస్\".\n        *   \"Dimensions\"? \"డైమెన్షన్స్\".\n        *   \"Weight\"? \"వెయిట్\".\n        *   \"SIM\"? \"సిమ్\" (Acronym/Standard).\n        *   \"Type\"? \"టైప్\".\n        *   \"Size\"? \"సైజ్\".\n        *   \"Resolution\"? \"రెజల్యూషన్\".\n        *   \"Card slot\"? \"క్యాడ్ స్లోట్\".\n        *   \"Internal\"? \"ఇంటర్నల్\".\n        *   \"Single\"? \"సింగిల్\".\n        *   \"Features\"? \"ఫీచర్స్\".\n        *   \"Video\"? \"వీడియో\".\n        *   \"Loudspeaker\"? \"లౌడ్‌స్పీకర్\".\n        *   \"3.5mm jack\"? \"3.5mm జాక్\".\n        *   \"WLAN\"? \"WLAN\" (Acronym).\n        *   \"Bluetooth\"? \"బ్లూటూత్\" (Brand/Name).\n        *   \"Positioning\"? \"పొజిషనింగ్\".\n        *   \"Radio\"? \"రేడియో\".\n        *   \"Charging\"? \"చార్జింగ్\".\n        *   \"Colors\"? \"కలర్స్\".\n        *   \"Energy\"? \"ఎనర్జీ\".\n        *   \"Free fall\"? \"ఫ్రీ ఫాల్\".\n        *   \"Repairability\"? \"రిపైర్‌బిలిటీ\".\n\n    *   *Values Translation:*\n        *   \"Blackview Wave 7C\" -> Keep.\n        *   \"2026-04-20\" -> Keep.\n        *   \"GSM / HSPA / LTE\" -> Keep.\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep.\n        *   \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\" -> Keep.\n        *   \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66\" -> Keep.\n        *   \"HSPA, LTE\" -> Keep.\n        *   \"2026, April\" -> Keep numbers, translate Month? \"ఏప్రిల్\". Instruction says \"Keep numbers... exactly as in the source...\". \"April\" is a word. \"2026\" is number. I will keep \"2026\" and translate \"April\" to \"ఏప్రిల్\" for natural Telugu. Wait, instruction says \"Keep numbers... exactly as in the source...\". It doesn't explicitly forbid translating month names, but standard practice for tech specs is often to keep English months or translate. \"2026, April\" -> \"2026, ఏప్రిల్\".\n        *   \"Available. Released 2026, April\" -> \"అందుబాటులో ఉంది. 2026, ఏప్రిల్ విడుదల\".\n        *   \"165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)\" -> Keep numbers/units. Translate \"Dimensions\"? No, that's key. Value is \"165.3...\". Keep as is.\n        *   \"202 g (7.13 oz)\" -> Keep.\n        *   \"Nano-SIM + Nano-SIM\" -> Keep.\n        *   \"IPS LCD, 430 nits\" -> Keep.\n        *   \"6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)\" -> Keep.\n        *   \"720 x 1612 pixels, 20:9 ratio (~269 ppi density)\" -> Keep.\n        *   \"Android 16, DokeOS 5\" -> Keep.\n        *   \"Unisoc Tiger T310 (12 nm)\" -> Keep.\n        *   \"Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)\" -> Keep technical specs, maybe translate Quad-core? \"క్వాడ్-కోర్\". Let's keep \"Quad-core\" as it's standard tech.\n        *   \"PowerVR GE8300\" -> Keep.\n        *   \"microSDXC (dedicated slot)\" -> Keep.\n        *   \"64GB 4GB RAM, 128GB 4GB RAM\" -> Keep.\n        *   \"32 MP, f/2.0, (wide), 1/3.0\\\", AF\" -> Keep.\n        *   \"LED flash, HDR, panorama\" -> Keep.\n        *   \"1080p@30fps\" -> Keep.\n        *   \"13 MP, f/2.0, (wide), 1/4.0\\\"\" -> Keep.\n        *   \"HDR\" -> Keep.\n        *   \"Yes\" -> \"అవును\".\n        *   \"Yes\" -> \"అవును\".\n        *   \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\" -> Keep.\n        *   \"5.0, A2DP, LE\" -> Keep.\n        *   \"GPS, GLONASS, GALILEO\" -> Keep.\n        *   \"No\" -> \"లేదు\".\n        *   \"FM radio\" -> Keep.\n        *   \"USB Type-C, OTG\" -> Keep.\n        *   \"Accelerometer\" -> \"అక్సలెరోమీటర్\".\n        *   \"5000 mAh\" -> Keep.\n        *   \"10W wired\" -> Keep.\n        *   \"Vitality Orange, Phantom Black, Arctic Blue\" -> Keep.\n        *   \"Class B\" -> \"క్లాస్ B\".\n        *   \"47:45h endurance, 800 cycles\" -> Keep.\n        *   \"Class C (90 falls)\" -> \"క్లాస్ C (90 ఫాల్స్)\".\n        *   \"Class B\" -> \"క్లాస్ B\".\n\n    *   *Wait, one constraint:* \"Translate section names, field names and field values into natural Telugu.\"\n    *   \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   So, in values: \"2026\" stays \"2026\". \"April\" -> \"ఏప్రిల్\" (Natural Telugu). \"Yes\" -> \"అవును\". \"No\" -> \"లేదు\". \"Class B\" -> \"క్లాస్ B\" (Class is common word, B is acronym).\n    *   \"Announced\" -> \"అనౌన్స్ చేయబడింది\".\n    *   \"Status\" -> \"స్టేటస్\".\n    *   \"Dimensions\" -> \"డైమెన్షన్స్\".\n    *   \"Weight\" -> \"వెయిట్\".\n    *   \"SIM\" -> \"సిమ్\".\n    *   \"Type\" -> \"టైప్\".\n    *   \"Size\" -> \"సైజ్\".\n    *   \"Resolution\" -> \"రెజల్యూషన్\".\n    *   \"Card slot\" -> \"క్యాడ్ స్లోట్\".\n    *   \"Internal\" -> \"ఇంటర్నల్\".\n    *   \"Single\" -> \"సింగిల్\".\n    *   \"Features\" -> \"ఫీచర్స్\".\n    *   \"Video\" -> \"వీడియో\".\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\".\n    *   \"Positioning\" -> \"పొజిషనింగ్\".\n    *   \"Radio\" -> \"రేడియో\".\n    *   \"Sensors\" -> \"సెన్సర్స్\".\n    *   \"Charging\" -> \"చార్జింగ్\".\n    *   \"Colors\" -> \"కలర్స్\".\n    *   \"Energy\" -> \"ఎనర్జీ\".\n    *   \"Battery\" -> \"బ్యాటరీ\".\n    *   \"Free fall\" -> \"ఫ్రీ ఫాల్\".\n    *   \"Repairability\" -> \"రిపైర్‌బిలిటీ\".\n\n    *   *Decision on Acronyms in Keys:*\n    *   \"OS\" -> \"ఓఎస్\" (Transliteration is better for Telugu field names than keeping English acronym if we want \"natural Telugu\", but instruction says keep standard technical acronyms. OS is a standard technical acronym. I will keep \"OS\" in the key to be safe, or translate to \"ఆపరేటింగ్ సిస్టమ్\". Given the instruction \"Translate section names, field names... into natural Telugu\", I should translate \"OS\" to \"ఓఎస్\" or \"ఆపరేటింగ్ సిస్టమ్\". However, \"OS\" is in the list of examples for things to keep in Latin script (\"standard technical acronyms\"). I will keep \"OS\" in the key to strictly follow the \"Keep... standard technical acronyms... exactly as in the source\" rule which overrides the translation rule for acronyms.)\n    *   Wait, the instruction says: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source...\". This applies to the content generally. But for field names like \"OS\", \"CPU\", \"GPU\", \"SIM\", \"WLAN\", \"Bluetooth\", \"USB\", \"NFC\", \"GPS\", \"GLONASS\", \"GALILEO\", \"HSPA\", \"LTE\", \"GSM\", \"LTE\", \"HSPA\", \"2G\", \"3G\", \"4G\", \"IPS LCD\", \"mAh\", \"GHz\", \"MP\", \"fps\", \"nm\", \"mm\", \"in\", \"oz\", \"GB\", \"RAM\", \"MHz\" etc.\n    *   I will keep the acronyms in the field names as well (OS, CPU, GPU, SIM, WLAN, Bluetooth, USB, NFC, GPS, GLONASS, GALILEO, HSPA, LTE, GSM, 2G, 3G, 4G, IPS LCD, etc.) because they are standard technical acronyms/names.\n    *   For words like \"Network\", \"Launch\", \"Body\", \"Display\", \"Memory\", \"Camera\", \"Battery\", I will translate them to Telugu.\n    *   For \"OS\", \"CPU\", \"GPU\", \"SIM\", \"WLAN\", \"Bluetooth\", \"USB\", \"NFC\", \"GPS\", \"GLONASS\", \"GALILEO\", \"HSPA\", \"LTE\", \"GSM\", \"2G\", \"3G\", \"4G\", \"IPS LCD\", \"mAh\", \"GHz\", \"MP\", \"fps\", \"nm\", \"mm\", \"in\", \"oz\", \"GB\", \"RAM\" -> Keep in Latin script.\n    *   Wait, \"OS\" as a field name. If I translate it to \"ఓఎస్\", it fits \"natural Telugu\". If I keep \"OS\", it fits \"standard technical acronyms\". I will keep \"OS\" as it is an acronym.\n    *   \"SIM\" -> Keep \"SIM\".\n    *   \"Bluetooth\" -> Keep \"Bluetooth\" (Brand/Name).\n    *   \"USB\" -> Keep \"USB\".\n    *   \"NFC\" -> Keep \"NFC\".\n    *   \"GPS\", \"GLONASS\", \"GALILEO\" -> Keep.\n    *   \"WLAN\" -> Keep \"WLAN\".\n    *   \"HSPA\", \"LTE\", \"GSM\", \"2G\", \"3G\", \"4G\" -> Keep.\n    *   \"IPS LCD\" -> Keep.\n    *   \"Nano-SIM\" -> Keep \"Nano-SIM\".\n    *   \"microSDXC\" -> Keep.\n    *   \"Unisoc Tiger T310\" -> Keep.\n    *   \"Cortex-A75\", \"Cortex-A55\" -> Keep.\n    *   \"PowerVR GE8300\" -> Keep.\n    *   \"Android 16\", \"DokeOS 5\" -> Keep.\n    *   \"LED\", \"HDR\", \"AF\", \"OTG\", \"A2DP\", \"LE\", \"Wi-Fi\", \"FM\", \"accelerometer\" (transliterate).\n    *   \"Class B\", \"Class C\" -> \"క్లాస్ B\", \"క్లాస్ C\".\n    *   \"Vitality Orange, Phantom Black, Arctic Blue\" -> Keep (Product colors).\n\n    *   *Refined Plan:*\n        *   Keys: Translate general terms, keep acronyms.\n        *   Values: Translate general descriptions, keep numbers, units, acronyms, model names.\n        *   Example: \"Available. Released 2026, April\" -> \"అందుబాటులో ఉంది. 2026, ఏప్రిల్ విడుదల\".\n        *   Example: \"Yes\" -> \"అవును\". \"No\" -> \"లేదు\".\n        *   Example: \"Announced\" -> \"అనౌన్స్ చేయబడింది\".\n        *   Example: \"Status\" -> \"స్టేటస్\".\n        *   Example: \"Dimensions\" -> \"డైమెన్షన్స్\".\n        *   Example: \"Weight\" -> \"వెయిట్\".\n        *   Example: \"SIM\" -> \"సిమ్\" (Acronym, keep \"SIM\" in key? \"SIM\" is acronym. I will keep \"SIM\" in the key).\n        *   Example: \"Card slot\" -> \"క్యాడ్ స్లోట్\".\n        *   Example: \"Internal\" -> \"ఇంటర్నల్\".\n        *   Example: \"Single\" -> \"సింగిల్\".\n        *   Example: \"Features\" -> \"ఫీచర్స్\".\n        *   Example: \"Video\" -> \"వీడియో\".\n        *   Example: \"Sound\" -> \"సౌండ్\".\n        *   Example: \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n        *   Example: \"3.5mm jack\" -> \"3.5mm జాక్\".\n        *   Example: \"Comms\" -> \"కామస్\".\n        *   Example: \"Positioning\" -> \"పొజిషనింగ్\".\n        *   Example: \"Radio\" -> \"రేడియో\".\n        *   Example: \"Features\" -> \"ఫీచర్స్\".\n        *   Example: \"Sensors\" -> \"సెన్సర్స్\".\n        *   Example: \"Battery\" -> \"బ్యాటరీ\".\n        *   Example: \"Type\" -> \"టైప్\".\n        *   Example: \"Charging\" -> \"చార్జింగ్\".\n        *   Example: \"Misc\" -> \"మిస్క్\".\n        *   Example: \"Colors\" -> \"కలర్స్\".\n        *   Example: \"EU LABEL\" -> \"EU లాబల్\".\n        *   Example: \"Energy\" -> \"ఎనర్జీ\".\n        *   Example: \"Free fall\" -> \"ఫ్రీ ఫాల్\".\n        *   Example: \"Repairability\" -> \"రిపైర్‌బిలిటీ\".\n\n    *   *Wait, one more check on \"OS\", \"CPU\", \"GPU\", \"SIM\", \"WLAN\", \"Bluetooth\", \"USB\", \"NFC\", \"GPS\", \"GLONASS\", \"GALILEO\", \"HSPA\", \"LTE\", \"GSM\", \"2G\", \"3G\", \"4G\", \"IPS LCD\", \"RAM\", \"GB\", \"MHz\", \"nm\", \"mm\", \"in\", \"oz\", \"fps\", \"MP\", \"AF\", \"OTG\", \"A2DP\", \"LE\", \"LED\", \"HDR\", \"Nano-SIM\", \"microSDXC\", \"Unisoc Tiger T310\", \"Cortex-A75\", \"Cortex-A55\", \"PowerVR GE8300\", \"Android 16\", \"DokeOS 5\", \"Blackview Wave 7C\".*\n    *   These must remain in Latin script.\n    *   \"OS\" in key: \"OS\".\n    *   \"CPU\" in key: \"CPU\".\n    *   \"GPU\" in key: \"GPU\".\n    *   \"SIM\" in key: \"SIM\".\n    *   \"WLAN\" in key: \"WLAN\".\n    *   \"Bluetooth\" in key: \"Bluetooth\".\n    *   \"USB\" in key: \"USB\".\n    *   \"NFC\" in key: \"NFC\".\n    *   \"GPS\" in value: \"GPS\".\n    *   \"GLONASS\" in value: \"GLONASS\".\n    *   \"GALILEO\" in value: \"GALILEO\".\n    *   \"2G bands\" in key: \"2G బ్యాండ్స్\".\n    *   \"3G bands\" in key: \"3G బ్యాండ్స్\".\n    *   \"4G bands\" in key: \"4G బ్యాండ్స్\".\n    *   \"Technology\" in key: \"టెక్నాలజీ\".\n    *   \"Speed\" in key: \"స్పీడ్\".\n    *   \"Announced\" in key: \"అనౌన్స్ చేయబడింది\".\n    *   \"Status\" in key: \"స్టేటస్\".\n    *   \"Dimensions\" in key: \"డైమెన్షన్స్\".\n    *   \"Weight\" in key: \"వెయిట్\".\n    *   \"Type\" in key: \"టైప్\".\n    *   \"Size\" in key: \"సైజ్\".\n    *   \"Resolution\" in key: \"రెజల్యూషన్\".\n    *   \"Card slot\" in key: \"క్యాడ్ స్లోట్\".\n    *   \"Internal\" in key: \"ఇంటర్నల్\".\n    *   \"Single\" in key: \"సింగిల్\".\n    *   \"Features\" in key: \"ఫీచర్స్\".\n    *   \"Video\" in key: \"వీడియో\".\n    *   \"Selfie camera\" in key: \"సెల్ఫీ కెమెరా\".\n    *   \"Main Camera\" in key: \"ప్రధాన కెమెరా\".\n    *   \"Sound\" in key: \"సౌండ్\".\n    *   \"Loudspeaker\" in key: \"లౌడ్‌స్పీకర్\".\n    *   \"3.5mm jack\" in key: \"3.5mm జాక్\".\n    *   \"Comms\" in key: \"కామస్\".\n    *   \"Positioning\" in key: \"పొజిషనింగ్\".\n    *   \"Radio\" in key: \"రేడియో\".\n    *   \"Charging\" in key: \"చార్జింగ్\".\n    *   \"Misc\" in key: \"మిస్క్\".\n    *   \"Colors\" in key: \"కలర్స్\".\n    *   \"EU LABEL\" in key: \"EU లాబల్\".\n    *   \"Energy\" in key: \"ఎనర్జీ\".\n    *   \"Free fall\" in key: \"ఫ్రీ ఫాల్\".\n    *   \"Repairability\" in key: \"రిపైర్‌బిలిటీ\".\n    *   \"Battery\" in key: \"బ్యాటరీ\".\n    *   \"Type\" in key: \"టైప్\".\n    *   \"Sensors\" in key: \"సెన్సర్స్\".\n\n    *   Wait, \"OS\" as a field name. Is it an acronym? Yes. Should I keep it? The instruction says \"Keep... standard technical acronyms... exactly as in the source\". I will keep \"OS\".\n    *   \"CPU\", \"GPU\" -> Keep.\n    *   \"SIM\" -> Keep.\n    *   \"WLAN\" -> Keep.\n    *   \"Bluetooth\" -> Keep.\n    *   \"USB\" -> Keep.\n    *   \"NFC\" -> Keep.\n    *   \"GSM\", \"LTE\", \"HSPA\", \"IPS LCD\", \"GHz\", \"nm\", \"MP\", \"fps\", \"AF\", \"OTG\", \"A2DP\", \"LE\", \"LED\", \"HDR\", \"Nano-SIM\", \"microSDXC\", \"Unisoc Tiger T310\", \"Cortex-A75\", \"Cortex-A55\", \"PowerVR GE8300\", \"Android 16\", \"DokeOS 5\", \"Blackview Wave 7C\".\n\n    *   Okay, constructing the JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 9611,
+    "prompt_tokens": 1105,
+    "total_tokens": 10716,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 272.9
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

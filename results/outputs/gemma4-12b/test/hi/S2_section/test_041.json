@@ -1,0 +1,377 @@
+{
+ "id": "test_041",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "ZEED Z-Ultra",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)",
+   "Weight": "190 g (6.70 oz)",
+   "Build": "Glass front (Panda Glass), plastic back, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 16M colors, 120Hz, 500 nits (typ), 800 nits (HBM)",
+   "Size": "6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)",
+   "Resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+   "Protection": "Panda Glass"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Mediatek Dimensity 7300 (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.9, (wide), 1/1.67\", 0.64µm, PDAF 2 MP (macro)",
+   "Features": "LED flash, HDR",
+   "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.3, (wide), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Radio": "FM radio, recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "33W wired, PD3.0, 100% in 80 min"
+  },
+  "Misc": {
+   "Colors": "Gold, Black"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "ZEED Z-Ultra",
+  "रिलीज़ की तारीख": "2026-11-03",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66",
+   "5G बैंड": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, November 03",
+   "स्थिति": "उपलब्ध। 2026, November 03 को जारी किया गया"
+  },
+  "बॉडी": {
+   "आयाम": "162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)",
+   "वजन": "190 g (6.70 oz)",
+   "बनावट": "ग्लास फ्रंट (Panda Glass), प्लास्टिक बैक, एल्युमीनियम फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 16M colors, 120Hz, 500 nits (typ), 800 nits (HBM)",
+   "आकार": "6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+   "सुरक्षा": "Panda Glass"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16",
+   "चिपसेट": "Mediatek Dimensity 7300 (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "डुअल": "108 MP, f/1.9, (wide), 1/1.67\", 0.64µm, PDAF 2 MP (macro)",
+   "विशेषताएं": "LED flash, HDR",
+   "वीडियो": "1080p@30/60fps"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "50 MP, f/2.3, (wide), 1/2.88\", 0.61µm",
+   "विशेषताएं": "HDR",
+   "वीडियो": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, stereo speakers के साथ",
+   "3.5mm jack": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "हाँ",
+   "Radio": "FM radio, recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Ion 5000 mAh",
+   "चार्जिंग": "33W वायर्ड, PD3.0, 80 मिनट में 100%"
+  },
+  "विविध": {
+   "रंग": "Gold, Black"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"ZEED Z-Ultra\",\n \"रिलीज़ की तारीख\": \"2026-11-03\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 204,
+    "total_tokens": 241,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.95
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66\",\n  \"5G बैंड\": \"1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 423,
+    "total_tokens": 678,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 12.69
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, November 03\",\n  \"स्थिति\": \"उपलब्ध। 2026, November 03 को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 219,
+    "total_tokens": 276,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.45
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)\",\n  \"वजन\": \"190 g (6.70 oz)\",\n  \"बनावट\": \"ग्लास फ्रंट (Panda Glass), प्लास्टिक बैक, एल्युमीनियम फ्रेम\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 272,
+    "total_tokens": 381,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.55
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"AMOLED, 16M colors, 120Hz, 500 nits (typ), 800 nits (HBM)\",\n  \"आकार\": \"6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"1080 x 2400 pixels, 20:9 ratio (~395 ppi density)\",\n  \"सुरक्षा\": \"Panda Glass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 298,
+    "total_tokens": 433,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 8.87
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 16\",\n  \"चिपसेट\": \"Mediatek Dimensity 7300 (4 nm)\",\n  \"CPU\": \"Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G615 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 266,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.11
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"256GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 206,
+    "total_tokens": 244,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.02
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"डुअल\": \"108 MP, f/1.9, (wide), 1/1.67\\\", 0.64µm, PDAF 2 MP (macro)\",\n  \"विशेषताएं\": \"LED flash, HDR\",\n  \"वीडियो\": \"1080p@30/60fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 257,
+    "total_tokens": 345,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.47
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"50 MP, f/2.3, (wide), 1/2.88\\\", 0.61µm\",\n  \"विशेषताएं\": \"HDR\",\n  \"वीडियो\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 243,
+    "total_tokens": 317,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.92
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, stereo speakers के साथ\",\n  \"3.5mm jack\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 208,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.25
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, BDS\",\n  \"NFC\": \"हाँ\",\n  \"Radio\": \"FM radio, recording\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 287,
+    "total_tokens": 402,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.62
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 205,
+    "total_tokens": 242,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.75
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Ion 5000 mAh\",\n  \"चार्जिंग\": \"33W वायर्ड, PD3.0, 80 मिनट में 100%\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 225,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.84
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Gold, Black\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 24,
+    "prompt_tokens": 192,
+    "total_tokens": 216,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.43
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

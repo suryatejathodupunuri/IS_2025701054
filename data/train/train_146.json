@@ -1,0 +1,256 @@
+{
+  "Mobile Name": "Honor Magic9 Pro Max",
+  "Release Date": "2026-10-08",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 28",
+    "Status": "Available. Released 2026, October 08"
+  },
+  "Body": {
+    "Dimensions": "161.6 x 77 x 8.6 mm (6.36 x 3.03 x 0.34 in)",
+    "Weight": "233 g (8.22 oz)",
+    "Build": "Glass front, glass back / aluminum back, aluminum frame",
+    "SIM": "Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+    "Type": "LTPO OLED, 1B colors, 120Hz, 4320Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+    "Size": "6.8 inches, 113.3 cm 2 (~91.1% screen-to-body ratio)",
+    "Resolution": "1320 x 2868 pixels, 19.5:9 ratio (~464 ppi density)",
+    "Protection": "NanoCrystal Shield or Giant Rhinoceros Glass"
+  },
+  "Platform": {
+    "OS": "Android 17, MagicOS 11, up to 7 major OS updates",
+    "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+    "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+    "GPU": "Adreno 850"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "200 MP, f/1.6, 24mm (wide), 1/1.28\", PDAF, OIS (CIPA 8.0) 200 MP, f/2.6, (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 8.0), 3.5x optical zoom 50 MP, f/2.0, 12mm, 122˚ (ultrawide), 1/2.88\", 0.61µm, dual pixel PDAF",
+    "Features": "Laser AF, color spectrum sensor, Multi-focus LED flash, HDR, panorama, ARRI mode",
+    "Video": "4K@30/60/120fps, 1080p@24/30/60/120/240fps, gyro-EIS, OIS, HDR, 10-bit video, ARRI LogC3 Curve & Wide Gamut 3"
+  },
+  "Selfie camera": {
+    "Single": "55 MP multi-aspect, f/2.0, 21mm (wide), 1/2.74\" TOF 3D, (depth/biometrics sensor)",
+    "Features": "HDR",
+    "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7/8, dual-band or tri-band, Wi-Fi Direct",
+    "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2, DisplayPort 1.2, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Po 8000 mAh or 8800 mAh or 7030 mAh (EU)",
+    "Charging": "100W wired, 100W PPS, 40W UFCS 80W wireless 27W reverse wired Reverse wireless"
+  },
+  "Misc": {
+    "Colors": "Shadow Black, Glacier Silver, Moss Green, Red",
+    "Models": "WKL-N59, WKL-AN20",
+    "Price": "About 850 EUR"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 4149412 (v11), 4200313 (v12) GeekBench: 9775 (v6), 9996 (v7) 3DMark: 7892 (Wild Life Extreme)",
+    "Display": "1998 nits max brightness (measured)",
+    "Loudspeaker": "-24.7 LUFS (Very good)",
+    "Battery": "Active use score 21:56h"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 28 Status Available. Released 2026, October 08 Body Dimensions 161.6 x 77 x 8.6 mm (6.36 x 3.03 x 0.34 in) Weight 233 g (8.22 oz) Build Glass front, glass back / aluminum back, aluminum frame SIM Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time) IP68/IP69K dust tig",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 161.6 x 77 x 8.6 mm (6.36 x 3.03 x 0.34 in) Weight 233 g (8.22 oz) Build Glass front, glass back / aluminum back, aluminum frame SIM Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time) IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 m",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, September 28 Status Available. Released 2026, October 08",
+        "below": "Display Type LTPO OLED, 1B colors, 120Hz, 4320Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.8 inches, 113.3 cm 2 (~91.1% screen-to-body ratio) Resolution 1320 x 2868 pixels, 19.5:9 ratio (~464 ppi density) Protection NanoCrystal Shield or Giant Rhinoceros Glass",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 161.6 x 77 x 8.6 mm (6.36 x 3.03 x 0.34 in) Weight 233 g (8.22 oz) Build Glass front, glass back / aluminum back, aluminum frame SIM Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time) IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 m",
+        "below": "Platform OS Android 17, MagicOS 11, up to 7 major OS updates Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm) CPU Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance) GPU Adreno 850 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1B colors, 120Hz, 4320Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.8 inches, 113.3 cm 2 (~91.1% screen-to-body ratio) Resolution 1320 x 2868 pixels, 19.5:9 ratio (~464 ppi density) Protection NanoCrystal Shield or Giant Rhinoceros Glass",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Triple 200 MP, f/1.6, 24mm (wide), 1/1.28\", PDAF, OIS (CIPA 8.0) 200 MP, f/2.6, (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 8.0), 3.5x optical zoom 50 MP, f/2.0,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1B colors, 120Hz, 4320Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.8 inches, 113.3 cm 2 (~91.1% screen-to-body ratio) Resolution 1320 x 2868 pixels, 19.5:9 ratio (~464 ppi density) Protection NanoCrystal Shield or Giant Rhinoceros Glass",
+        "below": "Main Camera Triple 200 MP, f/1.6, 24mm (wide), 1/1.28\", PDAF, OIS (CIPA 8.0) 200 MP, f/2.6, (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 8.0), 3.5x optical zoom 50 MP, f/2.0, 12mm, 122˚ (ultrawide), 1/2.88\", 0.61µm, dual pixel PDAF Features Laser AF, color spectrum sensor",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, MagicOS 11, up to 7 major OS updates Chipset Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm) CPU Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance) GPU Adreno 850 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, ",
+        "below": "Selfie camera Single 55 MP multi-aspect, f/2.0, 21mm (wide), 1/2.74\" TOF 3D, (depth/biometrics sensor) Features HDR Video 4K@30/60fps, 1080p@30/60fps, gyro-EIS Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Gun microphone Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7/8, dual-band or tri-band, Wi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.6, 24mm (wide), 1/1.28\", PDAF, OIS (CIPA 8.0) 200 MP, f/2.6, (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 8.0), 3.5x optical zoom 50 MP, f/2.0, 12mm, 122˚ (ultrawide), 1/2.88\", 0.61µm, dual pixel PDAF Features Laser AF, color spectrum sensor",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Gun microphone Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7/8, dual-band or tri-band, Wi-Fi Direct Bluetooth 6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.6, 24mm (wide), 1/1.28\", PDAF, OIS (CIPA 8.0) 200 MP, f/2.6, (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 8.0), 3.5x optical zoom 50 MP, f/2.0, 12mm, 122˚ (ultrawide), 1/2.88\", 0.61µm, dual pixel PDAF Features Laser AF, color spectrum sensor",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7/8, dual-band or tri-band, Wi-Fi Direct Bluetooth 6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Ra",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.6, 24mm (wide), 1/1.28\", PDAF, OIS (CIPA 8.0) 200 MP, f/2.6, (periscope telephoto), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 8.0), 3.5x optical zoom 50 MP, f/2.0, 12mm, 122˚ (ultrawide), 1/2.88\", 0.61µm, dual pixel PDAF Features Laser AF, color spectrum sensor",
+        "below": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass Battery Type Si/C Li-Po 8000 mAh or 8800 mAh or 7030 mAh (EU) Charging 100W wired, 100W PPS, 40W UFCS 80W wireless 27W reverse wired Reverse wireless Misc Colors Shadow Black, Glacier Silver, Moss Green",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7/8, dual-band or tri-band, Wi-Fi Direct Bluetooth 6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Ra",
+        "below": "Battery Type Si/C Li-Po 8000 mAh or 8800 mAh or 7030 mAh (EU) Charging 100W wired, 100W PPS, 40W UFCS 80W wireless 27W reverse wired Reverse wireless Misc Colors Shadow Black, Glacier Silver, Moss Green, Red Models WKL-N59, WKL-AN20 Price About 850 EUR Our Tests Performance AnTuTu: 4149412 (v11), 42",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7/8, dual-band or tri-band, Wi-Fi Direct Bluetooth 6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Ra",
+        "below": "Misc Colors Shadow Black, Glacier Silver, Moss Green, Red Models WKL-N59, WKL-AN20 Price About 850 EUR Our Tests Performance AnTuTu: 4149412 (v11), 4200313 (v12) GeekBench: 9775 (v6), 9996 (v7) 3DMark: 7892 (Wild Life Extreme) Display 1998 nits max brightness (measured) Loudspeaker -24.7 LUFS (Very ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7/8, dual-band or tri-band, Wi-Fi Direct Bluetooth 6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Ra",
+        "below": "Our Tests Performance AnTuTu: 4149412 (v11), 4200313 (v12) GeekBench: 9775 (v6), 9996 (v7) 3DMark: 7892 (Wild Life Extreme) Display 1998 nits max brightness (measured) Loudspeaker -24.7 LUFS (Very good) Battery Active use score 21:56h Disclaimer. We can not guarantee that the information on this pag",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass Battery Type Si/C Li-Po 8000 mAh or 8800 mAh or 7030 mAh (EU) Charging 100W wired, 100W PPS, 40W UFCS 80W wireless 27W reverse wired Reverse wireless Misc Colors Shadow Black, Glacier Silver, Moss Green",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "c19b1bd21289",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_magic9_pro_max_5g-14940.php",
+      "retrieved_at": "2026-12-10T16:14:41+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 08"
+    },
+    "release_year": 2026,
+    "family_group": "honor magic9",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

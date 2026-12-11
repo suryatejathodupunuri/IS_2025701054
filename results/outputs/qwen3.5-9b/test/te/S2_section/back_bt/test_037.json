@@ -1,0 +1,90 @@
+{
+ "id": "test_037",
+ "back": {
+  "Mobile Name": "Honor Win2",
+  "Release Date": "2026-11-01",
+  "Technical Specifications": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G Bands": "LTE",
+   "5G Bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released on November 01, 2026"
+  },
+  "Body": {
+   "Dimensions": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "Weight": "237 g (8.36 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (Local HDR Peak)",
+   "Size": "6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio)",
+   "Resolution": "1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)"
+  },
+  "Platform": {
+   "Operating System": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF",
+   "Features": "LED flash, HDR, Panorama",
+   "Video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K, 1080p, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Connectivity": {
+   "Wi-Fi": "Wi-Fi 802.11 a/b/g/n/ac/6/7, Dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared Port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10100 mAh",
+   "Charging": "100W wired 80W wireless 27W reverse wired reverse wireless"
+  },
+  "Misc": {
+   "Colors": "Light, White, Blue/Red",
+   "Models": "BRM-AN00",
+   "Price": "Approx 730 Euro"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Honor Win2\",\n \"Release Date\": \"2026-11-01\",\n \"Technical Specifications\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G Bands\": \"LTE\",\n  \"5G Bands\": \"SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, October 21\",\n  \"Status\": \"Available. Released on November 01, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)\",\n  \"Weight\": \"237 g (8.36 oz)\",\n  \"Build\": \"Glass front, aluminum frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (Local HDR Peak)\",\n  \"Size\": \"6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio)\",\n  \"Resolution\": \"1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)\"\n },\n \"Platform\": {\n  \"Operating System\": \"Android 17, MagicOS 11\",\n  \"Chipset\": \"Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)\",\n  \"CPU\": \"Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)\",\n  \"GPU\": \"Adreno 850\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"Main Camera\": {\n  \"Dual\": \"200 MP, f/1.9, (wide), 1/1.4\\\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF\",\n  \"Features\": \"LED flash, HDR, Panorama\",\n  \"Video\": \"4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS\"\n },\n \"Selfie camera\": {\n  \"Single\": \"50 MP, f/2.0, 22mm (wide)\",\n  \"Video\": \"4K, 1080p, gyro-EIS\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Connectivity\": {\n  \"Wi-Fi\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, Dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA\",\n  \"Positioning\": \"GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)\",\n  \"NFC\": \"Yes\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"No\",\n  \"USB\": \"USB Type-C 3.2, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound)\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Po 10100 mAh\",\n  \"Charging\": \"100W wired 80W wireless 27W reverse wired reverse wireless\"\n },\n \"Misc\": {\n  \"Colors\": \"Light, White, Blue/Red\",\n  \"Models\": \"BRM-AN00\",\n  \"Price\": \"Approx 730 Euro\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1161,
+   "prompt_tokens": 1476,
+   "total_tokens": 2637,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 65.07
+ }
+}

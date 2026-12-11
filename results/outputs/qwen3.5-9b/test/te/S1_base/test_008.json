@@ -1,0 +1,175 @@
+{
+ "id": "test_008",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Oppo Reno16c",
+  "Release Date": "2026-07-09",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 3, 4, 5, 8, 18, 19, 26, 28, 38, 40, 41, 42, 48, 66",
+   "5G bands": "1, 3, 5, 8, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, July 02",
+   "Status": "Available. Released 2026, July 09"
+  },
+  "Body": {
+   "Dimensions": "158.2 x 74.9 x 8.4 mm or 8.6 mm",
+   "Weight": "195 g or 197 g (6.88 oz)",
+   "Build": "Glass front, plastic frame, glass back or composite plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, 600 nits (typ), 1400 nits (HBM)",
+   "Size": "6.57 inches, 105.0 cm 2 (~88.6% screen-to-body ratio)",
+   "Resolution": "1080 x 2372 pixels (~397 ppi density)",
+   "Protection": "Crystal Guard"
+  },
+  "Platform": {
+   "OS": "Android 16, ColorOS 16",
+   "Chipset": "Mediatek Dimensity 7300 Energy (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "50 MP, f/1.8, 26mm (wide), 1/2.0\", 0.8µm, PDAF, OIS 50 MP, f/2.8, 92mm (telephoto), 1/3.13\", 0.56µm, PDAF, OIS, 3.5x optical zoom 8 MP, f/2.2, 15mm, 116˚ (ultrawide), 1/4.0\", 1.12µm, AF",
+   "Features": "Color spectrum sensor, Multi-focus LED flash, HDR, panorama",
+   "Video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 18mm, 100˚ (ultrawide), 1/2.88\", 0.61µm, AF",
+   "Features": "Panorama",
+   "Video": "4K@30fps, 1080p@30fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 7000 mAh",
+   "Charging": "80W wired, 55W PPS, 13.5W PD/QC, 100% in 62 min Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Stellar Purple, Twilight Violet, Starry White",
+   "Models": "CPH2859",
+   "SAR": "0.92 W/kg (head) 0.68 W/kg (body)",
+   "Price": "₹ 52,999"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Oppo Reno16c",
+  "మోతాదు తేదీ": "2026-07-09",
+  "జాడలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్లు": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్లు": "1, 3, 4, 5, 8, 18, 19, 26, 28, 38, 40, 41, 42, 48, 66",
+   "5G బ్యాండ్లు": "1, 3, 5, 8, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "విడుదల": {
+   "ప్రకటన": "2026, జూలై 02",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, జూలై 09 విడుదలైంది"
+  },
+  "శరీరం": {
+   "మాపాలు": "158.2 x 74.9 x 8.4 mm లేదా 8.6 mm",
+   "భారం": "195 g లేదా 197 g (6.88 oz)",
+   "నిర్మాణం": "కాంతి ముందు, ప్లాస్టిక్ ఫ్రేమ్, కాంతి వెనుక లేదా కంపోజిట్ ప్లాస్టిక్ వెనుక",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "దృశ్యం": {
+   "రకం": "AMOLED, 1B రంగులు, 120Hz, 600 nits (typ), 1400 nits (HBM)",
+   "సైజు": "6.57 అంగుళాలు, 105.0 cm 2 (~88.6% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "విభజన": "1080 x 2372 పిక్సెల్స్ (~397 ppi సాంద్రత)",
+   "రక్షణ": "Crystal Guard"
+  },
+  "ప్లాట్‌ఫారం": {
+   "OS": "Android 16, ColorOS 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 7300 Energy (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC",
+   "అంతర్గతం": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "త్రికా": "50 MP, f/1.8, 26mm (wide), 1/2.0\", 0.8µm, PDAF, OIS 50 MP, f/2.8, 92mm (telephoto), 1/3.13\", 0.56µm, PDAF, OIS, 3.5x ఆప్టికల్ జూమ్ 8 MP, f/2.2, 15mm, 116˚ (ultrawide), 1/4.0\", 1.12µm, AF",
+   "విశేషాలు": "రంగు స్పెక్ట్రం సెన్సార్, Multi-focus LED ఫ్లాష్, HDR, పానోరామా",
+   "వీడియో": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "ఏకకం": "50 MP, f/2.0, 18mm, 100˚ (ultrawide), 1/2.88\", 0.61µm, AF",
+   "విశేషాలు": "పానోరామా",
+   "వీడియో": "4K@30fps, 1080p@30fps, gyro-EIS"
+  },
+  "శబ్దం": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంప్రదాయాలు": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, డ్యూయల్-బ్యాండ్",
+   "బ్లూటూత్": "5.4, A2DP, LE, aptX HD",
+   "స్థానీయం": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "లేదు",
+   "రేడియో": "నిర్దిష్టం లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, ఆప్టికల్), అక్సలెరోమీటర్, జైరో, ప్రాక్సిమిటీ, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 7000 mAh",
+   "ఛార్జింగ్": "80W వైర్డ్, 55W PPS, 13.5W PD/QC, 100% in 62 min Reverse wired"
+  },
+  "వివిధ": {
+   "రంగులు": "Stellar Purple, Twilight Violet, Starry White",
+   "మోడల్లు": "CPH2859",
+   "SAR": "0.92 W/kg (head) 0.68 W/kg (body)",
+   "ద్రవ్యరాశి": "₹ 52,999"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Oppo Reno16c\",\n \"మోతాదు తేదీ\": \"2026-07-09\",\n \"జాడలు\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్లు\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్లు\": \"1, 3, 4, 5, 8, 18, 19, 26, 28, 38, 40, 41, 42, 48, 66\",\n  \"5G బ్యాండ్లు\": \"1, 3, 5, 8, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"విడుదల\": {\n  \"ప్రకటన\": \"2026, జూలై 02\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, జూలై 09 విడుదలైంది\"\n },\n \"శరీరం\": {\n  \"మాపాలు\": \"158.2 x 74.9 x 8.4 mm లేదా 8.6 mm\",\n  \"భారం\": \"195 g లేదా 197 g (6.88 oz)\",\n  \"నిర్మాణం\": \"కాంతి ముందు, ప్లాస్టిక్ ఫ్రేమ్, కాంతి వెనుక లేదా కంపోజిట్ ప్లాస్టిక్ వెనుక\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"దృశ్యం\": {\n  \"రకం\": \"AMOLED, 1B రంగులు, 120Hz, 600 nits (typ), 1400 nits (HBM)\",\n  \"సైజు\": \"6.57 అంగుళాలు, 105.0 cm 2 (~88.6% స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"విభజన\": \"1080 x 2372 పిక్సెల్స్ (~397 ppi సాంద్రత)\",\n  \"రక్షణ\": \"Crystal Guard\"\n },\n \"ప్లాట్‌ఫారం\": {\n  \"OS\": \"Android 16, ColorOS 16\",\n  \"చిప్‌సెట్\": \"Mediatek Dimensity 7300 Energy (4 nm)\",\n  \"CPU\": \"Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G615 MC2\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC\",\n  \"అంతర్గతం\": \"128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"త్రికా\": \"50 MP, f/1.8, 26mm (wide), 1/2.0\\\", 0.8µm, PDAF, OIS 50 MP, f/2.8, 92mm (telephoto), 1/3.13\\\", 0.56µm, PDAF, OIS, 3.5x ఆప్టికల్ జూమ్ 8 MP, f/2.2, 15mm, 116˚ (ultrawide), 1/4.0\\\", 1.12µm, AF\",\n  \"విశేషాలు\": \"రంగు స్పెక్ట్రం సెన్సార్, Multi-focus LED ఫ్లాష్, HDR, పానోరామా\",\n  \"వీడియో\": \"4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"ఏకకం\": \"50 MP, f/2.0, 18mm, 100˚ (ultrawide), 1/2.88\\\", 0.61µm, AF\",\n  \"విశేషాలు\": \"పానోరామా\",\n  \"వీడియో\": \"4K@30fps, 1080p@30fps, gyro-EIS\"\n },\n \"శబ్దం\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"సంప్రదాయాలు\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6, డ్యూయల్-బ్యాండ్\",\n  \"బ్లూటూత్\": \"5.4, A2DP, LE, aptX HD\",\n  \"స్థానీయం\": \"GPS, GLONASS, GALILEO, BDS, QZSS\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"నిర్దిష్టం లేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, ఆప్టికల్), అక్సలెరోమీటర్, జైరో, ప్రాక్సిమిటీ, కాంప్యాస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion 7000 mAh\",\n  \"ఛార్జింగ్\": \"80W వైర్డ్, 55W PPS, 13.5W PD/QC, 100% in 62 min Reverse wired\"\n },\n \"వివిధ\": {\n  \"రంగులు\": \"Stellar Purple, Twilight Violet, Starry White\",\n  \"మోడల్లు\": \"CPH2859\",\n  \"SAR\": \"0.92 W/kg (head) 0.68 W/kg (body)\",\n  \"ద్రవ్యరాశి\": \"₹ 52,999\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1668,
+    "prompt_tokens": 1461,
+    "total_tokens": 3129,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 48.5
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

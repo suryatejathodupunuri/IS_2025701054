@@ -1,0 +1,375 @@
+{
+ "id": "test_032",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark 50s",
+  "Release Date": "2026-10-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 16",
+   "Status": "Available. Released 2026, October 20"
+  },
+  "Body": {
+   "Dimensions": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 560 nits",
+   "Size": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)",
+   "Resolution": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted); unspecified sensors"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Burgundy Red, Breeze Blue",
+   "Models": "KN8s",
+   "Price": "About 190 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Tecno Spark 50s",
+  "रिलीज़ की तारीख": "2026-10-20",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, October 16",
+   "स्थिति": "उपलब्ध। जारी किया गया 2026, October 20"
+  },
+  "बॉडी": {
+   "आयाम": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "वजन": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 120Hz, 560 nits",
+   "आकार": "6.78 inches, 112.1 cm 2 (~84.2% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, HIOS 16",
+   "चिपसेट": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (dedicated slot)",
+   "इंटरनल": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "सिंगल": "50 MP, f/1.8, (wide), AF",
+   "विशेषताएं": "LED flash",
+   "वीडियो": "हाँ"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "8 MP, f/2.0, (wide)",
+   "वीडियो": "हाँ"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ",
+   "3.5mm jack": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "नहीं",
+   "Radio": "अनिर्दिष्ट",
+   "USB": "USB Type-C"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Fingerprint (side-mounted); अनिर्दिष्ट सेंसर"
+  },
+  "बैटरी": {
+   "प्रकार": "6500 mAh",
+   "चार्जिंग": "45W वायर्ड Bypass चार्जिंग"
+  },
+  "विविध": {
+   "रंग": "Burgundy Red, Breeze Blue",
+   "मॉडल": "KN8s",
+   "कीमत": "लगभग 190 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Tecno Spark 50s\",\n \"रिलीज़ की तारीख\": \"2026-10-20\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 206,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.0
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 2100\",\n  \"4G बैंड\": \"LTE\",\n  \"5G बैंड\": \"SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 294,
+    "total_tokens": 420,
+    "prompt_tokens_details": {
+     "cached_tokens": 289
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.9
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, October 16\",\n  \"स्थिति\": \"उपलब्ध। जारी किया गया 2026, October 20\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 219,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.76
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)\",\n  \"वजन\": \"210 g (7.41 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 86,
+    "prompt_tokens": 255,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.39
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"IPS LCD, 120Hz, 560 nits\",\n  \"आकार\": \"6.78 inches, 112.1 cm 2 (~84.2% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 271,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.45
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 16, HIOS 16\",\n  \"चिपसेट\": \"Mediatek Dimensity 6400 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 104,
+    "prompt_tokens": 271,
+    "total_tokens": 375,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.07
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDXC (dedicated slot)\",\n  \"इंटरनल\": \"128GB 6GB RAM, 128GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 221,
+    "total_tokens": 274,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.73
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"सिंगल\": \"50 MP, f/1.8, (wide), AF\",\n  \"विशेषताएं\": \"LED flash\",\n  \"वीडियो\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 221,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.62
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"8 MP, f/2.0, (wide)\",\n  \"वीडियो\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 210,
+    "total_tokens": 250,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.06
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ\",\n  \"3.5mm jack\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 204,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 199
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.59
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.3, A2DP, LE\",\n  \"Positioning\": \"GPS, GALILEO, GLONASS, BDS, QZSS\",\n  \"NFC\": \"नहीं\",\n  \"Radio\": \"अनिर्दिष्ट\",\n  \"USB\": \"USB Type-C\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 282,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.61
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Fingerprint (side-mounted); अनिर्दिष्ट सेंसर\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 199,
+    "total_tokens": 232,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.26
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"6500 mAh\",\n  \"चार्जिंग\": \"45W वायर्ड Bypass चार्जिंग\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 207,
+    "total_tokens": 249,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.2
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Burgundy Red, Breeze Blue\",\n  \"मॉडल\": \"KN8s\",\n  \"कीमत\": \"लगभग 190 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 218,
+    "total_tokens": 270,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.69
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

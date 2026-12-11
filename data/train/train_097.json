@@ -1,0 +1,238 @@
+{
+  "Mobile Name": "Xiaomi Pad 9 Pro Max",
+  "Release Date": "2026-09-07",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "GPRS": "N/A",
+    "EDGE": "N/A"
+  },
+  "Launch": {
+    "Announced": "2026, September 07",
+    "Status": "Available. Released 2026, September 07"
+  },
+  "Body": {
+    "Dimensions": "296.2 x 203.1 x 5.7 mm (11.66 x 8.00 x 0.22 in)",
+    "Weight": "645 g or 653 g (1.42 lb)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 1000 nits (peak)",
+    "Size": "13.3 inches, 526.7 cm 2 (~87.6% screen-to-body ratio)",
+    "Resolution": "3408 x 2272 pixels, 3:2 ratio (~308 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, HyperOS 4",
+    "Chipset": "XRing O3 (3 nm)",
+    "CPU": "10-core 4.35 GHz",
+    "GPU": "Arm G2-Ultra NX MC16"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF",
+    "Features": "Color spectrum sensor, LED flash, HDR",
+    "Video": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, f/2.2, 19mm (ultrawide), 1/3.6\", 0.61µm",
+    "Features": "HDR",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers, Dolby Atmos (8 speakers)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, LHDC 5",
+    "Positioning": "No",
+    "NFC": "No",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2 Gen2, OTG, DisplayPort"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "12000 mAh",
+    "Charging": "120W wired, PD3.0, QC2 22.5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Gray, Silver, Burgundy red",
+    "Models": "M367FC",
+    "Price": "About 620 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 07 Status Available. Released 2026, September 07 Body Dimensions 296.2 x 203.1 x 5.7 mm (11.66 x 8.00 x 0.22 in) Weight 645 g or 653 g (1.42 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support (magnetic) Display Type IPS LCD, 68B colors, 144Hz,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A GPRS N/A EDGE N/A",
+        "below": "Body Dimensions 296.2 x 203.1 x 5.7 mm (11.66 x 8.00 x 0.22 in) Weight 645 g or 653 g (1.42 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support (magnetic) Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 1000 nits (peak) Size 13.3 inches, 526.7 cm 2 (~8",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A GPRS N/A EDGE N/A Launch Announced 2026, September 07 Status Available. Released 2026, September 07",
+        "below": "Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 1000 nits (peak) Size 13.3 inches, 526.7 cm 2 (~87.6% screen-to-body ratio) Resolution 3408 x 2272 pixels, 3:2 ratio (~308 ppi density) Platform OS Android 17, HyperOS 4 Chipset XRing O3 (3 nm) CPU 10-core 4.35 GHz GPU Arm G2-U",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A GPRS N/A EDGE N/A Launch Announced 2026, September 07 Status Available. Released 2026, September 07 Body Dimensions 296.2 x 203.1 x 5.7 mm (11.66 x 8.00 x 0.22 in) Weight 645 g or 653 g (1.42 lb) Build Glass front, aluminum frame,",
+        "below": "Platform OS Android 17, HyperOS 4 Chipset XRing O3 (3 nm) CPU 10-core 4.35 GHz GPU Arm G2-Ultra NX MC16 Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF Feat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 296.2 x 203.1 x 5.7 mm (11.66 x 8.00 x 0.22 in) Weight 645 g or 653 g (1.42 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support (magnetic) Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 1000 nits (peak) Size 13.3 inches, 526.7 cm 2 (~8",
+        "below": "Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF Features Color spectrum sensor, LED flash, HDR Video 4K@30/60fps, 1080p@30/60fps Selfie camera Single 32 MP,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 1000 nits (peak) Size 13.3 inches, 526.7 cm 2 (~87.6% screen-to-body ratio) Resolution 3408 x 2272 pixels, 3:2 ratio (~308 ppi density) Platform OS Android 17, HyperOS 4 Chipset XRing O3 (3 nm) CPU 10-core 4.35 GHz GPU Arm G2-U",
+        "below": "Main Camera Single 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF Features Color spectrum sensor, LED flash, HDR Video 4K@30/60fps, 1080p@30/60fps Selfie camera Single 32 MP, f/2.2, 19mm (ultrawide), 1/3.6\", 0.61µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 1000 nits (peak) Size 13.3 inches, 526.7 cm 2 (~87.6% screen-to-body ratio) Resolution 3408 x 2272 pixels, 3:2 ratio (~308 ppi density) Platform OS Android 17, HyperOS 4 Chipset XRing O3 (3 nm) CPU 10-core 4.35 GHz GPU Arm G2-U",
+        "below": "Selfie camera Single 32 MP, f/2.2, 19mm (ultrawide), 1/3.6\", 0.61µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (8 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetoot",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, HyperOS 4 Chipset XRing O3 (3 nm) CPU 10-core 4.35 GHz GPU Arm G2-Ultra NX MC16 Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF Feat",
+        "below": "Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (8 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, O",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Single 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF Features Color spectrum sensor, LED flash, HDR Video 4K@30/60fps, 1080p@30/60fps Selfie camera Single 32 MP,",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG, DisplayPort Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 12000 mAh Charg",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 50 MP, f/1.8, (wide), 1/2.76\", 0.64µm, PDAF Features Color spectrum sensor, LED flash, HDR Video 4K@30/60fps, 1080p@30/60fps Selfie camera Single 32 MP, f/2.2, 19mm (ultrawide), 1/3.6\", 0.61µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos ",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 12000 mAh Charging 120W wired, PD3.0, QC2 22.5W reverse wired Misc Colors Gray, Silver, Burgundy red Models M367FC Price About 620 EUR Disclaimer. We can not guarantee that the information on this page ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (8 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, O",
+        "below": "Battery Type 12000 mAh Charging 120W wired, PD3.0, QC2 22.5W reverse wired Misc Colors Gray, Silver, Burgundy red Models M367FC Price About 620 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (8 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, O",
+        "below": "Misc Colors Gray, Silver, Burgundy red Models M367FC Price About 620 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG, DisplayPort Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 12000 mAh Charg",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "581b0e6c32a2",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_pad_9_pro_max-14932.php",
+      "retrieved_at": "2026-12-10T16:15:06+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 07"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi pad 9",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

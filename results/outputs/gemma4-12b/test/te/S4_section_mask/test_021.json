@@ -1,0 +1,377 @@
+{
+ "id": "test_021",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus 4G",
+  "Release Date": "2026-08-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "218.5 g (7.72 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor X7e Plus 4G",
+  "విడుదల తేదీ": "2026-08-21",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, August",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, August"
+  },
+  "బాడీ": {
+   "కొలతలు": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "బరువు": "218.5 g (7.72 oz)",
+   "నిర్మాణం": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "పరిమాణం": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, MagicOS 10",
+   "చిప్‌సెట్": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "108 MP, f/1.8, (wide), AF సహాయక లెన్స్",
+   "ఫీచర్లు": "LED ఫ్లాష్, పనోరమా, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP, f/2.2, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "స్థాన నిర్ణయం (Positioning)",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)",
+   "Radio": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 8100 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్ 7.5W రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.83
+  },
+  {
+   "unit": "Network",
+   "content": "```json\n{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 283,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 11.56
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T10]], August\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released [[T11]], August\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 246,
+    "total_tokens": 298,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 11.79
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T12]]\",\n  \"బరువు\": \"[[T13]]\",\n  \"నిర్మాణం\": \"Glass front, plastic frame, plastic back\",\n  \"[[T14]]\": \"[[T15]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 271,
+    "total_tokens": 344,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.37
+  },
+  {
+   "unit": "Display",
+   "content": "```json\n{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T16]]\",\n  \"పరిమాణం\": \"[[T17]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T18]] pixels ([[T19]] density)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 75,
+    "prompt_tokens": 265,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.29
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T20]]\": \"[[T21]]\",\n  \"చిప్‌సెట్\": \"[[T22]]\",\n  \"[[T23]]\": \"Octa-core ([[T24]]\",\n  \"[[T25]]\": \"[[T26]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 281,
+    "total_tokens": 369,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.71
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T27]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 237,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.08
+  },
+  {
+   "unit": "Main Camera",
+   "content": "```json\n{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"[[T28]], (wide), [[T29]] సహాయక లెన్స్\",\n  \"ఫీచర్లు\": \"[[T30]] ఫ్లాష్, పనోరమా, [[T31]]\",\n  \"వీడియో\": \"[[T32]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 272,
+    "total_tokens": 360,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.76
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T33]], (wide)\",\n  \"వీడియో\": \"[[T34]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 244,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 18.88
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"[[T35]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 243,
+    "total_tokens": 295,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 14.27
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T36]]\": \"[[T37]] a/b/g/n/ac, dual-band, [[T38]] Direct\",\n  \"[[T39]]\": \"[[T40]]\",\n  \"Positioning\": \"స్థాన నిర్ణయం (Positioning)\",\n  \"[[T42]]\": \"అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)\",\n  \"Radio\": \"నిర్దేశించబడలేదు\",\n  \"[[T43]]\": \"[[T44]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 324,
+    "total_tokens": 461,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.64
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 236,
+    "total_tokens": 271,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.94
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po [[T45]]\",\n  \"ఛార్జింగ్\": \"[[T46]] వైర్డ్ [[T47]] రివర్స్ వైర్డ్\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 251,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.9
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Sunrise Orange, Desert Gold, Velvet Black\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 30,
+    "prompt_tokens": 231,
+    "total_tokens": 261,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.76
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 48,
+  "restored": 47,
+  "missing": 1,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

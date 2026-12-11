@@ -1,0 +1,251 @@
+{
+  "Mobile Name": "Oukitel C18",
+  "Release Date": "2026-11-04",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 25, 26, 28, 66",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, October 22",
+    "Status": "Available. Released 2026, November 04"
+  },
+  "Body": {
+    "Dimensions": "163.6 x 75.9 x 9.3 mm (6.44 x 2.99 x 0.37 in)",
+    "Weight": "198 g (6.98 oz)",
+    "Build": "Glass front (Panda King), plastic back, plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 450 nits",
+    "Size": "6.52 inches, 102.6 cm 2 (~82.7% screen-to-body ratio)",
+    "Resolution": "540 x 1200 pixels, 20:9 ratio (~202 ppi density)",
+    "Protection": "Panda King MN228"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc Tiger T310 (12 nm)",
+    "CPU": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+    "GPU": "PowerVR GE8300"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP, 1/3.06\", AF",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP, 1/5.0\"",
+    "Video": "720p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS",
+    "NFC": "No",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Accelerometer"
+  },
+  "Battery": {
+    "Type": "Li-Po 5000 mAh",
+    "Charging": "10W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Red, Silver, Blue, Black"
+  },
+  "EU LABEL": {
+    "Energy": "Class A",
+    "Battery": "53:14h endurance, 1000 cycles",
+    "Free fall": "Class B (201 falls)",
+    "Repairability": "Class B"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 22 Status Available. Released 2026, November 04 Body Dimensions 163.6 x 75.9 x 9.3 mm (6.44 x 2.99 x 0.37 in) Weight 198 g (6.98 oz) Build Glass front (Panda King), plastic back, plastic frame SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 450 nits Size 6.52 inches, 102",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 25, 26, 28, 66 Speed HSPA, LTE",
+        "below": "Body Dimensions 163.6 x 75.9 x 9.3 mm (6.44 x 2.99 x 0.37 in) Weight 198 g (6.98 oz) Build Glass front (Panda King), plastic back, plastic frame SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 450 nits Size 6.52 inches, 102.6 cm 2 (~82.7% screen-to-body ratio) Resolution 540 x 1200 pixels, 20:9 ratio ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 25, 26, 28, 66 Speed HSPA, LTE Launch Announced 2026, October 22 Status Available. Released 2026, November 04",
+        "below": "Display Type IPS LCD, 450 nits Size 6.52 inches, 102.6 cm 2 (~82.7% screen-to-body ratio) Resolution 540 x 1200 pixels, 20:9 ratio (~202 ppi density) Protection Panda King MN228 Platform OS Android 16 Chipset Unisoc Tiger T310 (12 nm) CPU Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55) GPU P",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 25, 26, 28, 66 Speed HSPA, LTE Launch Announced 2026, October 22 Status Available. Released 2026, November 04 Body Dimensions 163.",
+        "below": "Platform OS Android 16 Chipset Unisoc Tiger T310 (12 nm) CPU Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55) GPU PowerVR GE8300 Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163.6 x 75.9 x 9.3 mm (6.44 x 2.99 x 0.37 in) Weight 198 g (6.98 oz) Build Glass front (Panda King), plastic back, plastic frame SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 450 nits Size 6.52 inches, 102.6 cm 2 (~82.7% screen-to-body ratio) Resolution 540 x 1200 pixels, 20:9 ratio ",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 5 MP, 1/5.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 450 nits Size 6.52 inches, 102.6 cm 2 (~82.7% screen-to-body ratio) Resolution 540 x 1200 pixels, 20:9 ratio (~202 ppi density) Protection Panda King MN228 Platform OS Android 16 Chipset Unisoc Tiger T310 (12 nm) CPU Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55) GPU P",
+        "below": "Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 5 MP, 1/5.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 450 nits Size 6.52 inches, 102.6 cm 2 (~82.7% screen-to-body ratio) Resolution 540 x 1200 pixels, 20:9 ratio (~202 ppi density) Protection Panda King MN228 Platform OS Android 16 Chipset Unisoc Tiger T310 (12 nm) CPU Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55) GPU P",
+        "below": "Selfie camera Single 5 MP, 1/5.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Accelerometer Battery Type Li-Po 5000 mA",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc Tiger T310 (12 nm) CPU Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55) GPU PowerVR GE8300 Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Accelerometer Battery Type Li-Po 5000 mAh Charging 10W wired Reverse wired Misc Colors Red,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc Tiger T310 (12 nm) CPU Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55) GPU PowerVR GE8300 Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Accelerometer Battery Type Li-Po 5000 mAh Charging 10W wired Reverse wired Misc Colors Red, Silver, Blue, Black EU LABEL Energy ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc Tiger T310 (12 nm) CPU Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55) GPU PowerVR GE8300 Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video",
+        "below": "Features Sensors Accelerometer Battery Type Li-Po 5000 mAh Charging 10W wired Reverse wired Misc Colors Red, Silver, Blue, Black EU LABEL Energy Class A Battery 53:14h endurance, 1000 cycles Free fall Class B (201 falls) Repairability Class B Disclaimer. We can not guarantee that the information on ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 5 MP, 1/5.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio ",
+        "below": "Battery Type Li-Po 5000 mAh Charging 10W wired Reverse wired Misc Colors Red, Silver, Blue, Black EU LABEL Energy Class A Battery 53:14h endurance, 1000 cycles Free fall Class B (201 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 13 MP, 1/3.06\", AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 5 MP, 1/5.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio ",
+        "below": "Misc Colors Red, Silver, Blue, Black EU LABEL Energy Class A Battery 53:14h endurance, 1000 cycles Free fall Class B (201 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel C18 - user opinions a",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP, 1/5.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Accelerometer Battery Type Li-Po 5000 mA",
+        "below": "EU LABEL Energy Class A Battery 53:14h endurance, 1000 cycles Free fall Class B (201 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel C18 - user opinions and reviews ? Anonymous 7Xc 26 Nov 202",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Accelerometer Battery Type Li-Po 5000 mAh Charging 10W wired Reverse wired Misc Colors Red,",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel C18 - user opinions and reviews ? Anonymous 7Xc 26 Nov 2026 Atleast it's an upgrade from the old SC93A... something w/c is 28nm Reply ? Anonymous DEP 23 Oct 2026 Unisoc T31",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "039d104e5410",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oukitel_c18-15032.php",
+      "retrieved_at": "2026-12-10T16:10:37+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 04"
+    },
+    "release_year": 2026,
+    "family_group": "oukitel c18",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

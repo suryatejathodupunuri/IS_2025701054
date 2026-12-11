@@ -1,0 +1,375 @@
+{
+ "id": "test_032",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark 50s",
+  "Release Date": "2026-10-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 16",
+   "Status": "Available. Released 2026, October 20"
+  },
+  "Body": {
+   "Dimensions": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 560 nits",
+   "Size": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)",
+   "Resolution": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted); unspecified sensors"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Burgundy Red, Breeze Blue",
+   "Models": "KN8s",
+   "Price": "About 190 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Spark 50s",
+  "విడుదల తేదీ": "2026-10-20",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, October 16",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, October 20"
+  },
+  "బాడీ": {
+   "కొలతలు": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "బరువు": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 560 nits",
+   "పరిమాణం": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (dedicated slot)",
+   "ఇంటర్నల్": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, (wide), AF",
+   "ఫీచర్లు": "LED flash",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "వీడియో": "అవును"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.3, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "లేదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted); నిర్దేశించబడని సెన్సార్లు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "6500 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్ Bypass ఛార్జింగ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Burgundy Red, Breeze Blue",
+   "మోడల్స్": "KN8s",
+   "ధర": "సుమారు 190 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"Tecno Spark 50s\",\n \"విడుదల తేదీ\": \"2026-10-20\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 206,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.6
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"5G బ్యాండ్‌లు\": \"SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 143,
+    "prompt_tokens": 294,
+    "total_tokens": 437,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.94
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, October 16\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, October 20\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 219,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.7
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)\",\n  \"బరువు\": \"210 g (7.41 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 255,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.43
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz, 560 nits\",\n  \"పరిమాణం\": \"6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 271,
+    "total_tokens": 381,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.31
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, HIOS 16\",\n  \"చిప్‌సెట్\": \"Mediatek Dimensity 6400 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 271,
+    "total_tokens": 378,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.69
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (dedicated slot)\",\n  \"ఇంటర్నల్\": \"128GB 6GB RAM, 128GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 221,
+    "total_tokens": 280,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.13
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/1.8, (wide), AF\",\n  \"ఫీచర్లు\": \"LED flash\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 221,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.99
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide)\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 210,
+    "total_tokens": 257,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.33
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"3.5mm jack\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 204,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.78
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్\",\n  \"Bluetooth\": \"5.3, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GALILEO, GLONASS, BDS, QZSS\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 282,
+    "total_tokens": 412,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.59
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted); నిర్దేశించబడని సెన్సార్లు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 199,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.0
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"6500 mAh\",\n  \"ఛార్జింగ్\": \"45W వైర్డ్ Bypass ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 207,
+    "total_tokens": 254,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.86
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Burgundy Red, Breeze Blue\",\n  \"మోడల్స్\": \"KN8s\",\n  \"ధర\": \"సుమారు 190 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 218,
+    "total_tokens": 274,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.01
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

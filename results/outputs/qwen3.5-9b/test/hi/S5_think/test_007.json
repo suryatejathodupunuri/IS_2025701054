@@ -1,0 +1,168 @@
+{
+ "id": "test_007",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "vivo Y500",
+  "Release Date": "2026-07-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, July 07",
+   "Status": "Available. Released 2026, July 07"
+  },
+  "Body": {
+   "Dimensions": "163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, HDR, 120Hz, 2000 nits (HBM), 5000 nits (peak)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio)",
+   "Resolution": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OriginOS 6",
+   "Chipset": "Unisoc T7300 (6 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP2"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/2.93\" Auxiliary lens",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "32 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 8100 mAh",
+   "Charging": "44W wired Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Midnight Blue, Pearl White",
+   "Models": "V2572",
+   "Price": "About 320 EUR"
+  }
+ },
+ "pred": {
+  "Mobile Name": "vivo Y500",
+  "Release Date": "2026-07-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "2G बैंड",
+   "3G bands": "3G बैंड",
+   "4G bands": "4G बैंड",
+   "Speed": "गति"
+  },
+  "Launch": {
+   "Announced": "2026, जुलाई 07",
+   "Status": "उपलब्ध। 2026, जुलाई 07 को जारी"
+  },
+  "Body": {
+   "Dimensions": "163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "Build": "ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "प्रकार",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio)",
+   "Resolution": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+  },
+  "Platform": {
+   "OS": "OS",
+   "Chipset": "Unisoc T7300 (6 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP2"
+  },
+  "Memory": {
+   "Card slot": "कार्ड स्लॉट",
+   "Internal": "आंतरिक"
+  },
+  "Main Camera": {
+   "Dual": "दुहेरा",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "एकल",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "लूडस्पीकर",
+   "3.5mm jack": "3.5mm जैक"
+  },
+  "Comms": {
+   "WLAN": "WLAN",
+   "Bluetooth": "Bluetooth",
+   "Positioning": "स्थिति निर्धारण",
+   "NFC": "NFC",
+   "Radio": "रेडियो",
+   "USB": "USB",
+   "USB #2": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "एक्सेलेरोमीटर, जिरोस्कोप, प्रॉक्सीमिटी, कॉम्पास"
+  },
+  "Battery": {
+   "Type": "प्रकार",
+   "Charging": "चार्जिंग"
+  },
+  "Misc": {
+   "Colors": "Midnight Blue, Pearl White",
+   "Models": "V2572",
+   "Price": "About 320 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"Mobile Name\": \"vivo Y500\",\n \"Release Date\": \"2026-07-07\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G bands\": \"2G बैंड\",\n  \"3G bands\": \"3G बैंड\",\n  \"4G bands\": \"4G बैंड\",\n  \"Speed\": \"गति\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, जुलाई 07\",\n  \"Status\": \"उपलब्ध। 2026, जुलाई 07 को जारी\"\n },\n \"Body\": {\n  \"Dimensions\": \"163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)\",\n  \"Weight\": \"210 g (7.41 oz)\",\n  \"Build\": \"ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"प्रकार\",\n  \"Size\": \"6.83 inches, 112.6 cm 2 (~90.3% screen-to-body ratio)\",\n  \"Resolution\": \"1260 x 2800 pixels, 20:9 ratio (~450 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"OS\",\n  \"Chipset\": \"Unisoc T7300 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP2\"\n },\n \"Memory\": {\n  \"Card slot\": \"कार्ड स्लॉट\",\n  \"Internal\": \"आंतरिक\"\n },\n \"Main Camera\": {\n  \"Dual\": \"दुहेरा\",\n  \"Features\": \"LED flash, HDR, panorama\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie camera\": {\n  \"Single\": \"एकल\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"लूडस्पीकर\",\n  \"3.5mm jack\": \"3.5mm जैक\"\n },\n \"Comms\": {\n  \"WLAN\": \"WLAN\",\n  \"Bluetooth\": \"Bluetooth\",\n  \"Positioning\": \"स्थिति निर्धारण\",\n  \"NFC\": \"NFC\",\n  \"Radio\": \"रेडियो\",\n  \"USB\": \"USB\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"एक्सेलेरोमीटर, जिरोस्कोप, प्रॉक्सीमिटी, कॉम्पास\"\n },\n \"Battery\": {\n  \"Type\": \"प्रकार\",\n  \"Charging\": \"चार्जिंग\"\n },\n \"Misc\": {\n  \"Colors\": \"Midnight Blue, Pearl White\",\n  \"Models\": \"V2572\",\n  \"Price\": \"About 320 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object only.\n    *   **Constraints:**\n        *   Same nesting, same number of sections, same number of fields, same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words without good Hindi equivalents into Hindi script.\n        *   No explanations or markdown.\n        *   Output only the JSON.\n\n2.  **Analyze the Source JSON:**\n    *   It's a specification table for a phone (vivo Y500).\n    *   Keys include: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Nested keys exist within sections like \"Network\", \"Launch\", \"Body\", etc.\n\n3.  **Translation Strategy:**\n    *   **Keys (Section & Field Names):** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\", \"Network\" -> \"नेटवर्क\").\n    *   **Values:**\n        *   Keep model names (vivo Y500, Unisoc T7300, etc.).\n        *   Keep technical specs (GSM, LTE, mm, g, MP, etc.).\n        *   Translate descriptive text (e.g., \"Available. Released...\" -> \"उपलब्ध। जारी किया गया...\").\n        *   Handle units and numbers in Latin script as per constraint.\n        *   Transliterate specific terms if needed (e.g., \"Auxiliary\" -> \"सहायक\" or keep \"Auxiliary\"? Constraint says \"standard technical acronyms... exactly as in the source\". \"Auxiliary\" isn't an acronym but is technical. Usually, in specs, \"Auxiliary lens\" might be kept or translated. Let's translate descriptive parts but keep technical terms like \"MP\", \"fps\", \"GHz\". \"Auxiliary\" can be translated to \"सहायक\" or transliterated. Given the instruction \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script\", but also \"Keep... standard technical acronyms... exactly as in the source\". \"Auxiliary\" is a common word. I will translate descriptive text naturally.\n        *   *Correction on Constraint:* \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n        *   \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" -> This implies words like \"RAM\", \"CPU\", \"GPU\" might be transliterated if they don't have a standard Hindi equivalent, but often they are kept as is in technical contexts. However, the constraint says \"standard technical acronyms... exactly as in the source\". So CPU, GPU, RAM, MP, GHz, Hz, etc., should remain in Latin script. Words like \"Announced\", \"Status\", \"Dimensions\" should be translated.\n        *   Wait, the instruction says \"Translate section names, field names and field values into natural Hindi.\" BUT \"Keep... standard technical acronyms... exactly as in the source\". This creates a conflict for values containing acronyms. I must keep the acronyms inside the values (e.g., \"Android 16\" stays \"Android 16\", \"GSM\" stays \"GSM\"). The surrounding text should be Hindi.\n        *   Example: \"Available. Released 2026, July 07\" -> \"उपलब्ध। 2026, जुलाई 07 को जारी किया गया\" (Keep numbers/dates in source format where possible, but date names can be translated).\n        *   Example: \"Octa-core\" -> \"ऑक्टा-कोर\" (Transliteration) or keep \"Octa-core\". Usually, in Hindi specs, it's often kept or transliterated. I will transliterate non-standard terms but keep acronyms. \"Octa-core\" -> \"ऑक्टा-कोर\". \"Nano-SIM\" -> \"नेनो-सिम\" (Standard term often kept, but transliteration fits the instruction \"transliterate... into Hindi script\" for words without good equivalent. SIM is often kept as SIM or transliterated. I'll transliterate SIM to सिम for consistency with Hindi script preference, but keep Nano-SIM structure). Actually, standard practice in Indian tech specs often keeps SIM, USB, LTE. But the instruction says \"transliterate them into Hindi script\" for common technical words without good equivalents. Let's look at the instruction again: \"Keep... standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source... in Latin script\". So GSM, LTE, USB, NFC must be Latin. What about \"SIM\"? It's not in the example list. I will transliterate it to \"सिम\" or keep \"SIM\"? Usually, \"Nano-SIM\" is treated as a brand/type. I will transliterate \"SIM\" to \"सिम\" to adhere to \"transliterate... into Hindi script\", but keep \"Nano\" as is? Or \"नेनो-सिम\". Let's aim for natural Hindi technical usage. \"Nano-SIM\" is often written as \"Nano-SIM\". I'll keep \"Nano-SIM\" as it's a specific standard name.\n        *   Re-reading: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" This suggests things like \"Processor\" -> \"प्रोसेसर\" or \"प्रोसेसर\". But \"CPU\" -> \"CPU\".\n        *   Let's refine: Acronyms (GSM, LTE, USB, NFC) -> Latin. Model names (vivo Y500) -> Latin. Numbers/Units -> Latin. Field Names/Section Names -> Hindi. Values -> Hindi text + Latin acronyms/numbers.\n\n    *   **Specific Decisions:**\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\" (or \"फोन का नाम\")\n        *   \"Release Date\" -> \"रिलीज़ तारीख\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"2G bands\" -> \"2G बैंड\"\n        *   \"3G bands\" -> \"3G बैंड\"\n        *   \"4G bands\" -> \"4G बैंड\"\n        *   \"Speed\" -> \"गति\"\n        *   \"Launch\" -> \"लांच\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Body\" -> \"शरीर\" (Body usually means physical build, \"बॉडी\" or \"शरीर\" or \"बाहरी\" is better. \"शरीर\" is literal. \"बॉडी\" is common. Let's use \"बॉडी\" or \"शरीर\". \"बॉडी\" is more colloquial in tech. \"शरीर\" sounds weird. Let's use \"बॉडी\".)\n        *   \"Dimensions\" -> \"माप\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"Build\" -> \"निर्माण\"\n        *   \"SIM\" -> \"सिम\" (Transliterated)\n        *   \"Display\" -> \"डिस्प्ले\" (Display is often kept, but \"डिस्प्ले\" is transliteration. \"प्रदर्शन\" is also used. Let's use \"डिस्प्ले\" as it's specific.)\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\"\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"OS\" -> \"ऑपरेटिंग सिस्टम\" (OS is acronym, keep OS? Or translate? Instruction says \"Keep... standard technical acronyms... exactly as in the source\". So \"OS\" stays \"OS\".)\n        *   \"Chipset\" -> \"चिपसेट\"\n        *   \"CPU\" -> \"CPU\" (Acronym)\n        *   \"GPU\" -> \"GPU\" (Acronym)\n        *   \"Memory\" -> \"याददाश्त\" (or \"मेमोरी\"). \"मेमोरी\" is common.\n        *   \"Card slot\" -> \"कार्ड स्लॉट\"\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Selfie camera\" -> \"स्व-छवि कैमरा\" (Selfie is often kept as \"स्वफोटो\" or \"सेल्फी\". \"स्वफोटो\" is formal. \"सेल्फी\" is common. Let's use \"सेल्फी कैमरा\".)\n        *   \"Sound\" -> \"ध्वनि\"\n        *   \"Loudspeaker\" -> \"लूडस्पीकर\"\n        *   \"3.5mm jack\" -> \"3.5mm जैक\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"WLAN\" -> \"WLAN\" (Acronym)\n        *   \"Bluetooth\" -> \"ब्लूटूथ\"\n        *   \"Positioning\" -> \"स्थिति निर्धारण\"\n        *   \"NFC\" -> \"NFC\" (Acronym)\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"USB\" -> \"USB\" (Acronym)\n        *   \"Features\" -> \"विशेषताएँ\"\n        *   \"Sensors\" -> \"सेंसर\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"Models\" -> \"मॉडल\"\n        *   \"Price\" -> \"मूल्य\"\n\n    *   **Values Translation:**\n        *   \"Available. Released 2026, July 07\" -> \"उपलब्ध। 2026, जुलाई 07 को जारी\"\n        *   \"163.7 x 76.2 x 8.2 mm (6.44 x 3.00 x 0.32 in)\" -> Keep numbers/units.\n        *   \"Nano-SIM + Nano-SIM\" -> Keep \"Nano-SIM\" (Standard term).\n        *   \"Octa-core\" -> \"ऑक्टा-कोर\" (Transliteration).\n        *   \"f/1.8\" -> Keep \"f/1.8\".\n        *   \"1/2.93\\\"\" -> Keep \"1/2.93\\\"\".\n        *   \"Si/C Li-Ion\" -> Keep \"Si/C Li-Ion\".\n        *   \"44W wired Reverse wired Bypass charging\" -> \"44W वायरल रिवर्स वायरल बायपास चार्जिंग\" (Keep technical terms mostly, translate descriptive parts). \"Reverse wired Bypass charging\" -> \"रिवर्स वायरल बायपास चार्जिंग\" (Keep specific tech terms). Or \"वायरल रिवर्स वायरल बायपास चार्जिंग\".\n        *   \"About 320 EUR\" -> \"लगभग 320 यूरो\" (Keep EUR as is or translate to Euro? \"EUR\" is currency code. Keep \"EUR\" per constraint).\n\n4.  **Drafting the JSON:**\n\n    *   Check constraints again: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   \"Return ONLY a JSON object... output only the JSON.\"\n\n    *   *Self-Correction on \"Nano-SIM\"*: Is SIM an acronym? No. Is it a standard technical acronym? It is a standard term. Usually kept in Latin. I will keep \"Nano-SIM\" as it is a specific standard designation.\n    *   *Self-Correction on \"OS\"*: \"OS\" is in the source. Keep \"OS\".\n    *   *Self-Correction on \"CPU\"*: Keep \"CPU\".\n    *   *Self-Correction on \"GPU\"*: Keep \"GPU\".\n    *   *Self-Correction on \"Bluetooth\"*: Transliterate to \"ब्लूटूथ\" or keep \"Bluetooth\"? Bluetooth is a brand name. Keep \"Bluetooth\".\n    *   *Self-Correction on \"Wi-Fi\"*: Keep \"Wi-Fi\".\n    *   *Self-Correction on \"AMOLED\"*: Keep \"AMOLED\".\n    *   *Self-Correction on \"HSPA\"*: Keep \"HSPA\".\n    *   *Self-Correction on \"HDR\"*: Keep \"HDR\".\n    *   *Self-Correction on \"HBM\"*: Keep \"HBM\".\n    *   *Self-Correction on \"Cortex-A78\"*: Keep \"Cortex-A78\".\n    *   *Self-Correction on \"Mali-G57\"*: Keep \"Mali-G57\".\n    *   *Self-Correction on \"GSM\"*: Keep \"GSM\".\n    *   *Self-Correction on \"LTE\"*: Keep \"LTE\".\n    *   *Self-Correction on \"USB Type-C\"*: Keep \"USB Type-C\".\n    *   *Self-Correction on \"OTG\"*: Keep \"OTG\".\n    *   *Self-Correction on \"GALILEO\"*: Keep \"GALILEO\".\n    *   *Self-Correction on \"GLONASS\"*: Keep \"GLONASS\".\n    *   *Self-Correction on \"QZSS\"*: Keep \"QZSS\".\n    *   *Self-Correction on \"EUR\"*: Keep \"EUR\".\n\n    *   *Hindi Translation details:*\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज़ तारीख\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"2G bands\" -> \"2G बैंड\"\n        *   \"3G bands\" -> \"3G बैंड\"\n        *   \"4G bands\" -> \"4G बैंड\"\n        *   \"Speed\" -> \"गति\"\n        *   \"Launch\" -> \"लांच\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Body\" -> \"बॉडी\" (Common usage in specs)\n        *   \"Dimensions\" -> \"माप\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"Build\" -> \"निर्माण\"\n        *   \"SIM\" -> \"सिम\" (Transliterated as per \"common technical words... into Hindi script\", though SIM is often Latin. I'll use \"सिम\" to be safe with the instruction on transliteration for non-acronyms). Actually, \"Nano-SIM\" is a standard. I'll keep \"Nano-SIM\" as one unit.\n        *   \"Display\" -> \"डिस्प्ले\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\"\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"OS\" -> \"OS\" (Acronym)\n        *   \"Chipset\" -> \"चिपसेट\"\n        *   \"CPU\" -> \"CPU\" (Acronym)\n        *   \"GPU\" -> \"GPU\" (Acronym)\n        *   \"Memory\" -> \"मेमोरी\"\n        *   \"Card slot\" -> \"कार्ड स्लॉट\"\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Dual\" -> \"दुहेरे\" (or keep \"Dual\"? Transliteration is safer for specs usually. \"दुहेरा\"?) Let's use \"दुहेरा\".\n        *   \"Features\" -> \"विशेषताएँ\"\n        *   \"Video\" -> \"वीडियो\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Single\" -> \"एकल\"\n        *   \"Sound\" -> \"ध्वनि\"\n        *   \"Loudspeaker\" -> \"लूडस्पीकर\"\n        *   \"3.5mm jack\" -> \"3.5mm जैक\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"WLAN\" -> \"WLAN\" (Acronym)\n        *   \"Bluetooth\" -> \"Bluetooth\" (Brand name)\n        *   \"Positioning\" -> \"स्थिति निर्धारण\"\n        *   \"NFC\" -> \"NFC\" (Acronym)\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"USB\" -> \"USB\" (Acronym)\n        *   \"Features\" -> \"विशेषताएँ\"\n        *   \"Sensors\" -> \"सेंसर\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"Models\" -> \"मॉडल\"\n        *   \"Price\" -> \"मूल्य\"\n\n    *   *Refining Value Translations:*\n        *   \"Available. Released 2026, July 07\" -> \"उपलब्ध। 2026, जुलाई 07 को जारी\"\n        *   \"210 g (7.41 oz)\" -> Keep numbers/units.\n        *   \"128GB 6GB RAM\" -> Keep numbers/units/acronyms.\n        *   \"1080p@30fps\" -> Keep numbers/units/acronyms.\n        *   \"Octa-core (2x2.2 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)\" -> Keep numbers/acronyms. Transliterate \"Octa-core\" to \"ऑक्टा-कोर\".\n        *   \"1/2.93\\\" Auxiliary lens\" -> Keep numbers/acronyms. Translate \"Auxiliary lens\" to \"सहायक लेंस\".\n        *   \"Si/C Li-Ion 8100 mAh\" -> Keep numbers/acronyms.\n        *   \"44W wired Reverse wired Bypass charging\" -> \"44W वायरल रिवर्स वायरल बायपास चार्जिंग\". \"wired\" -> \"वायरल\", \"Bypass\" -> \"बायपास\".\n        *   \"About 320 EUR\" -> \"लगभग 320 EUR\".\n\n    *   *Wait, one constraint check:* \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   This means \"2026-07-07\" should remain \"2026-07-07\". \"2026, July 07\" -> \"2026, July 07\" (Keep numbers/dates as is? Or translate month? \"July\" is a month name. Usually translated to \"जुलाई\". But the instruction says \"Keep numbers... exactly as in the source\". It doesn't explicitly say keep month names in Latin. However, to be safe with \"numbers... exactly as in the source\", I should keep the date string mostly intact but translate the surrounding text. \"2026, July 07\" -> \"2026, July 07\" or \"2026, जुलाई 07\". \"July\" is not a number/unit/acronym. It's a common noun. I will translate \"July\" to \"जुलाई\".\n    *   \"vivo Y500\" -> Keep as is (Product name).\n    *   \"Unisoc T7300\" -> Keep as is.\n    *   \"Mali-G57 MP2\" -> Keep as is.\n    *   \"GSM / HSPA / LTE\" -> Keep as is.\n    *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep numbers/acronyms.\n    *   \"Nano-SIM\" -> Keep as is (Standard term).\n    *   \"Android 16\" -> Keep as is.\n    *   \"OriginOS 6\" -> Keep as is.\n    *   \"6 nm\" -> Keep as is.\n    *   \"MHz/GHz\" -> Keep as is.\n    *   \"MP\" -> Keep as is.\n    *   \"fps\" -> Keep as is.\n    *   \"Wi-Fi\" -> Keep as is.\n    *   \"5.4\" -> Keep as is.\n    *   \"GPS, GALILEO, GLONASS, QZSS\" -> Keep as is.\n    *   \"EUR\" -> Keep as is.\n\n    *   *Refining \"July\"*: \"2026, July 07\". If I translate July to \"जुलाई\", it fits \"Translate... field values into natural Hindi\". If I keep \"July\", it fits \"Keep... standard technical acronyms... exactly as in the source\". \"July\" is not an acronym. It's a common noun. I will translate it to \"जुलाई\".\n    *   *Refining \"wired\"*: \"wired\" is a technical term. \"वायरल\" is transliteration. \"केबल\" is cable. \"Wired\" -> \"वायरल\". \"Reverse\" -> \"रिवर्स\". \"Bypass\" -> \"बायपास\".\n    *   *Refining \"Auxiliary\"*: \"Auxiliary lens\" -> \"सहायक लेंस\".\n    *   *Refining \"Nano-SIM\"*: \"Nano-SIM\" is a standard type. I will keep \"Nano-SIM\" in Latin script as it is a standard designation, similar to GSM/LTE.\n\n    *   *Wait, constraint check:* \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\".\n    *   \"Nano-SIM\" contains \"SIM\". Is SIM an acronym? Yes (Subscriber Identity Module). So \"Nano-SIM\" should be kept exactly as is.\n    *   \"Selfie camera\" -> \"स्व-छवि कैमरा\" or \"सेल्फी कैमरा\". \"Selfie\" is a loanword. \"सेल्फी\" is more common in Hindi tech context. I'll use \"सेल्फी कैमरा\".\n    *   \"Body\" -> \"बॉडी\".\n    *   \"Dimensions\" -> \"माप\".\n    *   \"Weight\" -> \"वजन\".\n    *   \"Build\" -> \"निर्माण\".\n    *   \"SIM\" -> \"सिम\" or \"Nano-SIM\". The key is \"SIM\". The value is \"Nano-SIM + Nano-SIM\". I will translate the key \"SIM\" to \"सिम\" but keep the value \"Nano-SIM + Nano-SIM\" because it's a standard term. Wait, instruction says \"Translate... field names... and field values\". If I translate \"SIM\" to \"सिम\", the value \"Nano-SIM\" might look inconsistent (\"सिम: Nano-SIM + Nano-SIM\"). Better to translate the key to \"SIM\" (Hindi: सिम) but the value remains \"Nano-SIM + Nano-SIM\" (Latin standard). Or translate value too? \"Nano-SIM\" is a specific type. I'll keep the value in Latin script as it is a standard technical term. Key: \"SIM\". Value: \"Nano-SIM + Nano-SIM\".\n    *   Actually, looking at \"Network\" -> \"Technology\". Value \"GSM / HSPA / LTE\". These are acronyms.\n    *   \"OS\" -> Key \"OS\", Value \"Android 16, OriginOS 6\".\n    *   \"Chipset\" -> Key \"Chipset\", Value \"Unisoc T7300 (6 nm)\".\n    *   \"CPU\" -> Key \"CPU\", Value \"Octa-core...\".\n    *   \"GPU\" -> Key \"GPU\", Value \"Mali-G57 MP2\".\n\n    *   *One more check:* \"Return ONLY a JSON object...\". No markdown.\n\n    *   *Final check on \"July\"*: \"2026, July 07\". Since \"July\" is not an acronym/number/unit/model/brand, I should translate it to \"जुलाई\".\n    *   *Final check on \"Android\"*: Brand/OS name. Keep \"Android\".\n    *   *Final check on \"OriginOS\"*: Brand/OS name. Keep \"OriginOS\".\n    *   *Final check on \"Octa-core\"*: Technical term. \"ऑक्टा-कोर\" (Transliteration).\n    *   *Final check on \"Cortex-A78\"*: Brand/Architecture. Keep \"Cortex-A78\".\n\n    *   *Wait, \"Mobile Name\"*: \"vivo Y500\". Keep \"vivo Y500\".\n    *   *Wait, \"Release Date\"*: \"2026-07-07\". Keep \"2026-07-07\".\n    *   *Wait, \"Announced\"*: \"2026, July 07\". Translate \"July\" to \"जुलाई\". Keep numbers. \"2026, जुलाई 07\".\n\n    *   *Wait, \"Body\" -> \"Build\"*: \"Glass front, plastic frame, plastic back\". Translate to \"ग्लास फ्रंट, प्लास्टिक फ्रेम, प्लास्टिक बैक\".\n    *   *Wait, \"Main Camera\"*: \"Dual\". Translate to \"दुहेरा\".\n    *   *Wait, \"Selfie camera\"*: \"Single\". Translate to \"एकल\".\n    *   *Wait, \"Features\"*: \"Sensors\". Translate to \"सेंसर\".\n    *   *Wait, \"Misc\"*: \"Colors\". Translate to \"रंग\".\n    *   *Wait, \"Models\"*: Translate to \"मॉडल\".\n    *   *Wait, \"Price\"*: Translate to \"मूल्य\".\n\n    *   *Wait, \"Comms\"*: \"WLAN\". Keep \"WLAN\". \"Bluetooth\". Keep \"Bluetooth\". \"Positioning\". Translate to \"स्थिति निर्धारण\". \"NFC\". Keep \"NFC\". \"Radio\". Translate to \"रेडियो\". \"USB\". Keep \"USB\".\n\n    *   *Wait, \"Sound\"*: \"Loudspeaker\". Translate to \"लूडस्पीकर\". \"3.5mm jack\". Translate to \"3.5mm जैक\".\n\n    *   *Wait, \"Battery\"*: \"Type\". Translate to \"प्रकार\". \"Charging\". Translate to \"चार्जिंग\".\n\n    *   *Wait, \"Memory\"*: \"Card slot\". Translate to \"कार्ड स्लॉट\". \"Internal\". Translate to \"आंतरिक\".\n\n    *   *Wait, \"Display\"*: \"Type\". Translate to \"प्रकार\". \"Size\". Translate to \"आकार\". \"Resolution\". Translate to \"रिज़ॉल्यूशन\".\n\n    *   *Wait, \"Network\"*: \"Technology\". Translate to \"तकनीक\". \"2G bands\". Translate to \"2G बैंड\". \"3G bands\". Translate to \"3G बैंड\". \"4G bands\". Translate to \"4G बैंड\". \"Speed\". Translate to \"गति\".\n\n    *   *Wait, \"Launch\"*: \"Announced\". Translate to \"घोषित\". \"Status\". Translate to \"स्थिति\".\n\n    *   *Wait, \"Platform\"*: \"OS\". Keep \"OS\". \"Chipset\". Translate to \"चिपसेट\". \"CPU\". Keep \"CPU\". \"GPU\". Keep \"GPU\".\n\n    *   *Wait, \"Features\"*: \"Sensors\". Translate to \"सेंसर\".\n\n    *   *Wait, \"Misc\"*: \"Colors\". Translate to \"रंग\". \"Models\". Translate to \"मॉडल\". \"Price\". Translate to \"मूल्य\".\n\n    *   *Wait, \"Mobile Name\"*: \"मोबाइल का नाम\".\n    *   *Wait, \"Release Date\"*: \"रिलीज़ तारीख\".\n\n    *   *Wait, \"Launch\"*: \"लांच\".\n\n    *   *Wait, \"Body\"*: \"बॉडी\".\n\n    *   *Wait, \"Display\"*: \"डिस्प्ले\".\n\n    *   *Wait, \"Platform\"*: \"प्लेटफॉर्म\".\n\n    *   *Wait, \"Memory\"*: \"मेमोरी\".\n\n    *   *Wait, \"Main Camera\"*: \"मुख्य कैमरा\".\n\n    *   *Wait, \"Selfie camera\"*: \"सेल्फी कैमरा\".\n\n    *   *Wait, \"Sound\"*: \"ध्वनि\".\n\n    *   *Wait, \"Comms\"*: \"संचार\".\n\n    *   *Wait, \"Features\"*: \"विशेषताएँ\".\n\n    *   *Wait, \"Battery\"*: \"बैटरी\".\n\n    *   *Wait, \"Misc\"*: \"अन्य\".\n\n    *   *Wait, \"Auxiliary lens\"*: \"सहायक लेंस\".\n    *   *Wait, \"Reverse wired Bypass charging\"*: \"रिवर्स वायरल बायपास चार्जिंग\".\n\n    *   *Wait, \"About 320 EUR\"*: \"लगभग 320 EUR\".\n\n    *   *Wait, \"128GB 6GB RAM\"*: Keep \"128GB 6GB RAM\".\n\n    *   *Wait, \"2x2.2 GHz\"*: Keep \"2x2.2 GHz\".\n\n    *   *Wait, \"6x2.0 GHz\"*: Keep \"6x2.0 GHz\".\n\n    *   *Wait, \"112.6 cm 2\"*: Keep \"112.6 cm 2\".\n\n    *   *Wait, \"20:9 ratio\"*: Keep \"20:9 ratio\".\n\n    *   *Wait, \"~450 ppi density\"*: Keep \"~450 ppi density\".\n\n    *   *Wait, \"1/2.93\\\" Auxiliary lens\"*: Keep \"1/2.93\\\"\". Translate \"Auxiliary lens\".\n\n    *   *Wait, \"LED flash, HDR, panorama\"*: Keep \"LED flash\", \"HDR\". Translate \"panorama\"? \"पैनोरमा\" is common. Keep \"panorama\".\n\n    *   *Wait, \"Fingerprint (under display, optical)\"*: Translate \"Fingerprint\"? Keep \"Fingerprint\". Translate \"under display\"? \"डिस्प्ले के नीचे\". Translate \"optical\"? Keep \"optical\" (common term) or \"ऑप्टिकल\". Keep \"optical\".\n\n    *   *Wait, \"accelerometer, gyro, proximity, compass\"*: Keep \"accelerometer\", \"gyro\", \"proximity\", \"compass\" (transliteration or keep English?). These are technical terms. Often kept in English in specs. But instruction says \"Translate... field values into natural Hindi\". \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" \"Accelerometer\" -> \"एक्सेलेरोमीटर\". \"Gyro\" -> \"जyro\" or \"जिरोस्कोप\". \"Proximity\" -> \"प्रॉक्सीमिटी\" or \"निकटता\". \"Compass\" -> \"कॉम्पास\" or \"दिशा सूचक\". I will transliterate for consistency with \"transliterate... into Hindi script\".\n    *   Actually, for specs, usually these are kept in English. But the instruction says \"Translate... field values into natural Hindi\". I will transliterate them to Hindi script to follow the instruction strictly, except for acronyms like GPS.\n    *   \"accelerometer\" -> \"एक्सेलेरोमीटर\"\n    *   \"gyro\" -> \"जिरोस्कोप\"\n    *   \"proximity\" -> \"प्रॉक्सीमिटी\"\n    *   \"compass\" -> \"कॉम्पास\"\n\n    *   Wait, \"Cortex-A78\". Keep \"Cortex-A78\".\n    *   \"Cortex-A55\". Keep \"Cortex-A55\".\n    *   \"Mali-G57 MP2\". Keep \"Mali-G57 MP2\".\n\n    *   Okay, ready to construct.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 8450,
+    "prompt_tokens": 1097,
+    "total_tokens": 9547,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 240.12
+  }
+ ],
+ "errors": [],
+ "shape_ok": false
+}

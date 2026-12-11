@@ -1,0 +1,329 @@
+{
+ "id": "test_025",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Motorola Watch Ultra",
+  "Release Date": "2026-09-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 03",
+   "Status": "Available. Released 2026, September 10"
+  },
+  "Body": {
+   "Dimensions": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+   "Weight": "51 g (1.80 oz)",
+   "Build": "Glass front, stainless steel case",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "LTPO pOLED, 2700 nits (peak)",
+   "Size": "1.5 inches",
+   "Resolution": "466 x 466 pixels (~439 ppi density)",
+   "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+   "OS": "Android Wear OS 6",
+   "Chipset": "Qualcomm Snapdragon W5+ Gen 1 (4 nm)",
+   "CPU": "Quad-core (4x1.7 GHz Cortex-A53)",
+   "GPU": "Adreno 702"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "32GB 2GB RAM"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS (L1+L5)",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, heart rate, compass, barometer, SpO2"
+  },
+  "Battery": {
+   "Type": "550 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Price": "About 430 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Motorola Watch Ultra",
+  "విడుదల తేదీ": "2026-09-10",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, సెప్టెంబర్ 03",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, సెప్టెంబర్ 10"
+  },
+  "బాడీ": {
+   "కొలతలు": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+   "బరువు": "51 g (1.80 oz)",
+   "నిర్మాణం": "Glass front, stainless steel case",
+   "SIM": "eSIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "LTPO pOLED, 2700 nits (peak)",
+   "పరిమాణం": "1.5 inches",
+   "రిజల్యూషన్": "466 x 466 pixels (~439 ppi density)",
+   "రక్షణ": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+   "OS": "Android Wear OS 6",
+   "Chipset": "Qualcomm Snapdragon W5+ Gen 1 (4 nm)",
+   "CPU": "Quad-core (4x1.7 GHz Cortex-A53)",
+   "GPU": "Adreno 702"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "32GB 2GB RAM"
+  },
+  "ధ్వని": {
+   "లౌడ్ స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n",
+   "Bluetooth": "5.3, A2DP, LE",
+   "పొజిషనింగ్": "GPS (L1+L5)",
+   "NFC": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "లేదు"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Accelerometer, gyro, heart rate, compass, barometer, SpO2"
+  },
+  "బ్యాటరీ": {
+   "రకం": "550 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Price": "సుమారుగా 430 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.73
+  },
+  {
+   "unit": "Network",
+   "content": "```json\n{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 283,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+     "cached_tokens": 278
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 13.27
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T10]], సెప్టెంబర్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T12]], సెప్టెంబర్ [[T13]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 78,
+    "prompt_tokens": 256,
+    "total_tokens": 334,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.41
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T14]]\",\n  \"బరువు\": \"[[T15]]\",\n  \"నిర్మాణం\": \"Glass front, stainless steel case\",\n  \"[[T16]]\": \"[[T17]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 71,
+    "prompt_tokens": 269,
+    "total_tokens": 340,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.21
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T18]] pOLED, [[T19]] (peak)\",\n  \"పరిమాణం\": \"[[T20]]\",\n  \"రిజల్యూషన్\": \"[[T21]] pixels ([[T22]] density)\",\n  \"రక్షణ\": \"[[T23]] Glass [[T24]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 288,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 13.73
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"Platform\": {\n  \"[[T25]]\": \"[[T26]] Wear [[T27]]\",\n  \"Chipset\": \"[[T28]] Gen [[T29]]\",\n  \"[[T30]]\": \"Quad-core ([[T31]]\",\n  \"[[T32]]\": \"[[T33]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 87,
+    "prompt_tokens": 292,
+    "total_tokens": 379,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.83
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T34]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 237,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.09
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్ స్పీకర్\": \"అవును\",\n  \"[[T35]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 239,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.34
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"[[T36]]\": \"[[T37]] a/b/g/n\",\n  \"[[T38]]\": \"[[T39]]\",\n  \"పొజిషనింగ్\": \"[[T40]]\",\n  \"[[T41]]\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"[[T42]]\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 301,
+    "total_tokens": 409,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.46
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Accelerometer, gyro, heart rate, compass, barometer, [[T43]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 240,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.87
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T44]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 228,
+    "total_tokens": 259,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.87
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Black, Silver\",\n  \"Price\": \"సుమారుగా [[T45]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 239,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.85
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 46,
+  "restored": 46,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

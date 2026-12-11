@@ -1,0 +1,272 @@
+{
+  "Mobile Name": "Xiaomi 18 Pro",
+  "Release Date": "2026-09-23",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100 - International",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 48, 66, 71 - International",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78, 79, 80, 81, 83, 84, 89 SA/NSA - International",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 23",
+    "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+    "Dimensions": "151.8 x 72 x 8.5 mm (5.98 x 2.83 x 0.33 in)",
+    "Weight": "198 g or 203 g or 208 g (6.98 oz)",
+    "Build": "Glass front (Shield Glass 3.0), aluminum frame, glass back or glass-fiber reinforced plastic back",
+    "SIM": "· Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time) - International · Nano-SIM + Nano-SIM - China"
+  },
+  "Display": {
+    "Type": "LTPO AMOLED, 68B colors, 2160Hz PWM, 120Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4000 nits (peak)",
+    "Size": "6.4 inches, 100.3 cm 2 (~91.8% screen-to-body ratio)",
+    "Resolution": "1120 x 2436 pixels, 19.5:9 ratio (~419 ppi density)",
+    "Protection": "Xiaomi Shield Glass 3.0"
+  },
+  "Platform": {
+    "OS": "Android 17, HyperOS 4, up to 5 major OS updates",
+    "Chipset": "Qualcomm SM8950 Snapdragon 8 Elite Gen 6 (2 nm)",
+    "CPU": "Octa-core (2x5.0 GHz Prime + 6x4.0 GHz Performance)",
+    "GPU": "Adreno 845"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, 3.2x optical zoom 50 MP, f/2.4, 17mm, 102˚ (ultrawide), 1/2.87\", 0.61µm, multi-directional PDAF",
+    "Features": "Laser AF, color spectrum sensor, Leica lens, Dual-LED dual-tone flash, HDR, panorama",
+    "Video": "8K@30fps (HDR), 4K@30/60/120fps (HDR10+, 10-bit Dolby Vision HDR, 10-bit LOG), 1080p@30/60/120/240/960fps, 720p@1920fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "50 MP, f/2.2, 21mm (wide), 1/2.87\", 0.61µm, multi-directional PDAF",
+    "Features": "HDR, panorama",
+    "Video": "4K@30/60fps, 1080p@30/60fps, HDR10+, gyro-EIS, Dolby Vision"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2, Display Port, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 6000 mAh (Global) Si/C Li-Ion 7000 mAh (China)",
+    "Charging": "90W wired (Global) 100W wired, PD3.0, QC3+, 100W PPS (China) 50W wireless 27W reverse wireless"
+  },
+  "Misc": {
+    "Colors": "Black, White, Pink, Red, Cosmic Blue, Violet Red",
+    "Models": "2609BPN61G, 2606BPN61G",
+    "Price": "£ 1,099.00 / € 1,189.90"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 3680487 (v11), 3923628 (v12) GeekBench: 9870 (v6), 9650 (v7) 3DMark: 7534 (Wild Life Extreme)",
+    "Display": "1133 nits max brightness (measured)",
+    "Loudspeaker": "-25.8 LUFS (Very good)",
+    "Battery": "Active use score 21:39h"
+  },
+  "EU LABEL": {
+    "Energy": "Class A",
+    "Battery": "66:30h endurance, 1000 cycles",
+    "Free fall": "Class B (180 falls)",
+    "Repairability": "Class C"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 23 Status Available. Released 2026, September 23 Body Dimensions 151.8 x 72 x 8.5 mm (5.98 x 2.83 x 0.33 in) Weight 198 g or 203 g or 208 g (6.98 oz) Build Glass front (Shield Glass 3.0), aluminum frame, glass back or glass-fiber reinforced plastic back SIM · Nano-SI",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100 - International HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - China 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, ",
+        "below": "Body Dimensions 151.8 x 72 x 8.5 mm (5.98 x 2.83 x 0.33 in) Weight 198 g or 203 g or 208 g (6.98 oz) Build Glass front (Shield Glass 3.0), aluminum frame, glass back or glass-fiber reinforced plastic back SIM · Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time) - International · Nano-SIM + Nano-SIM",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100 - International HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 - China 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 32, 34, 38, 39, 40, ",
+        "below": "Display Type LTPO AMOLED, 68B colors, 2160Hz PWM, 120Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4000 nits (peak) Size 6.4 inches, 100.3 cm 2 (~91.8% screen-to-body ratio) Resolution 1120 x 2436 pixels, 19.5:9 ratio (~419 ppi density) Protection Xiaomi Shield Glass 3.0 Privacy Display Secondary di",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 151.8 x 72 x 8.5 mm (5.98 x 2.83 x 0.33 in) Weight 198 g or 203 g or 208 g (6.98 oz) Build Glass front (Shield Glass 3.0), aluminum frame, glass back or glass-fiber reinforced plastic back SIM · Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time) - International · Nano-SIM + Nano-SIM",
+        "below": "Platform OS Android 17, HyperOS 4, up to 5 major OS updates Chipset Qualcomm SM8950 Snapdragon 8 Elite Gen 6 (2 nm) CPU Octa-core (2x5.0 GHz Prime + 6x4.0 GHz Performance) GPU Adreno 845 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Tri",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO AMOLED, 68B colors, 2160Hz PWM, 120Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4000 nits (peak) Size 6.4 inches, 100.3 cm 2 (~91.8% screen-to-body ratio) Resolution 1120 x 2436 pixels, 19.5:9 ratio (~419 ppi density) Protection Xiaomi Shield Glass 3.0 Privacy Display Secondary di",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO AMOLED, 68B colors, 2160Hz PWM, 120Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4000 nits (peak) Size 6.4 inches, 100.3 cm 2 (~91.8% screen-to-body ratio) Resolution 1120 x 2436 pixels, 19.5:9 ratio (~419 ppi density) Protection Xiaomi Shield Glass 3.0 Privacy Display Secondary di",
+        "below": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, 3.2x optical zoom 50 MP, f/2.4, 17mm, 102˚ (ultrawide), 1/2.87\", 0.61µm, multi-directional PDAF Fe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO AMOLED, 68B colors, 2160Hz PWM, 120Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4000 nits (peak) Size 6.4 inches, 100.3 cm 2 (~91.8% screen-to-body ratio) Resolution 1120 x 2436 pixels, 19.5:9 ratio (~419 ppi density) Protection Xiaomi Shield Glass 3.0 Privacy Display Secondary di",
+        "below": "Selfie camera Single 50 MP, f/2.2, 21mm (wide), 1/2.87\", 0.61µm, multi-directional PDAF Features HDR, panorama Video 4K@30/60fps, 1080p@30/60fps, HDR10+, gyro-EIS, Dolby Vision Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio S",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, 3.2x optical zoom 50 MP, f/2.4, 17mm, 102˚ (ultrawide), 1/2.87\", 0.61µm, multi-directional PDAF Fe",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Snapdragon sound Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC Positioning GPS (L1+L5), BDS (B1I+",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.28\", 0.61µm, multi-directional PDAF, OIS (CIPA 7.0) 200 MP, f/2.4, 75mm (periscope telephoto), 1/1.56\", 0.5µm, multi-directional PDAF (12cm - ∞), OIS, 3.2x optical zoom 50 MP, f/2.4, 17mm, 102˚ (ultrawide), 1/2.87\", 0.61µm, multi-directional PDAF Fe",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2, Display Port, OTG Feat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 50 MP, f/2.2, 21mm (wide), 1/2.87\", 0.61µm, multi-directional PDAF Features HDR, panorama Video 4K@30/60fps, 1080p@30/60fps, HDR10+, gyro-EIS, Dolby Vision Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio S",
+        "below": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer Ultra Wideband (UWB) support Battery Type Si/C Li-Ion 6000 mAh (Global) Si/C Li-Ion 7000 mAh (China) Charging 90W wired (Global) 100W wired, PD3.0, QC3+, 100W PPS (China) 50W wireless 27W rev",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Snapdragon sound Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC Positioning GPS (L1+L5), BDS (B1I+",
+        "below": "Battery Type Si/C Li-Ion 6000 mAh (Global) Si/C Li-Ion 7000 mAh (China) Charging 90W wired (Global) 100W wired, PD3.0, QC3+, 100W PPS (China) 50W wireless 27W reverse wireless Misc Colors Black, White, Pink, Red, Cosmic Blue, Violet Red Models 2609BPN61G, 2606BPN61G Price £ 1,099.00 / € 1,189.90 Our",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5, MIHC Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC (L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2, Display Port, OTG Feat",
+        "below": "Misc Colors Black, White, Pink, Red, Cosmic Blue, Violet Red Models 2609BPN61G, 2606BPN61G Price £ 1,099.00 / € 1,189.90 Our Tests Performance AnTuTu: 3680487 (v11), 3923628 (v12) GeekBench: 9870 (v6), 9650 (v7) 3DMark: 7534 (Wild Life Extreme) Display 1133 nits max brightness (measured) Loudspeaker",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer Ultra Wideband (UWB) support Battery Type Si/C Li-Ion 6000 mAh (Global) Si/C Li-Ion 7000 mAh (China) Charging 90W wired (Global) 100W wired, PD3.0, QC3+, 100W PPS (China) 50W wireless 27W rev",
+        "below": "Our Tests Performance AnTuTu: 3680487 (v11), 3923628 (v12) GeekBench: 9870 (v6), 9650 (v7) 3DMark: 7534 (Wild Life Extreme) Display 1133 nits max brightness (measured) Loudspeaker -25.8 LUFS (Very good) Battery Active use score 21:39h EU LABEL Energy Class A Battery 66:30h endurance, 1000 cycles Fre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass, barometer Ultra Wideband (UWB) support Battery Type Si/C Li-Ion 6000 mAh (Global) Si/C Li-Ion 7000 mAh (China) Charging 90W wired (Global) 100W wired, PD3.0, QC3+, 100W PPS (China) 50W wireless 27W rev",
+        "below": "EU LABEL Energy Class A Battery 66:30h endurance, 1000 cycles Free fall Class B (180 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_15",
+      "caption": "",
+      "context": {
+        "above": "Misc Colors Black, White, Pink, Red, Cosmic Blue, Violet Red Models 2609BPN61G, 2606BPN61G Price £ 1,099.00 / € 1,189.90 Our Tests Performance AnTuTu: 3680487 (v11), 3923628 (v12) GeekBench: 9870 (v6), 9650 (v7) 3DMark: 7534 (Wild Life Extreme) Display 1133 nits max brightness (measured) Loudspeaker",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "1c43207ce8ee",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_18_pro_5g-14959.php",
+      "retrieved_at": "2026-12-10T16:13:43+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 23"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi 18",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

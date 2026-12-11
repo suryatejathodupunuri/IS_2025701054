@@ -1,0 +1,377 @@
+{
+ "id": "test_041",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "ZEED Z-Ultra",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)",
+   "Weight": "190 g (6.70 oz)",
+   "Build": "Glass front (Panda Glass), plastic back, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 16M colors, 120Hz, 500 nits (typ), 800 nits (HBM)",
+   "Size": "6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)",
+   "Resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+   "Protection": "Panda Glass"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Mediatek Dimensity 7300 (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.9, (wide), 1/1.67\", 0.64µm, PDAF 2 MP (macro)",
+   "Features": "LED flash, HDR",
+   "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.3, (wide), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Radio": "FM radio, recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "33W wired, PD3.0, 100% in 80 min"
+  },
+  "Misc": {
+   "Colors": "Gold, Black"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "ZEED Z-Ultra",
+  "విడుదల తేదీ": "2026-11-03",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66",
+   "5G బ్యాండ్‌లు": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, November 03",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, November 03న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)",
+   "బరువు": "190 g (6.70 oz)",
+   "నిర్మాణం": "Glass ఫ్రంట్ (Panda Glass), ప్లాస్టిక్ బ్యాక్, అల్యూమినియం ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 16M రంగులు, 120Hz, 500 nits (typ), 800 nits (HBM)",
+   "పరిమాణం": "6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)",
+   "రిజల్యూషన్": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+   "రక్షణ": "Panda Glass"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 7300 (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "108 MP, f/1.9, (wide), 1/1.67\", 0.64µm, PDAF 2 MP (macro)",
+   "ఫీచర్లు": "LED flash, HDR",
+   "వీడియో": "1080p@30/60fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "50 MP, f/2.3, (wide), 1/2.88\", 0.61µm",
+   "ఫీచర్లు": "HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును, stereo speakers తో",
+   "3.5mm jack": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.4, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "అవును",
+   "రేడియో": "FM రేడియో, రికార్డింగ్",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 5000 mAh",
+   "ఛార్జింగ్": "33W వైర్డ్, PD3.0, 80 నిమిషాల్లో 100%"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Gold, Black"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"ZEED Z-Ultra\",\n \"విడుదల తేదీ\": \"2026-11-03\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 204,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.01
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66\",\n  \"5G బ్యాండ్‌లు\": \"1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 271,
+    "prompt_tokens": 423,
+    "total_tokens": 694,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 13.77
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, November 03\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, November 03న విడుదల చేయబడింది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 219,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.05
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)\",\n  \"బరువు\": \"190 g (6.70 oz)\",\n  \"నిర్మాణం\": \"Glass ఫ్రంట్ (Panda Glass), ప్లాస్టిక్ బ్యాక్, అల్యూమినియం ఫ్రేమ్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 121,
+    "prompt_tokens": 272,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.88
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"AMOLED, 16M రంగులు, 120Hz, 500 nits (typ), 800 nits (HBM)\",\n  \"పరిమాణం\": \"6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"1080 x 2400 pixels, 20:9 ratio (~395 ppi density)\",\n  \"రక్షణ\": \"Panda Glass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 298,
+    "total_tokens": 438,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.99
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Mediatek Dimensity 7300 (4 nm)\",\n  \"CPU\": \"Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G615 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 102,
+    "prompt_tokens": 266,
+    "total_tokens": 368,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.96
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"256GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 206,
+    "total_tokens": 250,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.47
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"108 MP, f/1.9, (wide), 1/1.67\\\", 0.64µm, PDAF 2 MP (macro)\",\n  \"ఫీచర్లు\": \"LED flash, HDR\",\n  \"వీడియో\": \"1080p@30/60fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 257,
+    "total_tokens": 352,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.05
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/2.3, (wide), 1/2.88\\\", 0.61µm\",\n  \"ఫీచర్లు\": \"HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 243,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.38
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును, stereo speakers తో\",\n  \"3.5mm jack\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 208,
+    "total_tokens": 251,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.22
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GLONASS, GALILEO, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"FM రేడియో, రికార్డింగ్\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 287,
+    "total_tokens": 424,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.64
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 205,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.42
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion 5000 mAh\",\n  \"ఛార్జింగ్\": \"33W వైర్డ్, PD3.0, 80 నిమిషాల్లో 100%\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 225,
+    "total_tokens": 288,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.32
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Gold, Black\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 192,
+    "total_tokens": 217,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.61
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

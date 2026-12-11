@@ -1,0 +1,377 @@
+{
+ "id": "test_022",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "vivo V80 Lite",
+  "Release Date": "2026-09-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 19, 20, 28, 32, 38, 40, 41, 42, 43, 48, 66, 71",
+   "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, September 03",
+   "Status": "Available. Released 2026, September 03"
+  },
+  "Body": {
+   "Dimensions": "163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in)",
+   "Weight": "224 g (7.90 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM)",
+   "Size": "6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio)",
+   "Resolution": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OriginOS 6",
+   "Chipset": "Mediatek Dimensity 7300e (6 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/2.93\", PDAF Auxiliary lens",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "32 MP, f/2.0, 22mm (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 10000 mAh",
+   "Charging": "44W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Pink, Black",
+   "Models": "V2626",
+   "Price": "About 300 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "vivo V80 Lite",
+  "విడుదల తేదీ": "2026-09-03",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 19, 20, 28, 32, 38, 40, 41, 42, 43, 48, 66, 71",
+   "5G బ్యాండ్‌లు": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, September 03",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, September 03న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in)",
+   "బరువు": "224 g (7.90 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM)",
+   "పరిమాణం": "6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio)",
+   "రిజల్యూషన్": "1260 x 2800 pixels, 20:9 ratio (~450 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, OriginOS 6",
+   "చిప్‌సెట్": "Mediatek Dimensity 7300e (6 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "50 MP, f/1.8, (wide), 1/2.93\", PDAF Auxiliary lens",
+   "ఫీచర్లు": "LED flash, HDR, panorama",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "32 MP, f/2.0, 22mm (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును, stereo speakers తో",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "అవును",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)",
+   "Infrared port": "అవును",
+   "Radio": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, optical), accelerometer, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 10000 mAh",
+   "ఛార్జింగ్": "44W వైర్డ్ రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Green, Pink, Black",
+   "మోడల్స్": "V2626",
+   "ధర": "సుమారుగా 300 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"vivo V80 Lite\",\n \"విడుదల తేదీ\": \"2026-09-03\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 204,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.88
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 19, 20, 28, 32, 38, 40, 41, 42, 43, 48, 66, 71\",\n  \"5G బ్యాండ్‌లు\": \"1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 48, 66, 71, 75, 77, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 266,
+    "prompt_tokens": 418,
+    "total_tokens": 684,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 13.14
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, September 03\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, September 03న విడుదల చేయబడింది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 219,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.9
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"163.9 x 76.5 x 8.6 mm (6.45 x 3.01 x 0.34 in)\",\n  \"బరువు\": \"224 g (7.90 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 255,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.55
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"AMOLED, 1B colors, 120Hz, HDR10+, 1000 nits, 2000 nits (HBM)\",\n  \"పరిమాణం\": \"6.83 inches, 112.6 cm 2 (~89.8% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"1260 x 2800 pixels, 20:9 ratio (~450 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 291,
+    "total_tokens": 421,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.49
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, OriginOS 6\",\n  \"చిప్‌సెట్\": \"Mediatek Dimensity 7300e (6 nm)\",\n  \"CPU\": \"Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G610\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 270,
+    "total_tokens": 376,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.27
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"128GB 6GB RAM, 128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 236,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.08
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"50 MP, f/1.8, (wide), 1/2.93\\\", PDAF Auxiliary lens\",\n  \"ఫీచర్లు\": \"LED flash, HDR, panorama\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 236,
+    "total_tokens": 312,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.46
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"32 MP, f/2.0, 22mm (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 223,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.33
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును, stereo speakers తో\",\n  \"3.5mm jack\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 208,
+    "total_tokens": 249,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.22
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"అవును\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, BDS\",\n  \"NFC\": \"అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)\",\n  \"Infrared port\": \"అవును\",\n  \"Radio\": \"లేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 277,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.58
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, optical), accelerometer, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 203,
+    "total_tokens": 239,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.88
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion 10000 mAh\",\n  \"ఛార్జింగ్\": \"44W వైర్డ్ రివర్స్ వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 215,
+    "total_tokens": 271,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.32
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Green, Pink, Black\",\n  \"మోడల్స్\": \"V2626\",\n  \"ధర\": \"సుమారుగా 300 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 219,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.6
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

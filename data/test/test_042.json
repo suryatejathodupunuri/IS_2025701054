@@ -1,0 +1,235 @@
+{
+  "Mobile Name": "Lava Smart 4 Pro",
+  "Release Date": "2026-11-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 900 / 1800",
+    "3G bands": "HSDPA 900 / 2100",
+    "4G bands": "LTE",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, November 20",
+    "Status": "Available. Released 2026, November 20"
+  },
+  "Body": {
+    "Dimensions": "-",
+    "Weight": "-",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 90Hz",
+    "Size": "6.75 inches, 110.0 cm 2",
+    "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16 (Go edition), up to 2 major OS updates",
+    "Chipset": "Unisoc T610 (12 nm)",
+    "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+    "GPU": "Mali-G52 MP2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP",
+    "Features": "LED flash",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+    "Bluetooth": "4.2, A2DP",
+    "Positioning": "GPS, GLONASS",
+    "NFC": "No",
+    "Infrared port": "Yes",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+    "Type": "7000 mAh",
+    "Charging": "18W wired"
+  },
+  "Misc": {
+    "Colors": "Neelam Blue, Konark Gold",
+    "Price": "About 110 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Bold N4 Pro 4G",
+        "below": "Launch Announced 2026, November 20 Status Available. Released 2026, November 20 Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 (Go edition), up to 2 major OS",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Bold N4 Pro 4G Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands LTE Speed HSPA, LTE",
+        "below": "Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Bold N4 Pro 4G Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, November 20 Status Available. Released 2026, November 20",
+        "below": "Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55) GPU Mali-G52 MP2 Memory Card slot ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Bold N4 Pro 4G Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, November 20 Status Available. Released 2026, November 20 Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM",
+        "below": "Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55) GPU Mali-G52 MP2 Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, November 20 Status Available. Released 2026, November 20 Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm ",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8",
+        "below": "Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Finger",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55) GPU Mali-G52 MP2 Memory Card slot ",
+        "below": "Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 7000 mAh Char",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55) GPU Mali-G52 MP2 Memory Card slot ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 7000 mAh Charging 18W wired Misc Colors Neelam Bl",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55) GPU Mali-G52 MP2 Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfi",
+        "below": "Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 7000 mAh Charging 18W wired Misc Colors Neelam Blue, Konark Gold Price About 110 EUR D",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 (Go edition), up to 2 major OS updates Chipset Unisoc T610 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55) GPU Mali-G52 MP2 Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfi",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 7000 mAh Charging 18W wired Misc Colors Neelam Blue, Konark Gold Price About 110 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port ",
+        "below": "Battery Type 7000 mAh Charging 18W wired Misc Colors Neelam Blue, Konark Gold Price About 110 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Finger",
+        "below": "Misc Colors Neelam Blue, Konark Gold Price About 110 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 7000 mAh Char",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "c5dfc0599799",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/lava_smart_4_pro-15091.php",
+      "retrieved_at": "2026-12-10T16:08:02+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 20"
+    },
+    "release_year": 2026,
+    "family_group": "lava smart 4",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

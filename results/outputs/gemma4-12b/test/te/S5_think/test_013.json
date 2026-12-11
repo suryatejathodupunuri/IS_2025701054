@@ -1,0 +1,151 @@
+{
+ "id": "test_013",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Release Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announced": "2026, August 21",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, removable",
+   "Charging": "10W wired 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "About 50 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Nokia 300 Charge",
+  "విడుదల తేదీ": "2026-08-13",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM",
+   "2G బ్యాండ్‌లు": "GSM 900 / 1800",
+   "GPRS": "అవును",
+   "EDGE": "అవును"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, August 21",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "బరువు": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT",
+   "పరిమాణం": "2.4 inches, 17.8 cm 2 (~23.7% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "240 x 320 pixels, 4:3 ratio (~167 ppi డెన్సిటీ)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "చిప్‌సెట్": "Unisoc SC6531E"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDHC",
+   "ఫోన్ బుక్": "అవును",
+   "కాల్ రికార్డులు": "అవును",
+   "ఇంటర్నల్": "4 MB 4 MB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "లేదు": "QVGA"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "లేదు",
+   "Bluetooth": "నిర్దేశించబడలేదు",
+   "పొజిషనింగ్": "లేదు",
+   "NFC": "లేదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్లు": {
+   "మెసేజింగ్": "SMS",
+   "గేమ్స్": "అవును",
+   "Java": "లేదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "3700 mAh, తొలగించదగిన",
+   "ఛార్జింగ్": "10W వైర్డ్ 10W రివర్స్ వైర్డ్"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "ఆకుపచ్చ, సాండ్‌స్టోన్, నలుపు",
+   "ధర": "సుమారు 50 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Nokia 300 Charge\",\n \"విడుదల తేదీ\": \"2026-08-13\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM\",\n  \"2G బ్యాండ్‌లు\": \"GSM 900 / 1800\",\n  \"GPRS\": \"అవును\",\n  \"EDGE\": \"అవును\"\n },\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, August 21\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n  \"బరువు\": \"138 g (4.87 oz)\",\n  \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"TFT\",\n  \"పరిమాణం\": \"2.4 inches, 17.8 cm 2 (~23.7% స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"240 x 320 pixels, 4:3 ratio (~167 ppi డెన్సిటీ)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"చిప్‌సెట్\": \"Unisoc SC6531E\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDHC\",\n  \"ఫోన్ బుక్\": \"అవును\",\n  \"కాల్ రికార్డులు\": \"అవును\",\n  \"ఇంటర్నల్\": \"4 MB 4 MB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"లేదు\": \"QVGA\"\n },\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"లేదు\",\n  \"Bluetooth\": \"నిర్దేశించబడలేదు\",\n  \"పొజిషనింగ్\": \"లేదు\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C\"\n },\n \"ఫీచర్లు\": {\n  \"మెసేజింగ్\": \"SMS\",\n  \"గేమ్స్\": \"అవును\",\n  \"Java\": \"లేదు\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"3700 mAh, తొలగించదగిన\",\n  \"ఛార్జింగ్\": \"10W వైర్డ్ 10W రివర్స్ వైర్డ్\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"ఆకుపచ్చ, సాండ్‌స్టోన్, నలుపు\",\n  \"ధర\": \"సుమారు 50 EUR\"\n }\n}",
+   "reasoning": "*   Source: English mobile phone specification table.\n    *   Target: Telugu.\n    *   Format: JSON (identical nesting, order, and count).\n    *   Rules:\n        *   Translate section names, field names, and values.\n        *   Keep numbers, units, model numbers, chipsets, brands, and technical acronyms (GSM, LTE, USB, NFC) in Latin script.\n        *   Transliterate common technical words without good Telugu equivalents.\n        *   No explanations or markdown.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Peru)\n    *   \"Release Date\" -> \"విడుదల తేదీ\" (Vidula Tedi)\n    *   \"Network\" -> \"నెట్‌వర్క్\" (Network)\n    *   \"Technology\" -> \"సాంకేతికత\" (Sankethikatha)\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\" (2G Band-lu)\n    *   \"GPRS\" -> \"GPRS\" (Keep as is)\n    *   \"EDGE\" -> \"EDGE\" (Keep as is)\n    *   \"Launch\" -> \"ప్రారంభం\" (Prarambham)\n    *   \"Announced\" -> \"ప్రకటించిన తేదీ\" (Prakatinchina Tedi)\n    *   \"Status\" -> \"స్థితి\" (Sthiti)\n    *   \"Available. Released 2026, August\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n    *   \"Body\" -> \"బాడీ\" (Body)\n    *   \"Dimensions\" -> \"కొలతలు\" (Kolathalu)\n    *   \"Weight\" -> \"బరువు\" (Baruvu)\n    *   \"SIM\" -> \"SIM\" (Keep as is)\n    *   \"Dual SIM (Mini-SIM, dual stand-by)\" -> \"Dual SIM (Mini-SIM, dual stand-by)\" (Keep technical terms)\n    *   \"Display\" -> \"డిస్ప్లే\" (Display)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Size\" -> \"పరిమాణం\" (Parimanam)\n    *   \"Resolution\" -> \"రిజల్యూషన్\" (Resolution)\n    *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\" (Platform)\n    *   \"Chipset\" -> \"చిప్‌సెట్\" (Chipset)\n    *   \"Memory\" -> \"మెమరీ\" (Memory)\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\" (Card Slot)\n    *   \"Phonebook\" -> \"ఫోన్ బుక్\" (Phone Book)\n    *   \"Call records\" -> \"కాల్ రికార్డులు\" (Call Records)\n    *   \"Internal\" -> \"ఇంటర్నల్\" (Internal)\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\" (Pradhana Camera)\n    *   \"No\" -> \"లేదు\" (Ledu) - Wait, \"No\" in \"Main Camera\" usually refers to the camera resolution or \"No\" if it doesn't have one. In the source \"No\": \"QVGA\", it's likely a typo in the source for \"Resolution\" or \"Type\". I will translate \"No\" as \"లేదు\" or \"వద్ద\" but since it's a key, I'll keep it as \"లేదు\" or \"No\" depending on context. Looking at the source: `\"No\": \"QVGA\"`. This is weird. I'll translate \"No\" to \"లేదు\" but keep the value \"QVGA\".\n    *   \"Sound\" -> \"ధ్వని\" (Dhwani)\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\" (Loudspeaker)\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\" (3.5mm Jack)\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\" (Communications)\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\" (Positioning)\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\" (Radio)\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" -> \"ఫీచర్లు\" (Features)\n    *   \"Messaging\" -> \"మెసేజింగ్\" (Messaging)\n    *   \"Games\" -> \"గేమ్స్\" (Games)\n    *   \"Java\" -> \"Java\"\n    *   \"Battery\" -> \"బ్యాటరీ\" (Battery)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Charging\" -> \"ఛార్జింగ్\" (Charging)\n    *   \"Misc\" -> \"ఇతరాలు\" (Itharalu)\n    *   \"Colors\" -> \"రంగులు\" (Rangulu)\n    *   \"Price\" -> \"ధర\" (Dhara)\n    *   \"About 50 EUR\" -> \"సుమారు 50 EUR\"\n\n    *   \"Mobile Name\": \"Nokia 300 Charge\" -> \"Nokia 300 Charge\" (Keep model name)\n    *   \"Release Date\": \"2026-08-13\" -> \"2026-08-13\"\n    *   \"Network\": { \"Technology\": \"GSM\", \"2G bands\": \"GSM 900 / 1800\", \"GPRS\": \"Yes\", \"EDGE\": \"Yes\" }\n        *   Technology: \"సాంకేతికత\"\n        *   2G bands: \"2G బ్యాండ్‌లు\"\n        *   GPRS: \"అవును\" (Yes)\n        *   EDGE: \"అవును\" (Yes)\n    *   \"Launch\": { \"Announced\": \"2026, August 21\", \"Status\": \"Available. Released 2026, August\" }\n        *   Announced: \"ప్రకటించిన తేదీ\"\n        *   Status: \"స్థితి\"\n        *   Value: \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n    *   \"Body\": { \"Dimensions\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\", \"Weight\": \"138 g (4.87 oz)\", \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\" }\n        *   Dimensions: \"కొలతలు\"\n        *   Weight: \"బరువు\"\n        *   SIM: \"SIM\"\n        *   Value: \"Dual SIM (Mini-SIM, dual stand-by)\" (Keep as is)\n    *   \"Display\": { \"Type\": \"TFT\", \"Size\": \"2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)\", \"Resolution\": \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\" }\n        *   Type: \"రకం\"\n        *   Size: \"పరిమాణం\"\n        *   Resolution: \"రిజల్యూషన్\"\n    *   \"Platform\": { \"Chipset\": \"Unisoc SC6531E\" }\n        *   Chipset: \"చిప్‌సెట్\"\n    *   \"Memory\": { \"Card slot\": \"microSDHC\", \"Phonebook\": \"Yes\", \"Call records\": \"Yes\", \"Internal\": \"4 MB 4 MB RAM\" }\n        *   Card slot: \"కార్డ్ స్లాట్\"\n        *   Phonebook: \"ఫోన్ బుక్\"\n        *   Call records: \"కాల్ రికార్డులు\"\n        *   Internal: \"ఇంటర్నల్\"\n    *   \"Main Camera\": { \"No\": \"QVGA\" }\n        *   No: \"లేదు\" (or \"వద్ద\" - but \"లేదు\" is standard)\n    *   \"Sound\": { \"Loudspeaker\": \"Yes\", \"3.5mm jack\": \"Yes\" }\n        *   Loudspeaker: \"లౌడ్‌స్పీకర్\"\n        *   3.5mm jack: \"3.5mm జాక్\"\n    *   \"Comms\": { \"WLAN\": \"No\", \"Bluetooth\": \"Unspecified\", \"Positioning\": \"No\", \"NFC\": \"No\", \"Radio\": \"Unspecified\", \"USB\": \"USB Type-C\" }\n        *   WLAN: \"WLAN\"\n        *   Bluetooth: \"Bluetooth\"\n        *   Positioning: \"పొజిషనింగ్\"\n        *   NFC: \"NFC\"\n        *   Radio: \"రేడియో\"\n        *   USB: \"USB\"\n        *   Value \"Unspecified\": \"నిర్దేశించబడలేదు\"\n        *   Value \"No\": \"లేదు\"\n    *   \"Features\": { \"Messaging\": \"SMS\", \"Games\": \"Yes\", \"Java\": \"No\" }\n        *   Messaging: \"మెసేజింగ్\"\n        *   Games: \"గేమ్స్\"\n        *   Java: \"Java\"\n    *   \"Battery\": { \"Type\": \"3700 mAh, removable\", \"Charging\": \"10W wired 10W reverse wired\" }\n        *   Type: \"రకం\"\n        *   Charging: \"ఛార్జింగ్\"\n    *   \"Misc\": { \"Colors\": \"Green, Sandstone, Black\", \"Price\": \"About 50 EUR\" }\n        *   Colors: \"రంగులు\"\n        *   Price: \"ధర\"\n\n    *   \"No\": \"QVGA\" -> The key \"No\" is likely a typo for \"Resolution\" or \"Sensor\" in the original source, but I must preserve the key. \"No\" -> \"లేదు\".\n    *   \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n    *   \"Yes\" -> \"అవును\"\n    *   \"About 50 EUR\" -> \"సుమారు 50 EUR\"\n    *   \"screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\" (Transliterated as it's technical).\n\n    *   Ensure no markdown.\n    *   Ensure JSON structure is identical.\n    *   Ensure numbers/units/acronyms are in Latin script.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   \"Release Date\" -> \"విడుదల తేదీ\"\n    *   \"Network\" -> \"నెట్‌వర్క్\"\n    *   \"Technology\" -> \"సాంకేతికత\"\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\"\n    *   \"GPRS\" -> \"GPRS\"\n    *   \"EDGE\" -> \"EDGE\"\n    *   \"Launch\" -> \"ప్రారంభం\"\n    *   \"Announced\" -> \"ప్రకటించిన తేదీ\"\n    *   \"Status\" -> \"స్థితి\"\n    *   \"Body\" -> \"బాడీ\"\n    *   \"Dimensions\" -> \"కొలతలు\"\n    *   \"Weight\" -> \"బరువు\"\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్ప్లే\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Size\" -> \"పరిమాణం\"\n    *   \"Resolution\" -> \"రిజల్యూషన్\"\n    *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\"\n    *   \"Memory\" -> \"మెమరీ\"\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    *   \"Phonebook\" -> \"ఫోన్ బుక్\"\n    *   \"Call records\" -> \"కాల్ రికార్డులు\"\n    *   \"Internal\" -> \"ఇంటర్నల్\"\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    *   \"No\" -> \"లేదు\"\n    *   \"Sound\" -> \"ధ్వని\"\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\"\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\"\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\"\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" -> \"ఫీచర్లు\"\n    *   \"Messaging\" -> \"మెసేజింగ్\"\n    *   \"Games\" -> \"గేమ్స్\"\n    *   \"Java\" -> \"Java\"\n    *   \"Battery\" -> \"బ్యాటరీ\"\n    *   \"Charging\" -> \"ఛార్జింగ్\"\n    *   \"Misc\" -> \"ఇతరాలు\"\n    *   \"Colors\" -> \"రంగులు\"\n    *   \"Price\" -> \"ధర\"\n\n    \"Available. Released 2026, August\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n    \"Yes\" -> \"అవును\"\n    \"No\" -> \"లేదు\"\n    \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n    \"About 50 EUR\" -> \"సుమారు 50 EUR\"\n    \"microSDHC\" -> \"microSDHC\"\n    \"removable\" -> \"తొలగించదగిన\"\n    \"wired\" -> \"వైర్డ్\" (or \"వైర్ తో\") - \"వైర్డ్\" is better for technical context.\n    \"reverse wired\" -> \"రివర్స్ వైర్డ్\"\n\n    Wait, \"No\" in \"Main Camera\" -> \"లేదు\".\n    \"No\" in \"WLAN\" -> \"లేదు\".\n    \"No\" in \"Positioning\" -> \"లేదు\".\n    \"No\" in \"NFC\" -> \"లేదు\".\n    \"No\" in \"Java\" -> \"లేదు\".\n\n    Let's re-check \"No\" in \"Main Camera\".\n    Source: `\"Main Camera\": { \"No\": \"QVGA\" }`\n    This is a very strange key. It might mean \"Number\" or \"No\" (as in No camera). But the value is \"QVGA\". I will stick to translating the key \"No\" as \"లేదు\".\n\n    Wait, let's look at the \"No\" in \"Main Camera\" again. If I translate \"No\" to \"లేదు\", the JSON becomes `\"లేదు\": \"QVGA\"`. This is correct according to the prompt (Translate field names).\n\n    Let's refine \"screen-to-body ratio\".\n    \"screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\"\n\n    \"3.5mm jack\" -> \"3.5mm జాక్\"\n\n    \"microSDHC\" -> \"microSDHC\"\n\n    \"Unisoc SC6531E\" -> \"Unisoc SC6531E\"\n\n    \"4 MB 4 MB RAM\" -> \"4 MB 4 MB RAM\"\n\n    \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\" -> \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\"\n\n    \"138 g (4.87 oz)\" -> \"138 g (4.87 oz)\"\n\n    \"Green, Sandstone, Black\" -> \"Green, Sandstone, Black\" (The prompt says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... in Latin script\". Colors are generally kept or translated. I'll translate colors to Telugu script but keep the names if they are brand specific. Sandstone is a color/texture. I'll translate to \"గ్రీన్, సాండ్‌స్టోన్, బ్లాక్\"). Actually, \"Green, Sandstone, Black\" are standard colors. I'll use Telugu script.\n\n    Wait, \"Green\" -> \"ఆకుపచ్చ\", \"Sandstone\" -> \"సాండ్‌స్టోన్\", \"Black\" -> \"నలుపు\".\n    Actually, for technical specs, sometimes keeping them in English is safer, but the prompt says \"Translate... field values into natural Telugu\".\n    \"Green, Sandstone, Black\" -> \"ఆకుపచ్చ, సాండ్‌స్టోన్, నలుపు\"\n\n    \"About 50 EUR\" -> \"సుమారు 50 EUR\"\n\n    \"Dual SIM (Mini-SIM, dual stand-by)\" -> \"Dual SIM (Mini-SIM, dual stand-by)\" (Keep technical).\n\n    \"TFT\" -> \"TFT\"\n    \"2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)\" -> \"2.4 inches, 17.8 cm 2 (~23.7% స్క్రీన్-టు-బాడీ రేషియో)\"\n\n    \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\" -> \"240 x 320 pixels, 4:3 ratio (~167 ppi డెన్సిటీ)\"\n\n    \"4 MB 4 MB RAM\" -> \"4 MB 4 MB RAM\"\n\n    \"SMS\" -> \"SMS\"\n\n    \"10W wired 10W reverse wired\" -> \"10W వైర్డ్ 10W రివర్స్ వైర్డ్\"\n\n    Double checking the \"No\" key in \"Main Camera\".\n    If the source says `\"No\": \"QVGA\"`, it's very likely a typo for \"Resolution\". However, I must follow the source structure exactly.\n\n    Let's check \"Positioning\" -> \"పొజిషనింగ్\" or \"స్థానాన్ని గుర్తించడం\". \"పొజిషనింగ్\" is more common in tech.\n\n    \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n\n    \"Card slot\" -> \"కార్డ్ స్లాట్\"\n\n    Final check on JSON structure:\n    Mobile Name\n    Release Date\n    Network\n      Technology\n      2G bands\n      GPRS\n      EDGE\n    Launch\n      Announced\n      Status\n    Body\n      Dimensions\n      Weight\n      SIM\n    Display\n      Type\n      Size\n      Resolution\n    Platform\n      Chipset\n    Memory\n      Card slot\n      Phonebook\n      Call records\n      Internal\n    Main Camera\n      No\n    Sound\n      Loudspeaker\n      3.5mm jack\n    Comms\n      WLAN\n      Bluetooth\n      Positioning\n      NFC\n      Radio\n      USB\n    Features\n      Messaging\n      Games\n      Java\n    Battery\n      Type\n      Charging\n    Misc\n      Colors\n      Price\n\n    All keys and values are accounted for.\n\n    One more thing: \"2.4 inches, 17.8 cm 2\" -> The \"2\" at the end of \"cm 2\" looks like a superscript or a typo in the source. I will keep it as \"cm 2\".\n\n    \"screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\"\n    \"ppi density\" -> \"ppi డెన్సిటీ\"\n\n    \"Dual SIM (Mini-SIM, dual stand-by)\" -> \"Dual SIM (Mini-SIM, dual stand-by)\" (Keep technical terms).\n\n    \"3700 mAh, removable\" -> \"3700 mAh, తొలగించదగిన\"\n\n    \"10W wired 10W reverse wired\" -> \"10W వైర్డ్ 10W రివర్స్ వైర్డ్\"\n\n    \"About 50 EUR\" -> \"సుమారు 50 EUR\"\n\n    \"No\" -> \"లేదు\"\n    \"Yes\" -> \"అవును\"\n\n    \"GPRS\": \"Yes\" -> \"GPRS\": \"అవును\"\n    \"EDGE\": \"Yes\" -> \"EDGE\": \"అవును\"\n\n    \"WLAN\": \"No\" -> \"WLAN\": \"లేదు\"\n    \"NFC\": \"No\" -> \"NFC\": \"లేదు\"\n\n    \"Java\": \"No\" -> \"Java\": \"లేదు\"\n\n    Wait, for \"Positioning\": \"No\" -> \"పొజిషనింగ్\": \"లేదు\"\n\n    Let's check \"Radio\": \"Unspecified\" -> \"రేడియో\": \"నిర్దేశించబడలేదు\"\n\n    \"Bluetooth\": \"Unspecified\" -> \"Bluetooth\": \"నిర్దేశించబడలేదు\"\n\n    \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Network\" -> \"నెట్‌వర్క్\"\n    \"Technology\" -> \"సాంకేతికత\"\n    \"2G bands\" -> \"2G బ్యాండ్‌లు\"\n    \"Launch\" -> \"ప్రారంభం\"\n    \"Announced\" -> \"ప్రకటించిన తేదీ\"\n    \"Status\" -> \"స్థితి\"\n    \"Body\" -> \"బాడీ\"\n    \"Dimensions\" -> \"కొలతలు\"\n    \"Weight\" -> \"బరువు\"\n    \"SIM\" -> \"SIM\"\n    \"Display\" -> \"డిస్ప్లే\"\n    \"Type\" -> \"రకం\"\n    \"Size\" -> \"పరిమాణం\"\n    \"Resolution\" -> \"రిజల్యూషన్\"\n    \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    \"Chipset\" -> \"చిప్‌సెట్\"\n    \"Memory\" -> \"మెమరీ\"\n    \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    \"Phonebook\" -> \"ఫోన్ బుక్\"\n    \"Call records\" -> \"కాల్ రికార్డులు\"\n    \"Internal\" -> \"ఇంటర్నల్\"\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    \"No\" -> \"లేదు\"\n    \"Sound\" -> \"ధ్వని\"\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    \"3.5mm jack\" -> \"3.5mm జాక్\"\n    \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    \"WLAN\" -> \"WLAN\"\n    \"Bluetooth\" -> \"Bluetooth\"\n    \"Positioning\" -> \"పొజిషనింగ్\"\n    \"NFC\" -> \"NFC\"\n    \"Radio\" -> \"రేడియో\"\n    \"USB\" -> \"USB\"\n    \"Features\" -> \"ఫీచర్లు\"\n    \"Messaging\" -> \"మెసేజింగ్\"\n    \"Games\" -> \"గేమ్స్\"\n    \"Java\" -> \"Java\"\n    \"Battery\" -> \"బ్యాటరీ\"\n    \"Charging\" -> \"ఛార్జింగ్\"\n    \"Misc\" -> \"ఇతరాలు\"\n    \"Colors\" -> \"రంగులు\"\n    \"Price\" -> \"ధర\"\n\n    One detail: \"microSDHC\" is a card type, keep as is. \"GSM\", \"LTE\", \"USB\", \"NFC\" keep as is. \"Unisoc SC6531E\" keep as is. \"QVGA\" keep as is. \"SMS\" keep as is. \"EUR\" keep as is.\n\n    JSON construction:\n    {\n      \"మొబైల్ పేరు\": \"Nokia 300 Charge\",\n      \"విడుదల తేదీ\": \"2026-08-13\",\n      \"నెట్‌వర్క్\": {\n        \"సాంకేతికత\": \"GSM\",\n        \"2G బ్యాండ్‌లు\": \"GSM 900 / 1800\",\n        \"GPRS\": \"అవును\",\n        \"EDGE\": \"అవును\"\n      },\n      \"ప్రారంభం\": {\n        \"ప్రకటించిన తేదీ\": \"2026, August 21\",\n        \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n      },\n      \"బాడీ\": {\n        \"కొలతలు\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n        \"బరువు\": \"138 g (4.87 oz)\",\n        \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\"\n      },\n      \"డిస్ప్లే\": {\n        \"రకం\": \"TFT\",\n        \"పరిమాణం\": \"2.4 inches, 17.8 cm 2 (~23.7% స్క్రీన్-టు-బాడీ రేషియో)\",\n        \"రిజల్యూషన్\": \"240 x 320 pixels, 4:3 ratio (~167 ppi డెన్సిటీ)\"\n      },\n      \"ప్లాట్‌ఫారమ్\": {\n        \"చిప్‌సెట్\": \"Unisoc SC6531E\"\n      },\n      \"మెమరీ\": {\n        \"కార్డ్ స్లాట్\": \"microSDHC\",\n        \"ఫోన్ బుక్\": \"అవును\",\n        \"కాల్ రికార్డులు\": \"అవును\",\n        \"ఇంటర్నల్\": \"4 MB 4 MB RAM\"\n      },\n      \"ప్రధాన కెమెరా\": {\n        \"లేదు\": \"QVGA\"\n      },\n      \"ధ్వని\": {\n        \"లౌడ్‌స్పీకర్\": \"అవును\",\n        \"3.5mm జాక్\": \"అవును\"\n      },\n      \"కమ్యూనికేషన్స్\": {\n        \"WLAN\": \"లేదు\",\n        \"Bluetooth\": \"నిర్దేశించబడలేదు\",\n        \"పొజిషనింగ్\": \"లేదు\",\n        \"NFC\": \"లేదు\",\n        \"రేడియో\": \"నిర్దేశించబడలేదు\",\n        \"USB\": \"USB Type-C\"\n      },\n      \"ఫీచర్లు\": {\n        \"మెసేజింగ్\": \"SMS\",\n        \"గేమ్స్\": \"అవును\",\n        \"Java\": \"లేదు\"\n      },\n      \"బ్యాటరీ\": {\n        \"రకం\": \"3700 mAh, తొలగించదగిన\",\n        \"ఛార్జింగ్\": \"10W వైర్డ్ 10W రివర్స్ వైర్డ్\"\n      },\n      \"ఇతరాలు\": {\n        \"రంగులు\": \"ఆకుపచ్చ, సాండ్‌స్టోన్, నలుపు\",\n        \"ధర\": \"సుమారు 50 EUR\"\n      }\n    }\n\n    Wait, \"2026, August 21\" -> \"2026, August 21\" (Keep as is for date format).\n    \"2026, August\" -> \"2026, August\" (Keep as is).\n    \"4 MB 4 MB RAM\" -> \"4 MB 4 MB RAM\" (Keep as is).\n\n    Check \"No\": \"QVGA\" again.\n    If \"No\" is a field name, it translates to \"లేదు\".\n    If \"No\" is a value, it translates to \"లేదు\".\n    In the source, \"No\" is a field name within \"Main Camera\".\n    So \"ప్రధాన కెమెరా\": { \"లేదు\": \"QVGA\" } is correct.\n\n    Check \"Unspecified\": \"నిర్దేశించబడలేదు\".\n    Check \"Yes\": \"అవును\".\n    Check \"No\": \"లేదు\".\n\n    Check \"Dimensions\": \"కొలతలు\".\n    Check \"Weight\": \"బరువు\".\n    Check \"Type\": \"రకం\".\n    Check \"Size\": \"పరిమాణం\".\n    Check \"Resolution\": \"రిజల్యూషన్\".\n    Check \"Chipset\": \"చిప్‌సెట్\".\n    Check \"Card slot\": \"కార్డ్ స్లాట్\".\n    Check \"Phonebook\": \"ఫోన్ బుక్\".\n    Check \"Call records\": \"కాల్ రికార్డులు\".\n    Check \"Internal\": \"ఇంటర్నల్\".\n    Check \"Loudspeaker\": \"లౌడ్‌స్పీకర్\".\n    Check \"3.5mm jack\": \"3.5mm జాక్\".\n    Check \"WLAN\": \"WLAN\".\n    Check \"Bluetooth\": \"Bluetooth\".\n    Check \"Positioning\": \"పొజిషనింగ్\".\n    Check \"NFC\": \"NFC\".\n    Check \"Radio\": \"రేడియో\".\n    Check \"USB\": \"USB\".\n    Check \"Messaging\": \"మెసేజింగ్\".\n    Check \"Games\": \"గేమ్స్\".\n    Check \"Java\": \"Java\".\n    Check \"Battery\": \"బ్యాటరీ\".\n    Check \"Charging\": \"ఛార్జింగ్\".\n    Check \"Misc\": \"ఇతరాలు\".\n    Check \"Colors\": \"రంగులు\".\n    Check \"Price\": \"ధర\".\n\n    The prompt says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n\n    \"2026-08-13\" -> Keep.\n    \"GSM 900 / 1800\" -> Keep.\n    \"microSDHC\" -> Keep.\n    \"Unisoc SC6531E\" -> Keep.\n    \"QVGA\" -> Keep.\n    \"SMS\" -> Keep.\n    \"EUR\" -> Keep.\n    \"10W\" -> Keep.\n    \"3700 mAh\" -> Keep.\n    \"3.5mm\" -> Keep.\n    \"2.4 inches\" -> Keep.\n    \"17.8 cm 2\" -> Keep.\n    \"240 x 320 pixels\" -> Keep.\n    \"4:3 ratio\" -> Keep.\n    \"167 ppi\" -> Keep.\n    \"4 MB\" -> Keep.\n    \"USB Type-C\" -> Keep.\n    \"Dual SIM (Mini-SIM, dual stand-by)\" -> Keep.\n\n    Wait, \"screen-to-body ratio\" - is it a standard technical acronym? No. But it's a technical term. I'll transliterate or translate.\n    \"screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\" (Transliteration of the phrase).\n\n    \"removable\" -> \"తొలగించదగిన\" (Translation).\n    \"wired\" -> \"వైర్డ్\" (Transliteration).\n    \"reverse wired\" -> \"రివర్స్ వైర్డ్\" (Transliteration).\n\n    \"Available. Released 2026, August\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టులో విడుదలయ్యింది\"\n\n    One last check on the JSON structure.\n    Everything looks consistent.\n\n    Wait, \"No\" in \"Main Camera\":\n    Source: `\"Main Camera\": { \"No\": \"QVGA\" }`\n    If I translate \"No\" to \"లేదు\", it looks like \"Main Camera: No: QVGA\".\n    This is what's requested.\n\n    Wait, \"Positioning\": \"No\" -> \"పొజిషనింగ్\": \"లేదు\"\n    \"NFC\": \"No\" -> \"NFC\": \"లేదు\"\n    \"WLAN\": \"No\" -> \"WLAN\": \"లేదు\"\n    \"Java\": \"No\" -> \"Java\": \"లేదు\"\n\n    \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n\n    Final check on \"Mobile Name\" -> \"మొబైల్ పేరు\".\n    \"Release Date\" -> \"విడుదల తేదీ\".\n\n    \"Card slot\" -> \"కార్డ్ స్లాట్\".\n    \"Phonebook\" -> \"ఫోన్ బుక్\".\n    \"Call records\" -> \"కాల్ రికార్డులు\".\n    \"Internal\" -> \"ఇంటర్నల్\".\n\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n    \"3.5mm jack\" -> \"3.5mm జాక్\".\n\n    \"Comms\" -> \"కమ్యూనికేషన్స్\".\n    \"Messaging\" -> \"మెసేజింగ్\".\n    \"Games\" -> \"గేమ్స్\".\n\n    \"Battery\" -> \"బ్యాటరీ\".\n    \"Charging\" -> \"ఛార్జింగ్\".\n\n    \"Misc\" -> \"ఇతరాలు\".\n    \"Colors\" -> \"రంగులు\".\n    \"Price\" -> \"ధర\".\n\n    Everything seems correct.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 8178,
+    "prompt_tokens": 738,
+    "total_tokens": 8916,
+    "prompt_tokens_details": {
+     "cached_tokens": 17
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 390.75
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

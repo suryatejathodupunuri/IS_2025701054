@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Honor 700",
+  "Release Date": "2026-11-27",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, November 23",
+    "Status": "Available. Released 2026, November 27"
+  },
+  "Body": {
+    "Dimensions": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+    "Weight": "211 g (7.44 oz)",
+    "Build": "Glass front, glass back, aluminum frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak)",
+    "Size": "6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio)",
+    "Resolution": "1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, MagicOS 11",
+    "Chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+    "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+    "GPU": "Adreno 825"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF",
+    "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+    "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+    "Single": "50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm",
+    "Features": "HDR",
+    "Video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA",
+    "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Po 9000 mAh",
+    "Charging": "80W wired 27W reverse wired"
+  },
+  "Misc": {
+    "Colors": "White, Dark blue, Blue, Pink",
+    "Models": "FAA-AN00",
+    "Price": "About 500 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, November 23 Status Available. Released 2026, November 27 Body Dimensions 156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in) Weight 211 g (7.44 oz) Build Glass front, glass back, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in) Weight 211 g (7.44 oz) Build Glass front, glass back, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 1B colors, 120Hz, 3840Hz ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, November 23 Status Available. Released 2026, November 27",
+        "below": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak) Size 6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio) Resolution 1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density) 1.72 inches rear display Platform OS Android 17, MagicOS 11 Chipset Qual",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, November 23 Status Available. Released 2026, November 27 Body Dimensions 156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in) Weight 211 g (7.44 oz) Build Glass front, glass back, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; ",
+        "below": "Platform OS Android 17, MagicOS 11 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RA",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in) Weight 211 g (7.44 oz) Build Glass front, glass back, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 1B colors, 120Hz, 3840Hz ",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM Main Camera Triple 200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF Featur",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak) Size 6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio) Resolution 1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density) 1.72 inches rear display Platform OS Android 17, MagicOS 11 Chipset Qual",
+        "below": "Main Camera Triple 200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60fps, gyro-E",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, MagicOS 11 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RA",
+        "below": "Selfie camera Single 50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm Features HDR Video 4K@30fps, 1080p@30/60fps, gyro-EIS Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossle",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60fps, gyro-E",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), Nav",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60fps, gyro-E",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB Type",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60fps, gyro-E",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, gyro, proximity, compass Battery Type Si/C Li-Po 9000 mAh Charging 80W wired 27W reverse wired Misc Colors White, Dark blue, Blue, Pink Models FAA-AN00 Price About 500 EUR Disclaimer. We can not guarantee that the information on t",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB Type",
+        "below": "Battery Type Si/C Li-Po 9000 mAh Charging 80W wired 27W reverse wired Misc Colors White, Dark blue, Blue, Pink Models FAA-AN00 Price About 500 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor 700 - user opinions and rev",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB Type",
+        "below": "Misc Colors White, Dark blue, Blue, Pink Models FAA-AN00 Price About 500 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor 700 - user opinions and reviews s sherlock 3LT 27 Nov 2026 500e is a truly great price for this t",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB Type",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor 700 - user opinions and reviews s sherlock 3LT 27 Nov 2026 500e is a truly great price for this time and age. Considering Honor 600 in EU is priced around 500e at minimum, an",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "6c48cc168d93",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_700_5g-15086.php",
+      "retrieved_at": "2026-12-10T16:08:11+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 27"
+    },
+    "release_year": 2026,
+    "family_group": "honor 700",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

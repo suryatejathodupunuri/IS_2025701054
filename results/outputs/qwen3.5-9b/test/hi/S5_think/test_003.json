@@ -1,0 +1,163 @@
+{
+ "id": "test_003",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Philips S7210",
+  "Release Date": "2026-06-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G bands": "1, 28, 41, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, June",
+   "Status": "Available. Released 2026, June"
+  },
+  "Body": {
+   "Dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "Weight": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD",
+   "Size": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted)"
+  },
+  "Battery": {
+   "Type": "Li-Po 5700 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Titan",
+   "Price": "About 150 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Philips S7210",
+  "रिलीज तारीख": "2026-06-20",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड्स": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड्स": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड्स": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G बैंड्स": "1, 28, 41, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, जून",
+   "स्थिति": "उपलब्ध। 2026, जून में रिलीज़ किया गया"
+  },
+  "बॉडी": {
+   "माप": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "वजन": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD",
+   "आकार": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 16",
+   "चिपसेट": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC",
+   "आंतरिक": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "50 MP, AF",
+   "फ़ीचर्स": "LED flash",
+   "वीडियो": "Yes"
+  },
+  "सैल्फी कैमरा": {
+   "एकल": "8 MP",
+   "वीडियो": "Yes"
+  },
+  "साउंड": {
+   "लॉउडस्पीकर": "Yes",
+   "3.5mm जैक": "No"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "ब्लूटूथ": "Yes",
+   "स्थिति निर्धारण": "GPS",
+   "NFC": "No",
+   "रेडियो": "Unspecified",
+   "USB": "USB Type-C 2.0"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "Fingerprint (side-mounted)"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Po 5700 mAh"
+  },
+  "अन्य": {
+   "रंग": "Black, Titan",
+   "मूल्य": "About 150 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"Philips S7210\",\n \"रिलीज तारीख\": \"2026-06-20\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड्स\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड्स\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड्स\": \"1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66\",\n  \"5G बैंड्स\": \"1, 28, 41, 78 SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n },\n \"लांच\": {\n  \"घोषित\": \"2026, जून\",\n  \"स्थिति\": \"उपलब्ध। 2026, जून में रिलीज़ किया गया\"\n },\n \"बॉडी\": {\n  \"माप\": \"168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)\",\n  \"वजन\": \"203 g (7.16 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"IPS LCD\",\n  \"आकार\": \"6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"720 x 1612 pixels, 20:9 ratio (~262 ppi density)\"\n },\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 16\",\n  \"चिपसेट\": \"Unisoc T765 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDXC\",\n  \"आंतरिक\": \"128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"एकल\": \"50 MP, AF\",\n  \"फ़ीचर्स\": \"LED flash\",\n  \"वीडियो\": \"Yes\"\n },\n \"सैल्फी कैमरा\": {\n  \"एकल\": \"8 MP\",\n  \"वीडियो\": \"Yes\"\n },\n \"साउंड\": {\n  \"लॉउडस्पीकर\": \"Yes\",\n  \"3.5mm जैक\": \"No\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"ब्लूटूथ\": \"Yes\",\n  \"स्थिति निर्धारण\": \"GPS\",\n  \"NFC\": \"No\",\n  \"रेडियो\": \"Unspecified\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"Fingerprint (side-mounted)\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Po 5700 mAh\"\n },\n \"अन्य\": {\n  \"रंग\": \"Black, Titan\",\n  \"मूल्य\": \"About 150 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words that have no good Hindi equivalent into Hindi script.\n        *   Output ONLY the JSON, no explanations or markdown.\n\n2.  **Analyze the Source JSON:**\n    *   Root level keys: Mobile Name, Release Date, Network, Launch, Body, Display, Platform, Memory, Main Camera, Selfie camera, Sound, Comms, Features, Battery, Misc.\n    *   Nested keys (e.g., under Network): Technology, 2G bands, 3G bands, 4G bands, 5G bands, Speed.\n    *   Values contain specific technical data (numbers, model names, acronyms) that must remain unchanged.\n\n3.  **Translation Strategy:**\n    *   **Keys (Section/Field Names):** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\", \"Release Date\" -> \"रिलीज तारीख\").\n    *   **Values:**\n        *   Keep technical specs (numbers, units, model names like \"Philips S7210\", \"Unisoc T765\", acronyms like \"GSM\", \"LTE\", \"5G\", \"Android\", \"Wi-Fi\", \"USB\", \"NFC\") exactly as is.\n        *   Translate descriptive parts (e.g., \"Available. Released 2026, June\" -> \"उपलब्ध। 2026, जून में जारी किया गया\").\n        *   Handle specific phrases like \"screen-to-body ratio\" -> \"स्क्रीन-बॉडी अनुपात\" (transliteration for technical term) or \"स्क्रीन-शरीर अनुपात\". Usually, in tech specs, English terms are often kept or transliterated. The prompt says \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" So \"screen-to-body ratio\" -> \"स्क्रीन-टू-बॉडी रेशो\" or similar. Let's aim for natural Hindi where possible but keep the technical feel.\n        *   \"in\" (inch) should remain as \"in\" or translated? Prompt says \"Keep numbers, units... exactly as in the source\". So \"in\" stays.\n        *   \"g\" (gram) stays.\n        *   \"mm\" stays.\n        *   \"MP\" (Megapixels) stays.\n        *   \"mAh\" stays.\n        *   \"EUR\" stays.\n    *   **Capitalization:** Usually, JSON keys are preserved in casing if they are keys, but the prompt asks to translate section names and field names. I will translate the keys to Hindi. However, standard JSON key casing (Title Case) might be expected if translating keys. I will translate the text content of the keys.\n    *   **Order:** Maintain the exact order of keys as per the source structure.\n\n4.  **Drafting Translations:**\n\n    *   `Mobile Name` -> `मोबाइल का नाम`\n    *   `Release Date` -> `रिलीज तारीख` (or `प्रकाशन तारीख`, but `रिलीज` is common in tech). Let's use `रिलीज तारीख`.\n    *   `Network` -> `नेटवर्क`\n        *   `Technology` -> `तकनीक`\n        *   `2G bands` -> `2G बैंड्स`\n        *   `3G bands` -> `3G बैंड्स`\n        *   `4G bands` -> `4G बैंड्स`\n        *   `5G bands` -> `5G बैंड्स`\n        *   `Speed` -> `गति`\n    *   `Launch` -> `लांच`\n        *   `Announced` -> `घोषित`\n        *   `Status` -> `स्थिति`\n    *   `Body` -> `शरीर` (or `बॉडी`. In phone specs, `बॉडी` is often used. Let's use `बॉडी` for technical accuracy or `शरीर`. \"Body\" usually refers to physical dimensions. Let's use `शरीर` or `बॉडी`. Given the instruction \"transliterate... into Hindi script\", `बॉडी` is transliteration. Let's try to be natural. `बॉडी` is very common. Let's use `बॉडी`.) Wait, \"Body\" in phone specs usually means physical casing. `बॉडी` is acceptable. Let's use `बॉडी`.\n        *   `Dimensions` -> `माप`\n        *   `Weight` -> `वजन`\n        *   `SIM` -> `SIM` (Acronym)\n    *   `Display` -> `डिस्प्ले`\n        *   `Type` -> `प्रकार`\n        *   `Size` -> `आकार`\n        *   `Resolution` -> `रिज़ॉल्यूशन`\n    *   `Platform` -> `प्लेटफॉर्म`\n        *   `OS` -> `ऑपरेटिंग सिस्टम` (Keep OS or translate? Translate for natural Hindi). `ऑपरेटिंग सिस्टम` is long. `ऑएस`? Let's translate `ऑपरेटिंग सिस्टम`.\n        *   `Chipset` -> `चिपसेट`\n        *   `CPU` -> `CPU` (Acronym)\n        *   `GPU` -> `GPU` (Acronym)\n    *   `Memory` -> `मैमरी` (or `मेमोरी`)\n        *   `Card slot` -> `कार्ड स्लॉट`\n        *   `Internal` -> `आंतरिक`\n    *   `Main Camera` -> `मुख्य कैमरा`\n        *   `Single` -> `एकल`\n        *   `Features` -> `फ़ीचर्स`\n        *   `Video` -> `वीडियो`\n    *   `Selfie camera` -> `सैफ़ी कैमरा` (or `स्वयं की तस्वीर कैमरा`). `सैल्फी कैमरा` is common. Let's use `सैल्फी कैमरा`.\n        *   `Single` -> `एकल`\n        *   `Video` -> `वीडियो`\n    *   `Sound` -> `संगीत` (or `साउंड`). `साउंड` is common. Let's use `साउंड`.\n        *   `Loudspeaker` -> `लॉउडस्पीकर`\n        *   `3.5mm jack` -> `3.5mm जैक`\n    *   `Comms` -> `संचार`\n        *   `WLAN` -> `WLAN`\n        *   `Bluetooth` -> `ब्लूटूथ`\n        *   `Positioning` -> `स्थान निर्धारण`\n        *   `NFC` -> `NFC`\n        *   `Radio` -> `रेडियो`\n        *   `USB` -> `USB`\n    *   `Features` -> `विशेषताएं`\n        *   `Sensors` -> `सेंसर्स`\n    *   `Battery` -> `बैटरी`\n        *   `Type` -> `प्रकार`\n    *   `Misc` -> `अन्य`\n        *   `Colors` -> `रंग`\n        *   `Price` -> `मूल्य`\n\n5.  **Refining Values:**\n    *   \"Available. Released 2026, June\" -> \"उपलब्ध। 2026, जून में रिलीज़ किया गया\"\n    *   \"128GB 4GB RAM...\" -> Keep as is.\n    *   \"6.61 x 3.05 x 0.34 in\" -> Keep \"in\".\n    *   \"7.16 oz\" -> Keep \"oz\".\n    *   \"IPS LCD\" -> Keep.\n    *   \"109.5 cm 2\" -> Keep.\n    *   \"262 ppi density\" -> Keep \"ppi\".\n    *   \"Android 16\" -> Keep.\n    *   \"Unisoc T765\" -> Keep.\n    *   \"Cortex-A76\" -> Keep.\n    *   \"Mali-G57 MC2\" -> Keep.\n    *   \"microSDXC\" -> Keep.\n    *   \"LED flash\" -> Keep.\n    *   \"Wi-Fi 802.11...\" -> Keep.\n    *   \"Fingerprint (side-mounted)\" -> Keep \"Fingerprint\", translate \"side-mounted\"? \"साइड-माउंटेड\" or \"साइड में लगा\". Let's keep \"Fingerprint\" as technical term often kept, but translate rest. \"फिंगरप्रिंट (साइड-माउंटेड)\".\n    *   \"Li-Po 5700 mAh\" -> Keep.\n    *   \"Black, Titan\" -> Keep.\n    *   \"About 150 EUR\" -> Keep \"EUR\".\n\n6.  **Reviewing Constraints:**\n    *   JSON only.\n    *   Same nesting/order.\n    *   Latin script for numbers/units/brands/acronyms.\n    *   Hindi script for translated parts.\n    *   No markdown.\n\n7.  **Final Polish on Keys:**\n    *   Ensure keys are translated but look like JSON keys (strings).\n    *   Ensure the structure matches exactly.\n\n    *   `Mobile Name` -> `मोबाइल का नाम`\n    *   `Release Date` -> `रिलीज तारीख`\n    *   `Network` -> `नेटवर्क`\n    *   `Technology` -> `तकनीक`\n    *   `2G bands` -> `2G बैंड्स`\n    *   `3G bands` -> `3G बैंड्स`\n    *   `4G bands` -> `4G बैंड्स`\n    *   `5G bands` -> `5G बैंड्स`\n    *   `Speed` -> `गति`\n    *   `Launch` -> `लांच`\n    *   `Announced` -> `घोषित`\n    *   `Status` -> `स्थिति`\n    *   `Body` -> `बॉडी`\n    *   `Dimensions` -> `माप`\n    *   `Weight` -> `वजन`\n    *   `SIM` -> `SIM`\n    *   `Display` -> `डिस्प्ले`\n    *   `Type` -> `प्रकार`\n    *   `Size` -> `आकार`\n    *   `Resolution` -> `रिज़ॉल्यूशन`\n    *   `Platform` -> `प्लेटफॉर्म`\n    *   `OS` -> `ऑपरेटिंग सिस्टम`\n    *   `Chipset` -> `चिपसेट`\n    *   `CPU` -> `CPU`\n    *   `GPU` -> `GPU`\n    *   `Memory` -> `मेमोरी`\n    *   `Card slot` -> `कार्ड स्लॉट`\n    *   `Internal` -> `आंतरिक`\n    *   `Main Camera` -> `मुख्य कैमरा`\n    *   `Single` -> `एकल`\n    *   `Features` -> `फ़ीचर्स`\n    *   `Video` -> `वीडियो`\n    *   `Selfie camera` -> `सैल्फी कैमरा`\n    *   `Sound` -> `साउंड`\n    *   `Loudspeaker` -> `लॉउडस्पीकर`\n    *   `3.5mm jack` -> `3.5mm जैक`\n    *   `Comms` -> `संचार`\n    *   `WLAN` -> `WLAN`\n    *   `Bluetooth` -> `ब्लूटूथ`\n    *   `Positioning` -> `स्थिति निर्धारण` (or `स्थान निर्धारण`)\n    *   `NFC` -> `NFC`\n    *   `Radio` -> `रेडियो`\n    *   `USB` -> `USB`\n    *   `Features` -> `विशेषताएं`\n    *   `Sensors` -> `सेंसर्स`\n    *   `Battery` -> `बैटरी`\n    *   `Type` -> `प्रकार`\n    *   `Misc` -> `अन्य`\n    *   `Colors` -> `रंग`\n    *   `Price` -> `मूल्य`\n\n    *   *Self-Correction on \"OS\":* In mobile specs context, \"OS\" is often understood. Translating to \"ऑपरेटिंग सिस्टम\" makes it natural Hindi.\n    *   *Self-Correction on \"Body\":* \"बॉडी\" is very common in Hindi tech specs.\n    *   *Self-Correction on \"Features\":* There are two sections named \"Features\". One under \"Main Camera\" and one at the root level. I need to distinguish them or translate them consistently. The root \"Features\" is general specs. \"Features\" under Main Camera is camera features.\n        *   Root `Features` -> `विशेषताएं`\n        *   Main Camera `Features` -> `कैमरा फ़ीचर्स` (to distinguish) or just `फ़ीचर्स`. To maintain exact field count and order, I should translate the text. If I translate both to `फ़ीचर्स`, it's fine as long as context is clear. But usually, context distinguishes. I will translate root `Features` as `विशेषताएं` and Main Camera `Features` as `फ़ीचर्स` to reflect the specific nature, or keep them consistent. Let's translate both to Hindi. Root: `विशेषताएं`. Camera: `फ़ीचर्स` (since it's specific to camera). Actually, to be safe on \"same number of fields\", I just translate the text.\n    *   *Self-Correction on \"SIM\":* Keep as `SIM`.\n    *   *Self-Correction on \"Status\":* Value \"Available. Released...\" -> \"उपलब्ध। रिलीज़ किया गया 2026, जून\".\n\n    Let's assemble the JSON.\n\n    Wait, check constraint: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    So \"2G\" stays \"2G\". \"16\" stays \"16\". \"5700\" stays \"5700\".\n\n    Check constraint: \"Translate section names, field names and field values into natural Hindi.\"\n    So keys must be Hindi. Values must be Hindi where applicable, but technical data Latin.\n\n    One detail: \"cm 2\". In source: \"109.5 cm 2\". This means cm². I should keep \"cm 2\" exactly as source says? \"Keep numbers, units... exactly as in the source\". \"cm 2\" is in source. So I keep \"cm 2\".\n    \"in\" in source: \"6.61 x 3.05 x 0.34 in\". Keep \"in\".\n    \"oz\" in source. Keep \"oz\".\n    \"MP\" in source. Keep \"MP\".\n    \"GHz\" in source. Keep \"GHz\".\n    \"nm\" in source. Keep \"nm\".\n    \"ppi\" in source. Keep \"ppi\".\n    \"EUR\" in source. Keep \"EUR\".\n\n    Let's construct the JSON.\n\n    Keys translation refinement:\n    \"Mobile Name\" -> \"मोबाइल का नाम\"\n    \"Release Date\" -> \"रिलीज तारीख\"\n    \"Network\" -> \"नेटवर्क\"\n    \"Technology\" -> \"तकनीक\"\n    \"2G bands\" -> \"2G बैंड्स\"\n    \"3G bands\" -> \"3G बैंड्स\"\n    \"4G bands\" -> \"4G बैंड्स\"\n    \"5G bands\" -> \"5G बैंड्स\"\n    \"Speed\" -> \"गति\"\n    \"Launch\" -> \"लांच\"\n    \"Announced\" -> \"घोषित\"\n    \"Status\" -> \"स्थिति\"\n    \"Body\" -> \"बॉडी\"\n    \"Dimensions\" -> \"माप\"\n    \"Weight\" -> \"वजन\"\n    \"SIM\" -> \"SIM\"\n    \"Display\" -> \"डिस्प्ले\"\n    \"Type\" -> \"प्रकार\"\n    \"Size\" -> \"आकार\"\n    \"Resolution\" -> \"रिज़ॉल्यूशन\"\n    \"Platform\" -> \"प्लेटफॉर्म\"\n    \"OS\" -> \"ऑपरेटिंग सिस्टम\"\n    \"Chipset\" -> \"चिपसेट\"\n    \"CPU\" -> \"CPU\"\n    \"GPU\" -> \"GPU\"\n    \"Memory\" -> \"मेमोरी\"\n    \"Card slot\" -> \"कार्ड स्लॉट\"\n    \"Internal\" -> \"आंतरिक\"\n    \"Main Camera\" -> \"मुख्य कैमरा\"\n    \"Single\" -> \"एकल\"\n    \"Features\" -> \"फ़ीचर्स\" (Context specific)\n    \"Video\" -> \"वीडियो\"\n    \"Selfie camera\" -> \"सैल्फी कैमरा\"\n    \"Sound\" -> \"साउंड\"\n    \"Loudspeaker\" -> \"लॉउडस्पीकर\"\n    \"3.5mm jack\" -> \"3.5mm जैक\"\n    \"Comms\" -> \"संचार\"\n    \"WLAN\" -> \"WLAN\"\n    \"Bluetooth\" -> \"ब्लूटूथ\"\n    \"Positioning\" -> \"स्थिति निर्धारण\"\n    \"NFC\" -> \"NFC\"\n    \"Radio\" -> \"रेडियो\"\n    \"USB\" -> \"USB\"\n    \"Features\" -> \"विशेषताएं\" (Root level)\n    \"Sensors\" -> \"सेंसर्स\"\n    \"Battery\" -> \"बैटरी\"\n    \"Misc\" -> \"अन्य\"\n    \"Colors\" -> \"रंग\"\n    \"Price\" -> \"मूल्य\"\n\n    Wait, \"Features\" appears twice.\n    1. Under \"Main Camera\".\n    2. Root level.\n    I will translate Root \"Features\" as \"विशेषताएं\" and Main Camera \"Features\" as \"कैमरा फ़ीचर्स\" or just \"फ़ीचर्स\". To be safe on \"same number of fields... in same order\", I just translate the text. I'll use \"फ़ीचर्स\" for Camera Features and \"विशेषताएं\" for Root Features to distinguish meaning naturally. Or simply \"फ़ीचर्स\" for both since it's the same field name. Let's use \"फ़ीचर्स\" for Camera and \"विशेषताएं\" for Root.\n    Actually, looking at the instruction \"Translate section names, field names... into natural Hindi\".\n    Root \"Features\" -> \"विशेषताएं\".\n    Main Camera \"Features\" -> \"फ़ीचर्स\" (Since it lists specific features like LED flash).\n    Wait, \"Features\" under Main Camera lists \"LED flash\". \"Features\" under Root lists \"Fingerprint...\".\n    I will translate Root \"Features\" as \"विशेषताएं\" and Main Camera \"Features\" as \"फ़ीचर्स\".\n\n    Wait, \"Selfie camera\" -> \"सैल्फी कैमरा\".\n    \"Misc\" -> \"अन्य\".\n    \"Comms\" -> \"संचार\".\n    \"Positioning\" -> \"स्थिति निर्धारण\".\n\n    Let's check the JSON syntax. Quotes around keys and values. Commas. Braces.\n\n    One check: \"2G bands\". If I translate to \"2G बैंड्स\", is \"2G\" Latin? Yes. \"bands\" translated? Yes.\n    \"5G bands\".\n    \"SIM\". Keep Latin.\n    \"Android 16\". Keep Android 16.\n    \"Unisoc T765\". Keep.\n    \"Cortex-A76\". Keep.\n    \"Mali-G57 MC2\". Keep.\n    \"microSDXC\". Keep.\n    \"Wi-Fi 802.11\". Keep.\n    \"Bluetooth\". Keep \"ब्लूटूथ\" or \"Bluetooth\"? Instruction: \"standard technical acronyms (e.g. GSM, LTE, USB, NFC)\". Bluetooth is a brand name/tech name. Usually transliterated in Hindi text but often kept as is in specs. The instruction says \"Translate... into natural Hindi\". \"Bluetooth\" is a proper noun. I will transliterate it as \"ब्लूटूथ\" to follow \"natural Hindi\" instruction for common technical words, but wait, \"Keep... chipset / brand / product names... exactly as in the source\". Bluetooth is a brand/tech name. I should probably keep \"Bluetooth\" as is to be safe on the \"standard technical acronyms\" rule, but the rule says \"common technical words that have no good Hindi equivalent, transliterate them\". Bluetooth has a Hindi equivalent \"ब्लूटूथ\". I will use \"ब्लूटूथ\" for natural Hindi.\n    Wait, \"Keep... standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\". Bluetooth is not an acronym in the same sense (it's a name). But often treated as one. I'll transliterate \"ब्लूटूथ\" for natural Hindi flow, but keep \"Wi-Fi\" as \"Wi-Fi\" or \"वाय-फाई\"? Wi-Fi is usually kept. I'll keep \"Wi-Fi\".\n    \"NFC\". Keep \"NFC\".\n    \"USB\". Keep \"USB\".\n    \"GPS\". Keep \"GPS\".\n    \"LTE\", \"GSM\", \"HSPA\", \"5G\". Keep.\n    \"Android\". Keep.\n    \"IPS LCD\". Keep.\n    \"mm\", \"in\", \"g\", \"oz\", \"cm\", \"pixels\", \"ppi\", \"MHz\", \"GHz\", \"nm\", \"MP\", \"mAh\", \"EUR\". Keep.\n\n    Okay, ready to generate.\n\n    Wait, one more check on \"Features\" duplication.\n    Source:\n    \"Main Camera\": { ..., \"Features\": \"LED flash\", ... }\n    \"Features\": { \"Sensors\": ... }\n    Translated:\n    \"मुख्य कैमरा\": { ..., \"फ़ीचर्स\": \"LED flash\", ... }\n    \"विशेषताएं\": { \"सेंसर्स\": ... }\n    This distinguishes them well.\n\n    Check \"Status\": \"Available. Released 2026, June\".\n    Hindi: \"उपलब्ध। 2026, जून में रिलीज़ किया गया\"\n\n    Check \"Dimensions\": \"168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)\".\n    Hindi: \"168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)\" (Values contain units, keep units as is).\n\n    Check \"Price\": \"About 150 EUR\".\n    Hindi: \"लगभग 150 EUR\"\n\n    Check \"Announced\": \"2026, June\".\n    Hindi: \"2026, जून\" (June is a month, can be kept or translated. \"जून\" is common).\n\n    Let's finalize the JSON.\n\n    One detail: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\"\n    Examples: \"Body\" -> \"बॉडी\". \"Display\" -> \"डिस्प्ले\". \"CPU\" -> \"CPU\" (Acronym). \"GPU\" -> \"GPU\" (Acronym). \"OS\" -> \"ऑपरेटिंग सिस्टम\" (or ऑएस). I'll use \"ऑपरेटिंग सिस्टम\".\n    \"Memory\" -> \"मेमोरी\".\n    \"Camera\" -> \"कैमरा\".\n\n    Wait, \"Release Date\". \"रिलीज तारीख\".\n    \"Network\". \"नेटवर्क\".\n    \"Launch\". \"लांच\".\n    \"Body\". \"बॉडी\".\n    \"Display\". \"डिस्प्ले\".\n    \"Platform\". \"प्लेटफॉर्म\".\n    \"Memory\". \"मेमोरी\".\n    \"Sound\". \"साउंड\".\n    \"Comms\". \"संचार\".\n    \"Features\". \"विशेषताएं\".\n    \"Battery\". \"बैटरी\".\n    \"Misc\". \"अन्य\".\n    \"Mobile Name\". \"मोबाइल का नाम\".\n\n    Okay, proceeding to generate JSON.\n\n    Double check: \"Return ONLY a JSON object\". No markdown code blocks.\n    Wait, \"output only the JSON\". Usually means raw text. But often markdown code blocks are used for clarity in chat. The instruction says \"Do not add explanations or markdown\". So I must output raw JSON text without ```json ... ```.\n\n    Wait, I need to check the \"2G bands\" key. \"2G\" contains a number. \"bands\" is text.\n    My translation: \"2G बैंड्स\".\n    Is \"2G\" Latin? Yes.\n    Is \"बैंड्स\" Hindi script? Yes.\n    This matches \"Keep numbers... in Latin script\". \"2\" is a number. \"G\" is a letter (part of acronym). So \"2G\" stays. \"bands\" translates.\n\n    Same for \"4G bands\". \"4G\" stays. \"बैंड्स\" translates.\n\n    \"SIM\" stays \"SIM\".\n\n    \"Wi-Fi 802.11\". \"Wi-Fi\" stays. \"802.11\" stays.\n\n    \"Li-Po\". Stays \"Li-Po\".\n\n    \"Titan\". Stays \"Titan\".\n\n    \"Black\". Stays \"Black\".\n\n    \"About\". Translates to \"लगभग\".\n\n    \"Price\". Translates to \"मूल्य\".\n\n    \"Internal\". Translates to \"आंतरिक\".\n\n    \"Card slot\". Translates to \"कार्ड स्लॉट\".\n\n    \"Single\". Translates to \"एकल\".\n\n    \"Video\". Translates to \"वीडियो\".\n\n    \"Features\". Translates to \"फ़ीचर्स\" (Camera) and \"विशेषताएं\" (Root).\n\n    \"Sensors\". Translates to \"सेंसर्स\".\n\n    \"Positioning\". Translates to \"स्थिति निर्धारण\".\n\n    \"Radio\". Translates to \"रेडियो\".\n\n    \"Misc\". Translates to \"अन्य\".\n\n    \"Colors\". Translates to \"रंग\".\n\n    Okay, looks good.\n\n    One final check on \"cm 2\". Source: \"109.5 cm 2\". I will output \"109.5 cm 2\".\n    \"in\" in dimensions. Keep \"in\".\n    \"oz\". Keep \"oz\".\n    \"EUR\". Keep \"EUR\".\n\n    Let's write the JSON.\n\n    Wait, one detail on keys. JSON keys are strings. I will use Hindi strings for keys.\n    e.g. \"मोबाइल का नाम\": \"Philips S7210\".\n\n    Wait, \"Selfie camera\". \"सैल्फी कैमरा\".\n    \"Sound\". \"साउंड\".\n    \"Loudspeaker\". \"लॉउडस्पीकर\".\n    \"3.5mm jack\". \"3.5mm जैक\".\n\n    Okay.\n\n    Wait, \"OS\". \"ऑपरेटिंग सिस्टम\".\n    \"Chipset\". \"चिपसेट\".\n    \"CPU\". \"CPU\".\n    \"GPU\". \"GPU\".\n\n    \"Main Camera\". \"मुख्य कैमरा\".\n    \"Selfie camera\". \"सैल्फी कैमरा\".\n\n    \"Network\". \"नेटवर्क\".\n    \"Technology\". \"तकनीक\".\n    \"Speed\". \"गति\".\n\n    \"Launch\". \"लांच\".\n    \"Announced\". \"घोषित\".\n    \"Status\". \"स्थिति\".\n\n    \"Body\". \"बॉडी\".\n    \"Dimensions\". \"माप\".\n    \"Weight\". \"वजन\".\n    \"SIM\". \"SIM\".\n\n    \"Display\". \"डिस्प्ले\".\n    \"Type\". \"प्रकार\".\n    \"Size\". \"आकार\".\n    \"Resolution\". \"रिज़ॉल्यूशन\".\n\n    \"Platform\". \"प्लेटफॉर्म\".\n    \"Memory\". \"मेमोरी\".\n    \"Card slot\". \"कार्ड स्लॉट\".\n    \"Internal\". \"आंतरिक\".\n\n    \"Comms\". \"संचार\".\n    \"WLAN\". \"WLAN\".\n    \"Bluetooth\". \"ब्लूटूथ\".\n    \"Positioning\". \"स्थिति निर्धारण\".\n    \"NFC\". \"NFC\".\n    \"Radio\". \"रेडियो\".\n    \"USB\". \"USB\".\n\n    \"Features\". \"विशेषताएं\".\n    \"Sensors\". \"सेंसर्स\".\n\n    \"Battery\". \"बैटरी\".\n    \"Type\". \"प्रकार\".\n\n    \"Misc\". \"अन्य\".\n    \"Colors\". \"रंग\".\n    \"Price\". \"मूल्य\".\n\n    \"Release Date\". \"रिलीज तारीख\".\n    \"Mobile Name\". \"मोबाइल का नाम\".\n\n    Okay, constructing the JSON string.\n    Ensure no newlines inside strings unless escaped, but JSON structure allows newlines for readability if it was a file, but for \"output only the JSON\", I should probably keep it compact or pretty-printed? The prompt shows a pretty-printed source. I will output pretty-printed JSON to match the source structure visually, as long as it is valid JSON. However, \"Return ONLY a JSON object\" usually implies valid JSON. Pretty printing is valid JSON.\n    I will match the indentation style of the source (2 spaces) for consistency.\n\n    Wait, \"Do not add explanations or markdown\".\n    So no ```json ... ```. Just the raw text.\n\n    One last check: \"2G bands\". \"2G\" is Latin. \"बैंड्स\" is Hindi.\n    \"3G bands\".\n    \"4G bands\".\n    \"5G bands\".\n    \"5G SA/NSA\". Keep \"SA/NSA\".\n\n    \"128GB 4GB RAM\". Keep \"128GB 4GB RAM\".\n    \"168 x 77.5 x 8.6 mm\". Keep \"x\". Keep \"mm\".\n\n    \"Octa-core\". Keep \"Octa-core\".\n    \"(2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)\". Keep numbers, units, model names. Translate nothing inside? \"Octa-core\" is a technical term. Usually kept or transliterated. \"Octa-core\" -> \"ऑक्टा-कोर\". But \"Core\" is often kept. Let's transliterate \"Octa-core\" to \"ऑक्टा-कोर\" for natural Hindi? The instruction says \"Keep... chipset / brand / product names... exactly as in the source\". \"Cortex-A76\" is a CPU model name. Keep. \"Octa-core\" is a description. I will translate \"Octa-core\" to \"ऑक्टा-कोर\" to be natural Hindi, but keep the numbers and model names inside.\n    Wait, \"Keep numbers, units, model numbers, chipset / brand / product names... exactly as in the source\".\n    \"Octa-core\" is not a model number. It's a spec description.\n    \"Cortex-A76\" is a model name.\n    So: \"Octa-core\" -> \"ऑक्टा-कोर\". \"Cortex-A76\" -> \"Cortex-A76\".\n    \"GHz\" -> \"GHz\".\n    \"&\" -> Keep or translate to \"और\"? \"Keep... standard technical acronyms\". \"&\" is a symbol. I'll keep \"और\" for natural Hindi or keep \"&\"? In Hindi specs, \"और\" is common. But to minimize risk on \"exact as source\", maybe keep \"&\"? \"Keep numbers, units, model numbers... exactly as in the source\". \"&\" is not a number/unit/model. I will translate \"&\" to \"और\" for natural Hindi.\n    Actually, standard practice in JSON translation is to keep the structure. \"2x2.3 GHz\" -> \"2x2.3 GHz\". \"&\" -> \"और\".\n    Let's refine: \"Octa-core\" -> \"ऑक्टा-कोर\". \"Cortex-A76\" -> \"Cortex-A76\". \"GHz\" -> \"GHz\". \"&\" -> \"और\".\n    Wait, \"Octa-core\" is often kept as \"Octa-core\" in Hindi specs too. But instruction says \"Translate... field values into natural Hindi\". So \"Octa-core\" should be translated. \"ऑक्टा-कोर\".\n\n    Wait, \"Mali-G57 MC2\". This is a GPU model. Keep exactly.\n\n    Okay, ready.\n\n    One detail: \"Release Date\" -> \"रिलीज तारीख\".\n    \"2026-06-20\". Keep.\n\n    \"Launch\" -> \"लांच\".\n    \"Announced\" -> \"घोषित\".\n    \"Status\" -> \"स्थिति\".\n    Value: \"Available. Released 2026, June\".\n    Translation: \"उपलब्ध। 2026, जून में रिलीज़ किया गया\".\n\n    \"Body\" -> \"बॉडी\".\n    \"Dimensions\" -> \"माप\".\n    \"Weight\" -> \"वजन\".\n    \"SIM\" -> \"SIM\".\n\n    \"Display\" -> \"डिस्प्ले\".\n    \"Type\" -> \"प्रकार\".\n    \"Size\" -> \"आकार\".\n    \"Resolution\" -> \"रिज़ॉल्यूशन\".\n\n    \"Platform\" -> \"प्लेटफॉर्म\".\n    \"OS\" -> \"ऑपरेटिंग सिस्टम\".\n    \"Chipset\" -> \"चिपसेट\".\n    \"CPU\" -> \"CPU\".\n    \"GPU\" -> \"GPU\".\n\n    \"Memory\" -> \"मेमोरी\".\n    \"Card slot\" -> \"कार्ड स्लॉट\".\n    \"Internal\" -> \"आंतरिक\".\n\n    \"Main Camera\" -> \"मुख्य कैमरा\".\n    \"Single\" -> \"एकल\".\n    \"Features\" -> \"फ़ीचर्स\".\n    \"Video\" -> \"वीडियो\".\n\n    \"Selfie camera\" -> \"सैल्फी कैमरा\".\n    \"Single\" -> \"एकल\".\n    \"Video\" -> \"वीडियो\".\n\n    \"Sound\" -> \"साउंड\".\n    \"Loudspeaker\" -> \"लॉउडस्पीकर\".\n    \"3.5mm jack\" -> \"3.5mm जैक\".\n\n    \"Comms\" -> \"संचार\".\n    \"WLAN\" -> \"WLAN\".\n    \"Bluetooth\" -> \"ब्लूटूथ\".\n    \"Positioning\" -> \"स्थिति निर्धारण\".\n    \"NFC\" -> \"NFC\".\n    \"Radio\" -> \"रेडियो\".\n    \"USB\" -> \"USB\".\n\n    \"Features\" -> \"विशेषताएं\".\n    \"Sensors\" -> \"सेंसर्स\".\n\n    \"Battery\" -> \"बैटरी\".\n    \"Type\" -> \"प्रकार\".\n\n    \"Misc\" -> \"अन्य\".\n    \"Colors\" -> \"रंग\".\n    \"Price\" -> \"मूल्य\".\n\n    Final check on \"Bluetooth\". I decided on \"ब्लूटूथ\".\n    Final check on \"Wi-Fi\". Keep \"Wi-Fi\".\n    Final check on \"NFC\". Keep \"NFC\".\n    Final check on \"GPS\". Keep \"GPS\".\n    Final check on \"USB\". Keep \"USB\".\n    Final check on \"LTE\", \"GSM\", \"HSPA\", \"5G\". Keep.\n\n    Okay.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 9396,
+    "prompt_tokens": 979,
+    "total_tokens": 10375,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 271.7
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

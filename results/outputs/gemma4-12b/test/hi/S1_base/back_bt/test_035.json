@@ -1,0 +1,92 @@
+{
+ "id": "test_035",
+ "back": {
+  "Mobile Name": "OnePlus 16",
+  "Release Date": "2026-10-31",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Band": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G Band": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announcement": "2026, October 12",
+   "Status": "Available. Release 2026, October 31"
+  },
+  "Body": {
+   "Dimensions": "161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)",
+   "Weight": "217 g or 220 g (7.65 oz)",
+   "Build": "Glass front (Crystal Shield Glass), Aluminum frame, Glass back (Crystal Shield Glass) or Glass-fiber reinforced plastic back",
+   "SIM": "· Nano-SIM + Nano-SIM + eSIM (Max 2 at a time) · Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)",
+   "Size": "6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.61µm, PDAF",
+   "Features": "Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT"
+  },
+  "Selfie Camera": {
+   "Single": "50 MP, f/2.0, 18mm (ultrawide), AF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual or tri-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared Port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (except China)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W Wired, 44/100W UFCS, 55W PPS, 18W PD/QC 50W Wireless Reverse Wireless 5W Reverse Wired Bypass Charging"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Orange",
+   "Model": "PYB110",
+   "Price": "Approx. 800 EUR (Price in China)"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"OnePlus 16\",\n \"Release Date\": \"2026-10-31\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Band\": \"1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G Band\": \"1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announcement\": \"2026, October 12\",\n  \"Status\": \"Available. Release 2026, October 31\"\n },\n \"Body\": {\n  \"Dimensions\": \"161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)\",\n  \"Weight\": \"217 g or 220 g (7.65 oz)\",\n  \"Build\": \"Glass front (Crystal Shield Glass), Aluminum frame, Glass back (Crystal Shield Glass) or Glass-fiber reinforced plastic back\",\n  \"SIM\": \"· Nano-SIM + Nano-SIM + eSIM (Max 2 at a time) · Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)\",\n  \"Size\": \"6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)\",\n  \"Resolution\": \"1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)\",\n  \"Protection\": \"Crystal Shield Glass\"\n },\n \"Platform\": {\n  \"OS\": \"Android 17, ColorOS 17\",\n  \"Chipset\": \"Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)\",\n  \"CPU\": \"Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)\",\n  \"GPU\": \"Adreno 850\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"Main Camera\": {\n  \"Triple\": \"200 MP, f/1.6, 23mm (wide), 1/1.4\\\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\\\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\\\", 0.61µm, PDAF\",\n  \"Features\": \"Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview\",\n  \"Video\": \"8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"50 MP, f/2.0, 18mm (ultrawide), AF\",\n  \"Features\": \"HDR, panorama\",\n  \"Video\": \"4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual or tri-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5\",\n  \"Positioning\": \"GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)\",\n  \"NFC\": \"Yes\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"No\",\n  \"USB\": \"USB Type-C 3.2, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (except China)\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Ion 9000 mAh\",\n  \"Charging\": \"100W Wired, 44/100W UFCS, 55W PPS, 18W PD/QC 50W Wireless Reverse Wireless 5W Reverse Wired Bypass Charging\"\n },\n \"Misc\": {\n  \"Colors\": \"Black, Silver, Orange\",\n  \"Model\": \"PYB110\",\n  \"Price\": \"Approx. 800 EUR (Price in China)\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1547,
+   "prompt_tokens": 1714,
+   "total_tokens": 3261,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8081",
+  "latency_s": 73.1
+ }
+}

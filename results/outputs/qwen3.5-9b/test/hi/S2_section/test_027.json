@@ -1,0 +1,377 @@
+{
+ "id": "test_027",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus N6 Lite",
+  "Release Date": "2026-09-22",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 22",
+   "Status": "Available. Released 2026, September 22"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 9 mm (6.56 x 3.08 x 0.35 in)",
+   "Weight": "215 g (7.58 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (HBM)",
+   "Size": "6.75 inches, 111.4 cm 2 (~85.5% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OxygenOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP, f/2.2, (wide), AF",
+   "Features": "LED flash, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "7000 mAh",
+   "Charging": "15W wired 5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Midnight Hype, Neo Green",
+   "SAR": "1.04 W/kg (head) 0.56 W/kg (body)",
+   "Price": "About 160 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "OnePlus N6 Lite",
+  "रिलीज़ तारीख": "2026-09-22",
+  "जाल": {
+   "तकनीक": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "1, 3, 5, 7, 8, 28, 38, 40, 41",
+   "गति": "HSPA, LTE"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, सितंबर 22",
+   "स्थिति": "उपलब्ध। 2026, सितंबर 22 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "166.5 x 78.2 x 9 मिमी (6.56 x 3.08 x 0.35 इंच)",
+   "वजन": "215 ग्राम (7.58 औंस)",
+   "निर्माण": "ग्लास सामने, प्लास्टिक फ्रेम, प्लास्टिक पीछा",
+   "SIM": "नैनो-SIM + नैनो-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (HBM)",
+   "Size": "6.75 inches, 111.4 cm² (~85.5% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 16, OxygenOS 16",
+   "चिपसेट": "Unisoc T7250 (12 nm)",
+   "CPU": "ऑक्टा-कोर (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "64GB 4GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "13 MP, f/2.2, (वाइड), AF",
+   "विशेषताएं": "LED फ्लैश, पैनोरामा",
+   "वीडियो": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "ध्वनि": {
+   "लूडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, ड्यूल-बैंड",
+   "Bluetooth": "5.2, A2DP, LE, aptX HD, LHDC 5",
+   "स्थिति निर्धारण": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "नहीं",
+   "रेडियो": "अनिर्दिष्ट",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सीमी, कंपास"
+  },
+  "बैटरी": {
+   "प्रकार": "7000 mAh",
+   "चार्जिंग": "15W वायरड 5W रिवर्स वायरड"
+  },
+  "Misc": {
+   "Colors": "मिडनाइट हाइप, नियो ग्रीन",
+   "SAR": "1.04 W/kg (सिर) 0.56 W/kg (शरीर)",
+   "Price": "लगभग 160 यूरो"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"OnePlus N6 Lite\",\n \"रिलीज़ तारीख\": \"2026-09-22\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 202,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.46
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"जाल\": {\n  \"तकनीक\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 2100\",\n  \"4G बैंड\": \"1, 3, 5, 7, 8, 28, 38, 40, 41\",\n  \"गति\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 302,
+    "total_tokens": 443,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.21
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"2026, सितंबर 22\",\n  \"स्थिति\": \"उपलब्ध। 2026, सितंबर 22 को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 217,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.11
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"166.5 x 78.2 x 9 मिमी (6.56 x 3.08 x 0.35 इंच)\",\n  \"वजन\": \"215 ग्राम (7.58 औंस)\",\n  \"निर्माण\": \"ग्लास सामने, प्लास्टिक फ्रेम, प्लास्टिक पीछा\",\n  \"SIM\": \"नैनो-SIM + नैनो-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 266,
+    "total_tokens": 391,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.16
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"IPS LCD, 120Hz, 900 nits (HBM)\",\n  \"Size\": \"6.75 inches, 111.4 cm² (~85.5% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 270,
+    "total_tokens": 370,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.41
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 16, OxygenOS 16\",\n  \"चिपसेट\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"ऑक्टा-कोर (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 263,
+    "total_tokens": 375,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.86
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"microSDXC (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"64GB 4GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 209,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.98
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"एकल\": \"13 MP, f/2.2, (वाइड), AF\",\n  \"विशेषताएं\": \"LED फ्लैश, पैनोरामा\",\n  \"वीडियो\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 80,
+    "prompt_tokens": 229,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.62
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"5 MP, f/2.2, (wide)\",\n  \"Features\": \"Panorama\",\n  \"Video\": \"720p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 224,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.33
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लूडस्पीकर\": \"हाँ\",\n  \"3.5mm जैक\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 202,
+    "total_tokens": 242,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.48
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, ड्यूल-बैंड\",\n  \"Bluetooth\": \"5.2, A2DP, LE, aptX HD, LHDC 5\",\n  \"स्थिति निर्धारण\": \"GPS, GALILEO, GLONASS, BDS, QZSS\",\n  \"NFC\": \"नहीं\",\n  \"रेडियो\": \"अनिर्दिष्ट\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 289,
+    "total_tokens": 424,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.34
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सीमी, कंपास\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 199,
+    "total_tokens": 259,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.33
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"7000 mAh\",\n  \"चार्जिंग\": \"15W वायरड 5W रिवर्स वायरड\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 209,
+    "total_tokens": 261,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.57
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"मिडनाइट हाइप, नियो ग्रीन\",\n  \"SAR\": \"1.04 W/kg (सिर) 0.56 W/kg (शरीर)\",\n  \"Price\": \"लगभग 160 यूरो\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 233,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.81
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

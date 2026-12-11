@@ -1,0 +1,169 @@
+{
+ "id": "test_033",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Realme C01",
+  "Release Date": "2026-10-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 8, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, October 20",
+   "Status": "Available. Released 2026, October"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)",
+   "Weight": "210 g (7.41 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (peak)",
+   "Size": "6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)",
+   "Resolution": "720 x 1520 pixels, 19:9 ratio (~247 ppi density)",
+   "Protection": "Panda MN228"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP, f/2.0, (wide), AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "15W wired, 15W PD, QC Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Midnight Black, Skyline Silver, Orange",
+   "Price": "About 210 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Realme C01",
+  "విడుదల తేదీ": "2026-10-21",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్స్": "1, 3, 5, 8, 28, 38, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "విడుదల": {
+   "ప్రకటన": "2026, అక్టోబర్ 20",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల 2026, అక్టోబర్"
+  },
+  "బాడీ": {
+   "మాపాలు": "166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)",
+   "భారం": "210 g (7.41 oz)",
+   "నిర్మాణం": "గ్లాస్స్ ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "స్క్రీన్": {
+   "రకం": "IPS LCD, 120Hz, 900 nits (peak)",
+   "సైజు": "6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1520 pixels, 19:9 ratio (~247 ppi density)",
+   "రక్షణ": "Panda MN228"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ సాట్": "microSDXC",
+   "అంతర్గత": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "8 MP, f/2.0, (wide), AF",
+   "లక్షణాలు": "LED ఫ్లాష్, HDR, పానరామా",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "ఒక్కటి": "5 MP, f/2.2, (wide)",
+   "లక్షణాలు": "పానరామా",
+   "వీడియో": "720p@30fps"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "సంపర్కాలు": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "స్థానాంకం": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "రేడియో": "నిర్వచించలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "లక్షణాలు": {
+   "సెన్సార్స్": "ఫింగర్‌ప్రింట్ (సైడ్-మాంట్), అక్సెలరోమీటర్, ప్రాక్సిమిటీ, కంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "6500 mAh",
+   "ఛార్జింగ్": "15W wired, 15W PD, QC Reverse wired"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "Midnight Black, Skyline Silver, Orange",
+   "విన": "సుమారు 210 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Realme C01\",\n \"విడుదల తేదీ\": \"2026-10-21\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"1, 3, 5, 8, 28, 38, 40, 41\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"విడుదల\": {\n  \"ప్రకటన\": \"2026, అక్టోబర్ 20\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల 2026, అక్టోబర్\"\n },\n \"బాడీ\": {\n  \"మాపాలు\": \"166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)\",\n  \"భారం\": \"210 g (7.41 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్స్ ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"స్క్రీన్\": {\n  \"రకం\": \"IPS LCD, 120Hz, 900 nits (peak)\",\n  \"సైజు\": \"6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1520 pixels, 19:9 ratio (~247 ppi density)\",\n  \"రక్షణ\": \"Panda MN228\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ సాట్\": \"microSDXC\",\n  \"అంతర్గత\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"8 MP, f/2.0, (wide), AF\",\n  \"లక్షణాలు\": \"LED ఫ్లాష్, HDR, పానరామా\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"ఒక్కటి\": \"5 MP, f/2.2, (wide)\",\n  \"లక్షణాలు\": \"పానరామా\",\n  \"వీడియో\": \"720p@30fps\"\n },\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"సంపర్కాలు\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.2, A2DP, LE\",\n  \"స్థానాంకం\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"నిర్వచించలేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"లక్షణాలు\": {\n  \"సెన్సార్స్\": \"ఫింగర్‌ప్రింట్ (సైడ్-మాంట్), అక్సెలరోమీటర్, ప్రాక్సిమిటీ, కంప్యాస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"6500 mAh\",\n  \"ఛార్జింగ్\": \"15W wired, 15W PD, QC Reverse wired\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"Midnight Black, Skyline Silver, Orange\",\n  \"విన\": \"సుమారు 210 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object only.\n    *   **Constraints:**\n        *   Exact same nesting, number of sections, and fields in the same order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words with no good Telugu equivalent.\n        *   No explanations or markdown.\n    *   **Input:** A JSON table of phone specs for \"Realme C01\".\n\n2.  **Analyze the Source JSON Structure:**\n    *   Root keys: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Nested keys vary per section (e.g., \"Network\" has \"Technology\", \"2G bands\", etc.).\n\n3.  **Translation Strategy (English -> Telugu):**\n    *   **Section Names:**\n        *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Name) or \"ఫోన్ నామం\". Let's use \"మొబైల్ పేరు\" for clarity as it's a spec sheet.\n        *   \"Release Date\" -> \"విడుదల తేదీ\" (Release Date).\n        *   \"Network\" -> \"సంవర్గం\" (Network) -> \"నికరం\" (Network). Actually, in Telugu tech context, \"నెట్‌వర్క్\" is often used. Let's use \"నెట్‌వర్క్\".\n        *   \"Launch\" -> \"విడుదల\" (Launch).\n        *   \"Body\" -> \"శరీరం\" (Body) -> \"కాస్ట్\" (Body) -> \"బాడీ\". \"బాడీ\" is commonly understood. Or \"కేసు\". Let's use \"బాడీ\".\n        *   \"Display\" -> \"దర్శనం\" (Display) -> \"స్క్రీన్\". \"స్క్రీన్\" is better.\n        *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\" (Platform) -> \"ఆపరేటింగ్ సిస్టమ్\". But \"Platform\" usually refers to OS+Chipset. Let's use \"ప్లాట్‌ఫారమ్\".\n        *   \"Memory\" -> \"మెమరీ\" (Memory) -> \"అంతర్గత మెమరీ\". Let's use \"మెమరీ\".\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\" (Main Camera).\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n        *   \"Sound\" -> \"ధ్వని\" (Sound) -> \"అకౌస్టిక్స్\". \"ధ్వని\" is good.\n        *   \"Comms\" -> \"సంవర్గం\" (Comms) -> \"సంపర్కాలు\". \"సంపర్కాలు\" is better.\n        *   \"Features\" -> \"లక్షణాలు\" (Features).\n        *   \"Battery\" -> \"బ్యాటరీ\".\n        *   \"Misc\" -> \"వివిధ\" (Misc) -> \"ఇతరాలు\".\n\n    *   **Field Names:**\n        *   \"Technology\" -> \"సాంకేతికత\" (Technology).\n        *   \"2G bands\" -> \"2G బ్యాండ్స్\".\n        *   \"3G bands\" -> \"3G బ్యాండ్స్\".\n        *   \"4G bands\" -> \"4G బ్యాండ్స్\".\n        *   \"Speed\" -> \"వేగం\" (Speed).\n        *   \"Announced\" -> \"ప్రకటించబడింది\" (Announced).\n        *   \"Status\" -> \"స్థితి\" (Status).\n        *   \"Dimensions\" -> \"మాపాలు\" (Dimensions).\n        *   \"Weight\" -> \"భారం\" (Weight).\n        *   \"Build\" -> \"నిర్మాణం\" (Build).\n        *   \"SIM\" -> \"SIM\".\n        *   \"Type\" -> \"రకం\" (Type).\n        *   \"Size\" -> \"సైజు\" (Size).\n        *   \"Resolution\" -> \"విశ్లేషణ\" (Resolution - technical) -> \"రిజల్యూషన్\". \"రిజల్యూషన్\" is better.\n        *   \"Protection\" -> \"రక్షణ\" (Protection).\n        *   \"OS\" -> \"OS\" (Keep acronym).\n        *   \"Chipset\" -> \"చిప్‌సెట్\".\n        *   \"CPU\" -> \"CPU\".\n        *   \"GPU\" -> \"GPU\".\n        *   \"Card slot\" -> \"కార్డ్ సాట్\".\n        *   \"Internal\" -> \"అంతర్గత\" (Internal).\n        *   \"Single\" -> \"ఒక్కటి\" (Single).\n        *   \"Features\" -> \"లక్షణాలు\" (Features).\n        *   \"Video\" -> \"వీడియో\".\n        *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n        *   \"3.5mm jack\" -> \"3.5mm జాక్\".\n        *   \"WLAN\" -> \"WLAN\".\n        *   \"Bluetooth\" -> \"Bluetooth\".\n        *   \"Positioning\" -> \"పొజిషనింగ్\".\n        *   \"NFC\" -> \"NFC\".\n        *   \"Radio\" -> \"రేడియో\".\n        *   \"USB\" -> \"USB\".\n        *   \"Sensors\" -> \"సెన్సార్స్\".\n        *   \"Charging\" -> \"ఛార్జింగ్\".\n        *   \"Colors\" -> \"రంగులు\" (Colors).\n        *   \"Price\" -> \"దामం\" (Price) -> \"వില\". \"వില\" or \"దামం\". \"వില\" is common. Let's use \"వില\".\n\n    *   **Field Values:**\n        *   \"Realme C01\" -> Keep.\n        *   \"2026-10-21\" -> Keep.\n        *   \"GSM / HSPA / LTE\" -> Keep acronyms.\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep numbers/acronyms.\n        *   \"HSDPA 850 / 900 / 2100\" -> Keep.\n        *   \"1, 3, 5, 8, 28, 38, 40, 41\" -> Keep.\n        *   \"HSPA, LTE\" -> Keep.\n        *   \"2026, October 20\" -> Keep.\n        *   \"Available. Released 2026, October\" -> Translate \"Available\" to \"可得\" (available). \"అందుబాటులో ఉంది\".\n        *   \"166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)\" -> Keep numbers/units.\n        *   \"210 g (7.41 oz)\" -> Keep numbers/units.\n        *   \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్స్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\".\n        *   \"Nano-SIM + Nano-SIM\" -> Keep.\n        *   \"IPS LCD, 120Hz, 900 nits (peak)\" -> Keep acronyms/units.\n        *   \"6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)\" -> Keep numbers/units.\n        *   \"720 x 1520 pixels, 19:9 ratio (~247 ppi density)\" -> Keep numbers/units.\n        *   \"Panda MN228\" -> Keep.\n        *   \"Android 16\" -> Keep.\n        *   \"Unisoc T7250 (12 nm)\" -> Keep.\n        *   \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\" -> Keep.\n        *   \"Mali-G57 MP1\" -> Keep.\n        *   \"microSDXC\" -> Keep.\n        *   \"64GB 4GB RAM, 128GB 4GB RAM\" -> Keep.\n        *   \"8 MP, f/2.0, (wide), AF\" -> Keep.\n        *   \"LED flash, HDR, panorama\" -> \"LED ఫ్లాష్, HDR, పానరామా\".\n        *   \"1080p@30fps\" -> Keep.\n        *   \"5 MP, f/2.2, (wide)\" -> Keep.\n        *   \"Panorama\" -> \"పానరామా\".\n        *   \"720p@30fps\" -> Keep.\n        *   \"Yes\" -> \"అవును\" (Yes).\n        *   \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\" -> Keep.\n        *   \"5.2, A2DP, LE\" -> Keep.\n        *   \"GPS, GALILEO, GLONASS, BDS\" -> Keep.\n        *   \"Unspecified\" -> \"నిర్వచించలేదు\".\n        *   \"USB Type-C 2.0, OTG\" -> Keep.\n        *   \"Fingerprint (side-mounted), accelerometer, proximity, compass\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మాంట్), అక్సెలరోమీటర్, ప్రాక్సిమిటీ, కంప్యాస్\".\n        *   \"6500 mAh\" -> Keep.\n        *   \"15W wired, 15W PD, QC Reverse wired\" -> Keep.\n        *   \"Midnight Black, Skyline Silver, Orange\" -> Keep.\n        *   \"About 210 EUR\" -> Keep numbers/units.\n\n4.  **Refining Telugu Translations:**\n    *   Ensure natural flow.\n    *   Ensure technical terms are transliterated or kept as is if standard (e.g., \"MHz\", \"GHz\", \"RAM\", \"ROM\", \"MP\").\n    *   Ensure JSON structure is valid (quotes, braces, commas).\n    *   Ensure no markdown code blocks (```json ... ```). Just raw JSON.\n    *   Wait, the prompt says \"Return ONLY a JSON object... Do not add explanations or markdown\". Usually, this means raw text. But sometimes users expect markdown code blocks for JSON. The instruction says \"output only the JSON\". I will output raw JSON text without markdown fencing to be safe, or standard JSON block. However, \"output only the JSON\" usually implies no markdown ticks. I will output the raw JSON string.\n    *   Wait, looking at previous instructions for this persona, usually, it's safer to output raw JSON.\n    *   Re-checking constraint: \"Return ONLY a JSON object... Do not add explanations or markdown\".\n    *   Okay, I will generate the JSON content directly.\n\n    *   *Self-Correction on \"JSON Object\":* A JSON object starts with `{`.\n    *   *Self-Correction on Translations:*\n        *   \"Mobile Name\": \"మొబైల్ పేరు\"\n        *   \"Release Date\": \"విడుదల తేదీ\"\n        *   \"Network\": \"నెట్‌వర్క్\"\n        *   \"Launch\": \"విడుదల\"\n        *   \"Body\": \"బాడీ\"\n        *   \"Display\": \"స్క్రీన్\"\n        *   \"Platform\": \"ప్లాట్‌ఫారమ్\"\n        *   \"Memory\": \"మెమరీ\"\n        *   \"Main Camera\": \"ప్రధాన కెమెరా\"\n        *   \"Selfie camera\": \"సెల్ఫీ కెమెరా\"\n        *   \"Sound\": \"ధ్వని\"\n        *   \"Comms\": \"సంపర్కాలు\"\n        *   \"Features\": \"లక్షణాలు\"\n        *   \"Battery\": \"బ్యాటరీ\"\n        *   \"Misc\": \"ఇతరాలు\"\n\n    *   *Field Names:*\n        *   \"Technology\": \"సాంకేతికత\"\n        *   \"2G bands\": \"2G బ్యాండ్స్\"\n        *   \"3G bands\": \"3G బ్యాండ్స్\"\n        *   \"4G bands\": \"4G బ్యాండ్స్\"\n        *   \"Speed\": \"వేగం\"\n        *   \"Announced\": \"ప్రకటన\"\n        *   \"Status\": \"స్థితి\"\n        *   \"Dimensions\": \"మాపాలు\"\n        *   \"Weight\": \"భారం\"\n        *   \"Build\": \"నిర్మాణం\"\n        *   \"SIM\": \"SIM\"\n        *   \"Type\": \"రకం\"\n        *   \"Size\": \"సైజు\"\n        *   \"Resolution\": \"రిజల్యూషన్\"\n        *   \"Protection\": \"రక్షణ\"\n        *   \"OS\": \"OS\"\n        *   \"Chipset\": \"చిప్‌సెట్\"\n        *   \"CPU\": \"CPU\"\n        *   \"GPU\": \"GPU\"\n        *   \"Card slot\": \"కార్డ్ సాట్\"\n        *   \"Internal\": \"అంతర్గత\"\n        *   \"Single\": \"ఒక్కటి\"\n        *   \"Features\": \"లక్షణాలు\"\n        *   \"Video\": \"వీడియో\"\n        *   \"Loudspeaker\": \"లౌడ్‌స్పీకర్\"\n        *   \"3.5mm jack\": \"3.5mm జాక్\"\n        *   \"WLAN\": \"WLAN\"\n        *   \"Bluetooth\": \"Bluetooth\"\n        *   \"Positioning\": \"ప్రదేశం\" (Positioning -> స్థానాంకం / లొకేషన్). Let's use \"లొకేషనింగ్\" or \"స్థానాంకం\". \"Positioning\" in GPS context is often \"లొకేషన్\". Let's use \"స్థానాంకం\".\n        *   \"NFC\": \"NFC\"\n        *   \"Radio\": \"రేడియో\"\n        *   \"USB\": \"USB\"\n        *   \"Sensors\": \"సెన్సార్స్\"\n        *   \"Charging\": \"ఛార్జింగ్\"\n        *   \"Colors\": \"రంగులు\"\n        *   \"Price\": \"వില\"\n\n    *   *Values:*\n        *   \"Available. Released 2026, October\" -> \"అందుబాటులో ఉంది. విడుదల 2026, అక్టోబర్\"\n        *   \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్స్ ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\"\n        *   \"Yes\" -> \"అవును\"\n        *   \"Unspecified\" -> \"నిర్వచించలేదు\"\n        *   \"Fingerprint (side-mounted), accelerometer, proximity, compass\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మాంట్), అక్సెలరోమీటర్, ప్రాక్సిమిటీ, కంప్యాస్\"\n\n    *   *Check Constraints:*\n        *   \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n        *   \"For common technical words that have no good Telugu equivalent, transliterate them into Telugu script.\" (e.g. RAM, ROM, MP, Hz, etc. should be kept or transliterated? Usually acronyms like RAM, MP, Hz are kept in Latin script as per instruction \"standard technical acronyms... exactly as in the source\").\n        *   Instruction says: \"Keep ... standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n        *   So \"RAM\", \"MP\", \"GHz\", \"Hz\", \"mm\", \"in\", \"EUR\" must remain Latin/Western.\n        *   \"Transliterate common technical words that have no good Telugu equivalent\". This might apply to things like \"Chipset\" (చిప్‌సెట్) or \"Camera\" (కెమెరా). But acronyms like \"CPU\", \"GPU\" must stay Latin.\n        *   Wait, \"Transliterate them into Telugu script\" vs \"Keep ... exactly as in the source, in Latin script\".\n        *   Priority: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms ... exactly as in the source, in Latin script\".\n        *   So \"CPU\", \"GPU\", \"RAM\", \"MP\", \"GHz\", \"mm\", \"in\", \"EUR\", \"GSM\", \"LTE\", \"NFC\", \"WiFi\", \"Bluetooth\", \"USB\", \"Type-C\", \"OTG\", \"PD\", \"QC\", \"HSPA\", \"HSDPA\", \"A2DP\", \"LE\", \"GPS\", \"GALILEO\", \"GLONASS\", \"BDS\", \"Android\", \"Unisoc\", \"Mali\", \"IPS LCD\", \"Nano-SIM\", \"microSDXC\", \"Wi-Fi\" must remain in Latin script.\n        *   Words like \"Mobile\", \"Name\", \"Network\", \"Display\", \"Battery\" etc. should be translated to Telugu script.\n        *   Words like \"Chipset\", \"CPU\", \"GPU\", \"OS\", \"SIM\", \"RAM\", \"ROM\", \"MP\", \"Hz\", \"nm\", \"fps\", \"p\", \"in\", \"mm\", \"cm\", \"g\", \"oz\", \"EUR\", \"W\", \"mAh\" -> Latin script.\n        *   Values like \"Realme C01\" -> Keep.\n        *   Values like \"2026-10-21\" -> Keep.\n\n    *   *Refinement on Values:*\n        *   \"Available. Released 2026, October\" -> \"అందుబాటులో ఉంది. విడుదల 2026, అక్టోబర్\" (October transliterated).\n        *   \"Glass front...\" -> \"గ్లాస్స్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\" (Glass/Plastic transliterated as they are material names, but often kept English in specs. However, instruction says \"Translate ... into natural Telugu\". I will transliterate common English material names used in specs like Glass, Plastic, Frame, Back, Front).\n        *   \"Yes\" -> \"అవును\".\n        *   \"Unspecified\" -> \"నిర్వచించలేదు\".\n        *   \"About\" -> \"సుమారు\".\n\n    *   *Refinement on Field Names:*\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\" (Transliterate \"Selfie\", Translate \"camera\").\n        *   \"Card slot\" -> \"కార్డ్ సాట్\" (Transliterate \"Card slot\").\n        *   \"Internal\" -> \"అంతర్గత\".\n        *   \"Single\" -> \"ఒక్కటి\".\n        *   \"Features\" -> \"లక్షణాలు\".\n\n5.  **Final JSON Construction:**\n    *   Verify keys order matches source exactly.\n    *   Verify nesting matches source exactly.\n    *   Verify no markdown.\n\n    *   *One check on \"October\":* The instruction says \"Translate ... into natural Telugu\". \"October\" is a month name. In Telugu, it is \"అక్టోబర్\".\n    *   *One check on \"in\":* Unit \"in\" (inch). Keep as \"in\".\n    *   *One check on \"cm 2\":* Keep as \"cm 2\".\n    *   *One check on \"cm2\":* Source says \"cm 2\". Keep \"cm 2\".\n    *   *One check on \"pixels\":* Keep \"pixels\".\n    *   *One check on \"ppi\":* Keep \"ppi\".\n    *   *One check on \"MHz\", \"GHz\", \"nm\", \"fps\":* Keep Latin script.\n    *   *One check on \"Android\":* Keep Latin script.\n    *   *One check on \"Unisoc\":* Keep Latin script.\n    *   *One check on \"Mali\":* Keep Latin script.\n    *   *One check on \"Cortex-A75\":* Keep Latin script.\n    *   *One check on \"LED\":* Keep Latin script.\n    *   *One check on \"HDR\":* Keep Latin script.\n    *   *One check on \"panorama\":* Keep Latin script (as it's a mode name often kept). Or translate? \"పానరామా\" is common. Let's use \"పానరామా\" for natural Telugu. But instruction says \"Keep ... standard technical acronyms\". Panorama is not an acronym. I will transliterate it as \"పానరామా\" or keep \"Panorama\". In Telugu specs, \"Panorama\" is often kept. Let's transliterate to be safe as per \"common technical words that have no good Telugu equivalent, transliterate them\". \"Panorama\" doesn't have a direct word. I'll use \"పానరామా\".\n    *   *Wait, \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms ... exactly as in the source, in Latin script\".*\n    *   So \"Panorama\" is not an acronym. It's a word. I will transliterate it to \"పానరామా\".\n    *   \"Wi-Fi\" -> Keep \"Wi-Fi\".\n    *   \"Bluetooth\" -> Keep \"Bluetooth\".\n    *   \"GPS\" -> Keep \"GPS\".\n    *   \"GALILEO\" -> Keep \"GALILEO\".\n    *   \"GLONASS\" -> Keep \"GLONASS\".\n    *   \"BDS\" -> Keep \"BDS\".\n    *   \"Unspecified\" -> \"నిర్వచించలేదు\".\n    *   \"Fingerprint\" -> \"ఫింగర్‌ప్రింట్\".\n    *   \"side-mounted\" -> \"సైడ్-మాంట్\".\n    *   \"accelerometer\" -> \"అక్సెలరోమీటర్\".\n    *   \"proximity\" -> \"ప్రాక్సిమిటీ\".\n    *   \"compass\" -> \"కంప్యాస్\".\n\n    *   *Re-evaluating \"October\":* \"October\" is a proper noun (Month). Usually kept as \"అక్టోబర్\".\n    *   *Re-evaluating \"Yes\":* \"అవును\".\n    *   *Re-evaluating \"Available\":* \"అందుబాటులో ఉంది\".\n\n    Let's assemble the JSON.\n\n    Wait, check specific instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    This implies things like \"2026-10-21\", \"6.81\", \"115.8\", \"720\", \"1520\", \"19:9\", \"247\", \"210\", \"8\", \"7.41\", \"166.5\", \"78.2\", \"8.7\", \"6.56\", \"3.08\", \"0.34\", \"210 g\", \"1080p\", \"30fps\", \"5 MP\", \"f/2.0\", \"720p\", \"6500 mAh\", \"15W\", \"210 EUR\".\n    Also acronyms: \"GSM\", \"HSPA\", \"LTE\", \"HSDPA\", \"IPS\", \"LCD\", \"Hz\", \"nits\", \"in\", \"cm\", \"GB\", \"RAM\", \"MP\", \"AF\", \"LED\", \"HDR\", \"Wi-Fi\", \"802.11\", \"Bluetooth\", \"A2DP\", \"LE\", \"GPS\", \"GALILEO\", \"GLONASS\", \"BDS\", \"NFC\", \"USB\", \"Type-C\", \"OTG\", \"PD\", \"QC\", \"OS\", \"CPU\", \"GPU\", \"SIM\", \"Nano-SIM\", \"microSDXC\", \"WLAN\", \"WiFi\".\n    Wait, \"in\" is a unit. Keep as \"in\".\n    \"cm 2\" -> Keep as \"cm 2\".\n    \"mm\" -> Keep as \"mm\".\n    \"g\" -> Keep as \"g\".\n    \"oz\" -> Keep as \"oz\".\n    \"EUR\" -> Keep as \"EUR\".\n\n    Okay, ready to build.\n\n    *Correction on \"October\":* The instruction says \"Translate ... into natural Telugu\". Month names are translated in Telugu as \"అక్టోబర్\".\n    *Correction on \"Available\":* \"అందుబాటులో ఉంది\".\n    *Correction on \"Unspecified\":* \"నిర్వచించలేదు\".\n\n    *Check JSON Syntax:* Ensure double quotes for keys and string values. No single quotes. Ensure no trailing commas.\n\n    *Check Field Order:* Must match source exactly.\n    1. Mobile Name\n    2. Release Date\n    3. Network (Technology, 2G bands, 3G bands, 4G bands, Speed)\n    4. Launch (Announced, Status)\n    5. Body (Dimensions, Weight, Build, SIM)\n    6. Display (Type, Size, Resolution, Protection)\n    7. Platform (OS, Chipset, CPU, GPU)\n    8. Memory (Card slot, Internal)\n    9. Main Camera (Single, Features, Video)\n    10. Selfie camera (Single, Features, Video)\n    11. Sound (Loudspeaker, 3.5mm jack)\n    12. Comms (WLAN, Bluetooth, Positioning, NFC, Radio, USB)\n    13. Features (Sensors)\n    14. Battery (Type, Charging)\n    15. Misc (Colors, Price)\n\n    *Check Section Names Order:*\n    \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n\n    *Check Field Names Order within sections:*\n    Network: \"Technology\", \"2G bands\", \"3G bands\", \"4G bands\", \"Speed\".\n    Launch: \"Announced\", \"Status\".\n    Body: \"Dimensions\", \"Weight\", \"Build\", \"SIM\".\n    Display: \"Type\", \"Size\", \"Resolution\", \"Protection\".\n    Platform: \"OS\", \"Chipset\", \"CPU\", \"GPU\".\n    Memory: \"Card slot\", \"Internal\".\n    Main Camera: \"Single\", \"Features\", \"Video\".\n    Selfie camera: \"Single\", \"Features\", \"Video\".\n    Sound: \"Loudspeaker\", \"3.5mm jack\".\n    Comms: \"WLAN\", \"Bluetooth\", \"Positioning\", \"NFC\", \"Radio\", \"USB\".\n    Features: \"Sensors\".\n    Battery: \"Type\", \"Charging\".\n    Misc: \"Colors\", \"Price\".\n\n    Okay, I will proceed with generating the JSON.\n\n    One detail: \"cm 2\". Source has \"115.8 cm 2\". I must keep \"cm 2\".\n    One detail: \"in\". Source has \"6.56 x 3.08 x 0.34 in\". Keep \"in\".\n    One detail: \"EUR\". Keep \"EUR\".\n\n    Telugu Translations for Keys:\n    \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Network\" -> \"నెట్‌వర్క్\"\n    \"Launch\" -> \"విడుదల\"\n    \"Body\" -> \"బాడీ\"\n    \"Display\" -> \"స్క్రీన్\"\n    \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    \"Memory\" -> \"మెమరీ\"\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    \"Sound\" -> \"ధ్వని\"\n    \"Comms\" -> \"సంపర్కాలు\"\n    \"Features\" -> \"లక్షణాలు\"\n    \"Battery\" -> \"బ్యాటరీ\"\n    \"Misc\" -> \"ఇతరాలు\"\n\n    Field Names:\n    \"Technology\" -> \"సాంకేతికత\"\n    \"2G bands\" -> \"2G బ్యాండ్స్\"\n    \"3G bands\" -> \"3G బ్యాండ్స్\"\n    \"4G bands\" -> \"4G బ్యాండ్స్\"\n    \"Speed\" -> \"వేగం\"\n    \"Announced\" -> \"ప్రకటన\"\n    \"Status\" -> \"స్థితి\"\n    \"Dimensions\" -> \"మాపాలు\"\n    \"Weight\" -> \"భారం\"\n    \"Build\" -> \"నిర్మాణం\"\n    \"SIM\" -> \"SIM\"\n    \"Type\" -> \"రకం\"\n    \"Size\" -> \"సైజు\"\n    \"Resolution\" -> \"రిజల్యూషన్\"\n    \"Protection\" -> \"రక్షణ\"\n    \"OS\" -> \"OS\"\n    \"Chipset\" -> \"చిప్‌సెట్\"\n    \"CPU\" -> \"CPU\"\n    \"GPU\" -> \"GPU\"\n    \"Card slot\" -> \"కార్డ్ సాట్\"\n    \"Internal\" -> \"అంతర్గత\"\n    \"Single\" -> \"ఒక్కటి\"\n    \"Features\" -> \"లక్షణాలు\"\n    \"Video\" -> \"వీడియో\"\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    \"3.5mm jack\" -> \"3.5mm జాక్\"\n    \"WLAN\" -> \"WLAN\"\n    \"Bluetooth\" -> \"Bluetooth\"\n    \"Positioning\" -> \"స్థానాంకం\"\n    \"NFC\" -> \"NFC\"\n    \"Radio\" -> \"రేడియో\"\n    \"USB\" -> \"USB\"\n    \"Sensors\" -> \"సెన్సార్స్\"\n    \"Charging\" -> \"ఛార్జింగ్\"\n    \"Colors\" -> \"రంగులు\"\n    \"Price\" -> \"వില\"\n\n    Values Translation:\n    \"Available. Released 2026, October\" -> \"అందుబాటులో ఉంది. విడుదల 2026, అక్టోబర్\"\n    \"Glass front, plastic frame, plastic back\" -> \"గ్లాస్స్ ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\"\n    \"Yes\" -> \"అవును\"\n    \"Unspecified\" -> \"నిర్వచించలేదు\"\n    \"Fingerprint (side-mounted), accelerometer, proximity, compass\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మాంట్), అక్సెలరోమీటర్, ప్రాక్సిమిటీ, కంప్యాస్\"\n    \"Panorama\" -> \"పానరామా\"\n    \"About 210 EUR\" -> \"సుమారు 210 EUR\"\n\n    Wait, \"Fingerprint (side-mounted)\". \"side-mounted\" -> \"సైడ్-మాంట్\".\n    \"accelerometer\" -> \"అక్సెలరోమీటర్\".\n    \"proximity\" -> \"ప్రాక్సిమిటీ\".\n    \"compass\" -> \"కంప్యాస్\".\n\n    Final check on \"October\". Source: \"2026, October 20\". Translation: \"2026, అక్టోబర్ 20\".\n    Wait, Source: \"Available. Released 2026, October\". Translation: \"అందుబాటులో ఉంది. విడుదల 2026, అక్టోబర్\".\n\n    Let's construct the JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 8839,
+    "prompt_tokens": 1042,
+    "total_tokens": 9881,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 248.02
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

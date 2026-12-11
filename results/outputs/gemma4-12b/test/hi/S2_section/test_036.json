@@ -1,0 +1,375 @@
+{
+ "id": "test_036",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Win Tablet",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "GPRS": "N/A",
+   "EDGE": "N/A"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+   "Dimensions": "189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)",
+   "Weight": "315 g (11.11 oz)",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "OLED, 1B colors, 240Hz, HDR Vivid, 6000 nits (peak)",
+   "Size": "8.4 inches, 204.6 cm 2 (~89.0% screen-to-body ratio)",
+   "Resolution": "2304 x 1440 pixels, 16:10 ratio (~323 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP, f/2.0, (wide), AF",
+   "Features": "LED flash",
+   "Video": "4K@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, proximity (accessories only), gyro"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10000 mAh",
+   "Charging": "66W wired 27W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Models": "HES-W00",
+   "Price": "About 560 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor Win Tablet",
+  "रिलीज़ की तारीख": "2026-11-01",
+  "नेटवर्क": {
+   "तकनीकी": "कोई सेलुलर कनेक्टिविटी नहीं",
+   "2G बैंड": "N/A",
+   "3G बैंड": "N/A",
+   "4G बैंड": "N/A",
+   "GPRS": "N/A",
+   "EDGE": "N/A"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, October 21",
+   "स्थिति": "उपलब्ध। Released 2026, November 01"
+  },
+  "बॉडी": {
+   "आयाम": "189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)",
+   "वजन": "315 g (11.11 oz)",
+   "SIM": "नहीं"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "OLED, 1B colors, 240Hz, HDR Vivid, 6000 nits (peak)",
+   "आकार": "8.4 inches, 204.6 cm 2 (~89.0% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "2304 x 1440 pixels, 16:10 ratio (~323 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 17, MagicOS 11",
+   "चिपसेट": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "सिंगल": "13 MP, f/2.0, (wide), AF",
+   "विशेषताएं": "LED flash",
+   "वीडियो": "4K@30fps, 1080p@30fps"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "8 MP, f/2.0, (wide)",
+   "वीडियो": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, stereo speakers के साथ",
+   "3.5mm jack": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast",
+   "पोजीशनिंग": "नहीं",
+   "NFC": "नहीं",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Accelerometer, proximity (केवल एक्सेसरीज के लिए), gyro"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Po 10000 mAh",
+   "चार्जिंग": "66W वायर्ड 27W रिवर्स वायर्ड"
+  },
+  "विविध": {
+   "रंग": "Black, Silver",
+   "मॉडल": "HES-W00",
+   "कीमत": "लगभग 560 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Honor Win Tablet\",\n \"रिलीज़ की तारीख\": \"2026-11-01\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 202,
+    "total_tokens": 237,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.38
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"कोई सेलुलर कनेक्टिविटी नहीं\",\n  \"2G बैंड\": \"N/A\",\n  \"3G बैंड\": \"N/A\",\n  \"4G बैंड\": \"N/A\",\n  \"GPRS\": \"N/A\",\n  \"EDGE\": \"N/A\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 249,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.36
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, October 21\",\n  \"स्थिति\": \"उपलब्ध। Released 2026, November 01\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 219,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.56
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)\",\n  \"वजन\": \"315 g (11.11 oz)\",\n  \"SIM\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 251,
+    "total_tokens": 333,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 9.77
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"OLED, 1B colors, 240Hz, HDR Vivid, 6000 nits (peak)\",\n  \"आकार\": \"8.4 inches, 204.6 cm 2 (~89.0% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"2304 x 1440 pixels, 16:10 ratio (~323 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 281,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.5
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 17, MagicOS 11\",\n  \"चिपसेट\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 278,
+    "total_tokens": 389,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.98
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"256GB 12GB RAM, 512GB 16GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 218,
+    "total_tokens": 268,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.21
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"सिंगल\": \"13 MP, f/2.0, (wide), AF\",\n  \"विशेषताएं\": \"LED flash\",\n  \"वीडियो\": \"4K@30fps, 1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 237,
+    "total_tokens": 305,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.76
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"8 MP, f/2.0, (wide)\",\n  \"वीडियो\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 218,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.29
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, stereo speakers के साथ\",\n  \"3.5mm jack\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 208,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 203
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.62
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast\",\n  \"पोजीशनिंग\": \"नहीं\",\n  \"NFC\": \"नहीं\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 316,
+    "total_tokens": 462,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.01
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Accelerometer, proximity (केवल एक्सेसरीज के लिए), gyro\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 33,
+    "prompt_tokens": 198,
+    "total_tokens": 231,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.84
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Po 10000 mAh\",\n  \"चार्जिंग\": \"66W वायर्ड 27W रिवर्स वायर्ड\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 219,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.56
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Black, Silver\",\n  \"मॉडल\": \"HES-W00\",\n  \"कीमत\": \"लगभग 560 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 218,
+    "total_tokens": 270,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.99
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,215 @@
+{
+  "Mobile Name": "Huawei Watch GT 7",
+  "Release Date": "2026-08-05",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, August 05",
+    "Status": "Available. Released 2026, August 05"
+  },
+  "Body": {
+    "Dimensions": "46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in)",
+    "Weight": "51.3 g or 36.5 g (1.34 oz)",
+    "Build": "Glass front, stainless steel frame, fiber reinforced plastic back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "AMOLED, 3000 nits (peak)",
+    "Size": "1.47 inches",
+    "Resolution": "466 x 466 pixels (~448 ppi density)"
+  },
+  "Platform": {
+    "OS": "HarmonyOS 6.1"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "Unspecified"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "6.0, A2DP, LE",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature)"
+  },
+  "Battery": {
+    "Type": "Li-Ion 867 mAh",
+    "Charging": "10W wireless"
+  },
+  "Misc": {
+    "Colors": "Silver, Gold, Gray",
+    "Models": "NSU-B39, TUM-B39",
+    "Price": "About 220 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 46MM 41MM",
+        "below": "Launch Announced 2026, August 05 Status Available. Released 2026, August 05 Body Dimensions 46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in) Weight 51.3 g or 36.5 g (1.34 oz) Build Glass front, stainless steel frame, fiber reinforced plastic back SIM No IP69 dust tight and water resistant (high pressure wate",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 46MM 41MM Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in) Weight 51.3 g or 36.5 g (1.34 oz) Build Glass front, stainless steel frame, fiber reinforced plastic back SIM No IP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min) Display Type AMOLED, 3000 nits",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 46MM 41MM Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, August 05 Status Available. Released 2026, August 05",
+        "below": "Display Type AMOLED, 3000 nits (peak) Size 1.47 inches Resolution 466 x 466 pixels (~448 ppi density) Platform OS HarmonyOS 6.1 Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August 05 Status Available. Released 2026, August 05 Body Dimensions 46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in) Weight 51.3 g or 36.5 g (1.34 oz) Build Glass front, stainless steel frame, fiber reinforced plastic back SIM No IP69 dust tight and water resistant (high pressure wate",
+        "below": "Platform OS HarmonyOS 6.1 Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in) Weight 51.3 g or 36.5 g (1.34 oz) Build Glass front, stainless steel frame, fiber reinforced plastic back SIM No IP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min) Display Type AMOLED, 3000 nits",
+        "below": "Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in) Weight 51.3 g or 36.5 g (1.34 oz) Build Glass front, stainless steel frame, fiber reinforced plastic back SIM No IP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min) Display Type AMOLED, 3000 nits",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body tempera",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in) Weight 51.3 g or 36.5 g (1.34 oz) Build Glass front, stainless steel frame, fiber reinforced plastic back SIM No IP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min) Display Type AMOLED, 3000 nits",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature) Batt",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 46 x 11 mm (1.81 x 1.81 x 0.43 in) Weight 51.3 g or 36.5 g (1.34 oz) Build Glass front, stainless steel frame, fiber reinforced plastic back SIM No IP69 dust tight and water resistant (high pressure water jets; immersible up to 50m/5ATM for 10 min) Display Type AMOLED, 3000 nits",
+        "below": "Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature) Battery Type Li-Ion 867 mAh Charging 10W",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 3000 nits (peak) Size 1.47 inches Resolution 466 x 466 pixels (~448 ppi density) Platform OS HarmonyOS 6.1 Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature) Battery Type Li-Ion 867 mAh Charging 10W wireless Misc Colors Silver, Gold, Gray Models NSU-B39, TUM-B39 Price About 220 EUR Disclaimer. We can not guarantee that the information on this page i",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS HarmonyOS 6.1 Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No",
+        "below": "Battery Type Li-Ion 867 mAh Charging 10W wireless Misc Colors Silver, Gold, Gray Models NSU-B39, TUM-B39 Price About 220 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch GT 7 - user opinions and reviews B Bussili",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body tempera",
+        "below": "Misc Colors Silver, Gold, Gray Models NSU-B39, TUM-B39 Price About 220 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch GT 7 - user opinions and reviews B Bussilium.UL m}B 12 Aug 2026 If that had a LCD without ba",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN No Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), BDS (B1I+B1c+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, compass, SpO2, thermometer (body temperature) Battery Type Li-Ion 867 mAh Charging 10W",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch GT 7 - user opinions and reviews B Bussilium.UL m}B 12 Aug 2026 If that had a LCD without backlight, nobody would see the difference between a normal clock and this Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "cc2cc939305a",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_watch_gt_7-14873.php",
+      "retrieved_at": "2026-12-10T16:17:52+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 05"
+    },
+    "release_year": 2026,
+    "family_group": "huawei watch gt 7",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

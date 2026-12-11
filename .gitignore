@@ -1,0 +1,8 @@
+venv_is/
+dumps/
+__pycache__/
+*.pyc
+logs/
+model_setup/llama.cpp/
+model_setup/logs/
+.DS_Store

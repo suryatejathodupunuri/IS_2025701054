@@ -1,0 +1,179 @@
+{
+ "id": "test_014",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Robot Phone",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm",
+   "Weight": "248 g (8.75 oz)",
+   "Build": "Glass front, aluminum frame, titanium gimbal",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "Size": "6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)",
+   "Protection": "Giant Rhinoceros Glass"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "Features": "Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading",
+   "Video": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display), accelerometer, compass, gyro, proximity"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 7060 mAh",
+   "Charging": "120W wired 50W wireless"
+  },
+  "Misc": {
+   "Colors": "Silver, Gray",
+   "Models": "APH-AN00",
+   "Price": "About 1280 EUR"
+  }
+ },
+ "pred": {
+  "Mobile Name": "Honor Robot Phone",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "అందుబాటులో ఉంది. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm",
+   "Weight": "248 g (8.75 oz)",
+   "Build": "Glass front, aluminum frame, titanium gimbal",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "Size": "6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)",
+   "Protection": "Giant Rhinoceros Glass"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "లేదు",
+   "Internal": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "Features": "Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading",
+   "Video": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "అవును, stereo speakers తో",
+   "3.5mm jack": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "అవును",
+   "Infrared port": "అవును",
+   "Radio": "లేదు",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display), accelerometer, compass, gyro, proximity"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 7060 mAh",
+   "Charging": "120W wired 50W wireless"
+  },
+  "Misc": {
+   "Colors": "Silver, Gray",
+   "Models": "APH-AN00",
+   "Price": "సుమారుగా 1280 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"Mobile Name\": \"[[T0]]\",\n \"Release Date\": \"[[T1]]\",\n \"Network\": {\n  \"Technology\": \"[[T2]]\",\n  \"[[T3]] bands\": \"[[T4]]\",\n  \"[[T5]] bands\": \"[[T6]]\",\n  \"[[T7]] bands\": \"[[T8]]\",\n  \"[[T9]] bands\": \"[[T10]]\",\n  \"Speed\": \"[[T11]]\"\n },\n \"Launch\": {\n  \"Announced\": \"[[T12]], August [[T13]]\",\n  \"Status\": \"అందుబాటులో ఉంది. Released [[T14]], August [[T15]]\"\n },\n \"Body\": {\n  \"Dimensions\": \"Unfolded: [[T16]] Folded camera: [[T17]]\",\n  \"Weight\": \"[[T18]]\",\n  \"Build\": \"Glass front, aluminum frame, titanium gimbal\",\n  \"[[T19]]\": \"[[T20]]\"\n },\n \"Display\": {\n  \"Type\": \"[[T21]] colors, [[T22]] (peak)\",\n  \"Size\": \"[[T23]] screen-to-body ratio)\",\n  \"Resolution\": \"[[T24]] pixels, [[T25]] ratio ([[T26]] density)\",\n  \"Protection\": \"Giant Rhinoceros Glass\"\n },\n \"Platform\": {\n  \"[[T27]]\": \"[[T28]]\",\n  \"Chipset\": \"[[T29]] Elite Gen [[T30]]\",\n  \"[[T31]]\": \"Octa-core ([[T32]] Oryon [[T33]] Phoenix [[T34]] Oryon [[T35]] Phoenix [[T36]]\",\n  \"[[T37]]\": \"[[T38]]\"\n },\n \"Memory\": {\n  \"Card slot\": \"లేదు\",\n  \"Internal\": \"[[T39]]\"\n },\n \"Main Camera\": {\n  \"Triple\": \"[[T40]] (wide), [[T41]], retractable motorized [[T42]] gimbal system [[T43]] (periscope telephoto), [[T44]] optical zoom [[T45]] (ultrawide), dual pixel [[T46]]\",\n  \"Features\": \"Laser [[T47]] flash, color spectrum sensor, [[T48]] automated subject tracking, [[T49]] video encoding, [[T50]] color grading\",\n  \"Video\": \"[[T51]], gyro-EIS, [[T52]]\"\n },\n \"Selfie camera\": {\n  \"Single\": \"[[T53]] (wide)\",\n  \"Video\": \"[[T54]], gyro-EIS\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"అవును, stereo speakers తో\",\n  \"[[T55]] jack\": \"లేదు\"\n },\n \"Comms\": {\n  \"[[T56]]\": \"[[T57]], dual-band\",\n  \"[[T58]]\": \"[[T59]] Adaptive, [[T60]] Lossless, [[T61]], Auracast, [[T62]]\",\n  \"Positioning\": \"[[T63]]\",\n  \"[[T64]]\": \"అవును\",\n  \"Infrared port\": \"అవును\",\n  \"Radio\": \"లేదు\",\n  \"[[T65]]\": \"[[T66]], Display Port [[T67]]\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display), accelerometer, compass, gyro, proximity\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Po [[T68]]\",\n  \"Charging\": \"[[T69]] wired [[T70]] wireless\"\n },\n \"Misc\": {\n  \"Colors\": \"Silver, Gray\",\n  \"Models\": \"[[T71]]\",\n  \"Price\": \"సుమారుగా [[T72]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 921,
+    "prompt_tokens": 1114,
+    "total_tokens": 2035,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 47.68
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 73,
+  "restored": 73,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

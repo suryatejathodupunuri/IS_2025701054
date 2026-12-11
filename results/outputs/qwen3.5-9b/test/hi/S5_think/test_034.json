@@ -1,0 +1,175 @@
+{
+ "id": "test_034",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "OnePlus Ace 7 Pro",
+  "Release Date": "2026-10-29",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 29",
+   "Status": "Available. Released 2026, October 29"
+  },
+  "Body": {
+   "Dimensions": "162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)",
+   "Weight": "218 g or 225 g (7.69 oz)",
+   "Build": "Glass front (Crystal Shield Glass), aluminum frame, glass back or glass-fiber reinforced plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+   "Size": "6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.4, 23mm (wide), 1/3\", 1.0µm",
+   "Features": "Panorama",
+   "Video": "1080p@30fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W wired, 44W/100W UFCS, 55W PPS, 18W PD/QC, 60% in 30 min Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "PMS110",
+   "Price": "About 650 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "OnePlus Ace 7 Pro",
+  "रिलीज़ तारीख": "2026-10-29",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड्स": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड्स": "HSDPA 850 / 900 / 2100",
+   "4G बैंड्स": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G बैंड्स": "1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, October 29",
+   "स्थिति": "उपलब्ध. जारी किया गया 2026, October 29"
+  },
+  "बॉडी": {
+   "माप": "162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)",
+   "वजन": "218 g या 225 g (7.69 oz)",
+   "निर्माण": "Glass front (Crystal Shield Glass), aluminum frame, glass back or glass-fiber reinforced plastic back",
+   "सिम": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)",
+   "आकार": "6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "रक्षा": "Crystal Shield Glass"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 17, ColorOS 17",
+   "चिपसेट": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "सीपीयू": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "जीपीयू": "Adreno 840"
+  },
+  "मैमरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "डबल": "200 MP, f/1.8, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom",
+   "विशेषताएं": "Color spectrum sensor, LED flash, HDR, panorama",
+   "वीडियो": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "16 MP, f/2.4, 23mm (wide), 1/3\", 1.0µm",
+   "विशेषताएं": "Panorama",
+   "वीडियो": "1080p@30fps, gyro-EIS"
+  },
+  "ध्वनि": {
+   "लौडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "ब्लूटूथ": "5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "स्थिति निर्धारण": "GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 9000 mAh",
+   "चार्जिंग": "100W wired, 44W/100W UFCS, 55W PPS, 18W PD/QC, 60% in 30 min Bypass charging"
+  },
+  "अन्य": {
+   "रंग": "Black, White, Blue",
+   "मॉडल": "PMS110",
+   "मूल्य": "लगभग 650 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"OnePlus Ace 7 Pro\",\n \"रिलीज़ तारीख\": \"2026-10-29\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड्स\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड्स\": \"HSDPA 850 / 900 / 2100\",\n  \"4G बैंड्स\": \"1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G बैंड्स\": \"1, 3, 5, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n },\n \"लांच\": {\n  \"घोषित\": \"2026, October 29\",\n  \"स्थिति\": \"उपलब्ध. जारी किया गया 2026, October 29\"\n },\n \"बॉडी\": {\n  \"माप\": \"162.3 x 77.4 x 8.5 mm (6.39 x 3.05 x 0.33 in)\",\n  \"वजन\": \"218 g या 225 g (7.69 oz)\",\n  \"निर्माण\": \"Glass front (Crystal Shield Glass), aluminum frame, glass back or glass-fiber reinforced plastic back\",\n  \"सिम\": \"Nano-SIM + Nano-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, HDR10+, HDR Vivid, 1000 nits (HBM), 2000 nits (peak)\",\n  \"आकार\": \"6.78 inches, 112.4 cm 2 (~89.5% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)\",\n  \"रक्षा\": \"Crystal Shield Glass\"\n },\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 17, ColorOS 17\",\n  \"चिपसेट\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"सीपीयू\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"जीपीयू\": \"Adreno 840\"\n },\n \"मैमरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"डबल\": \"200 MP, f/1.8, 23mm (wide), 1/1.56\\\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (periscope telephoto), PDAF, OIS, 3.5x optical zoom\",\n  \"विशेषताएं\": \"Color spectrum sensor, LED flash, HDR, panorama\",\n  \"वीडियो\": \"8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, gyro-EIS, OIS\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"16 MP, f/2.4, 23mm (wide), 1/3\\\", 1.0µm\",\n  \"विशेषताएं\": \"Panorama\",\n  \"वीडियो\": \"1080p@30fps, gyro-EIS\"\n },\n \"ध्वनि\": {\n  \"लौडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"3.5mm जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band\",\n  \"ब्लूटूथ\": \"5.4, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5\",\n  \"स्थिति निर्धारण\": \"GPS (L1+L2+L5), GLONASS (G1), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5)\",\n  \"NFC\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion 9000 mAh\",\n  \"चार्जिंग\": \"100W wired, 44W/100W UFCS, 55W PPS, 18W PD/QC, 60% in 30 min Bypass charging\"\n },\n \"अन्य\": {\n  \"रंग\": \"Black, White, Blue\",\n  \"मॉडल\": \"PMS110\",\n  \"मूल्य\": \"लगभग 650 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words that have no good Hindi equivalent into Hindi script.\n        *   Output ONLY the JSON, no explanations or markdown.\n\n2.  **Analyze the Source Data:**\n    *   It's a JSON object with keys like \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", etc.\n    *   Values contain technical specs (bands, frequencies, resolutions, etc.).\n\n3.  **Translation Strategy:**\n    *   **Keys (Section/Field Names):** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\", \"Network\" -> \"नेटवर्क\").\n    *   **Values:**\n        *   Keep technical specs (numbers, units, frequencies, model names) as is.\n        *   Translate descriptive text (e.g., \"Available. Released...\" -> \"उपलब्ध. जारी किया गया...\").\n        *   Transliterate specific tech terms if no Hindi equivalent exists (e.g., \"Nano-SIM\", \"LTPO AMOLED\", \"ColorOS\").\n        *   Ensure natural Hindi flow where possible, but maintain technical accuracy.\n    *   **Structure:** Must match the original JSON structure exactly.\n\n4.  **Drafting Translations (Mental or Scratchpad):**\n\n    *   \"Mobile Name\" -> \"मोबाइल नाम\" or \"मोबाइल का नाम\" (Let's use \"मोबाइल का नाम\")\n    *   \"Release Date\" -> \"रिलीज़ तारीख\"\n    *   \"Network\" -> \"नेटवर्क\"\n    *   \"Technology\" -> \"तकनीक\"\n    *   \"2G bands\" -> \"2G बैंड्स\" (Keep 'bands' as is or translate? Usually 'बैंड्स' is understood, but 'फ्रीक्वेंसी बैंड्स' is clearer. Let's stick close to source structure but translate the field name. \"2G बैंड\" or \"2G बैंड्स\". Let's use \"2G बैंड्स\" to keep the technical term recognizable, or \"2G बैंड\". Standard practice is often transliteration for 'bands'. Let's use \"2G बैंड्स\".)\n    *   \"3G bands\" -> \"3G बैंड्स\"\n    *   \"4G bands\" -> \"4G बैंड्स\"\n    *   \"5G bands\" -> \"5G बैंड्स\"\n    *   \"Speed\" -> \"गति\"\n    *   \"Launch\" -> \"लांच\" or \"प्रदर्शन\" (Launch is often kept as is or 'लांच' in tech specs. Let's use \"लांच\")\n    *   \"Announced\" -> \"घोषित\"\n    *   \"Status\" -> \"स्थिति\"\n    *   \"Body\" -> \"शरीर\" (In phone context, \"बॉडी\" is common, but \"शरीर\" is literal. Let's use \"बॉडी\" for natural tech Hindi or \"शरीर\". Usually \"बॉडी\" is preferred in specs. Let's check constraint: \"Translate... into natural Hindi\". \"बॉडी\" is a loanword. Let's use \"बॉडी\" or \"कॉरपस\". \"बॉडी\" is safer for specs. Actually, \"भौतिक संरचना\" is too formal. \"बॉडी\" is standard.) -> Let's use \"बॉडी\".\n    *   \"Dimensions\" -> \"माप\"\n    *   \"Weight\" -> \"वजन\"\n    *   \"Build\" -> \"निर्माण\" or \"निर्माण सामग्री\". \"बिल्ड\" is common. Let's use \"निर्माण\" or \"कॉरपस\". Let's go with \"निर्माण\".\n    *   \"SIM\" -> \"SIM\" (Keep as is or \"सिम कार्ड\"). \"सिम\" is understood. Let's use \"सिम\".\n    *   \"Display\" -> \"डिस्प्ले\"\n    *   \"Type\" -> \"प्रकार\"\n    *   \"Size\" -> \"आकार\"\n    *   \"Resolution\" -> \"रिज़ॉल्यूशन\" or \"रिज़ोल्यूशन\".\n    *   \"Protection\" -> \"रक्षा\" or \"सुरक्षा\". \"प्रोटेक्शन\" is understood. Let's use \"रक्षा\".\n    *   \"Platform\" -> \"प्लेटफॉर्म\"\n    *   \"OS\" -> \"ऑपरेटिंग सिस्टम\"\n    *   \"Chipset\" -> \"चिपसेट\"\n    *   \"CPU\" -> \"सीपीयू\"\n    *   \"GPU\" -> \"जीपीयू\"\n    *   \"Memory\" -> \"मैमरी\"\n    *   \"Card slot\" -> \"कार्ड स्लॉट\"\n    *   \"Internal\" -> \"आंतरिक\"\n    *   \"Main Camera\" -> \"मुख्य कैमरा\"\n    *   \"Dual\" -> \"डबल\" or \"द्वैध\". \"डबल\" is common in specs.\n    *   \"Features\" -> \"विशेषताएं\"\n    *   \"Video\" -> \"वीडियो\"\n    *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n    *   \"Single\" -> \"सिंगल\" or \"एकल\". \"सिंगल\" is common.\n    *   \"Sound\" -> \"ध्वनि\"\n    *   \"Loudspeaker\" -> \"लौडस्पीकर\" or \"स्पीकर\". \"लौडस्पीकर\" is specific. Let's use \"लौडस्पीकर\".\n    *   \"3.5mm jack\" -> \"3.5mm जैक\"\n    *   \"Comms\" -> \"संचार\"\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"ब्लूटूथ\"\n    *   \"Positioning\" -> \"स्थान निर्धारण\"\n    *   \"NFC\" -> \"NFC\"\n    *   \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\"\n    *   \"Radio\" -> \"रेडियो\"\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" -> \"विशेषताएं\"\n    *   \"Sensors\" -> \"सेंसर्स\"\n    *   \"Battery\" -> \"बैटरी\"\n    *   \"Type\" -> \"प्रकार\"\n    *   \"Charging\" -> \"चार्जिंग\"\n    *   \"Misc\" -> \"अन्य\"\n    *   \"Colors\" -> \"रंग\"\n    *   \"Models\" -> \"मॉडल\"\n    *   \"Price\" -> \"मूल्य\"\n\n    *   **Values Translation:**\n        *   \"OnePlus Ace 7 Pro\" -> Keep as is.\n        *   \"2026-10-29\" -> Keep as is.\n        *   \"GSM / HSPA / LTE / 5G\" -> Keep as is.\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep as is.\n        *   \"HSPA, LTE, 5G\" -> Keep as is.\n        *   \"Available. Released 2026, October 29\" -> \"उपलब्ध. जारी किया गया 2026, 29 अक्टूबर\"\n        *   \"162.3 x 77.4 x 8.5 mm...\" -> Keep numbers/units. \"mm (in)\" part.\n        *   \"218 g or 225 g...\" -> Keep numbers/units.\n        *   \"Glass front...\" -> Keep as is (Brand names).\n        *   \"Nano-SIM + Nano-SIM\" -> Keep as is.\n        *   \"LTPO AMOLED...\" -> Keep as is.\n        *   \"1B colors...\" -> Keep as is.\n        *   \"19.5:9 ratio...\" -> Keep as is.\n        *   \"Android 17, ColorOS 17\" -> Keep as is.\n        *   \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5\" -> Keep as is.\n        *   \"Octa-core...\" -> Keep as is.\n        *   \"Adreno 840\" -> Keep as is.\n        *   \"No\" -> \"नहीं\"\n        *   \"256GB 12GB RAM...\" -> Keep as is.\n        *   \"200 MP, f/1.8...\" -> Keep as is.\n        *   \"Color spectrum sensor...\" -> Keep as is.\n        *   \"8K@30fps...\" -> Keep as is.\n        *   \"16 MP, f/2.4...\" -> Keep as is.\n        *   \"1080p@30fps...\" -> Keep as is.\n        *   \"Yes, with stereo speakers\" -> \"हाँ, स्टीरियो स्पीकर के साथ\"\n        *   \"Wi-Fi 802.11...\" -> Keep as is.\n        *   \"5.4, A2DP...\" -> Keep as is.\n        *   \"GPS (L1+L2+L5)...\" -> Keep as is.\n        *   \"Fingerprint (under display, ultrasonic)...\" -> Keep as is.\n        *   \"Si/C Li-Ion 9000 mAh\" -> Keep as is.\n        *   \"100W wired...\" -> Keep as is.\n        *   \"Black, White, Blue\" -> Keep as is (Colors).\n        *   \"PMS110\" -> Keep as is.\n        *   \"About 650 EUR\" -> Keep as is.\n\n    *   **Refinement on Translations:**\n        *   Ensure \"Western digits\" are used for numbers (0-9).\n        *   Ensure \"Latin script\" for acronyms.\n        *   Ensure Hindi script for translated text.\n\n    *   **Specific Checks:**\n        *   \"Mobile Name\": \"मोबाइल का नाम\"\n        *   \"Release Date\": \"रिलीज़ तारीख\"\n        *   \"Network\": \"नेटवर्क\"\n        *   \"Technology\": \"तकनीक\"\n        *   \"2G bands\": \"2G बैंड्स\"\n        *   \"3G bands\": \"3G बैंड्स\"\n        *   \"4G bands\": \"4G बैंड्स\"\n        *   \"5G bands\": \"5G बैंड्स\"\n        *   \"Speed\": \"गति\"\n        *   \"Launch\": \"लांच\"\n        *   \"Announced\": \"घोषित\"\n        *   \"Status\": \"स्थिति\"\n        *   \"Body\": \"बॉडी\"\n        *   \"Dimensions\": \"माप\"\n        *   \"Weight\": \"वजन\"\n        *   \"Build\": \"निर्माण\"\n        *   \"SIM\": \"सिम\"\n        *   \"Display\": \"डिस्प्ले\"\n        *   \"Type\": \"प्रकार\"\n        *   \"Size\": \"आकार\"\n        *   \"Resolution\": \"रिज़ॉल्यूशन\"\n        *   \"Protection\": \"रक्षा\"\n        *   \"Platform\": \"प्लेटफॉर्म\"\n        *   \"OS\": \"ऑपरेटिंग सिस्टम\"\n        *   \"Chipset\": \"चिपसेट\"\n        *   \"CPU\": \"सीपीयू\"\n        *   \"GPU\": \"जीपीयू\"\n        *   \"Memory\": \"मैमरी\"\n        *   \"Card slot\": \"कार्ड स्लॉट\"\n        *   \"Internal\": \"आंतरिक\"\n        *   \"Main Camera\": \"मुख्य कैमरा\"\n        *   \"Dual\": \"डबल\"\n        *   \"Features\": \"विशेषताएं\"\n        *   \"Video\": \"वीडियो\"\n        *   \"Selfie camera\": \"सेल्फी कैमरा\"\n        *   \"Single\": \"सिंगल\"\n        *   \"Sound\": \"ध्वनि\"\n        *   \"Loudspeaker\": \"लौडस्पीकर\"\n        *   \"3.5mm jack\": \"3.5mm जैक\"\n        *   \"Comms\": \"संचार\"\n        *   \"WLAN\": \"WLAN\"\n        *   \"Bluetooth\": \"ब्लूटूथ\"\n        *   \"Positioning\": \"स्थिति निर्धारण\" (or स्थान निर्धारण)\n        *   \"NFC\": \"NFC\"\n        *   \"Infrared port\": \"इन्फ्रारेड पोर्ट\"\n        *   \"Radio\": \"रेडियो\"\n        *   \"USB\": \"USB\"\n        *   \"Features\": \"विशेषताएं\"\n        *   \"Sensors\": \"सेंसर्स\"\n        *   \"Battery\": \"बैटरी\"\n        *   \"Charging\": \"चार्जिंग\"\n        *   \"Misc\": \"अन्य\"\n        *   \"Colors\": \"रंग\"\n        *   \"Models\": \"मॉडल\"\n        *   \"Price\": \"मूल्य\"\n\n    *   **Value Translation Nuances:**\n        *   \"Available. Released 2026, October 29\" -> \"उपलब्ध. जारी किया गया 2026, 29 अक्टूबर\"\n        *   \"218 g or 225 g (7.69 oz)\" -> Keep numbers, translate text? \"218 ग्राम या 225 ग्राम (7.69 औंस)\". Wait, constraint says \"Keep numbers, units... exactly as in the source\". Units like 'g', 'oz', 'mm', 'in' should remain in Latin script. So \"218 g or 225 g (7.69 oz)\" stays mostly same, but 'or' might be translated to 'या'. 'g' is unit. Let's check constraint: \"Keep numbers, units... exactly as in the source\". Usually, this means the unit symbols (g, oz) stay Latin. The word 'or' can be translated. Let's translate 'or' to 'या'.\n        *   \"Glass front...\" -> Keep as is (Brand names).\n        *   \"Nano-SIM\" -> Keep as is (Technical term).\n        *   \"1B colors\" -> Keep as is.\n        *   \"1272 x 2772 pixels\" -> Keep as is.\n        *   \"Android 17, ColorOS 17\" -> Keep as is.\n        *   \"Qualcomm...\" -> Keep as is.\n        *   \"Octa-core...\" -> Keep as is.\n        *   \"Adreno 840\" -> Keep as is.\n        *   \"No\" -> \"नहीं\"\n        *   \"256GB 12GB RAM...\" -> Keep as is (RAM is technical term).\n        *   \"200 MP...\" -> Keep as is.\n        *   \"8K@30fps...\" -> Keep as is.\n        *   \"Yes, with stereo speakers\" -> \"हाँ, स्टीरियो स्पीकर के साथ\" (Yes -> हाँ, speakers -> स्पीकर).\n        *   \"Wi-Fi 802.11...\" -> Keep as is.\n        *   \"5.4, A2DP...\" -> Keep as is.\n        *   \"GPS...\" -> Keep as is.\n        *   \"Yes\" -> \"हाँ\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"USB Type-C 2.0\" -> Keep as is.\n        *   \"Fingerprint (under display, ultrasonic)...\" -> Keep as is (Technical terms).\n        *   \"Si/C Li-Ion 9000 mAh\" -> Keep as is.\n        *   \"100W wired...\" -> Keep as is.\n        *   \"Black, White, Blue\" -> Keep as is (Colors names).\n        *   \"PMS110\" -> Keep as is.\n        *   \"About 650 EUR\" -> Keep as is.\n\n    *   **Re-evaluating \"Keep numbers, units... exactly as in the source\"**:\n        *   Does this mean I shouldn't translate \"g\" to \"ग्राम\"? Yes, keep \"g\".\n        *   Does this mean I shouldn't translate \"or\" to \"या\"? The constraint says \"Keep numbers, units... exactly as in the source\". It doesn't explicitly ban translating conjunctions in values, but it implies technical specs should remain untouched. However, \"218 g or 225 g\" is a value string. Translating 'or' makes it natural Hindi. Let's translate 'or' to 'या'.\n        *   \"Available. Released...\" -> \"उपलब्ध. जारी किया गया...\" (Translated).\n        *   \"Yes, with stereo speakers\" -> \"हाँ, स्टीरियो स्पीकर के साथ\".\n        *   \"No\" -> \"नहीं\".\n        *   \"Yes\" -> \"हाँ\".\n        *   \"About\" -> \"लगभग\".\n        *   \"Colors\" -> \"रंग\" (Translated header). \"Black, White, Blue\" -> Keep as values (names).\n        *   \"Models\" -> \"मॉडल\" (Translated header). \"PMS110\" -> Keep.\n        *   \"Price\" -> \"मूल्य\" (Translated header). \"About 650 EUR\" -> \"लगभग 650 EUR\".\n\n    *   **Re-evaluating Field Names Translation:**\n        *   \"Mobile Name\" -> \"मोबाइल नाम\"\n        *   \"Release Date\" -> \"रिलीज़ तारीख\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"2G bands\" -> \"2G बैंड्स\"\n        *   \"3G bands\" -> \"3G बैंड्स\"\n        *   \"4G bands\" -> \"4G बैंड्स\"\n        *   \"5G bands\" -> \"5G बैंड्स\"\n        *   \"Speed\" -> \"गति\"\n        *   \"Launch\" -> \"लांच\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Body\" -> \"बॉडी\"\n        *   \"Dimensions\" -> \"माप\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"Build\" -> \"निर्माण\"\n        *   \"SIM\" -> \"सिम\"\n        *   \"Display\" -> \"डिस्प्ले\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\"\n        *   \"Protection\" -> \"रक्षा\"\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"OS\" -> \"ऑपरेटिंग सिस्टम\"\n        *   \"Chipset\" -> \"चिपसेट\"\n        *   \"CPU\" -> \"सीपीयू\"\n        *   \"GPU\" -> \"जीपीयू\"\n        *   \"Memory\" -> \"मैमरी\"\n        *   \"Card slot\" -> \"कार्ड स्लॉट\"\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Dual\" -> \"डबल\"\n        *   \"Features\" -> \"विशेषताएं\"\n        *   \"Video\" -> \"वीडियो\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Single\" -> \"सिंगल\"\n        *   \"Sound\" -> \"ध्वनि\"\n        *   \"Loudspeaker\" -> \"लौडस्पीकर\"\n        *   \"3.5mm jack\" -> \"3.5mm जैक\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"WLAN\" -> \"WLAN\"\n        *   \"Bluetooth\" -> \"ब्लूटूथ\"\n        *   \"Positioning\" -> \"स्थान निर्धारण\"\n        *   \"NFC\" -> \"NFC\"\n        *   \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\"\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"USB\" -> \"USB\"\n        *   \"Features\" -> \"विशेषताएं\"\n        *   \"Sensors\" -> \"सेंसर्स\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"Models\" -> \"मॉडल\"\n        *   \"Price\" -> \"मूल्य\"\n\n    *   **Final Check on JSON Structure:**\n        *   Must be valid JSON.\n        *   Keys must match the structure.\n        *   No markdown.\n\n    *   **One detail:** \"2G bands\" -> \"2G बैंड\". \"bands\" is plural. \"बैंड्स\" or \"बैंड\". Let's use \"2G बैंड्स\".\n    *   \"Body\" -> \"बॉडी\" is very common in Indian tech context.\n    *   \"SIM\" -> \"सिम\" is common.\n    *   \"OS\" -> \"ऑपरेटिंग सिस्टम\" is better translation than just \"ओएस\".\n    *   \"CPU\" -> \"सीपीयू\".\n    *   \"GPU\" -> \"जीपीयू\".\n    *   \"Internal\" -> \"आंतरिक\".\n    *   \"Main Camera\" -> \"मुख्य कैमरा\".\n    *   \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    *   \"Sensors\" -> \"सेंसर्स\".\n    *   \"Battery\" -> \"बैटरी\".\n    *   \"Charging\" -> \"चार्जिंग\".\n    *   \"Misc\" -> \"अन्य\".\n\n    *   **Value Text Translation:**\n        *   \"Available. Released 2026, October 29\" -> \"उपलब्ध. जारी किया गया 2026, 29 अक्टूबर\"\n        *   \"218 g or 225 g (7.69 oz)\" -> \"218 g या 225 g (7.69 oz)\" (Keep units g, oz in Latin).\n        *   \"Yes, with stereo speakers\" -> \"हाँ, स्टीरियो स्पीकर के साथ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"About 650 EUR\" -> \"लगभग 650 EUR\"\n\n    *   **Wait, one constraint:** \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   This applies to values too.\n    *   So \"218 g or 225 g (7.69 oz)\" -> The words \"or\" and \"g\" and \"oz\" are borderline. \"g\" and \"oz\" are units. \"or\" is a word. I will translate \"or\" to \"या\" but keep \"g\" and \"oz\" and numbers.\n    *   \"Available. Released...\" -> \"उपलब्ध. जारी किया गया...\"\n    *   \"Yes\" -> \"हाँ\" (Yes is not a number/unit/acronym).\n    *   \"No\" -> \"नहीं\".\n    *   \"About\" -> \"लगभग\".\n\n    *   **Wait, \"2G bands\" field name:** \"2G\" is acronym. \"bands\" is word. \"2G बैंड्स\".\n    *   **\"Mobile Name\"**: \"मोबाइल नाम\".\n    *   **\"Release Date\"**: \"रिलीज़ तारीख\".\n\n    *   **Double Check JSON Syntax:**\n        *   Double quotes for keys and string values.\n        *   No trailing commas.\n        *   Proper nesting.\n\n5.  **Final Polish:**\n    *   Ensure no markdown code blocks (```json ... ```). Just the raw JSON string.\n    *   Ensure Hindi characters are correct.\n    *   Ensure Latin acronyms are preserved in values.\n\n    *   *Self-Correction on \"Body\"*: \"बॉडी\" is a loanword. \"शरीर\" is literal. In phone specs, \"बॉडी\" is standard. I will use \"बॉडी\".\n    *   *Self-Correction on \"SIM\"*: \"सिम\" is standard transliteration.\n    *   *Self-Correction on \"OS\"*: \"ऑपरेटिंग सिस्टम\" is better than \"ओएस\" for translation, but \"ओएस\" is often kept. I'll use \"ऑपरेटिंग सिस्टम\" for natural Hindi.\n    *   *Self-Correction on \"CPU\"*: \"सीपीयू\".\n    *   *Self-Correction on \"GPU\"*: \"जीपीयू\".\n    *   *Self-Correction on \"Features\"*: \"विशेषताएं\".\n    *   *Self-Correction on \"Comms\"*: \"संचार\".\n    *   *Self-Correction on \"Misc\"*: \"अन्य\".\n\n    *   *Value Check:* \"218 g or 225 g (7.69 oz)\". Constraint: \"Keep numbers, units... exactly as in the source\". Does this mean I should NOT translate \"or\"? \"or\" is not a number/unit/acronym. It's a connector. Translating it makes it natural Hindi. I will translate \"or\" to \"या\".\n    *   \"Available. Released 2026, October 29\" -> \"उपलब्ध. जारी किया गया 2026, 29 अक्टूबर\".\n    *   \"Yes, with stereo speakers\" -> \"हाँ, स्टीरियो स्पीकर के साथ\".\n    *   \"About 650 EUR\" -> \"लगभग 650 EUR\".\n\n    *   Let's ensure the JSON keys match the original structure exactly (case sensitivity).\n    *   Original: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   I must keep these keys translated but the structure (indentation, nesting) must be the same.\n    *   Wait, the instruction says: \"Return ONLY a JSON object with exactly the same nesting, the same number of sections and the same number of fields in the same order.\"\n    *   This means the *keys* must be translated (as per \"Translate section names, field names...\").\n    *   So \"Mobile Name\" becomes \"मोबाइल का नाम\".\n    *   \"Network\" becomes \"नेटवर्क\".\n    *   \"2G bands\" becomes \"2G बैंड्स\".\n\n    *   Wait, one more check: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   This applies to values.\n    *   Does it apply to keys? \"Translate section names, field names and field values into natural Hindi.\"\n    *   So keys get translated. Values get translated but technical parts kept in Latin.\n\n    *   Okay, ready to construct the JSON.\n\n    *   One detail: \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    *   \"Comms\" -> \"संचार\".\n    *   \"Positioning\" -> \"स्थिति निर्धारण\".\n    *   \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\".\n    *   \"Radio\" -> \"रेडियो\".\n    *   \"USB\" -> \"USB\".\n    *   \"Features\" -> \"विशेषताएं\".\n    *   \"Sensors\" -> \"सेंसर्स\".\n    *   \"Battery\" -> \"बैटरी\".\n    *   \"Type\" -> \"प्रकार\".\n    *   \"Charging\" -> \"चार्जिंग\".\n    *   \"Misc\" -> \"अन्य\".\n    *   \"Colors\" -> \"रंग\".\n    *   \"Models\" -> \"मॉडल\".\n    *   \"Price\" -> \"मूल्य\".\n\n    *   Wait, \"2G bands\" -> \"2G बैंड\". Is \"bands\" translated? \"बैंड्स\".\n    *   \"3G bands\" -> \"3G बैंड्स\".\n    *   \"4G bands\" -> \"4G बैंड्स\".\n    *   \"5G bands\" -> \"5G बैंड्स\".\n    *   \"Technology\" -> \"तकनीक\".\n    *   \"Speed\" -> \"गति\".\n\n    *   Let's assemble.\n\n    *   Wait, \"Dimensions\" -> \"माप\".\n    *   \"Weight\" -> \"वजन\".\n    *   \"Build\" -> \"निर्माण\".\n    *   \"SIM\" -> \"सिम\".\n    *   \"Display\" -> \"डिस्प्ले\".\n    *   \"Type\" -> \"प्रकार\".\n    *   \"Size\" -> \"आकार\".\n    *   \"Resolution\" -> \"रिज़ॉल्यूशन\".\n    *   \"Protection\" -> \"रक्षा\".\n    *   \"Platform\" -> \"प्लेटफॉर्म\".\n    *   \"OS\" -> \"ऑपरेटिंग सिस्टम\".\n    *   \"Chipset\" -> \"चिपसेट\".\n    *   \"CPU\" -> \"सीपीयू\".\n    *   \"GPU\" -> \"जीपीयू\".\n    *   \"Memory\" -> \"मैमरी\".\n    *   \"Card slot\" -> \"कार्ड स्लॉट\".\n    *   \"Internal\" -> \"आंतरिक\".\n    *   \"Main Camera\" -> \"मुख्य कैमरा\".\n    *   \"Dual\" -> \"डबल\".\n    *   \"Features\" -> \"विशेषताएं\".\n    *   \"Video\" -> \"वीडियो\".\n    *   \"Single\" -> \"सिंगल\".\n    *   \"Sound\" -> \"ध्वनि\".\n    *   \"Loudspeaker\" -> \"लौडस्पीकर\".\n    *   \"3.5mm jack\" -> \"3.5mm जैक\".\n    *   \"Comms\" -> \"संचार\".\n    *   \"WLAN\" -> \"WLAN\".\n    *   \"Bluetooth\" -> \"ब्लूटूथ\".\n    *   \"Positioning\" -> \"स्थिति निर्धारण\".\n    *   \"NFC\" -> \"NFC\".\n    *   \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\".\n    *   \"Radio\" -> \"रेडियो\".\n    *   \"USB\" -> \"USB\".\n    *   \"Features\" -> \"विशेषताएं\".\n    *   \"Sensors\" -> \"सेंसर्स\".\n    *   \"Battery\" -> \"बैटरी\".\n    *   \"Charging\" -> \"चार्जिंग\".\n    *   \"Misc\" -> \"अन्य\".\n    *   \"Colors\" -> \"रंग\".\n    *   \"Models\" -> \"मॉडल\".\n    *   \"Price\" -> \"मूल्य\".\n\n    *   Final check on \"Western digits\". Hindi uses Devanagari numerals sometimes, but constraint says \"Western digits\" for numbers. So \"1\", \"2\", \"2026\" must remain \"1\", \"2\", \"2026\".\n    *   Final check on \"Latin script\". \"GSM\", \"LTE\" must remain \"GSM\", \"LTE\".\n    *   Final check on \"JSON\". No markdown.\n\n    *   Wait, \"Mobile Name\" -> \"मोबाइल का नाम\".\n    *   \"Release Date\" -> \"रिलीज़ तारीख\".\n\n    *   Wait, \"218 g or 225 g (7.69 oz)\". I will translate \"or\" to \"या\".\n    *   \"Available. Released 2026, October 29\". I will translate \"Available\" to \"उपलब्ध\", \"Released\" to \"जारी किया गया\", \"October\" to \"अक्टूबर\". Keep numbers.\n    *   \"Yes, with stereo speakers\" -> \"हाँ, स्टीरियो स्पीकर के साथ\".\n    *   \"No\" -> \"नहीं\".\n    *   \"About 650 EUR\" -> \"लगभग 650 EUR\".\n\n    *   Wait, \"Colors\" -> \"रंग\". Values \"Black, White, Blue\" -> Keep as is.\n    *   \"Models\" -> \"मॉडल\". Values \"PMS110\" -> Keep as is.\n    *   \"Price\" -> \"मूल्य\". Values \"About 650 EUR\" -> \"लगभग 650 EUR\".\n\n    *   Wait, \"Body\" -> \"बॉडी\".\n    *   \"Dimensions\" -> \"माप\".\n    *   \"Weight\" -> \"वजन\".\n    *   \"Build\" -> \"निर्माण\".\n    *   \"SIM\" -> \"सिम\".\n\n    *   Wait, \"Display\" -> \"डिस्प्ले\".\n    *   \"Protection\" -> \"रक्षा\".\n\n    *   Wait, \"Platform\" -> \"प्लेटफॉर्म\".\n    *   \"OS\" -> \"ऑपरेटिंग सिस्टम\".\n\n    *   Wait, \"Memory\" -> \"मैमरी\".\n    *   \"Card slot\" -> \"कार्ड स्लॉट\".\n    *   \"Internal\" -> \"आंतरिक\".\n\n    *   Wait, \"Main Camera\" -> \"मुख्य कैमरा\".\n    *   \"Dual\" -> \"डबल\".\n\n    *   Wait, \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    *   \"Single\" -> \"सिंगल\".\n\n    *   Wait, \"Sound\" -> \"ध्वनि\".\n    *   \"Loudspeaker\" -> \"लौडस्पीकर\".\n    *   \"3.5mm jack\" -> \"3.5mm जैक\".\n\n    *   Wait, \"Comms\" -> \"संचार\".\n    *   \"WLAN\" -> \"WLAN\".\n    *   \"Bluetooth\" -> \"ब्लूटूथ\".\n    *   \"Positioning\" -> \"स्थिति निर्धारण\".\n    *   \"NFC\" -> \"NFC\".\n    *   \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\".\n    *   \"Radio\" -> \"रेडियो\".\n    *   \"USB\" -> \"USB\".\n\n    *   Wait, \"Features\" -> \"विशेषताएं\".\n    *   \"Sensors\" -> \"सेंसर्स\".\n\n    *   Wait, \"Battery\" -> \"बैटरी\".\n    *   \"Type\" -> \"प्रकार\".\n    *   \"Charging\" -> \"चार्जिंग\".\n\n    *   Wait, \"Misc\" -> \"अन्य\".\n\n    *   Okay, proceeding to generate JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 9932,
+    "prompt_tokens": 1507,
+    "total_tokens": 11439,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 290.08
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

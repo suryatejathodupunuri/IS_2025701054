@@ -1,0 +1,256 @@
+{
+  "Mobile Name": "Huawei Pura 90s Pro Max",
+  "Release Date": "2026-08-01",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 71, 77, 78, 79, 80, 81, 83, 84 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, July 14",
+    "Status": "Available. Released 2026, August 01"
+  },
+  "Body": {
+    "Dimensions": "164 x 77.1 x 8.1 mm (6.46 x 3.04 x 0.32 in)",
+    "Weight": "230.5 g (8.15 oz)",
+    "Build": "Glass front, aluminum frame, glass back",
+    "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+    "Type": "LTPO OLED, 1B colors, 120Hz, PWM, HDR",
+    "Size": "6.9 inches, 114.6 cm 2 (~90.7% screen-to-body ratio)",
+    "Resolution": "1308 x 2880 pixels (~460 ppi density)",
+    "Protection": "Kunlun Glass"
+  },
+  "Platform": {
+    "OS": "Android 16, EMUI 16",
+    "Chipset": "Kirin 9030S (5 nm)",
+    "CPU": "Octa-core (1x2.7 GHz Taishan Big & 3x2.15 GHz Taishan Mid & 4x1.62 GHz Taishan Little)",
+    "GPU": "Maleoon 935F"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, LOFIC, PDAF, OIS (CIPA 7.0) 200 MP, f/2.6, 89mm (telephoto), 1/1.28\", 0.61µm, PDAF (15cm - ∞), OIS, 4x optical zoom 40 MP, f/2.2, 13mm (ultrawide), PDAF",
+    "Features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+    "Video": "4K@30fps, 1080p@30fps, HDR, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+    "Single": "13 MP, f/2.0, 21mm (ultrawide), PDAF",
+    "Features": "HDR, panorama",
+    "Video": "4K@30fps, 1080p@30fps, HDR, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+    "Bluetooth": "6.0, A2DP, LE, L2HC",
+    "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+    "Type": "6000 mAh (International) or 5500 mAh (Europe)",
+    "Charging": "100W wired 80W wireless 18W reverse wired Reverse wireless"
+  },
+  "Misc": {
+    "Colors": "Blush Gold, Orange Ocean, Blaze Purple, Graphite Black",
+    "Models": "SCA-LX9",
+    "Price": "About 1150 EUR"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 1293328 (v11) GeekBench: 4522 (v6) 3DMark: 1606 (Wild Life Extreme)",
+    "Display": "1192 nits max brightness (measured)",
+    "Loudspeaker": "-25.0 LUFS (Very good)",
+    "Battery": "Active use score 13:03h"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, July 14 Status Available. Released 2026, August 01 Body Dimensions 164 x 77.1 x 8.1 mm (6.46 x 3.04 x 0.32 in) Weight 230.5 g (8.15 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69 dust tight and water resistant (high",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 71,",
+        "below": "Body Dimensions 164 x 77.1 x 8.1 mm (6.46 x 3.04 x 0.32 in) Weight 230.5 g (8.15 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) Display Type LTPO OL",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 6, 7, 8, 9, 12, 13, 17, 18, 19, 20, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 12, 20, 26, 28, 38, 40, 41, 48, 66, 71,",
+        "below": "Display Type LTPO OLED, 1B colors, 120Hz, PWM, HDR Size 6.9 inches, 114.6 cm 2 (~90.7% screen-to-body ratio) Resolution 1308 x 2880 pixels (~460 ppi density) Protection Kunlun Glass Anti-reflective coating Platform OS Android 16, EMUI 16 Chipset Kirin 9030S (5 nm) CPU Octa-core (1x2.7 GHz Taishan Bi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, July 14 Status Available. Released 2026, August 01 Body Dimensions 164 x 77.1 x 8.1 mm (6.46 x 3.04 x 0.32 in) Weight 230.5 g (8.15 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69 dust tight and water resistant (high",
+        "below": "Platform OS Android 16, EMUI 16 Chipset Kirin 9030S (5 nm) CPU Octa-core (1x2.7 GHz Taishan Big & 3x2.15 GHz Taishan Mid & 4x1.62 GHz Taishan Little) GPU Maleoon 935F Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 50 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, LOFIC,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 164 x 77.1 x 8.1 mm (6.46 x 3.04 x 0.32 in) Weight 230.5 g (8.15 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM + eSIM (max 2 at a time) IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) Display Type LTPO OL",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 50 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, LOFIC, PDAF, OIS (CIPA 7.0) 200 MP, f/2.6, 89mm (telephoto), 1/1.28\", 0.61µm, PDAF (15cm - ∞), OIS, 4x optical zoom 40 MP, f/2.2, 13mm (ultrawide), PDAF Features Laser AF, c",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1B colors, 120Hz, PWM, HDR Size 6.9 inches, 114.6 cm 2 (~90.7% screen-to-body ratio) Resolution 1308 x 2880 pixels (~460 ppi density) Protection Kunlun Glass Anti-reflective coating Platform OS Android 16, EMUI 16 Chipset Kirin 9030S (5 nm) CPU Octa-core (1x2.7 GHz Taishan Bi",
+        "below": "Main Camera Triple 50 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, LOFIC, PDAF, OIS (CIPA 7.0) 200 MP, f/2.6, 89mm (telephoto), 1/1.28\", 0.61µm, PDAF (15cm - ∞), OIS, 4x optical zoom 40 MP, f/2.2, 13mm (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K@30fp",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1B colors, 120Hz, PWM, HDR Size 6.9 inches, 114.6 cm 2 (~90.7% screen-to-body ratio) Resolution 1308 x 2880 pixels (~460 ppi density) Protection Kunlun Glass Anti-reflective coating Platform OS Android 16, EMUI 16 Chipset Kirin 9030S (5 nm) CPU Octa-core (1x2.7 GHz Taishan Bi",
+        "below": "Selfie camera Single 13 MP, f/2.0, 21mm (ultrawide), PDAF Features HDR, panorama Video 4K@30fps, 1080p@30fps, HDR, gyro-EIS Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1),",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, LOFIC, PDAF, OIS (CIPA 7.0) 200 MP, f/2.6, 89mm (telephoto), 1/1.28\", 0.61µm, PDAF (15cm - ∞), OIS, 4x optical zoom 40 MP, f/2.2, 13mm (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K@30fp",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C Features",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, LOFIC, PDAF, OIS (CIPA 7.0) 200 MP, f/2.6, 89mm (telephoto), 1/1.28\", 0.61µm, PDAF (15cm - ∞), OIS, 4x optical zoom 40 MP, f/2.2, 13mm (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K@30fp",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer, gyro, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.6-4.0, 24mm (wide), 1/1.28\", 1.22µm, LOFIC, PDAF, OIS (CIPA 7.0) 200 MP, f/2.6, 89mm (telephoto), 1/1.28\", 0.61µm, PDAF (15cm - ∞), OIS, 4x optical zoom 40 MP, f/2.2, 13mm (ultrawide), PDAF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K@30fp",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer Battery Type 6000 mAh (International) or 5500 mAh (Europe) Charging 100W wired 80W wireless 18W reverse wired Reverse wireless Misc Colors Blush Gold, Orange Ocean, Blaze Purple, Graphite Black Models SCA",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 13 MP, f/2.0, 21mm (ultrawide), PDAF Features HDR, panorama Video 4K@30fps, 1080p@30fps, HDR, gyro-EIS Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1),",
+        "below": "Battery Type 6000 mAh (International) or 5500 mAh (Europe) Charging 100W wired 80W wireless 18W reverse wired Reverse wireless Misc Colors Blush Gold, Orange Ocean, Blaze Purple, Graphite Black Models SCA-LX9 Price About 1150 EUR Our Tests Performance AnTuTu: 1293328 (v11) GeekBench: 4522 (v6) 3DMar",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer, gyro, ",
+        "below": "Misc Colors Blush Gold, Orange Ocean, Blaze Purple, Graphite Black Models SCA-LX9 Price About 1150 EUR Our Tests Performance AnTuTu: 1293328 (v11) GeekBench: 4522 (v6) 3DMark: 1606 (Wild Life Extreme) Display 1192 nits max brightness (measured) Loudspeaker -25.0 LUFS (Very good) Battery Active use s",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer, gyro, ",
+        "below": "Our Tests Performance AnTuTu: 1293328 (v11) GeekBench: 4522 (v6) 3DMark: 1606 (Wild Life Extreme) Display 1192 nits max brightness (measured) Loudspeaker -25.0 LUFS (Very good) Battery Active use score 13:03h Disclaimer. We can not guarantee that the information on this page is 100% correct. Read mo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer Battery Type 6000 mAh (International) or 5500 mAh (Europe) Charging 100W wired 80W wireless 18W reverse wired Reverse wireless Misc Colors Blush Gold, Orange Ocean, Blaze Purple, Graphite Black Models SCA",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "178a425630e1",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_pura_90s_pro_max_5g-14794.php",
+      "retrieved_at": "2026-12-10T16:21:33+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 01"
+    },
+    "release_year": 2026,
+    "family_group": "huawei pura 90s",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

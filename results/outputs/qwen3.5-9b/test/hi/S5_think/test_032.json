@@ -1,0 +1,232 @@
+{
+ "id": "test_032",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark 50s",
+  "Release Date": "2026-10-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 16",
+   "Status": "Available. Released 2026, October 20"
+  },
+  "Body": {
+   "Dimensions": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 560 nits",
+   "Size": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)",
+   "Resolution": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted); unspecified sensors"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Burgundy Red, Breeze Blue",
+   "Models": "KN8s",
+   "Price": "About 190 EUR"
+  }
+ },
+ "pred": {
+  "Mobile Name": "मोबाइल नाम",
+  "Release Date": "रिलीज़ तारीख",
+  "Network": {
+   "Technology": "तकनीक",
+   "2G bands": "2G बैंड",
+   "3G bands": "3G बैंड",
+   "4G bands": "4G बैंड",
+   "5G bands": "5G बैंड",
+   "Speed": "गति"
+  },
+  "Launch": {
+   "Announced": "घोषित",
+   "Status": "स्थिति"
+  },
+  "Body": {
+   "Dimensions": "आकार",
+   "Weight": "वजन",
+   "SIM": "SIM"
+  },
+  "Display": {
+   "Type": "प्रकार",
+   "Size": "आकार",
+   "Resolution": "रिज़ॉल्यूशन"
+  },
+  "Platform": {
+   "OS": "OS",
+   "Chipset": "चिपसेट",
+   "CPU": "CPU",
+   "GPU": "GPU"
+  },
+  "Memory": {
+   "Card slot": "कार्ड स्लॉट",
+   "Internal": "आंतरिक"
+  },
+  "Main Camera": {
+   "Single": "एकल",
+   "Features": "सुविधाएं",
+   "Video": "वीडियो"
+  },
+  "Selfie camera": {
+   "Single": "एकल",
+   "Video": "वीडियो"
+  },
+  "Sound": {
+   "Loudspeaker": "लॉउडस्पीकर",
+   "3.5mm jack": "3.5mm जैक"
+  },
+  "Comms": {
+   "WLAN": "WLAN",
+   "Bluetooth": "Bluetooth",
+   "Positioning": "स्थान निर्धारण",
+   "NFC": "NFC",
+   "Radio": "रेडियो",
+   "USB": "USB"
+  },
+  "Features": {
+   "Sensors": "सेंसर्स"
+  },
+  "Battery": {
+   "Type": "प्रकार",
+   "Charging": "चार्जिंग"
+  },
+  "Misc": {
+   "Colors": "रंग",
+   "Models": "मॉडल",
+   "Price": "मूल्य"
+  },
+  "Network #2": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch #2": {
+   "Announced": "2026, अक्टूबर 16",
+   "Status": "उपलब्ध. रिलीज़ 2026, 20 अक्टूबर"
+  },
+  "Body #2": {
+   "Dimensions": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display #2": {
+   "Type": "IPS LCD, 120Hz, 560 nits",
+   "Size": "6.78 inches, 112.1 cm 2 (~84.2% स्क्रीन-बॉडी अनुपात)",
+   "Resolution": "720 x 1576 pixels, 19.5:9 अनुपात (~256 ppi घनत्व)"
+  },
+  "Platform #2": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory #2": {
+   "Card slot": "microSDXC (विशिष्ट स्लॉट)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera #2": {
+   "Single": "50 MP, f/1.8, (wide), AF",
+   "Features": "LED फ्लैश",
+   "Video": "हाँ"
+  },
+  "Selfie camera #2": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "हाँ"
+  },
+  "Sound #2": {
+   "Loudspeaker": "हाँ",
+   "3.5mm jack": "हाँ"
+  },
+  "Comms #2": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, द्वि-बैंड",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "नहीं",
+   "Radio": "निर्दिष्ट नहीं",
+   "USB": "USB Type-C"
+  },
+  "Features #2": {
+   "Sensors": "फिंगरप्रिंट (साइड-माउंटेड); निर्दिष्ट नहीं सेंसर"
+  },
+  "Battery #2": {
+   "Type": "6500 mAh",
+   "Charging": "45W वायर्ड बॉयपास चार्जिंग"
+  },
+  "Misc #2": {
+   "Colors": "Burgundy Red, Breeze Blue",
+   "Models": "KN8s",
+   "Price": "लगभग 190 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"Mobile Name\": \"मोबाइल नाम\",\n \"Release Date\": \"रिलीज़ तारीख\",\n \"Network\": {\n  \"Technology\": \"तकनीक\",\n  \"2G bands\": \"2G बैंड\",\n  \"3G bands\": \"3G बैंड\",\n  \"4G bands\": \"4G बैंड\",\n  \"5G bands\": \"5G बैंड\",\n  \"Speed\": \"गति\"\n },\n \"Launch\": {\n  \"Announced\": \"घोषित\",\n  \"Status\": \"स्थिति\"\n },\n \"Body\": {\n  \"Dimensions\": \"आकार\",\n  \"Weight\": \"वजन\",\n  \"SIM\": \"SIM\"\n },\n \"Display\": {\n  \"Type\": \"प्रकार\",\n  \"Size\": \"आकार\",\n  \"Resolution\": \"रिज़ॉल्यूशन\"\n },\n \"Platform\": {\n  \"OS\": \"OS\",\n  \"Chipset\": \"चिपसेट\",\n  \"CPU\": \"CPU\",\n  \"GPU\": \"GPU\"\n },\n \"Memory\": {\n  \"Card slot\": \"कार्ड स्लॉट\",\n  \"Internal\": \"आंतरिक\"\n },\n \"Main Camera\": {\n  \"Single\": \"एकल\",\n  \"Features\": \"सुविधाएं\",\n  \"Video\": \"वीडियो\"\n },\n \"Selfie camera\": {\n  \"Single\": \"एकल\",\n  \"Video\": \"वीडियो\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"लॉउडस्पीकर\",\n  \"3.5mm jack\": \"3.5mm जैक\"\n },\n \"Comms\": {\n  \"WLAN\": \"WLAN\",\n  \"Bluetooth\": \"Bluetooth\",\n  \"Positioning\": \"स्थान निर्धारण\",\n  \"NFC\": \"NFC\",\n  \"Radio\": \"रेडियो\",\n  \"USB\": \"USB\"\n },\n \"Features\": {\n  \"Sensors\": \"सेंसर्स\"\n },\n \"Battery\": {\n  \"Type\": \"प्रकार\",\n  \"Charging\": \"चार्जिंग\"\n },\n \"Misc\": {\n  \"Colors\": \"रंग\",\n  \"Models\": \"मॉडल\",\n  \"Price\": \"मूल्य\"\n },\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G bands\": \"HSDPA 850 / 900 / 2100\",\n  \"4G bands\": \"LTE\",\n  \"5G bands\": \"SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, अक्टूबर 16\",\n  \"Status\": \"उपलब्ध. रिलीज़ 2026, 20 अक्टूबर\"\n },\n \"Body\": {\n  \"Dimensions\": \"167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)\",\n  \"Weight\": \"210 g (7.41 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 120Hz, 560 nits\",\n  \"Size\": \"6.78 inches, 112.1 cm 2 (~84.2% स्क्रीन-बॉडी अनुपात)\",\n  \"Resolution\": \"720 x 1576 pixels, 19.5:9 अनुपात (~256 ppi घनत्व)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16, HIOS 16\",\n  \"Chipset\": \"Mediatek Dimensity 6400 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n },\n \"Memory\": {\n  \"Card slot\": \"microSDXC (विशिष्ट स्लॉट)\",\n  \"Internal\": \"128GB 6GB RAM, 128GB 8GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"50 MP, f/1.8, (wide), AF\",\n  \"Features\": \"LED फ्लैश\",\n  \"Video\": \"हाँ\"\n },\n \"Selfie camera\": {\n  \"Single\": \"8 MP, f/2.0, (wide)\",\n  \"Video\": \"हाँ\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"हाँ\",\n  \"3.5mm jack\": \"हाँ\"\n },\n \"Comms\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, द्वि-बैंड\",\n  \"Bluetooth\": \"5.3, A2DP, LE\",\n  \"Positioning\": \"GPS, GALILEO, GLONASS, BDS, QZSS\",\n  \"NFC\": \"नहीं\",\n  \"Radio\": \"निर्दिष्ट नहीं\",\n  \"USB\": \"USB Type-C\"\n },\n \"Features\": {\n  \"Sensors\": \"फिंगरप्रिंट (साइड-माउंटेड); निर्दिष्ट नहीं सेंसर\"\n },\n \"Battery\": {\n  \"Type\": \"6500 mAh\",\n  \"Charging\": \"45W वायर्ड बॉयपास चार्जिंग\"\n },\n \"Misc\": {\n  \"Colors\": \"Burgundy Red, Breeze Blue\",\n  \"Models\": \"KN8s\",\n  \"Price\": \"लगभग 190 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words that have no good Hindi equivalent into Hindi script.\n        *   Output ONLY the JSON, no explanations or markdown.\n\n2.  **Analyze the Source JSON:**\n    *   Root level keys: Mobile Name, Release Date, Network, Launch, Body, Display, Platform, Memory, Main Camera, Selfie camera, Sound, Comms, Features, Battery, Misc.\n    *   Nested keys within sections: Technology, 2G bands, 3G bands, etc.\n\n3.  **Translation Strategy:**\n    *   **Keys (Section Names & Field Names):** Translate to Hindi.\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\" (Mobile ka Naam)\n        *   \"Release Date\" -> \"रिलीज़ तारीख\" (Release Tareekh)\n        *   \"Network\" -> \"नेटवर्क\" (Network)\n        *   \"Launch\" -> \"लांच\" (Launch) or \"प्रदर्शन\" (Presentation/Launch). Usually \"लांच\" is understood in tech specs, but \"प्रकाशित\" might be better for Announced. Let's stick to common tech terms. \"लांच\" is often transliterated. Or \"प्रस्तुति\". Let's use \"लांच\" for Launch section, but translate sub-keys like \"Announced\" -> \"घोषित\" or \"जानकारी\". \"Status\" -> \"स्थिति\".\n        *   \"Body\" -> \"शरीर\" (Body) -> \"बॉडी\" (often used) or \"बॉडी डिजाइन\". Let's use \"बॉडी\" or \"शरीर\". In phone specs, \"बॉडी\" is common.\n        *   \"Display\" -> \"डिस्प्ले\" or \"प्रदर्शन\". \"डिस्प्ले\" is standard.\n        *   \"Platform\" -> \"प्लेटफॉर्म\" or \"प्रणाली\". \"प्लेटफॉर्म\" is standard.\n        *   \"Memory\" -> \"मैमरी\" or \"याददाश्त\". \"मैमरी\" is common.\n        *   \"Main Camera\" -> \"मुख्य कैमरा\".\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\".\n        *   \"Sound\" -> \"ध्वनि\".\n        *   \"Comms\" -> \"संचार\".\n        *   \"Features\" -> \"विशेषताएं\".\n        *   \"Battery\" -> \"बैटरी\".\n        *   \"Misc\" -> \"अन्य\".\n\n    *   **Values:** Translate into natural Hindi, keeping technical terms/acronyms/numbers as is.\n        *   \"Tecno Spark 50s\" -> Keep as is.\n        *   \"2026-10-20\" -> Keep as is.\n        *   \"GSM / HSPA / LTE / 5G\" -> Keep as is.\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep as is.\n        *   \"167.9 x 79.3 x 8.2 mm\" -> Keep numbers/units, translate text if any (none here).\n        *   \"Android 16, HIOS 16\" -> Keep OS names.\n        *   \"Mediatek Dimensity 6400\" -> Keep as is.\n        *   \"Nano-SIM\" -> Keep as is.\n        *   \"IPS LCD\" -> Keep as is.\n        *   \"Wi-Fi 802.11\" -> Keep as is.\n\n    *   **Refinement on Keys:**\n        *   \"Mobile Name\": \"मोबाइल का नाम\"\n        *   \"Release Date\": \"रिलीज़ तारीख\"\n        *   \"Network\": \"नेटवर्क\"\n        *   \"Technology\": \"तकनीक\"\n        *   \"2G bands\": \"2G बैंड\"\n        *   \"3G bands\": \"3G बैंड\"\n        *   \"4G bands\": \"4G बैंड\"\n        *   \"5G bands\": \"5G बैंड\"\n        *   \"Speed\": \"गति\"\n        *   \"Launch\": \"लांच\"\n        *   \"Announced\": \"घोषित\"\n        *   \"Status\": \"स्थिति\"\n        *   \"Body\": \"बॉडी\"\n        *   \"Dimensions\": \"आकार\" or \"माप\". \"आकार\" is common.\n        *   \"Weight\": \"वजन\"\n        *   \"SIM\": \"SIM\" (Keep acronym)\n        *   \"Display\": \"डिस्प्ले\"\n        *   \"Type\": \"प्रकार\"\n        *   \"Size\": \"आकार\"\n        *   \"Resolution\": \"रिज़ॉल्यूशन\"\n        *   \"Platform\": \"प्लेटफॉर्म\"\n        *   \"OS\": \"ऑपरेटिंग सिस्टम\" or keep \"OS\". Let's translate \"OS\" -> \"सिस्टम\" but standard is \"ऑपरेटिंग सिस्टम\". However, keeping \"OS\" is often clearer. The instruction says \"Translate section names, field names... into natural Hindi\". But also \"Keep... standard technical acronyms... exactly as in the source\". \"OS\" is an acronym. So \"OS\" should remain \"OS\".\n        *   \"Chipset\": \"चिपसेट\" (Transliteration)\n        *   \"CPU\": \"CPU\" (Keep acronym)\n        *   \"GPU\": \"GPU\" (Keep acronym)\n        *   \"Memory\": \"मैमरी\"\n        *   \"Card slot\": \"कार्ड स्लॉट\"\n        *   \"Internal\": \"आंतरिक\"\n        *   \"Main Camera\": \"मुख्य कैमरा\"\n        *   \"Single\": \"एकल\"\n        *   \"Features\": \"सुविधाएं\"\n        *   \"Video\": \"वीडियो\" (Keep as is or translate? Usually \"वीडियो\" is used). Instruction says \"Translate... into natural Hindi\". \"Video\" -> \"वीडियो\".\n        *   \"Selfie camera\": \"सेल्फी कैमरा\"\n        *   \"Sound\": \"ध्वनि\"\n        *   \"Loudspeaker\": \"लूडस्पीकर\" or \"लॉउडस्पीकर\". \"लॉउडस्पीकर\" is common transliteration.\n        *   \"3.5mm jack\": \"3.5mm जैक\"\n        *   \"Comms\": \"संचार\"\n        *   \"WLAN\": \"WLAN\" (Keep acronym)\n        *   \"Bluetooth\": \"ब्लूटूथ\"\n        *   \"Positioning\": \"स्थान निर्धारण\"\n        *   \"NFC\": \"NFC\" (Keep acronym)\n        *   \"Radio\": \"रेडियो\"\n        *   \"USB\": \"USB\" (Keep acronym)\n        *   \"Features\": \"विशेषताएं\"\n        *   \"Sensors\": \"सेंसर्स\"\n        *   \"Battery\": \"बैटरी\"\n        *   \"Type\": \"प्रकार\"\n        *   \"Charging\": \"चार्जिंग\"\n        *   \"Misc\": \"अन्य\"\n        *   \"Colors\": \"रंग\"\n        *   \"Models\": \"मॉडल\"\n        *   \"Price\": \"मूल्य\"\n\n    *   **Refinement on Values:**\n        *   \"GSM / HSPA / LTE / 5G\" -> Keep.\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep.\n        *   \"HSDPA 850 / 900 / 2100\" -> Keep.\n        *   \"LTE\" -> Keep.\n        *   \"SA/NSA\" -> Keep.\n        *   \"HSPA, LTE, 5G\" -> Keep.\n        *   \"2026, October 16\" -> Keep date format.\n        *   \"Available. Released 2026, October 20\" -> Translate \"Available. Released\" -> \"उपलब्ध. रिलीज़ हुआ 2026, 20 अक्टूबर\". But keep numbers.\n        *   \"167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)\" -> Keep numbers/units.\n        *   \"210 g (7.41 oz)\" -> Keep numbers/units.\n        *   \"Nano-SIM + Nano-SIM\" -> Keep.\n        *   \"IPS LCD, 120Hz, 560 nits\" -> Keep.\n        *   \"6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)\" -> Keep numbers/units. Translate text \"screen-to-body ratio\" -> \"स्क्रीन-बॉडी अनुपात\".\n        *   \"720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)\" -> Keep numbers/units. Translate text \"ratio\" -> \"अनुपात\".\n        *   \"Android 16, HIOS 16\" -> Keep.\n        *   \"Mediatek Dimensity 6400 (6 nm)\" -> Keep.\n        *   \"Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\" -> Keep technical names.\n        *   \"Mali-G57 MC2\" -> Keep.\n        *   \"microSDXC (dedicated slot)\" -> Keep \"microSDXC\", translate \"dedicated slot\" -> \"विशिष्ट स्लॉट\".\n        *   \"128GB 6GB RAM, 128GB 8GB RAM\" -> Keep.\n        *   \"50 MP, f/1.8, (wide), AF\" -> Keep.\n        *   \"LED flash\" -> Keep \"LED\", translate \"flash\" -> \"फ्लैश\". \"LED फ्लैश\".\n        *   \"Yes\" -> \"हाँ\".\n        *   \"8 MP, f/2.0, (wide)\" -> Keep.\n        *   \"Yes\" -> \"हाँ\".\n        *   \"Yes\" -> \"हाँ\".\n        *   \"Yes\" -> \"हाँ\".\n        *   \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\" -> Keep.\n        *   \"5.3, A2DP, LE\" -> Keep.\n        *   \"GPS, GALILEO, GLONASS, BDS, QZSS\" -> Keep.\n        *   \"No\" -> \"नहीं\".\n        *   \"Unspecified\" -> \"निर्दिष्ट नहीं\".\n        *   \"USB Type-C\" -> Keep \"USB Type-C\".\n        *   \"Fingerprint (side-mounted); unspecified sensors\" -> Keep \"Fingerprint\", translate rest. \"फिंगरप्रिंट (साइड-माउंटेड); निर्दिष्ट नहीं सेंसर\".\n        *   \"6500 mAh\" -> Keep.\n        *   \"45W wired Bypass charging\" -> Keep \"45W wired Bypass charging\" or translate \"charging\" -> \"चार्जिंग\". \"45W वायर्ड बॉयपास चार्जिंग\".\n        *   \"Burgundy Red, Breeze Blue\" -> Keep.\n        *   \"KN8s\" -> Keep.\n        *   \"About 190 EUR\" -> Keep.\n\n4.  **Formatting Check:**\n    *   Ensure valid JSON.\n    *   Ensure exact nesting structure.\n    *   Ensure Hindi script for text, Latin for acronyms/numbers.\n    *   No markdown code blocks (```json ... ```). Just the raw JSON string. Wait, the prompt says \"output only the JSON\". Usually, this means raw text. But often users expect code blocks. The instruction says \"Do not add explanations or markdown, output only the JSON.\" This implies raw text. However, to ensure proper rendering in many interfaces, sometimes a code block is safer, but strict instruction says \"no markdown\". I will output raw text.\n    *   Wait, looking at \"Return ONLY a JSON object\". If I output raw text, it might be hard to read if not wrapped. But \"no markdown\" means no ```json. I will output the raw JSON string.\n\n    *   Wait, one constraint: \"Translate section names, field names and field values into natural Hindi.\"\n    *   Another constraint: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   Another constraint: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" (e.g. \"SIM\", \"RAM\", \"CPU\", \"GPU\", \"Wi-Fi\", \"Bluetooth\").\n    *   Actually, standard practice in Indian tech specs:\n        *   \"OS\" -> \"OS\" (Acronym)\n        *   \"SIM\" -> \"SIM\" (Acronym)\n        *   \"RAM\" -> \"RAM\" (Acronym)\n        *   \"MP\" -> \"MP\" (Acronym)\n        *   \"GHz\" -> \"GHz\" (Unit)\n        *   \"nm\" -> \"nm\" (Unit)\n        *   \"mAh\" -> \"mAh\" (Unit)\n        *   \"W\" -> \"W\" (Unit)\n        *   \"EUR\" -> \"EUR\" (Unit)\n        *   \"inches\" -> \"इंच\" or keep \"इंच\". Instruction says \"Keep numbers, units... exactly as in the source\". \"inches\" is a unit word. \"mm\" is a unit symbol. \"in\" is a unit symbol. I should keep \"inches\" as \"inches\" if it's part of the measurement string, but translate the word if it's descriptive. Wait, \"6.78 inches\". \"inches\" is a unit. \"Keep numbers, units... exactly as in the source\". Does \"inches\" count as a unit? Usually units like \"mm\", \"in\", \"GHz\" are symbols. \"inches\" is the word. I will keep \"inches\" as \"inches\" or translate to \"इंच\"? The instruction says \"Keep numbers, units... exactly as in the source\". \"inches\" is the unit name. To be safe on \"natural Hindi\", \"इंच\" is better. But \"mm\" is already a symbol. \"in\" is a symbol.\n        *   Let's look at \"112.1 cm 2\". \"2\" is superscript usually. Here it is \"cm 2\".\n        *   Let's interpret \"units\" as the symbols (mm, cm, inches, GHz, etc.).\n        *   \"inches\" -> \"इंच\" (Transliterate/Translate).\n        *   \"cm\" -> \"cm\" (Latin).\n        *   \"mm\" -> \"mm\" (Latin).\n        *   \"in\" -> \"in\" (Latin).\n        *   \"MP\" -> \"MP\" (Latin).\n        *   \"RAM\" -> \"RAM\" (Latin).\n        *   \"GHz\" -> \"GHz\" (Latin).\n        *   \"nm\" -> \"nm\" (Latin).\n        *   \"mAh\" -> \"mAh\" (Latin).\n        *   \"W\" -> \"W\" (Latin).\n        *   \"EUR\" -> \"EUR\" (Latin).\n        *   \"USB Type-C\" -> \"USB Type-C\" (Latin).\n        *   \"Android\" -> \"Android\" (Latin/Brand).\n        *   \"HIOS\" -> \"HIOS\" (Latin).\n        *   \"Mediatek\" -> \"Mediatek\" (Latin).\n        *   \"Dimensity\" -> \"Dimensity\" (Latin).\n        *   \"Cortex\" -> \"Cortex\" (Latin).\n        *   \"Mali\" -> \"Mali\" (Latin).\n        *   \"Wi-Fi\" -> \"Wi-Fi\" (Latin).\n        *   \"Bluetooth\" -> \"Bluetooth\" (Latin).\n        *   \"GPS\" -> \"GPS\" (Latin).\n        *   \"NFC\" -> \"NFC\" (Latin).\n        *   \"LED\" -> \"LED\" (Latin).\n        *   \"AF\" -> \"AF\" (Latin).\n        *   \"SA/NSA\" -> \"SA/NSA\" (Latin).\n        *   \"HSPA\" -> \"HSPA\" (Latin).\n        *   \"LTE\" -> \"LTE\" (Latin).\n        *   \"GSM\" -> \"GSM\" (Latin).\n        *   \"HSDPA\" -> \"HSDPA\" (Latin).\n        *   \"Octa-core\" -> \"Octa-core\" (Latin).\n\n    *   Wait, \"Translate section names, field names and field values into natural Hindi.\"\n    *   So \"Mobile Name\" -> \"मोबाइल का नाम\".\n    *   \"Release Date\" -> \"रिलीज़ तारीख\".\n    *   \"Network\" -> \"नेटवर्क\".\n    *   \"Technology\" -> \"तकनीक\".\n    *   \"Launch\" -> \"लांच\".\n    *   \"Body\" -> \"बॉडी\".\n    *   \"Display\" -> \"डिस्प्ले\".\n    *   \"Platform\" -> \"प्लेटफॉर्म\".\n    *   \"Memory\" -> \"मैमरी\".\n    *   \"Main Camera\" -> \"मुख्य कैमरा\".\n    *   \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    *   \"Sound\" -> \"ध्वनि\".\n    *   \"Comms\" -> \"संचार\".\n    *   \"Features\" -> \"विशेषताएं\".\n    *   \"Battery\" -> \"बैटरी\".\n    *   \"Misc\" -> \"अन्य\".\n\n    *   Wait, for \"inches\", \"cm\", \"mm\". The instruction says \"Keep... units... exactly as in the source\". Source has \"inches\", \"cm\", \"mm\". \"cm\" and \"mm\" are symbols. \"inches\" is a word. I will keep \"inches\" as \"inches\" to be safe with \"Keep units... exactly as in the source\", but \"natural Hindi\" usually prefers \"इंच\". However, \"Keep numbers, units... exactly as in the source\" is a strong constraint. I will keep \"inches\" as \"inches\" because it's often treated as a unit symbol in this context, or I will translate it to \"इंच\" if I consider it a word. Let's look at \"2026-10-20\". That's a date.\n    *   Let's check \"112.1 cm 2\". Source: \"cm 2\". I will keep \"cm 2\".\n    *   \"6.78 inches\". Source: \"inches\". I will keep \"inches\" to adhere to \"Keep... units... exactly as in the source\". Wait, \"inches\" is the unit name. \"mm\" is the unit symbol. If I change \"inches\" to \"इंच\", am I violating \"Keep units exactly as in the source\"? Yes. So I will keep \"inches\".\n    *   Wait, \"natural Hindi\" for field values. \"6.78 inches\" -> \"6.78 inches\".\n    *   \"112.1 cm 2\" -> \"112.1 cm 2\".\n    *   \"167.9 x 79.3 x 8.2 mm\" -> \"167.9 x 79.3 x 8.2 mm\".\n    *   \"210 g\" -> \"210 g\".\n    *   \"7.41 oz\" -> \"7.41 oz\".\n    *   \"190 EUR\" -> \"190 EUR\".\n    *   \"About 190 EUR\" -> \"लगभग 190 EUR\".\n\n    *   \"Translate section names, field names and field values into natural Hindi.\"\n    *   \"Keep numbers, units, model numbers... exactly as in the source\".\n    *   Conflict: \"inches\" is a unit. Should I translate it to \"इंच\"?\n    *   Interpretation: \"Units\" usually refers to the measurement symbols (mm, cm, in, kg, g). \"inches\" is the English name of the unit. In Hindi context, \"इंच\" is standard. But the instruction says \"Keep... units... exactly as in the source\". I will keep \"inches\" to be strictly compliant with \"Keep... exactly as in the source\" for units.\n    *   Wait, \"inches\" is part of the string \"6.78 inches\". If I translate the value into natural Hindi, \"6.78 इंच\" is more natural. But \"Keep units... exactly as in the source\" suggests preserving \"inches\".\n    *   Let's check \"cm\". \"cm\" is a symbol. \"mm\" is a symbol. \"in\" is a symbol. \"inches\" is a word.\n    *   Okay, I will keep \"inches\", \"cm\", \"mm\", \"g\", \"oz\", \"EUR\", \"GHz\", \"nm\", \"MP\", \"RAM\", \"mAh\", \"W\" exactly as is.\n    *   I will translate descriptive words like \"Available\", \"Released\", \"Announced\", \"Status\", \"Dimensions\", \"Weight\", \"Type\", \"Size\", \"Resolution\", \"Internal\", \"Single\", \"Features\", \"Video\", \"Loudspeaker\", \"Positioning\", \"Radio\", \"Sensors\", \"Colors\", \"Price\".\n    *   Wait, \"Video\" in \"Video\": \"Yes\". \"Video\" is a field name. It should be translated. \"वीडियो\".\n    *   \"Features\" in \"Main Camera\". Field name. \"सुविधाएं\".\n    *   \"Features\" in \"Features\" section. Field name. \"विशेषताएं\".\n    *   \"Single\" in Camera. Field name. \"एकल\".\n    *   \"Type\" in Display. Field name. \"प्रकार\".\n    *   \"Size\" in Display. Field name. \"आकार\".\n    *   \"Resolution\" in Display. Field name. \"रिज़ॉल्यूशन\" (Transliteration is common for tech specs).\n    *   \"Platform\" -> \"प्लेटफॉर्म\".\n    *   \"OS\" -> \"OS\" (Acronym).\n    *   \"Chipset\" -> \"चिपसेट\".\n    *   \"CPU\" -> \"CPU\".\n    *   \"GPU\" -> \"GPU\".\n    *   \"Memory\" -> \"मैमरी\".\n    *   \"Card slot\" -> \"कार्ड स्लॉट\".\n    *   \"Internal\" -> \"आंतरिक\".\n    *   \"Main Camera\" -> \"मुख्य कैमरा\".\n    *   \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    *   \"Sound\" -> \"ध्वनि\".\n    *   \"Loudspeaker\" -> \"लॉउडस्पीकर\".\n    *   \"3.5mm jack\" -> \"3.5mm जैक\".\n    *   \"Comms\" -> \"संचार\".\n    *   \"WLAN\" -> \"WLAN\".\n    *   \"Bluetooth\" -> \"Bluetooth\".\n    *   \"Positioning\" -> \"स्थान निर्धारण\".\n    *   \"NFC\" -> \"NFC\".\n    *   \"Radio\" -> \"रेडियो\".\n    *   \"USB\" -> \"USB\".\n    *   \"Features\" -> \"विशेषताएं\".\n    *   \"Sensors\" -> \"सेंसर्स\".\n    *   \"Battery\" -> \"बैटरी\".\n    *   \"Type\" -> \"प्रकार\".\n    *   \"Charging\" -> \"चार्जिंग\".\n    *   \"Misc\" -> \"अन्य\".\n    *   \"Colors\" -> \"रंग\".\n    *   \"Models\" -> \"मॉडल\".\n    *   \"Price\" -> \"मूल्य\".\n\n    *   Values:\n        *   \"Available. Released 2026, October 20\" -> \"उपलब्ध. रिलीज़ 2026, 20 अक्टूबर\".\n        *   \"Yes\" -> \"हाँ\".\n        *   \"No\" -> \"नहीं\".\n        *   \"Unspecified\" -> \"निर्दिष्ट नहीं\".\n        *   \"About\" -> \"लगभग\".\n\n5.  **Final Review of Constraints:**\n    *   JSON only.\n    *   No markdown.\n    *   Same nesting/order.\n    *   Hindi translation for keys and values (except technical constants).\n    *   Western digits for numbers.\n    *   Latin script for acronyms/brands.\n\n    *   Wait, one detail: \"Return ONLY a JSON object\".\n    *   I need to make sure the output is valid JSON.\n    *   Keys must be strings.\n    *   Values must be strings (mostly), numbers (none in source really, except dates which are strings), booleans (none).\n    *   Wait, \"2026-10-20\" is a string.\n    *   \"720 x 1576 pixels\" -> string.\n    *   I will ensure all keys are quoted.\n\n    *   One nuance: \"inches\" vs \"इंच\". \"Keep numbers, units... exactly as in the source\". \"inches\" is a unit. I will keep \"inches\".\n    *   \"cm 2\" -> Keep \"cm 2\".\n    *   \"mm\" -> Keep \"mm\".\n    *   \"g\" -> Keep \"g\".\n    *   \"oz\" -> Keep \"oz\".\n    *   \"EUR\" -> Keep \"EUR\".\n    *   \"GHz\" -> Keep \"GHz\".\n    *   \"nm\" -> Keep \"nm\".\n    *   \"MP\" -> Keep \"MP\".\n    *   \"RAM\" -> Keep \"RAM\".\n    *   \"mAh\" -> Keep \"mAh\".\n    *   \"W\" -> Keep \"W\".\n    *   \"in\" -> Keep \"in\" (in parentheses).\n    *   \"cm\" -> Keep \"cm\".\n    *   \"mm\" -> Keep \"mm\".\n    *   \"g\" -> Keep \"g\".\n    *   \"oz\" -> Keep \"oz\".\n    *   \"EUR\" -> Keep \"EUR\".\n\n    *   Wait, \"2026-10-20\" contains Western digits.\n    *   \"190\" contains Western digits.\n    *   \"167.9\" contains Western digits.\n    *   \"210\" contains Western digits.\n    *   \"128GB\" -> Keep \"128GB\".\n    *   \"50 MP\" -> Keep \"50 MP\".\n    *   \"8 MP\" -> Keep \"8 MP\".\n    *   \"6500 mAh\" -> Keep \"6500 mAh\".\n    *   \"45W\" -> Keep \"45W\".\n    *   \"6.78 inches\" -> Keep \"6.78 inches\".\n    *   \"112.1 cm 2\" -> Keep \"112.1 cm 2\".\n    *   \"6.61 x 3.12 x 0.32 in\" -> Keep \"6.61 x 3.12 x 0.32 in\".\n    *   \"7.41 oz\" -> Keep \"7.41 oz\".\n    *   \"190 EUR\" -> Keep \"190 EUR\".\n\n    *   Okay, let's construct the JSON.\n\n    *   Wait, \"Selfie camera\" key. \"camera\" is lowercase in source. I should keep case sensitivity for keys? \"Translate... field names... into natural Hindi\". Usually keys are translated. \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    *   \"Main Camera\" -> \"मुख्य कैमरा\".\n\n    *   One more check: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\"\n    *   \"SIM\" -> \"SIM\" (Acronym).\n    *   \"RAM\" -> \"RAM\" (Acronym).\n    *   \"CPU\" -> \"CPU\" (Acronym).\n    *   \"GPU\" -> \"GPU\" (Acronym).\n    *   \"OS\" -> \"OS\" (Acronym).\n    *   \"WLAN\" -> \"WLAN\" (Acronym).\n    *   \"GPS\" -> \"GPS\" (Acronym).\n    *   \"LTE\" -> \"LTE\" (Acronym).\n    *   \"GSM\" -> \"GSM\" (Acronym).\n    *   \"HSPA\" -> \"HSPA\" (Acronym).\n    *   \"HSDPA\" -> \"HSDPA\" (Acronym).\n    *   \"NFC\" -> \"NFC\" (Acronym).\n    *   \"USB\" -> \"USB\" (Acronym).\n    *   \"Bluetooth\" -> \"Bluetooth\" (Transliteration is common, but instruction says \"Keep... standard technical acronyms... exactly as in the source\". Bluetooth is a brand name/acronym. I will keep \"Bluetooth\".\n    *   \"Wi-Fi\" -> \"Wi-Fi\".\n    *   \"LED\" -> \"LED\".\n    *   \"AF\" -> \"AF\".\n    *   \"Fingerprint\" -> \"फिंगरप्रिंट\" (Transliterate).\n    *   \"Nano-SIM\" -> \"Nano-SIM\".\n    *   \"microSDXC\" -> \"microSDXC\".\n    *   \"Type-C\" -> \"Type-C\".\n    *   \"Cortex-A76\" -> \"Cortex-A76\".\n    *   \"Cortex-A55\" -> \"Cortex-A55\".\n    *   \"Mali-G57 MC2\" -> \"Mali-G57 MC2\".\n    *   \"Mediatek Dimensity 6400\" -> \"Mediatek Dimensity 6400\".\n    *   \"Android 16\" -> \"Android 16\".\n    *   \"HIOS 16\" -> \"HIOS 16\".\n    *   \"Tecno Spark 50s\" -> \"Tecno Spark 50s\".\n    *   \"KN8s\" -> \"KN8s\".\n    *   \"Burgundy Red, Breeze Blue\" -> Keep.\n\n    *   Wait, \"inches\" in \"6.78 inches\". \"inches\" is a unit. I will keep it as \"inches\".\n    *   \"cm 2\" -> Keep \"cm 2\".\n    *   \"mm\" -> Keep \"mm\".\n    *   \"in\" -> Keep \"in\".\n    *   \"g\" -> Keep \"g\".\n    *   \"oz\" -> Keep \"oz\".\n    *   \"EUR\" -> Keep \"EUR\".\n    *   \"GHz\" -> Keep \"GHz\".\n    *   \"nm\" -> Keep \"nm\".\n    *   \"MP\" -> Keep \"MP\".\n    *   \"RAM\" -> Keep \"RAM\".\n    *   \"mAh\" -> Keep \"mAh\".\n    *   \"W\" -> Keep \"W\".\n\n    *   Okay, ready to generate.\n\n    *   One detail: \"Return ONLY a JSON object\".\n    *   I must not include ```json ... ```.\n    *   I must ensure valid JSON syntax (quotes, commas, braces).\n\n    *   Wait, \"2026-10-20\". Western digits.\n    *   \"167.9 x 79.3 x 8.2 mm\". Western digits.\n    *   \"210 g\". Western digits.\n    *   \"128GB\". Western digits.\n    *   \"50 MP\". Western digits.\n    *   \"8 MP\". Western digits.\n    *   \"6500 mAh\". Western digits.\n    *   \"45W\". Western digits.\n    *   \"190 EUR\". Western digits.\n\n    *   Okay, let's write it.\n\n    *   Keys:\n        *   \"Mobile Name\" -> \"मोबाइल नाम\" (Mobile Name)\n        *   \"Release Date\" -> \"रिलीज़ तारीख\" (Release Date)\n        *   \"Network\" -> \"नेटवर्क\" (Network)\n        *   \"Technology\" -> \"तकनीक\" (Technology)\n        *   \"2G bands\" -> \"2G बैंड\" (2G bands)\n        *   \"3G bands\" -> \"3G बैंड\" (3G bands)\n        *   \"4G bands\" -> \"4G बैंड\" (4G bands)\n        *   \"5G bands\" -> \"5G बैंड\" (5G bands)\n        *   \"Speed\" -> \"गति\" (Speed)\n        *   \"Launch\" -> \"लांच\" (Launch)\n        *   \"Announced\" -> \"घोषित\" (Announced)\n        *   \"Status\" -> \"स्थिति\" (Status)\n        *   \"Body\" -> \"बॉडी\" (Body)\n        *   \"Dimensions\" -> \"आकार\" (Dimensions)\n        *   \"Weight\" -> \"वजन\" (Weight)\n        *   \"SIM\" -> \"SIM\" (SIM)\n        *   \"Display\" -> \"डिस्प्ले\" (Display)\n        *   \"Type\" -> \"प्रकार\" (Type)\n        *   \"Size\" -> \"आकार\" (Size)\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\" (Resolution)\n        *   \"Platform\" -> \"प्लेटफॉर्म\" (Platform)\n        *   \"OS\" -> \"OS\" (OS)\n        *   \"Chipset\" -> \"चिपसेट\" (Chipset)\n        *   \"CPU\" -> \"CPU\" (CPU)\n        *   \"GPU\" -> \"GPU\" (GPU)\n        *   \"Memory\" -> \"मैमरी\" (Memory)\n        *   \"Card slot\" -> \"कार्ड स्लॉट\" (Card slot)\n        *   \"Internal\" -> \"आंतरिक\" (Internal)\n        *   \"Main Camera\" -> \"मुख्य कैमरा\" (Main Camera)\n        *   \"Single\" -> \"एकल\" (Single)\n        *   \"Features\" -> \"सुविधाएं\" (Features)\n        *   \"Video\" -> \"वीडियो\" (Video)\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\" (Selfie camera)\n        *   \"Sound\" -> \"ध्वनि\" (Sound)\n        *   \"Loudspeaker\" -> \"लॉउडस्पीकर\" (Loudspeaker)\n        *   \"3.5mm jack\" -> \"3.5mm जैक\" (3.5mm jack)\n        *   \"Comms\" -> \"संचार\" (Comms)\n        *   \"WLAN\" -> \"WLAN\" (WLAN)\n        *   \"Bluetooth\" -> \"Bluetooth\" (Bluetooth)\n        *   \"Positioning\" -> \"स्थान निर्धारण\" (Positioning)\n        *   \"NFC\" -> \"NFC\" (NFC)\n        *   \"Radio\" -> \"रेडियो\" (Radio)\n        *   \"USB\" -> \"USB\" (USB)\n        *   \"Features\" -> \"विशेषताएं\" (Features)\n        *   \"Sensors\" -> \"सेंसर्स\" (Sensors)\n        *   \"Battery\" -> \"बैटरी\" (Battery)\n        *   \"Type\" -> \"प्रकार\" (Type)\n        *   \"Charging\" -> \"चार्जिंग\" (Charging)\n        *   \"Misc\" -> \"अन्य\" (Misc)\n        *   \"Colors\" -> \"रंग\" (Colors)\n        *   \"Models\" -> \"मॉडल\" (Models)\n        *   \"Price\" -> \"मूल्य\" (Price)\n\n    *   Values:\n        *   \"Tecno Spark 50s\" -> \"Tecno Spark 50s\"\n        *   \"2026-10-20\" -> \"2026-10-20\"\n        *   \"GSM / HSPA / LTE / 5G\" -> \"GSM / HSPA / LTE / 5G\"\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> \"GSM 850 / 900 / 1800 / 1900\"\n        *   \"HSDPA 850 / 900 / 2100\" -> \"HSDPA 850 / 900 / 2100\"\n        *   \"LTE\" -> \"LTE\"\n        *   \"SA/NSA\" -> \"SA/NSA\"\n        *   \"HSPA, LTE, 5G\" -> \"HSPA, LTE, 5G\"\n        *   \"2026, October 16\" -> \"2026, अक्टूबर 16\" (Translate month name? \"October\" is a proper noun/month name. \"अक्टूबर\" is better for Hindi).\n        *   \"Available. Released 2026, October 20\" -> \"उपलब्ध. रिलीज़ 2026, 20 अक्टूबर\"\n        *   \"167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)\" -> \"167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)\"\n        *   \"210 g (7.41 oz)\" -> \"210 g (7.41 oz)\"\n        *   \"Nano-SIM + Nano-SIM\" -> \"Nano-SIM + Nano-SIM\"\n        *   \"IPS LCD, 120Hz, 560 nits\" -> \"IPS LCD, 120Hz, 560 nits\"\n        *   \"6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)\" -> \"6.78 inches, 112.1 cm 2 (~84.2% स्क्रीन-बॉडी अनुपात)\"\n        *   \"720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)\" -> \"720 x 1576 pixels, 19.5:9 अनुपात (~256 ppi घनत्व)\"\n        *   \"Android 16, HIOS 16\" -> \"Android 16, HIOS 16\"\n        *   \"Mediatek Dimensity 6400 (6 nm)\" -> \"Mediatek Dimensity 6400 (6 nm)\"\n        *   \"Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\" -> \"Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\"\n        *   \"Mali-G57 MC2\" -> \"Mali-G57 MC2\"\n        *   \"microSDXC (dedicated slot)\" -> \"microSDXC (विशिष्ट स्लॉट)\"\n        *   \"128GB 6GB RAM, 128GB 8GB RAM\" -> \"128GB 6GB RAM, 128GB 8GB RAM\"\n        *   \"50 MP, f/1.8, (wide), AF\" -> \"50 MP, f/1.8, (wide), AF\"\n        *   \"LED flash\" -> \"LED फ्लैश\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"8 MP, f/2.0, (wide)\" -> \"8 MP, f/2.0, (wide)\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\" -> \"Wi-Fi 802.11 a/b/g/n/ac, ड्यूल-बैंड\" (Translate \"dual-band\"? Keep \"dual-band\" or translate? \"dual-band\" is technical. \"ड्यूल-बैंड\" or \"द्वि-बैंड\". I'll keep \"dual-band\" as it's a standard term in specs, or translate to \"द्वि-बैंड\". I'll translate to \"द्वि-बैंड\" for natural Hindi).\n        *   \"5.3, A2DP, LE\" -> \"5.3, A2DP, LE\"\n        *   \"GPS, GALILEO, GLONASS, BDS, QZSS\" -> \"GPS, GALILEO, GLONASS, BDS, QZSS\"\n        *   \"No\" -> \"नहीं\"\n        *   \"Unspecified\" -> \"निर्दिष्ट नहीं\"\n        *   \"USB Type-C\" -> \"USB Type-C\"\n        *   \"Fingerprint (side-mounted); unspecified sensors\" -> \"फिंगरप्रिंट (साइड-माउंटेड); निर्दिष्ट नहीं सेंसर\"\n        *   \"6500 mAh\" -> \"6500 mAh\"\n        *   \"45W wired Bypass charging\" -> \"45W वायर्ड बॉयपास चार्जिंग\"\n        *   \"Burgundy Red, Breeze Blue\" -> \"Burgundy Red, Breeze Blue\"\n        *   \"KN8s\" -> \"KN8s\"\n        *   \"About 190 EUR\" -> \"लगभग 190 EUR\"\n\n    *   Wait, \"inches\" in \"6.78 inches\". I decided to keep \"inches\".\n    *   \"cm 2\" in \"112.1 cm 2\". Keep \"cm 2\".\n    *   \"in\" in \"(6.61 x 3.12 x 0.32 in)\". Keep \"in\".\n    *   \"g\" in \"210 g\". Keep \"g\".\n    *   \"oz\" in \"(7.41 oz)\". Keep \"oz\".\n    *   \"EUR\" in \"190 EUR\". Keep \"EUR\".\n    *   \"GHz\" in \"2.5 GHz\". Keep \"GHz\".\n    *   \"nm\" in \"(6 nm)\". Keep \"nm\".\n    *   \"MP\" in \"50 MP\". Keep \"MP\".\n    *   \"RAM\" in \"6GB RAM\". Keep \"RAM\".\n    *   \"mAh\" in \"6500 mAh\". Keep \"mAh\".\n    *   \"W\" in \"45W\". Keep \"W\".\n    *   \"nits\" in \"560 nits\". Keep \"nits\".\n    *   \"pixels\" in \"720 x 1576 pixels\". Keep \"pixels\".\n    *   \"ppi\" in \"256 ppi\". Keep \"ppi\".\n\n    *   Wait, \"dual-band\" -> \"द्वि-बैंड\".\n    *   \"screen-to-body ratio\" -> \"स्क्रीन-बॉडी अनुपात\".\n    *   \"pp\" -> \"ppi\".\n    *   \"density\" -> \"घनत्व\".\n\n    *   Okay, I will generate the JSON now.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 11688,
+    "prompt_tokens": 993,
+    "total_tokens": 12681,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 333.58
+  }
+ ],
+ "errors": [],
+ "shape_ok": false
+}

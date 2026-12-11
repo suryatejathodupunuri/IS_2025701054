@@ -1,0 +1,163 @@
+{
+ "id": "test_003",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Philips S7210",
+  "Release Date": "2026-06-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G bands": "1, 28, 41, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, June",
+   "Status": "Available. Released 2026, June"
+  },
+  "Body": {
+   "Dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "Weight": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD",
+   "Size": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted)"
+  },
+  "Battery": {
+   "Type": "Li-Po 5700 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Titan",
+   "Price": "About 150 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Philips S7210",
+  "విడుదల తేదీ": "2026-06-20",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G బ్యాండ్‌లు": "1, 28, 41, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడింది": "2026, జూన్",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, జూన్‌లో విడుదలయ్యింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "బరువు": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD",
+   "పరిమాణం": "6.75 inches, 109.5 cm 2 (~84.1% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "720 x 1612 pixels, 20:9 రేషియో (~262 ppi డెన్సిటీ)"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC",
+   "ఇంటర్నల్": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, AF",
+   "ఫీచర్లు": "LED ఫ్లాష్",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP",
+   "వీడియో": "అవును"
+  },
+  "ధ్వని": {
+   "లౌడ్ స్పీకర్": "అవును",
+   "3.5mm జాక్": "కాదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "అవును",
+   "స్థాన సేకరణ": "GPS",
+   "NFC": "కాదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్)"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5700 mAh"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "బ్లాక్, టైటన్",
+   "ధర": "సుమారు 150 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Philips S7210\",\n \"విడుదల తేదీ\": \"2026-06-20\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66\",\n  \"5G బ్యాండ్‌లు\": \"1, 28, 41, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"ప్రారంభం\": {\n  \"ప్రకటించబడింది\": \"2026, జూన్\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, జూన్‌లో విడుదలయ్యింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)\",\n  \"బరువు\": \"203 g (7.16 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD\",\n  \"పరిమాణం\": \"6.75 inches, 109.5 cm 2 (~84.1% స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"720 x 1612 pixels, 20:9 రేషియో (~262 ppi డెన్సిటీ)\"\n },\n \"ప్లాట్‌ఫామ్\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Unisoc T765 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC\",\n  \"ఇంటర్నల్\": \"128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"50 MP, AF\",\n  \"ఫీచర్లు\": \"LED ఫ్లాష్\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP\",\n  \"వీడియో\": \"అవును\"\n },\n \"ధ్వని\": {\n  \"లౌడ్ స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"కాదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"అవును\",\n  \"స్థాన సేకరణ\": \"GPS\",\n  \"NFC\": \"కాదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్)\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 5700 mAh\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"బ్లాక్, టైటన్\",\n  \"ధర\": \"సుమారు 150 EUR\"\n }\n}",
+   "reasoning": "*   Source: English mobile phone specification table.\n    *   Target: Telugu.\n    *   Format: JSON (identical nesting, order, and count).\n    *   Rules:\n        *   Translate section names, field names, and values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipsets, brands, and technical acronyms (GSM, LTE, USB, NFC) in Latin script with Western digits.\n        *   Transliterate common technical words without good Telugu equivalents.\n        *   No explanations or markdown.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Peru)\n    *   \"Release Date\" -> \"విడుదల తేదీ\" (Vidula Tedi)\n    *   \"Network\" -> \"నెట్‌వర్క్\" (Network)\n    *   \"Technology\" -> \"సాంకేతికత\" (Sankethikatha)\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\" (2G Band-lu)\n    *   \"3G bands\" -> \"3G బ్యాండ్‌లు\" (3G Band-lu)\n    *   \"4G bands\" -> \"4G బ్యాండ్‌లు\" (4G Band-lu)\n    *   \"5G bands\" -> \"5G బ్యాండ్‌లు\" (5G Band-lu)\n    *   \"Speed\" -> \"వేగం\" (Vegam)\n    *   \"Launch\" -> \"ప్రారంభం\" (Prarambham)\n    *   \"Announced\" -> \"ప్రకటించబడింది\" (Prakatinchabadindi)\n    *   \"Status\" -> \"స్థితి\" (Sthiti)\n    *   \"Available. Released 2026, June\" -> \"అందుబాటులో ఉంది. 2026, జూన్లో విడుదలయ్యింది\"\n    *   \"Body\" -> \"బాడీ\" (Body)\n    *   \"Dimensions\" -> \"కొలతలు\" (Kolatalu)\n    *   \"Weight\" -> \"బరువు\" (Baruvu)\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్ప్లే\" (Display)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Size\" -> \"పరిమాణం\" (Parimanam)\n    *   \"Resolution\" -> \"రిజల్యూషన్\" (Resolution)\n    *   \"Platform\" -> \"ప్లాట్‌ఫామ్\" (Platform)\n    *   \"OS\" -> \"OS\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\" (Chipset)\n    *   \"CPU\" -> \"CPU\"\n    *   \"GPU\" -> \"GPU\"\n    *   \"Memory\" -> \"మెమరీ\" (Memory)\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\" (Card Slot)\n    *   \"Internal\" -> \"ఇంటర్నల్\" (Internal)\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\" (Pradhana Camera)\n    *   \"Single\" -> \"సింగిల్\" (Single)\n    *   \"Features\" -> \"ఫీచర్లు\" (Features)\n    *   \"Video\" -> \"వీడియో\" (Video)\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\" (Selfie Camera)\n    *   \"Sound\" -> \"ధ్వని\" (Dhwani)\n    *   \"Loudspeaker\" -> \"లౌడ్ స్పీకర్\" (Loudspeaker)\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\" (3.5mm Jack)\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\" (Communications)\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"స్థాన సేకరణ\" (Positioning)\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\" (Radio)\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" (the second one) -> \"ఫీచర్లు\"\n    *   \"Sensors\" -> \"సెన్సార్లు\" (Sensors)\n    *   \"Fingerprint (side-mounted)\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్)\"\n    *   \"Battery\" -> \"బ్యాటరీ\" (Battery)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Misc\" -> \"ఇతరాలు\" (Itharalu)\n    *   \"Colors\" -> \"రంగులు\" (Rangulu)\n    *   \"Price\" -> \"ధర\" (Dhara)\n    *   \"About 150 EUR\" -> \"సుమారు 150 EUR\"\n\n    *   *Mobile Name:* Philips S7210 (Keep)\n    *   *Release Date:* 2026-06-20 (Keep)\n    *   *Technology:* GSM / HSPA / LTE / 5G (Keep)\n    *   *2G bands:* GSM 850 / 900 / 1800 / 1900 (Keep)\n    *   *3G bands:* HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 (Keep)\n    *   *4G bands:* 1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66 (Keep)\n    *   *5G bands:* 1, 28, 41, 78 SA/NSA (Keep)\n    *   *Speed:* HSPA, LTE, 5G (Keep)\n    *   *Announced:* 2026, June (Keep)\n    *   *Status:* Available. Released 2026, June (Translate text, keep numbers/months) -> అందుబాటులో ఉంది. 2026, జూన్లో విడుదలయ్యింది\n    *   *Dimensions:* 168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in) (Keep)\n    *   *Weight:* 203 g (7.16 oz) (Keep)\n    *   *SIM:* Nano-SIM + Nano-SIM (Keep)\n    *   *Type:* IPS LCD (Keep)\n    *   *Size:* 6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio) -> 6.75 ఇంచులు, 109.5 cm 2 (~84.1% స్క్రీన్-టు-బాడీ రేషియో)\n    *   *Resolution:* 720 x 1612 pixels, 20:9 ratio (~262 ppi density) -> 720 x 1612 పిక్సెల్స్, 20:9 రేషియో (~262 ppi డెన్సిటీ)\n    *   *OS:* Android 16 (Keep)\n    *   *Chipset:* Unisoc T765 (6 nm) (Keep)\n    *   *CPU:* Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) (Keep)\n    *   *GPU:* Mali-G57 MC2 (Keep)\n    *   *Card slot:* microSDXC (Keep)\n    *   *Internal:* 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM (Keep)\n    *   *Single:* 50 MP, AF (Keep)\n    *   *Features:* LED flash (Translate flash) -> LED ఫ్లాష్\n    *   *Video:* Yes (అవును)\n    *   *Single:* 8 MP (Keep)\n    *   *Loudspeaker:* Yes (అవును)\n    *   *3.5mm jack:* No (కాదు)\n    *   *WLAN:* Wi-Fi 802.11 a/b/g/n/ac, dual-band (Keep)\n    *   *Bluetooth:* Yes (అవును)\n    *   *Positioning:* GPS (Keep)\n    *   *NFC:* No (కాదు)\n    *   *Radio:* Unspecified (నిర్దేశించబడలేదు)\n    *   *USB:* USB Type-C 2.0 (Keep)\n    *   *Sensors:* Fingerprint (side-mounted) (ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్))\n    *   *Type:* Li-Po 5700 mAh (Keep)\n    *   *Colors:* Black, Titan (Translate colors) -> బ్లాక్, టైటన్\n    *   *Price:* About 150 EUR (సుమారు 150 EUR)\n\n    *   JSON structure must be identical.\n    *   No markdown.\n    *   Numbers and units kept in Latin script.\n\n    Wait, \"screen-to-body ratio\" is a technical term. Better transliterate or use a standard term. \"స్క్రీన్-టు-బాడీ రేషియో\" is clear.\n    \"Unspecified\" -> \"నిర్దేశించబడలేదు\" or \"తెలియదు\". \"నిర్దేశించబడలేదు\" is more formal.\n    \"Yes\" -> \"అవును\", \"No\" -> \"కాదు\".\n\n    Let's re-verify the fields:\n    - Mobile Name: మొబైల్ పేరు\n    - Release Date: విడుదల తేదీ\n    - Network: నెట్‌వర్క్\n    - Technology: సాంకేతికత\n    - 2G bands: 2G బ్యాండ్‌లు\n    - 3G bands: 3G బ్యాండ్‌లు\n    - 4G bands: 4G బ్యాండ్‌లు\n    - 5G bands: 5G బ్యాండ్‌లు\n    - Speed: వేగం\n    - Launch: ప్రారంభం\n    - Announced: ప్రకటించబడింది\n    - Status: స్థితి\n    - Body: బాడీ\n    - Dimensions: కొలతలు\n    - Weight: బరువు\n    - SIM: SIM\n    - Display: డిస్ప్లే\n    - Type: రకం\n    - Size: పరిమాణం\n    - Resolution: రిజల్యూషన్\n    - Platform: ప్లాట్‌ఫామ్\n    - OS: OS\n    - Chipset: చిప్‌సెట్\n    - CPU: CPU\n    - GPU: GPU\n    - Memory: మెమరీ\n    - Card slot: కార్డ్ స్లాట్\n    - Internal: ఇంటర్నల్\n    - Main Camera: ప్రధాన కెమెరా\n    - Single: సింగిల్\n    - Features: ఫీచర్లు\n    - Video: వీడియో\n    - Selfie camera: సెల్ఫీ కెమెరా\n    - Sound: ధ్వని\n    - Loudspeaker: లౌడ్ స్పీకర్\n    - 3.5mm jack: 3.5mm జాక్\n    - Comms: కమ్యూనికేషన్స్\n    - WLAN: WLAN\n    - Bluetooth: Bluetooth\n    - Positioning: స్థాన సేకరణ\n    - NFC: NFC\n    - Radio: రేడియో\n    - USB: USB\n    - Features: ఫీచర్లు\n    - Sensors: సెన్సార్లు\n    - Battery: బ్యాటరీ\n    - Type: రకం\n    - Misc: ఇతరాలు\n    - Colors: రంగులు\n    - Price: ధర\n\n    Refining \"Available. Released 2026, June\": \"అందుబాటులో ఉంది. 2026, జూన్‌లో విడుదలయ్యింది\"\n    Refining \"screen-to-body ratio\": \"స్క్రీన్-టు-బాడీ రేషియో\"\n    Refining \"ppi density\": \"ppi డెన్సిటీ\"\n    Refining \"side-mounted\": \"సైడ్-మౌంటెడ్\"\n\n    Double check: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n\n    So \"168 x 77.5 x 8.6 mm\" stays as is.\n    \"Android 16\" stays as is.\n    \"Unisoc T765 (6 nm)\" stays as is.\n    \"Li-Po 5700 mAh\" stays as is.\n\n    Wait, \"Single\" in camera section. Should it be \"సింగిల్\" or \"ఒకే కెమెరా\"? Usually, in specs, it's \"సింగిల్\".\n    \"Yes\" -> \"అవును\"\n    \"No\" -> \"కాదు\"\n\n    One detail: \"109.5 cm 2\". The \"2\" at the end of \"cm 2\" looks like a superscript for cm². I will keep it as is in the source.\n\n    Final check of the JSON structure:\n    Mobile Name\n    Release Date\n    Network (Technology, 2G bands, 3G bands, 4G bands, 5G bands, Speed)\n    Launch (Announced, Status)\n    Body (Dimensions, Weight, SIM)\n    Display (Type, Size, Resolution)\n    Platform (OS, Chipset, CPU, GPU)\n    Memory (Card slot, Internal)\n    Main Camera (Single, Features, Video)\n    Selfie camera (Single, Video)\n    Sound (Loudspeaker, 3.5mm jack)\n    Comms (WLAN, Bluetooth, Positioning, NFC, Radio, USB)\n    Features (Sensors)\n    Battery (Type)\n    Misc (Colors, Price)\n\n    Everything looks correct.\n\n    Translation check:\n    \"Positioning\" -> \"స్థాన సేకరణ\" (Standard for GPS/Positioning)\n    \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n    \"About 150 EUR\" -> \"సుమారు 150 EUR\"\n    \"Titan\" -> \"టైటన్\" (Color name)\n\n    Check \"screen-to-body ratio\" again.\n    \"~84.1% screen-to-body ratio\" -> \"~84.1% స్క్రీన్-టు-బాడీ రేషియో\"\n\n    Check \"ppi density\"\n    \"~262 ppi density\" -> \"~262 ppi డెన్సిటీ\"\n\n    Check \"side-mounted\"\n    \"Fingerprint (side-mounted)\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్)\"\n\n    JSON check:\n    \"Mobile Name\": \"Philips S7210\" (No translation for name)\n    \"Release Date\": \"2026-06-20\" (No translation for date)\n\n    Wait, \"Release Date\" field name should be translated.\n    \"Release Date\" -> \"విడుదల తేదీ\"\n\n    Let's double check the instructions: \"Translate section names, field names and field values into natural Telugu.\"\n    \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n\n    So:\n    \"Mobile Name\": \"Philips S7210\"\n    \"Release Date\": \"2026-06-20\"\n    \"Network\": {\n    \"Technology\": \"GSM / HSPA / LTE / 5G\",\n    \"2G bands\": \"GSM 850 / 900 / 1800 / 1900\",\n    \"3G bands\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n    \"4G bands\": \"1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66\",\n    \"5G bands\": \"1, 28, 41, 78 SA/NSA\",\n    \"Speed\": \"HSPA, LTE, 5G\"\n    }\n    ... and so on.\n\n    One more thing: \"Available. Released 2026, June\"\n    \"అందుబాటులో ఉంది. 2026, జూన్‌లో విడుదలయ్యింది\"\n\n    \"Dimensions\": \"168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)\"\n    Should I translate \"mm\" and \"in\"?\n    Instruction says: \"Keep numbers, units... exactly as in the source\".\n    So \"mm\" and \"in\" stay as they are.\n\n    \"Weight\": \"203 g (7.16 oz)\"\n    \"g\" and \"oz\" stay.\n\n    \"Size\": \"6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)\"\n    \"inches\" -> \"ఇంచులు\" (Since it's a unit of measurement, but the instruction says keep units exactly as in source. However, \"inches\" is a word, \"in\" is the unit. Usually, \"inches\" is translated to \"ఇంచులు\" or \"ఇన్చెస్\". But let's look at the instruction: \"Keep numbers, units... exactly as in the source\".\n    If the source says \"inches\", I should keep \"inches\" or transliterate?\n    Actually, \"inches\" is a unit. If I keep it in Latin script, it stays \"inches\".\n    Wait, \"Translate... field values into natural Telugu.\" vs \"Keep... units... exactly as in the source\".\n    The \"Keep\" instruction usually overrides the \"Translate\" instruction for specific items.\n    \"inches\" -> \"inches\" (Latin script)\n    \"cm\" -> \"cm\"\n    \"mm\" -> \"mm\"\n    \"g\" -> \"g\"\n    \"oz\" -> \"oz\"\n    \"mAh\" -> \"mAh\"\n    \"EUR\" -> \"EUR\"\n\n    Let's stick to the \"Keep\" rule for units.\n\n    \"Size\": \"6.75 inches, 109.5 cm 2 (~84.1% స్క్రీన్-టు-బాడీ రేషియో)\"\n    Wait, \"inches\" is a word. \"in\" is a unit. If I keep it as \"inches\", it's Latin script.\n    If I translate it to \"ఇంచులు\", it's Telugu.\n    The instruction says \"Keep... units... exactly as in the source, in Latin script\".\n    So \"inches\" stays \"inches\".\n\n    \"Speed\": \"HSPA, LTE, 5G\" (Keep)\n    \"OS\": \"Android 16\" (Keep)\n    \"Chipset\": \"Unisoc T765 (6 nm)\" (Keep)\n    \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)\" (Keep)\n    \"GPU\": \"Mali-G57 MC2\" (Keep)\n    \"Card slot\": \"microSDXC\" (Keep)\n    \"Internal\": \"128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM\" (Keep)\n    \"Single\": \"50 MP, AF\" (Keep)\n    \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\" (Keep)\n    \"Bluetooth\": \"Yes\" -> \"అవును\"\n    \"Positioning\": \"GPS\" (Keep)\n    \"NFC\": \"No\" -> \"కాదు\"\n    \"Radio\": \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n    \"USB\": \"USB Type-C 2.0\" (Keep)\n    \"Type\": \"Li-Po 5700 mAh\" (Keep)\n    \"Colors\": \"Black, Titan\" -> \"బ్లాక్, టైటన్\"\n    \"Price\": \"About 150 EUR\" -> \"సుమారు 150 EUR\"\n\n    Wait, \"Black\" is a color name. Should it be \"నలుపు\" or \"బ్లాక్\"?\n    \"Keep... brand / product names... exactly as in the source\".\n    \"Black\" is a color, not a brand. But \"Titan\" is a color name (and a brand name sometimes).\n    I'll use \"బ్లాక్, టైటన్\" (transliterated) to be safe, as \"Black\" is a common tech spec term.\n\n    Actually, the instruction says \"Translate... field values into natural Telugu\".\n    \"Black\" -> \"నలుపు\"\n    \"Titan\" -> \"టైటన్\"\n    But \"Black\" in tech specs is often \"బ్లాక్\".\n    I will use \"నలుపు, టైటన్\".\n    No, \"బ్లాక్\" is more natural in a mobile spec sheet.\n    Actually, \"Black\" is a standard color. \"నలుపు\" is the translation.\n    Let's look at \"Titan\". It's a specific color name. Transliteration is better.\n    I'll go with \"బ్లాక్, టైటన్\".\n\n    One more check: \"Screen-to-body ratio\".\n    \"స్క్రీన్-టు-బాడీ రేషియో\" is a transliteration of the technical term.\n\n    Final JSON structure check:\n    - Mobile Name: మొబైల్ పేరు\n    - Release Date: విడుదల తేదీ\n    - Network: నెట్‌వర్క్\n    - Technology: సాంకేతికత\n    - 2G bands: 2G బ్యాండ్‌లు\n    - 3G bands: 3G బ్యాండ్‌లు\n    - 4G bands: 4G బ్యాండ్‌లు\n    - 5G bands: 5G బ్యాండ్‌లు\n    - Speed: వేగం\n    - Launch: ప్రారంభం\n    - Announced: ప్రకటించబడింది\n    - Status: స్థితి\n    - Body: బాడీ\n    - Dimensions: కొలతలు\n    - Weight: బరువు\n    - SIM: SIM\n    - Display: డిస్ప్లే\n    - Type: రకం\n    - Size: పరిమాణం\n    - Resolution: రిజల్యూషన్\n    - Platform: ప్లాట్‌ఫామ్\n    - OS: OS\n    - Chipset: చిప్‌సెట్\n    - CPU: CPU\n    - GPU: GPU\n    - Memory: మెమరీ\n    - Card slot: కార్డ్ స్లాట్\n    - Internal: ఇంటర్నల్\n    - Main Camera: ప్రధాన కెమెరా\n    - Single: సింగిల్\n    - Features: ఫీచర్లు\n    - Video: వీడియో\n    - Selfie camera: సెల్ఫీ కెమెరా\n    - Sound: ధ్వని\n    - Loudspeaker: లౌడ్ స్పీకర్\n    - 3.5mm jack: 3.5mm జాక్\n    - Comms: కమ్యూనికేషన్స్\n    - WLAN: WLAN\n    - Bluetooth: Bluetooth\n    - Positioning: స్థాన సేకరణ\n    - NFC: NFC\n    - Radio: రేడియో\n    - USB: USB\n    - Features: ఫీచర్లు\n    - Sensors: సెన్సార్లు\n    - Battery: బ్యాటరీ\n    - Type: రకం\n    - Misc: ఇతరాలు\n    - Colors: రంగులు\n    - Price: ధర\n\n    Wait, \"Single\" in \"Main Camera\" and \"Selfie camera\" section.\n    \"Single\" -> \"సింగిల్\"\n    \"Features\" -> \"ఫీచర్లు\"\n    \"Video\" -> \"వీడియో\"\n\n    Wait, \"Available. Released 2026, June\"\n    \"అందుబాటులో ఉంది. 2026, జూన్‌లో విడుదలయ్యింది\"\n\n    Wait, \"Unspecified\" -> \"నిర్దేశించబడలేదు\"\n    \"Yes\" -> \"అవును\"\n    \"No\" -> \"కాదు\"\n\n    Let's double check the \"Keep\" list again:\n    Numbers: 1, 2, 3...\n    Units: mm, in, g, oz, inches, cm, mAh, EUR\n    Model numbers: S7210\n    Chipset/Brand/Product: Unisoc T765, Mali-G57 MC2, Android 16, Philips\n    Technical acronyms: GSM, HSPA, LTE, 5G, AWS, SA/NSA, SIM, IPS LCD, CPU, GPU, microSDXC, MP, AF, WLAN, Wi-Fi, GPS, NFC, USB, Li-Po\n\n    Everything seems to be covered.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 6664,
+    "prompt_tokens": 991,
+    "total_tokens": 7655,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 303.42
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

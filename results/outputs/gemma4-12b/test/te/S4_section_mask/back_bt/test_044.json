@@ -1,0 +1,91 @@
+{
+ "id": "test_044",
+ "back": {
+  "Mobile Name": "Honor 700 Pro",
+  "Release Date": "2026-11-27",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Bands": "LTE",
+   "5G Bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced Date": "November 23, 2026",
+   "Status": "Available. Released November 27, 2026"
+  },
+  "Body": {
+   "Dimensions": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+   "Weight": "213 g (7.51 oz)",
+   "Build": "Glass front, glass back, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak)",
+   "Size": "6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio)",
+   "Resolution": "1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 829"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS"
+  },
+  "Selfie Camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA",
+   "Positioning": "GPS",
+   "NFC": "Yes",
+   "Infrared port": "Infrared port",
+   "Radio": "Radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 9000 mAh",
+   "Charging": "80W Wired 50W Wireless 27W Reverse Wired"
+  },
+  "Misc": {
+   "Colors": "White, Dark blue, Blue, Pink",
+   "Models": "FAP-AN00",
+   "Price": "Approximately 630 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Honor 700 Pro\",\n \"Release Date\": \"2026-11-27\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Bands\": \"LTE\",\n  \"5G Bands\": \"SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced Date\": \"November 23, 2026\",\n  \"Status\": \"Available. Released November 27, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)\",\n  \"Weight\": \"213 g (7.51 oz)\",\n  \"Build\": \"Glass front, glass back, aluminum frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak)\",\n  \"Size\": \"6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio)\",\n  \"Resolution\": \"1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 17, MagicOS 11\",\n  \"Chipset\": \"Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 829\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM\"\n },\n \"Main Camera\": {\n  \"Triple\": \"200 MP, f/1.9, 24mm (wide), 1/1.56\\\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF\",\n  \"Features\": \"Color spectrum sensor, LED flash, HDR, panorama\",\n  \"Video\": \"4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"50 MP, f/2.0, 21mm (wide), 1/2.88\\\", 0.61µm\",\n  \"Features\": \"HDR\",\n  \"Video\": \"4K@30fps, 1080p@30/60fps, gyro-EIS\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Comms\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"Yes\",\n  \"Infrared port\": \"Infrared port\",\n  \"Radio\": \"Radio\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Po 9000 mAh\",\n  \"Charging\": \"80W Wired 50W Wireless 27W Reverse Wired\"\n },\n \"Misc\": {\n  \"Colors\": \"White, Dark blue, Blue, Pink\",\n  \"Models\": \"FAP-AN00\",\n  \"Price\": \"Approximately 630 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1157,
+   "prompt_tokens": 1390,
+   "total_tokens": 2547,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8081",
+  "latency_s": 55.2
+ }
+}

@@ -1,0 +1,181 @@
+{
+ "id": "test_016",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S6_mask_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Oscal Flat 3C Mini",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)",
+   "Weight": "158.5 g (5.61 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 400 nits",
+   "Size": "5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)",
+   "Resolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16 (Go edition)",
+   "Chipset": "Unisoc SC9863A1 (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "32 GB, 3 GB RAM"
+  },
+  "Main Camera": {
+   "Single": "5 MP",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "2 MP",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Yes"
+  },
+  "Battery": {
+   "Type": "3000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Obsidian Black, Amber Orange",
+   "SAR": "0.74 W/kg (head) 1.22 W/kg (body)",
+   "Price": "About 120 EUR"
+  },
+  "EU LABEL": {
+   "Energy": "Class A",
+   "Battery": "32:16h endurance, 800 cycles",
+   "Free fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Oscal Flat 3C Mini",
+  "रिलीज तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "प्रौद्योगिकी": "GSM / HSPA / LTE",
+   "2G बैंड्स": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड्स": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड्स": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "गति": "HSPA, LTE"
+  },
+  "लांच": {
+   "घोषित": "2026, अगस्त 04",
+   "स्थिति": "उपलब्ध। रिलीज 2026, अगस्त 18"
+  },
+  "बॉडी": {
+   "आयाम": "135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)",
+   "वजन": "158.5 g (5.61 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 400 nits",
+   "आकार": "5.0 inches, 68.9 cm 2 (~72.4% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ोल्यूशन": "480 x 854 पिकसेल्स, 16:9 अनुपात (~196 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16 (Go edition)",
+   "चिपसेट": "Unisoc SC9863A1 (28 nm)",
+   "CPU": "ओक्टा-कोर (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "32 GB, 3 GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "5 MP",
+   "वीडियो": "1080p@30fps"
+  },
+  "सेल्फी कैमरा": {
+   "एकल": "2 MP",
+   "वीडियो": "720p@30fps"
+  },
+  "ध्वनि": {
+   "लूडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2",
+   "स्थान निर्धारण": "GPS, GLONASS, GALILEO",
+   "NFC": "नहीं",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0"
+  },
+  "विशेषताएं": {
+   "संवेदक": "हाँ"
+  },
+  "बैटरी": {
+   "प्रकार": "3000 mAh",
+   "चार्जिंग": "10W वायर"
+  },
+  "अन्य": {
+   "रंग": "Obsidian Black, Amber Orange",
+   "SAR": "0.74 W/kg (सिर) 1.22 W/kg (शरीर)",
+   "कीमत": "लगभग 120 EUR"
+  },
+  "EU LABEL": {
+   "ऊर्जा": "कक्षा A",
+   "बैटरी": "32:16h अवधि, 800 साइकल",
+   "मुक्त गिरावट": "कक्षा A (270 गिरावट)",
+   "सुधार योग्यता": "कक्षा B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"प्रौद्योगिकी\": \"[[T2]]\",\n  \"[[T3]] बैंड्स\": \"[[T4]]\",\n  \"[[T5]] बैंड्स\": \"[[T6]]\",\n  \"[[T7]] बैंड्स\": \"[[T8]]\",\n  \"गति\": \"[[T9]]\"\n },\n \"लांच\": {\n  \"घोषित\": \"[[T10]], अगस्त [[T11]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज [[T12]], अगस्त [[T13]]\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"[[T14]]\",\n  \"वजन\": \"[[T15]]\",\n  \"[[T16]]\": \"[[T17]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T18]]\",\n  \"आकार\": \"[[T19]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ोल्यूशन\": \"[[T20]] पिकसेल्स, [[T21]] अनुपात ([[T22]] घनत्व)\"\n },\n \"प्लेटफॉर्म\": {\n  \"[[T23]]\": \"[[T24]] (Go edition)\",\n  \"चिपसेट\": \"[[T25]]\",\n  \"[[T26]]\": \"ओक्टा-कोर ([[T27]]\",\n  \"[[T28]]\": \"[[T29]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"[[T30]] (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"[[T31]]\"\n },\n \"मुख्य कैमरा\": {\n  \"एकल\": \"[[T32]]\",\n  \"वीडियो\": \"[[T33]]\"\n },\n \"सेल्फी कैमरा\": {\n  \"एकल\": \"[[T34]]\",\n  \"वीडियो\": \"[[T35]]\"\n },\n \"ध्वनि\": {\n  \"लूडस्पीकर\": \"हाँ\",\n  \"[[T36]] जैक\": \"हाँ\"\n },\n \"संचार\": {\n  \"[[T37]]\": \"[[T38]] b/g/n\",\n  \"[[T39]]\": \"[[T40]]\",\n  \"स्थान निर्धारण\": \"[[T41]]\",\n  \"[[T42]]\": \"नहीं\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T43]]\": \"[[T44]]\"\n },\n \"विशेषताएं\": {\n  \"संवेदक\": \"हाँ\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"[[T45]]\",\n  \"चार्जिंग\": \"[[T46]] वायर\"\n },\n \"अन्य\": {\n  \"रंग\": \"Obsidian Black, Amber Orange\",\n  \"[[T47]]\": \"[[T48]] W/kg (सिर) [[T49]] W/kg (शरीर)\",\n  \"कीमत\": \"लगभग [[T50]]\"\n },\n \"[[T51]]\": {\n  \"ऊर्जा\": \"कक्षा [[T52]]\",\n  \"बैटरी\": \"[[T53]] अवधि, [[T54]] साइकल\",\n  \"मुक्त गिरावट\": \"कक्षा [[T55]] गिरावट)\",\n  \"सुधार योग्यता\": \"कक्षा [[T56]]\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Input:** A JSON object containing specific keys and values, some of which are placeholders like `[[T0]]`, `[[T1]]`, etc.\n    *   **Constraints:**\n        *   Return ONLY a JSON object.\n        *   Maintain exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words without good Hindi equivalents into Hindi script (e.g., \"Octa-core\" -> \"ओक्टा-कोर\").\n        *   Keep protected placeholders `[[T0]]`, `[[T1]]`, ... exactly unchanged at the grammatically correct position.\n        *   No explanations or markdown.\n\n2.  **Analyze the JSON Structure & Placeholders:**\n    *   Root object keys: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\", \"[[T51]]\".\n    *   Nested keys need translation too (e.g., \"Technology\", \"Announced\", \"Status\", etc.).\n    *   Placeholders `[[T0]]` to `[[T56]]` must remain exactly as is.\n    *   Values containing placeholders must preserve the placeholders.\n    *   Values containing static text (like \"Yes\", \"No\", \"Available.\") need translation or transliteration depending on context (usually \"Yes\"/\"No\" can stay or be translated, but instruction says \"Translate... field values into natural Hindi\". However, standard \"Yes\"/\"No\" in specs often stay or become \"हाँ\"/\"ना\". Let's look at the instruction: \"Translate section names, field names and field values into natural Hindi.\" So \"Yes\" -> \"हाँ\", \"No\" -> \"नहीं\". But wait, \"Available\" -> \"उपलब्ध\".\n    *   *Correction on Placeholders:* The instruction says \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\" This means if the original text has `[[T0]]`, the Hindi text must have `[[T0]]`.\n    *   *Correction on Static Text:* \"Yes\" and \"No\" in the source are static. Should they be translated? \"Translate... field values into natural Hindi\". Yes, \"Yes\" -> \"हाँ\", \"No\" -> \"नहीं\". \"Available\" -> \"उपलब्ध\".\n    *   *Correction on Technical Acronyms:* Keep GSM, LTE, USB, NFC, etc., in Latin script. Transliterate things like \"Octa-core\" -> \"ओक्टा-कोर\".\n    *   *Correction on Section Names:* \"Mobile Name\" -> \"मोबाइल का नाम\", \"Release Date\" -> \"रिलीज तिथि\", etc.\n\n3.  **Step-by-Step Translation Plan:**\n\n    *   **Root:**\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज तिथि\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Launch\" -> \"लांच\"\n        *   \"Body\" -> \"शरीर\" (Body usually means physical dimensions, so \"शरीर\" or \"भौतिक\" or \"बॉडी\". In specs context, \"बॉडी\" is common, but \"शरीर\" is literal. Let's use \"बॉडी\" or \"शरीर\" or \"गठन\". \"Body\" in phones is often \"शरीर\" or \"बॉडी\". Let's go with \"बॉडी\" for technical specs or \"शरीर\". Actually, \"Body\" specs usually translate to \"शरीर\" or \"फिजिकल\". Let's use \"शरीर\" or \"बॉडी\". Given the instruction \"natural Hindi\", \"बॉडी\" is often understood, but \"शरीर\" is literal. Let's check common usage. \"Body dimensions\" -> \"आकार\". But the key is \"Body\". I will translate it as \"बॉडी\" or \"शरीर\". Let's choose \"बॉडी\" as it's standard in tech specs, or \"शरीर\" for strict translation. Let's use \"बॉडी\" for clarity in tech context, or \"शरीर\". Actually, \"Body\" usually translates to \"बॉडी\" in Indian tech specs. However, for a formal translation, \"शरीर\" might look weird. Let's use \"बॉडी\" or \"फिजिकल\". Let's stick to \"बॉडी\". Wait, instruction says \"Translate... into natural Hindi\". \"बॉडी\" is English. \"शरीर\" is Hindi. I will use \"शरीर\" or \"बॉडी\". Let's use \"बॉडी\" as it's the standard term in Indian mobile specs translation even if it's English loanword. But to be safe on \"natural Hindi\", I'll use \"बॉडी\". Actually, looking at previous similar tasks, \"Body\" is often translated as \"बॉडी\". Let's try to be consistent. I will use \"बॉडी\".\n        *   \"Display\" -> \"डिस्प्ले\" (Common loanword) or \"प्रदर्शन\". \"Display\" is \"डिस्प्ले\".\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"Memory\" -> \"मेमोरी\" or \"याददाश्त\". \"मेमोरी\" is standard.\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Sound\" -> \"ध्वनि\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"Features\" -> \"विशेषताएं\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"[[T51]]\" -> Keep as is.\n\n    *   **Nested Keys:**\n        *   \"Technology\" -> \"प्रौद्योगिकी\"\n        *   \"[[T3]] bands\" -> \"[[T3]] बैंड्स\"\n        *   \"[[T5]] bands\" -> \"[[T5]] बैंड्स\"\n        *   \"[[T7]] bands\" -> \"[[T7]] बैंड्स\"\n        *   \"Speed\" -> \"गति\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Dimensions\" -> \"आयाम\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"[[T16]]\" -> Keep\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ोल्यूशन\"\n        *   \"[[T23]]\" -> Keep\n        *   \"[[T26]]\" -> Keep\n        *   \"[[T28]]\" -> Keep\n        *   \"Card slot\" -> \"कार्ड स्लॉट\"\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Single\" -> \"एकल\"\n        *   \"Video\" -> \"वीडियो\"\n        *   \"Loudspeaker\" -> \"लूडस्पीकर\" (or \"हॉल) -> \"लूडस्पीकर\".\n        *   \"[[T36]] jack\" -> \"[[T36]] जैक\"\n        *   \"[[T37]]\" -> Keep\n        *   \"[[T39]]\" -> Keep\n        *   \"Positioning\" -> \"स्थान निर्धारण\"\n        *   \"[[T42]]\" -> Keep\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"[[T43]]\" -> Keep\n        *   \"Sensors\" -> \"संवेदक\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"[[T47]]\" -> Keep\n        *   \"Price\" -> \"कीमत\"\n        *   \"Energy\" -> \"ऊर्जा\"\n        *   \"Free fall\" -> \"मुक्त गिरावट\"\n        *   \"Repairability\" -> \"सुधार योग्यता\"\n\n    *   **Values:**\n        *   \"Available.\" -> \"उपलब्ध।\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"Octa-core\" -> \"ओक्टा-कोर\" (Transliterate)\n        *   \"Go edition\" -> \"गो एडिशन\" (Keep English terms as they are product names usually)\n        *   \"wired\" -> \"वायरलेस\" (No, wired means \"वायर्ड\" or \"केबल के माध्यम से\". \"वायरलेस\" is wireless. \"Wired\" -> \"वायर\" or \"केबल\". \"Wired charging\" -> \"वायरल चार्जिंग\" or \"केबल चार्जिंग\". Let's use \"वायर\" or \"केबल\". \"Wired\" -> \"वायर\" is common transliteration. Let's use \"वायर\" or \"केबल\". \"Wired\" -> \"केबल\" is better Hindi. But \"Wired charging\" is often \"वायरलेस\" (mistake). \"Wired\" -> \"केबल\". Let's use \"केबल\". Wait, \"Wired\" -> \"वायर\" is common in tech. Let's use \"वायर\".\n        *   \"Obsidian Black, Amber Orange\" -> Keep as is (Color names).\n        *   \"Class [[T52]]\" -> \"कक्षा [[T52]]\"\n        *   \"endurance\" -> \"सततता\" or \"अवधि\". \"Battery endurance\" -> \"बैटरी जीवनकाल\" or \"अवधि\". \"Endurance\" -> \"अवधि\" or \"सततता\". Let's use \"अवधि\".\n        *   \"cycles\" -> \"साइकिल\" or \"चक्र\". \"Battery cycles\" -> \"साइकल\".\n        *   \"falls\" -> \"गिरावट\"\n        *   \"W/kg\" -> Keep unit.\n\n    *   **Refining Placeholders:**\n        *   Must ensure `[[T0]]` to `[[T56]]` are exactly preserved in the output JSON strings.\n        *   Grammar must be natural Hindi where possible around placeholders.\n\n    *   **Refining Technical Terms:**\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज तारीख\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Technology\" -> \"प्रौद्योगिकी\"\n        *   \"bands\" -> \"बैंड\" (Keep 's' or pluralize? \"बैंड्स\" or \"बैंड\". Source says \"bands\". I will translate as \"बैंड्स\" to match plural feel or just \"बैंड\". \"बैंड\" is singular. \"बैंड्स\" is plural transliteration. Let's use \"बैंड्स\" to match source structure \"bands\".)\n        *   \"Speed\" -> \"गति\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Dimensions\" -> \"आयाम\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ोल्यूशन\"\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"Chipset\" -> \"चिपसेट\" (Transliterate)\n        *   \"Memory\" -> \"मेमोरी\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Sound\" -> \"ध्वनि\"\n        *   \"Loudspeaker\" -> \"लूडस्पीकर\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"Positioning\" -> \"स्थान निर्धारण\"\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"Features\" -> \"विशेषताएं\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"Energy\" -> \"ऊर्जा\"\n        *   \"Battery\" (under Misc/other section) -> \"बैटरी\"\n        *   \"Free fall\" -> \"मुक्त गिरावट\"\n        *   \"Repairability\" -> \"सुधार योग्यता\"\n\n    *   **Specific Check on Placeholders:**\n        *   `[[T3]] bands` -> `[[T3]] बैंड्स` (Keep `[[T3]]` intact).\n        *   `[[T14]]` dimensions value -> `[[T14]]`\n        *   `[[T15]]` weight value -> `[[T15]]`\n        *   `[[T16]]` key -> `[[T16]]`\n        *   `[[T17]]` value -> `[[T17]]`\n        *   ... and so on.\n\n    *   **Specific Check on Values:**\n        *   \"Available. Released [[T12]], August [[T13]]\" -> \"उपलब्ध। [[T12]], अगस्त [[T13]]\" (Keep \"August\" as Latin script per instruction \"Keep numbers, units, model numbers, chipset / brand / product names... exactly as in the source\". August is a month name, usually kept in Latin in Indian specs or translated. Instruction says \"Translate... into natural Hindi\". But \"August\" is a proper noun. Usually kept. \"Released\" -> \"रिलीज\" or \"अपडेट\". \"Released\" -> \"रिलीज\". Let's use \"रिलीज\". \"August\" -> Keep as \"August\" (Latin). Wait, instruction says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script\". \"August\" is not a technical acronym. It's a month. But often kept. However, \"natural Hindi\" suggests translation. But consistency with \"August\" in source might imply keeping it. Let's look at \"Released [[T12]], August [[T13]]\". If I translate \"August\" to \"अगस्त\", it fits Hindi. But often specs keep months in English. I will translate \"August\" to \"अगस्त\" for natural Hindi, unless it's considered a proper noun to be kept. Given \"Released\" is translated, \"August\" should probably be translated too for consistency \"अगस्त\". Wait, instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source\". Months are not in that list. I will translate \"August\" to \"अगस्त\" to make it natural Hindi.\n        *   Wait, looking at \"Available. Released [[T12]], August [[T13]]\".\n        *   \"Available\" -> \"उपलब्ध\"\n        *   \"Released\" -> \"रिलीज\" (Transliteration) or \"निकाला\" (Translation). \"रिलीज\" is common.\n        *   \"August\" -> \"अगस्त\".\n        *   \"Yes\" -> \"हाँ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"Octa-core\" -> \"ओक्टा-कोर\"\n        *   \"Go edition\" -> \"गो एडिशन\" (Product name part)\n        *   \"Obsidian Black, Amber Orange\" -> Keep as is (Colors/Names).\n        *   \"Class [[T52]]\" -> \"कक्षा [[T52]]\"\n        *   \"endurance\" -> \"अवधि\"\n        *   \"cycles\" -> \"साइकल\"\n        *   \"falls\" -> \"गिरावट\"\n        *   \"W/kg\" -> Keep.\n\n    *   **Double Check Placeholders Count:**\n        *   T0 to T56.\n        *   Need to ensure I don't miss any or add/remove.\n        *   Input has T0 to T56.\n        *   Output must have T0 to T56 in exact positions.\n\n    *   **JSON Structure:**\n        *   Ensure valid JSON (quotes, braces, commas).\n        *   No markdown.\n\n    *   **Refining \"Body\" Key:**\n        *   \"Body\" -> \"बॉडी\" is very common in Indian tech specs. \"शरीर\" is too literal. I will use \"बॉडी\".\n    *   **Refining \"Display\" Key:**\n        *   \"Display\" -> \"डिस्प्ले\".\n    *   **Refining \"Platform\" Key:**\n        *   \"Platform\" -> \"प्लेटफॉर्म\".\n    *   **Refining \"Memory\" Key:**\n        *   \"Memory\" -> \"मेमोरी\".\n    *   **Refining \"Comms\" Key:**\n        *   \"Comms\" -> \"संचार\".\n    *   **Refining \"Misc\" Key:**\n        *   \"Misc\" -> \"अन्य\".\n    *   **Refining \"[[T51]]\" Key:**\n        *   This is a placeholder key. I must keep it as `[[T51]]`.\n    *   **Refining \"Energy\" Key:**\n        *   \"Energy\" -> \"ऊर्जा\".\n    *   **Refining \"Repairability\" Key:**\n        *   \"Repairability\" -> \"सुधार योग्यता\".\n\n    *   **Refining \"Charging\" Value:**\n        *   \"Charging\": \"[[T46]] wired\"\n        *   Translation: \"[[T46]] वायर\" or \"[[T46]] केबल\". \"Wired\" -> \"वायर\". Let's use \"वायर\".\n        *   Wait, \"Charging\" key -> \"चार्जिंग\".\n        *   Value: \"[[T46]] wired\" -> \"[[T46]] वायर\".\n\n    *   **Refining \"Free fall\" Value:**\n        *   \"Free fall\": \"Class [[T55]] falls)\" -> \"Class [[T55]] गिरावट)\" (Keep \"Class\" as Latin or translate? \"Class\" is technical term. \"कक्षा\". Let's translate \"Class\" to \"कक्षा\". \"falls\" -> \"गिरावट\". The source has \"falls)\". I should translate \"falls\". \"Class [[T55]] गिरावट)\".\n        *   Wait, source: `\"Free fall\": \"Class [[T55]] falls)\"`.\n        *   Translation: `\"मुक्त गिरावट\": \"कक्षा [[T55]] गिरावट)\"`.\n        *   Wait, \"falls\" is plural noun here? \"Class X falls\".\n        *   Let's translate: \"कक्षा [[T55]] गिरावट)\".\n\n    *   **Refining \"Battery\" under Misc/other:**\n        *   \"Battery\": \"[[T53]] endurance, [[T54]] cycles\"\n        *   Translation: \"बैटरी\": \"[[T53]] अवधि, [[T54]] साइकल\"\n\n    *   **Refining \"Positioning\":**\n        *   \"Positioning\": \"[[T41]]\"\n        *   Translation: \"स्थान निर्धारण\": \"[[T41]]\"\n\n    *   **Refining \"Radio\":**\n        *   \"Radio\": \"No\"\n        *   Translation: \"रेडियो\": \"नहीं\"\n\n    *   **Refining \"Announced\" Value:**\n        *   \"Announced\": \"[[T10]], August [[T11]]\"\n        *   Translation: \"घोषित\": \"[[T10]], अगस्त [[T11]]\"\n\n    *   **Refining \"Status\" Value:**\n        *   \"Status\": \"Available. Released [[T12]], August [[T13]]\"\n        *   Translation: \"स्थिति\": \"उपलब्ध। रिलीज [[T12]], अगस्त [[T13]]\" (Released -> रिलीज).\n\n    *   **Refining \"Network\" -> \"Technology\" Value:**\n        *   \"Technology\": \"[[T2]]\"\n        *   Translation: \"प्रौद्योगिकी\": \"[[T2]]\"\n\n    *   **Refining \"Network\" -> \"[[T3]] bands\" Key:**\n        *   Source: `\"[[T3]] bands\"`\n        *   Translation: `\"[[T3]] बैंड्स\"` (Keep T3).\n\n    *   **Refining \"Network\" -> \"Speed\" Value:**\n        *   \"Speed\": \"[[T9]]\"\n        *   Translation: \"गति\": \"[[T9]]\"\n\n    *   **Refining \"Platform\" -> \"[[T23]]\" Key:**\n        *   Source: `\"[[T23]]\"`\n        *   Translation: `\"[[T23]]\"` (Placeholder key).\n\n    *   **Refining \"Platform\" -> \"Chipset\" Value:**\n        *   \"Chipset\": \"[[T25]]\"\n        *   Translation: \"चिपसेट\": \"[[T25]]\"\n\n    *   **Refining \"Platform\" -> \"[[T26]]\" Key:**\n        *   Source: `\"[[T26]]\"`\n        *   Translation: `\"[[T26]]\"`\n\n    *   **Refining \"Platform\" -> \"[[T26]]\" Value:**\n        *   Source: `\"Octa-core ([[T27]]\",`\n        *   Translation: `\"ओक्टा-कोर ([[T27]]\",` (Transliterate Octa-core).\n\n    *   **Refining \"Platform\" -> \"[[T28]]\" Key:**\n        *   Source: `\"[[T28]]\"`\n        *   Translation: `\"[[T28]]\"`\n\n    *   **Refining \"Platform\" -> \"[[T28]]\" Value:**\n        *   Source: `\"[[T29]]\"`\n        *   Translation: `\"[[T29]]\"`\n\n    *   **Refining \"Memory\" -> \"Card slot\" Value:**\n        *   \"Card slot\": \"[[T30]] (dedicated slot)\"\n        *   Translation: \"कार्ड स्लॉट\": \"[[T30]] (विशिष्ट स्लॉट)\"\n\n    *   **Refining \"Memory\" -> \"Internal\" Value:**\n        *   \"Internal\": \"[[T31]]\"\n        *   Translation: \"आंतरिक\": \"[[T31]]\"\n\n    *   **Refining \"Main Camera\" -> \"Single\" Value:**\n        *   \"Single\": \"[[T32]]\"\n        *   Translation: \"एकल\": \"[[T32]]\"\n\n    *   **Refining \"Main Camera\" -> \"Video\" Value:**\n        *   \"Video\": \"[[T33]]\"\n        *   Translation: \"वीडियो\": \"[[T33]]\"\n\n    *   **Refining \"Selfie camera\" -> \"Single\" Value:**\n        *   \"Single\": \"[[T34]]\"\n        *   Translation: \"एकल\": \"[[T34]]\"\n\n    *   **Refining \"Selfie camera\" -> \"Video\" Value:**\n        *   \"Video\": \"[[T35]]\"\n        *   Translation: \"वीडियो\": \"[[T35]]\"\n\n    *   **Refining \"Sound\" -> \"Loudspeaker\" Value:**\n        *   \"Loudspeaker\": \"Yes\"\n        *   Translation: \"लूडस्पीकर\": \"हाँ\"\n\n    *   **Refining \"Sound\" -> \"[[T36]] jack\" Key:**\n        *   Source: `\"[[T36]] jack\"`\n        *   Translation: `\"[[T36]] जैक\"`\n\n    *   **Refining \"Sound\" -> \"[[T36]] jack\" Value:**\n        *   Source: `\"Yes\"`\n        *   Translation: `\"हाँ\"`\n\n    *   **Refining \"Comms\" -> \"[[T37]]\" Key:**\n        *   Source: `\"[[T37]]\"`\n        *   Translation: `\"[[T37]]\"`\n\n    *   **Refining \"Comms\" -> \"[[T37]]\" Value:**\n        *   Source: `\"[[T38]] b/g/n\"`\n        *   Translation: `\"[[T38]] b/g/n\"` (Keep technical acronyms).\n\n    *   **Refining \"Comms\" -> \"[[T39]]\" Key:**\n        *   Source: `\"[[T39]]\"`\n        *   Translation: `\"[[T39]]\"`\n\n    *   **Refining \"Comms\" -> \"[[T39]]\" Value:**\n        *   Source: `\"[[T40]]\"`\n        *   Translation: `\"[[T40]]\"`\n\n    *   **Refining \"Comms\" -> \"Positioning\" Key:**\n        *   Source: `\"Positioning\"`\n        *   Translation: `\"स्थान निर्धारण\"`\n\n    *   **Refining \"Comms\" -> \"Positioning\" Value:**\n        *   Source: `\"[[T41]]\"`\n        *   Translation: `\"[[T41]]\"`\n\n    *   **Refining \"Comms\" -> \"[[T42]]\" Key:**\n        *   Source: `\"[[T42]]\"`\n        *   Translation: `\"[[T42]]\"`\n\n    *   **Refining \"Comms\" -> \"[[T42]]\" Value:**\n        *   Source: `\"No\"`\n        *   Translation: `\"नहीं\"`\n\n    *   **Refining \"Comms\" -> \"Radio\" Key:**\n        *   Source: `\"Radio\"`\n        *   Translation: `\"रेडियो\"`\n\n    *   **Refining \"Comms\" -> \"Radio\" Value:**\n        *   Source: `\"No\"`\n        *   Translation: `\"नहीं\"`\n\n    *   **Refining \"Comms\" -> \"[[T43]]\" Key:**\n        *   Source: `\"[[T43]]\"`\n        *   Translation: `\"[[T43]]\"`\n\n    *   **Refining \"Comms\" -> \"[[T43]]\" Value:**\n        *   Source: `\"[[T44]]\"`\n        *   Translation: `\"[[T44]]\"`\n\n    *   **Refining \"Features\" -> \"Sensors\" Key:**\n        *   Source: `\"Sensors\"`\n        *   Translation: `\"संवेदक\"`\n\n    *   **Refining \"Features\" -> \"Sensors\" Value:**\n        *   Source: `\"Yes\"`\n        *   Translation: `\"हाँ\"`\n\n    *   **Refining \"Battery\" -> \"Type\" Value:**\n        *   Source: `\"[[T45]]\"`\n        *   Translation: `\"प्रकार\": \"[[T45]]\"` (Wait, \"Type\" is key).\n        *   Key: \"Type\" -> \"प्रकार\"\n        *   Value: \"[[T45]]\"\n\n    *   **Refining \"Battery\" -> \"Charging\" Key:**\n        *   Source: `\"Charging\"`\n        *   Translation: `\"चार्जिंग\"`\n\n    *   **Refining \"Battery\" -> \"Charging\" Value:**\n        *   Source: `\"[[T46]] wired\"`\n        *   Translation: `\"[[T46]] वायर\"`\n\n    *   **Refining \"Misc\" -> \"Colors\" Value:**\n        *   Source: `\"Obsidian Black, Amber Orange\"`\n        *   Translation: `\"Obsidian Black, Amber Orange\"` (Product names/Colors usually kept).\n\n    *   **Refining \"Misc\" -> \"[[T47]]\" Key:**\n        *   Source: `\"[[T47]]\"`\n        *   Translation: `\"[[T47]]\"`\n\n    *   **Refining \"Misc\" -> \"[[T47]]\" Value:**\n        *   Source: `\"[[T48]] W/kg (head) [[T49]] W/kg (body)\"`\n        *   Translation: `\"[[T48]] W/kg (सिर) [[T49]] W/kg (शरीर)\"` (Translate head/body).\n\n    *   **Refining \"Misc\" -> \"Price\" Key:**\n        *   Source: `\"Price\"`\n        *   Translation: `\"कीमत\"`\n\n    *   **Refining \"Misc\" -> \"Price\" Value:**\n        *   Source: `\"About [[T50]]\"`\n        *   Translation: `\"लगभग [[T50]]\"`\n\n    *   **Refining \"Misc\" -> \"[[T51]]\" Key:**\n        *   Source: `\"[[T51]]\"`\n        *   Translation: `\"[[T51]]\"` (Placeholder key).\n\n    *   **Refining \"[[T51]]\" -> \"Energy\" Key:**\n        *   Source: `\"Energy\"`\n        *   Translation: `\"ऊर्जा\"`\n\n    *   **Refining \"[[T51]]\" -> \"Energy\" Value:**\n        *   Source: `\"Class [[T52]]\"`\n        *   Translation: `\"कक्षा [[T52]]\"`\n\n    *   **Refining \"[[T51]]\" -> \"Battery\" Key:**\n        *   Source: `\"Battery\"`\n        *   Translation: `\"बैटरी\"`\n\n    *   **Refining \"[[T51]]\" -> \"Battery\" Value:**\n        *   Source: `\"[[T53]] endurance, [[T54]] cycles\"`\n        *   Translation: `\"[[T53]] अवधि, [[T54]] साइकल\"`\n\n    *   **Refining \"[[T51]]\" -> \"Free fall\" Key:**\n        *   Source: `\"Free fall\"`\n        *   Translation: `\"मुक्त गिरावट\"`\n\n    *   **Refining \"[[T51]]\" -> \"Free fall\" Value:**\n        *   Source: `\"Class [[T55]] falls)\"`\n        *   Translation: `\"कक्षा [[T55]] गिरावट)\"`\n\n    *   **Refining \"[[T51]]\" -> \"Repairability\" Key:**\n        *   Source: `\"Repairability\"`\n        *   Translation: `\"सुधार योग्यता\"`\n\n    *   **Refining \"[[T51]]\" -> \"Repairability\" Value:**\n        *   Source: `\"Class [[T56]]\"`\n        *   Translation: `\"कक्षा [[T56]]\"`\n\n    *   **Final Review of Constraints:**\n        *   JSON only.\n        *   No markdown.\n        *   Placeholders `[[T0]]`...`[[T56]]` preserved exactly.\n        *   Numbers/Units/Names/Acronyms (GSM, LTE, USB, NFC) kept Latin.\n        *   Technical words transliterated (Octa-core -> ओक्टा-कोर).\n        *   Natural Hindi translation for keys and values.\n        *   \"August\" translated to \"अगस्त\".\n        *   \"Yes\"/\"No\" translated to \"हाँ\"/\"नहीं\".\n        *   \"Class\" translated to \"कक्षा\".\n        *   \"Wired\" translated to \"वायर\".\n        *   \"Head\" -> \"सिर\", \"Body\" -> \"शरीर\".\n\n    *   **Wait, one detail:** \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   Does \"August\" count as a model/brand? No. But it's a proper noun. I will translate it to \"अगस्त\" for natural Hindi consistency with the rest of the text, as it's not a technical acronym like GSM.\n    *   Does \"Wired\" count? No, it's a common word. \"वायर\" is transliteration.\n    *   Does \"Class\" count? No. \"कक्षा\".\n    *   Does \"head\" / \"body\" count? No. \"सिर\" / \"शरीर\".\n    *   Does \"Obsidian Black, Amber Orange\" count? Yes, color names. Keep as is.\n\n    *   **One more check:** \"Mobile Name\" -> \"मोबाइल का नाम\". \"Mobile\" is loanword. \"मोबाइल\" is better than \"संचालक\" or \"फोन\".\n    *   \"Release Date\" -> \"रिलीज तारीख\".\n    *   \"Network\" -> \"नेटवर्क\".\n    *   \"Launch\" -> \"लांच\" or \"प्रारंभ\". \"लांच\" is common tech term.\n    *   \"Body\" -> \"बॉडी\".\n    *   \"Display\" -> \"डिस्प्ले\".\n    *   \"Platform\" -> \"प्लेटफॉर्म\".\n    *   \"Memory\" -> \"मेमोरी\".\n    *   \"Main Camera\" -> \"मुख्य कैमरा\".\n    *   \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    *   \"Sound\" -> \"ध्वनि\".\n    *   \"Comms\" -> \"संचार\".\n    *   \"Features\" -> \"विशेषताएं\".\n    *   \"Battery\" -> \"बैटरी\".\n    *   \"Misc\" -> \"अन्य\".\n\n    *   **Placeholder Check:**\n        *   T0 (Mobile Name value)\n        *   T1 (Release Date value)\n        *   T2 (Network Tech)\n        *   T3 (Band Key part 1)\n        *   T4 (Band 1 Value)\n        *   T5 (Band Key part 2)\n        *   T6 (Band 2 Value)\n        *   T7 (Band Key part 3)\n        *   T8 (Band 3 Value)\n        *   T9 (Network Speed)\n        *   T10 (Launch Announced)\n        *   T11 (Launch Month)\n        *   T12 (Status Released)\n        *   T13 (Status Month)\n        *   T14 (Dimensions)\n        *   T15 (Weight)\n        *   T16 (Body Key)\n        *   T17 (Body Value)\n        *   T18 (Display Type)\n        *   T19 (Display Size)\n        *   T20 (Display Resolution)\n        *   T21 (Display Ratio)\n        *   T22 (Display Density)\n        *   T23 (Platform Key 1)\n        *   T24 (Platform Value 1)\n        *   T25 (Platform Chipset)\n        *   T26 (Platform Key 2)\n        *   T27 (Platform Value 2)\n        *   T28 (Platform Key 3)\n        *   T29 (Platform Value 3)\n        *   T30 (Memory Card)\n        *   T31 (Memory Internal)\n        *   T32 (Main Cam Single)\n        *   T33 (Main Cam Video)\n        *   T34 (Selfie Single)\n        *   T35 (Selfie Video)\n        *   T36 (Sound Jack)\n        *   T37 (Comms Key 1)\n        *   T38 (Comms Value 1)\n        *   T39 (Comms Key 2)\n        *   T40 (Comms Value 2)\n        *   T41 (Comms Pos)\n        *   T42 (Comms Key 3)\n        *   T43 (Comms Key 4)\n        *   T44 (Comms Value 4)\n        *   T45 (Battery Type)\n        *   T46 (Battery Charging)\n        *   T47 (Misc Key 1)\n        *   T48 (Misc Value 1)\n        *   T49 (Misc Value 2)\n        *   T50 (Misc Price)\n        *   T51 (Misc Key 2)\n        *   T52 (Energy Class)\n        *   T53 (Battery Endurance)\n        *   T54 (Battery Cycles)\n        *   T55 (Free Fall Class)\n        *   T56 (Repairability Class)\n\n    *   All placeholders accounted for.\n\n    *   **Wait, check \"Size\" value:**\n        *   Source: `\"Size\": \"[[T19]] screen-to-body ratio)\"`\n        *   Note the closing parenthesis `)`.\n        *   Translation: `\"Size\": \"[[T19]] स्क्रीन-टू-बॉडी अनुपात)\"`\n        *   Wait, source has `screen-to-body ratio)`.\n        *   I should translate \"screen-to-body ratio\" to Hindi \"स्क्रीन-टू-बॉडी अनुपात\" or \"स्क्रीन से शरीर अनुपात\". \"Screen-to-body ratio\" is usually \"स्क्रीन-टू-बॉडी अनुपात\" in Hindi specs. I'll keep \"screen-to-body\" as is or translate? Instruction: \"Translate... field values into natural Hindi\". \"screen-to-body ratio\" is technical. I will translate it to \"स्क्रीन-टू-बॉडी अनुपात\".\n        *   Wait, source text: `\"Size\": \"[[T19]] screen-to-body ratio)\"`.\n        *   Translation: `\"आकार\": \"[[T19]] स्क्रीन-टू-बॉडी अनुपात)\"`.\n\n    *   **Wait, check \"Resolution\" value:**\n        *   Source: `\"Resolution\": \"[[T20]] pixels, [[T21]] ratio ([[T22]] density)\"`\n        *   Translation: `\"रिज़ोल्यूशन\": \"[[T20]] पिकसेल्स, [[T21]] अनुपात ([[T22]] घनत्व)\"`.\n        *   \"pixels\" -> \"पिकसेल्स\" (Transliteration) or \"पिक्सेल\". \"पिकसेल्स\" is common.\n        *   \"density\" -> \"घनत्व\".\n\n    *   **Wait, check \"Battery\" value under Misc/other:**\n        *   Source: `\"[[T53]] endurance, [[T54]] cycles\"`\n        *   Translation: `\"[[T53]] अवधि, [[T54]] साइकल\"`\n        *   \"cycles\" -> \"साइकल\" (Battery cycles).\n\n    *   **Wait, check \"Free fall\" value:**\n        *   Source: `\"Class [[T55]] falls)\"`\n        *   Translation: `\"कक्षा [[T55]] गिरावट)\"`\n\n    *   **Wait, check \"Charging\" value:**\n        *   Source: `\"[[T46]] wired\"`\n        *   Translation: `\"[[T46]] वायर\"`\n\n    *   **Wait, check \"Body\" key:**\n        *   Source: `\"Body\"`\n        *   Translation: `\"बॉडी\"` (Common in specs).\n\n    *   **Wait, check \"Network\" -> \"bands\" keys:**\n        *   Source: `\"[[T3]] bands\"`\n        *   Translation: `\"[[T3]] बैंड्स\"`\n\n    *   **Final JSON Construction:**\n        *   Ensure all quotes are correct.\n        *   Ensure no trailing commas.\n        *   Ensure placeholders are exact.\n\n    *   **One nuance:** \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   Does \"screen-to-body\" count? It's a term. I will translate \"ratio\" but keep \"screen-to-body\" as is or translate? \"screen-to-body\" is English. \"स्क्रीन-टू-बॉडी\" is transliterated. Let's translate \"screen-to-body ratio\" to \"स्क्रीन-टू-बॉडी अनुपात\".\n    *   \"pixels\" -> \"पिकसेल्स\".\n    *   \"density\" -> \"घनत्व\".\n    *   \"Go edition\" -> \"गो एडिशन\".\n    *   \"Octa-core\" -> \"ओक्टा-कोर\".\n    *   \"Wired\" -> \"वायर\".\n\n    *   Let's assemble the JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 10451,
+    "prompt_tokens": 938,
+    "total_tokens": 11389,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 297.69
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 57,
+  "restored": 57,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,219 @@
+{
+  "Mobile Name": "Samsung Galaxy Watch9",
+  "Release Date": "2026-08-07",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, July 22",
+    "Status": "Available. Released 2026, August 07"
+  },
+  "Body": {
+    "Dimensions": "46 x 43.7 x 8.6 mm (1.81 x 1.72 x 0.34 in)",
+    "Weight": "34 g (1.20 oz)",
+    "Build": "Glass front (Sapphire crystal), aluminum frame",
+    "SIM": "eSIM"
+  },
+  "Display": {
+    "Type": "Super AMOLED, 3000 nits (peak)",
+    "Size": "1.47 inches",
+    "Resolution": "480 x 480 pixels (~327 ppi density)",
+    "Protection": "Sapphire crystal"
+  },
+  "Platform": {
+    "OS": "Android Wear OS 7, One UI Watch 9",
+    "Chipset": "Snapdragon SW6100 Wear Elite (3 nm)",
+    "CPU": "Penta-core (1x2.1 GHz & 4x 1.95 GHz)"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "32GB 2GB RAM"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n, dual-band",
+    "Bluetooth": "6.0, A2DP, LE",
+    "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxidant index"
+  },
+  "Battery": {
+    "Type": "Li-Ion 445 mAh",
+    "Charging": "10W wireless"
+  },
+  "Misc": {
+    "Colors": "Graphite, Silver, Cream",
+    "Models": "SM-L340, SM-L350, SM-L345F, SM-L355F, SM-L345U, SM-L355U",
+    "SAR": "1.06 W/kg (body)",
+    "SAR EU": "0.70 W/kg (body)",
+    "Price": "$ 369.26 / € 246.65"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 44MM 40MM Versions: Bluetooth only; LTE Samsung Galaxy Watch9 44mm; Samsung Galaxy Watch9 40mm",
+        "below": "Launch Announced 2026, July 22 Status Available. Released 2026, August 07 Body Dimensions 46 x 43.7 x 8.6 mm (1.81 x 1.72 x 0.34 in) Weight 34 g (1.20 oz) Build Glass front (Sapphire crystal), aluminum frame SIM eSIM MIL-STD-810H compliant* IP68 dust tight and water resistant (immersible up to 50m/5",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 44MM 40MM Versions: Bluetooth only; LTE Samsung Galaxy Watch9 44mm; Samsung Galaxy Watch9 40mm Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 6",
+        "below": "Body Dimensions 46 x 43.7 x 8.6 mm (1.81 x 1.72 x 0.34 in) Weight 34 g (1.20 oz) Build Glass front (Sapphire crystal), aluminum frame SIM eSIM MIL-STD-810H compliant* IP68 dust tight and water resistant (immersible up to 50m/5ATM) ECG certified Blood pressure monitor Armor Aluminum 2 *does not guara",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Versions: Bluetooth only; LTE Samsung Galaxy Watch9 44mm; Samsung Galaxy Watch9 40mm Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66, 71 Speed HSPA, LTE L",
+        "below": "Display Type Super AMOLED, 3000 nits (peak) Size 1.47 inches Resolution 480 x 480 pixels (~327 ppi density) Protection Sapphire crystal Platform OS Android Wear OS 7, One UI Watch 9 Chipset Snapdragon SW6100 Wear Elite (3 nm) CPU Penta-core (1x2.1 GHz & 4x 1.95 GHz) Memory Card slot No Internal 32GB",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 43.7 x 8.6 mm (1.81 x 1.72 x 0.34 in) Weight 34 g (1.20 oz) Build Glass front (Sapphire crystal), aluminum frame SIM eSIM MIL-STD-810H compliant* IP68 dust tight and water resistant (immersible up to 50m/5ATM) ECG certified Blood pressure monitor Armor Aluminum 2 *does not guara",
+        "below": "Platform OS Android Wear OS 7, One UI Watch 9 Chipset Snapdragon SW6100 Wear Elite (3 nm) CPU Penta-core (1x2.1 GHz & 4x 1.95 GHz) Memory Card slot No Internal 32GB 2GB RAM Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GP",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 43.7 x 8.6 mm (1.81 x 1.72 x 0.34 in) Weight 34 g (1.20 oz) Build Glass front (Sapphire crystal), aluminum frame SIM eSIM MIL-STD-810H compliant* IP68 dust tight and water resistant (immersible up to 50m/5ATM) ECG certified Blood pressure monitor Armor Aluminum 2 *does not guara",
+        "below": "Memory Card slot No Internal 32GB 2GB RAM Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, altimeter, co",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46 x 43.7 x 8.6 mm (1.81 x 1.72 x 0.34 in) Weight 34 g (1.20 oz) Build Glass front (Sapphire crystal), aluminum frame SIM eSIM MIL-STD-810H compliant* IP68 dust tight and water resistant (immersible up to 50m/5ATM) ECG certified Blood pressure monitor Armor Aluminum 2 *does not guara",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type Super AMOLED, 3000 nits (peak) Size 1.47 inches Resolution 480 x 480 pixels (~327 ppi density) Protection Sapphire crystal Platform OS Android Wear OS 7, One UI Watch 9 Chipset Snapdragon SW6100 Wear Elite (3 nm) CPU Penta-core (1x2.1 GHz & 4x 1.95 GHz) Memory Card slot No Internal 32GB",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxid",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type Super AMOLED, 3000 nits (peak) Size 1.47 inches Resolution 480 x 480 pixels (~327 ppi density) Protection Sapphire crystal Platform OS Android Wear OS 7, One UI Watch 9 Chipset Snapdragon SW6100 Wear Elite (3 nm) CPU Penta-core (1x2.1 GHz & 4x 1.95 GHz) Memory Card slot No Internal 32GB",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxidant index Battery Type Li-Ion 445 mA",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type Super AMOLED, 3000 nits (peak) Size 1.47 inches Resolution 480 x 480 pixels (~327 ppi density) Protection Sapphire crystal Platform OS Android Wear OS 7, One UI Watch 9 Chipset Snapdragon SW6100 Wear Elite (3 nm) CPU Penta-core (1x2.1 GHz & 4x 1.95 GHz) Memory Card slot No Internal 32GB",
+        "below": "Features Sensors Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxidant index Battery Type Li-Ion 445 mAh Charging 10W wireless Misc Colors Graphite, Silver, Cream Models SM-L340, SM-L350, SM-L345F, SM-L355F, SM-L345U, SM-L355U SAR 1.06 W/kg ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android Wear OS 7, One UI Watch 9 Chipset Snapdragon SW6100 Wear Elite (3 nm) CPU Penta-core (1x2.1 GHz & 4x 1.95 GHz) Memory Card slot No Internal 32GB 2GB RAM Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GP",
+        "below": "Battery Type Li-Ion 445 mAh Charging 10W wireless Misc Colors Graphite, Silver, Cream Models SM-L340, SM-L350, SM-L345F, SM-L355F, SM-L345U, SM-L355U SAR 1.06 W/kg (body) SAR EU 0.70 W/kg (body) Price $ 369.26 / € 246.65 Disclaimer. We can not guarantee that the information on this page is 100% corr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxid",
+        "below": "Misc Colors Graphite, Silver, Cream Models SM-L340, SM-L350, SM-L345F, SM-L355F, SM-L345U, SM-L355U SAR 1.06 W/kg (body) SAR EU 0.70 W/kg (body) Price $ 369.26 / € 246.65 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opin",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n, dual-band Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, barometer, altimeter, compass, SpO2, temperature (skin), BioActive, antioxidant index Battery Type Li-Ion 445 mA",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "40ee4fe9e370",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_watch9-14813.php",
+      "retrieved_at": "2026-12-10T16:20:45+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 07"
+    },
+    "release_year": 2026,
+    "family_group": "samsung galaxy watch9",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

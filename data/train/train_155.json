@@ -1,0 +1,250 @@
+{
+  "Mobile Name": "Oscal Bolt 2",
+  "Release Date": "2026-10-13",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 40, 41, 66",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, September, 22",
+    "Status": "Available. Released 2026, October 13"
+  },
+  "Body": {
+    "Dimensions": "257 x 168.6 x 8.4 mm (10.12 x 6.64 x 0.33 in)",
+    "Weight": "567 g (1.25 lb)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 90Hz",
+    "Size": "11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio)",
+    "Resolution": "800 x 1280 pixels, 16:10 ratio (~137 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, DokeOS_P 5.0",
+    "Chipset": "Unisoc T7250 (12 nm)",
+    "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "128GB 3GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP",
+    "Video": "1080p@30/60fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.0",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+    "Sensors": "Accelerometer"
+  },
+  "Battery": {
+    "Type": "8300 mAh",
+    "Charging": "18W wired 10W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Sunset Orange, Space Grey",
+    "SAR": "0.84 W/kg (body)",
+    "Price": "About 200 EUR"
+  },
+  "EU LABEL": {
+    "Energy": "Class D",
+    "Battery": "141:14h endurance, 800 cycles",
+    "Free fall": "Class C (104 falls)",
+    "Repairability": "Class B"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September, 22 Status Available. Released 2026, October 13 Body Dimensions 257 x 168.6 x 8.4 mm (10.12 x 6.64 x 0.33 in) Weight 567 g (1.25 lb) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio) Resolution 800 x 1280 pi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 40, 41, 66 Speed HSPA, LTE",
+        "below": "Body Dimensions 257 x 168.6 x 8.4 mm (10.12 x 6.64 x 0.33 in) Weight 567 g (1.25 lb) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio) Resolution 800 x 1280 pixels, 16:10 ratio (~137 ppi density) Platform OS Android 16, DokeOS_P 5.0 Chipset",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, September, 22 Status Available. Released 2026, October 13",
+        "below": "Display Type IPS LCD, 90Hz Size 11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio) Resolution 800 x 1280 pixels, 16:10 ratio (~137 ppi density) Platform OS Android 16, DokeOS_P 5.0 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Car",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, September, 22 Status Available. Released 2026, October 13 Body Dimensions 25",
+        "below": "Platform OS Android 16, DokeOS_P 5.0 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 8GB RAM Main Camera Single 8 MP Video 1080p@30/60fps Selfie camera Single 5 M",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, September, 22 Status Available. Released 2026, October 13 Body Dimensions 257 x 168.6 x 8.4 mm (10.12 x 6.64 x 0.33 in) Weight 567 g (1.25 lb) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio) Resolution 800 x 1280 pi",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 8GB RAM Main Camera Single 8 MP Video 1080p@30/60fps Selfie camera Single 5 MP Video 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 P",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 257 x 168.6 x 8.4 mm (10.12 x 6.64 x 0.33 in) Weight 567 g (1.25 lb) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 90Hz Size 11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio) Resolution 800 x 1280 pixels, 16:10 ratio (~137 ppi density) Platform OS Android 16, DokeOS_P 5.0 Chipset",
+        "below": "Main Camera Single 8 MP Video 1080p@30/60fps Selfie camera Single 5 MP Video 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C, OTG Features Senso",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio) Resolution 800 x 1280 pixels, 16:10 ratio (~137 ppi density) Platform OS Android 16, DokeOS_P 5.0 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Car",
+        "below": "Selfie camera Single 5 MP Video 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C, OTG Features Sensors Accelerometer Battery Type 8300 mAh Chargi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 11.0 inches, 350.9 cm 2 (~81.0% screen-to-body ratio) Resolution 800 x 1280 pixels, 16:10 ratio (~137 ppi density) Platform OS Android 16, DokeOS_P 5.0 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Car",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C, OTG Features Sensors Accelerometer Battery Type 8300 mAh Charging 18W wired 10W reverse wired Misc Colors Suns",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, DokeOS_P 5.0 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 8GB RAM Main Camera Single 8 MP Video 1080p@30/60fps Selfie camera Single 5 M",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C, OTG Features Sensors Accelerometer Battery Type 8300 mAh Charging 18W wired 10W reverse wired Misc Colors Sunset Orange, Space Grey SAR 0.84 W/kg (body) Price About 200 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, DokeOS_P 5.0 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 8GB RAM Main Camera Single 8 MP Video 1080p@30/60fps Selfie camera Single 5 M",
+        "below": "Features Sensors Accelerometer Battery Type 8300 mAh Charging 18W wired 10W reverse wired Misc Colors Sunset Orange, Space Grey SAR 0.84 W/kg (body) Price About 200 EUR EU LABEL Energy Class D Battery 141:14h endurance, 800 cycles Free fall Class C (104 falls) Repairability Class B Disclaimer. We ca",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 8GB RAM Main Camera Single 8 MP Video 1080p@30/60fps Selfie camera Single 5 MP Video 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 P",
+        "below": "Battery Type 8300 mAh Charging 18W wired 10W reverse wired Misc Colors Sunset Orange, Space Grey SAR 0.84 W/kg (body) Price About 200 EUR EU LABEL Energy Class D Battery 141:14h endurance, 800 cycles Free fall Class C (104 falls) Repairability Class B Disclaimer. We can not guarantee that the inform",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 8 MP Video 1080p@30/60fps Selfie camera Single 5 MP Video 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C, OTG Features Senso",
+        "below": "Misc Colors Sunset Orange, Space Grey SAR 0.84 W/kg (body) Price About 200 EUR EU LABEL Energy Class D Battery 141:14h endurance, 800 cycles Free fall Class C (104 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Comp",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP Video 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C, OTG Features Sensors Accelerometer Battery Type 8300 mAh Chargi",
+        "below": "EU LABEL Energy Class D Battery 141:14h endurance, 800 cycles Free fall Class C (104 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oscal Bolt 2 - user opinions and reviews V VahiD ST au3 14 Nov 202",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0 Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio No USB USB Type-C, OTG Features Sensors Accelerometer Battery Type 8300 mAh Charging 18W wired 10W reverse wired Misc Colors Sunset Orange, Space Grey SAR 0.84 W/kg (body) Price About 200 ",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oscal Bolt 2 - user opinions and reviews V VahiD ST au3 14 Nov 2026 128/3 - 128/8 Why is there such a big difference between RAM configurations? Reply B Bussilium.UL 3$Y 13 Nov 202",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "d6e3835eba9f",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oscal_bolt_2-15084.php",
+      "retrieved_at": "2026-12-10T16:08:17+05:30",
+      "release_date_evidence": "Status Available. Released 2026, October 13"
+    },
+    "release_year": 2026,
+    "family_group": "oscal bolt 2",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

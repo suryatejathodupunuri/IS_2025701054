@@ -1,0 +1,375 @@
+{
+ "id": "test_024",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Infinix Xpad 30 Pro",
+  "Release Date": "2026-09-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 07",
+   "Status": "Available. Released 2026, September 07"
+  },
+  "Body": {
+   "Dimensions": "254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in)",
+   "Weight": "476 g (1.05 lb)",
+   "Build": "Glass front, aluminum frame, aluminum back",
+   "SIM": "Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 90Hz, 500 nits",
+   "Size": "11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio)",
+   "Resolution": "1600 x 2560 pixels, 16:10 ratio (~274 ppi density)",
+   "Protection": "Panda MN228"
+  },
+  "Platform": {
+   "OS": "Android 16, XOS 16.3",
+   "Chipset": "Mediatek Helio G200 Ultimate (6 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2 (1.1GHz)"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm, AF",
+   "Features": "LED flash, panorama",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers with DTS",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, compass"
+  },
+  "Battery": {
+   "Type": "8200 mAh",
+   "Charging": "18W wired Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Twilight Purple, Anthracite Grey, Titanium Silver",
+   "Models": "X1103"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "ఇనిఫిక్స్ Xpad 30 Pro",
+  "మోతాదు తేదీ": "2026-09-07",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన తేదీ": "2026, సెప్టెంబర్ 07",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 07 న విడుదలైంది"
+  },
+  "Body": {
+   "Dimensions": "254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in)",
+   "Weight": "476 g (1.05 lb)",
+   "Build": "Glass front, aluminum frame, aluminum back",
+   "SIM": "Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 90Hz, 500 nits",
+   "Size": "11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio)",
+   "Resolution": "1600 x 2560 pixels, 16:10 ratio (~274 ppi density)",
+   "Protection": "Panda MN228"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "ఆపరేటింగ్ సిస్టమ్": "Android 16, XOS 16.3",
+   "చిప్‌సెట్": "Mediatek Helio G200 Ultimate (6 nm)",
+   "CPU": "ఆక్టా-కోర్ (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2 (1.1GHz)"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (విశేష స్లాట్)",
+   "అంతర్గతం": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "8 MP, f/2.0, 1/4.0\", 1.12µm, AF",
+   "సామర్థ్యాలు": "LED ఫ్లాష్, పానోరామా",
+   "వీడియో": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టీరియో స్పీకర్‌లతో DTS",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంభాషణలు": {
+   "వై-ఫై": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్",
+   "బ్లూటూత్": "5.3, A2DP, LE",
+   "స్థాన నిర్ధారణ": "లేదు",
+   "ఎన్‌ఎఫ్‌సీ": "లేదు",
+   "రేడియో": "లేదు",
+   "యూఎస్‌బీ": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "అక్సలరోమీటర్, కంపాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "8200 mAh",
+   "ఛార్జింగ్": "18W వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "Misc": {
+   "Colors": "టైలైట్ పర్పుల్, అంత్రాసైట్ గ్రే, టైటానియం సిల్వర్",
+   "Models": "X1103"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"ఇనిఫిక్స్ Xpad 30 Pro\",\n \"మోతాదు తేదీ\": \"2026-09-07\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 210,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.69
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66\",\n  \"వేగం\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 213,
+    "prompt_tokens": 351,
+    "total_tokens": 564,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.83
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన తేదీ\": \"2026, సెప్టెంబర్ 07\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 07 న విడుదలైంది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 221,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.77
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"Body\": {\n  \"Dimensions\": \"254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in)\",\n  \"Weight\": \"476 g (1.05 lb)\",\n  \"Build\": \"Glass front, aluminum frame, aluminum back\",\n  \"SIM\": \"Nano-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 267,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.63
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"TFT LCD, 90Hz, 500 nits\",\n  \"Size\": \"11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio)\",\n  \"Resolution\": \"1600 x 2560 pixels, 16:10 ratio (~274 ppi density)\",\n  \"Protection\": \"Panda MN228\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 111,
+    "prompt_tokens": 284,
+    "total_tokens": 395,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.78
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫామ్\": {\n  \"ఆపరేటింగ్ సిస్టమ్\": \"Android 16, XOS 16.3\",\n  \"చిప్‌సెట్\": \"Mediatek Helio G200 Ultimate (6 nm)\",\n  \"CPU\": \"ఆక్టా-కోర్ (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2 (1.1GHz)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 276,
+    "total_tokens": 404,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.75
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (విశేష స్లాట్)\",\n  \"అంతర్గతం\": \"128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 244,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.77
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"8 MP, f/2.0, 1/4.0\\\", 1.12µm, AF\",\n  \"సామర్థ్యాలు\": \"LED ఫ్లాష్, పానోరామా\",\n  \"వీడియో\": \"1440p@30fps, 1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 255,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.6
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"8 MP, f/2.0, 1/4.0\\\", 1.12µm\",\n  \"Video\": \"1440p@30fps, 1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 243,
+    "total_tokens": 313,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.58
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో DTS\",\n  \"3.5mm జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 213,
+    "total_tokens": 276,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.29
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణలు\": {\n  \"వై-ఫై\": \"Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్\",\n  \"బ్లూటూత్\": \"5.3, A2DP, LE\",\n  \"స్థాన నిర్ధారణ\": \"లేదు\",\n  \"ఎన్‌ఎఫ్‌సీ\": \"లేదు\",\n  \"రేడియో\": \"లేదు\",\n  \"యూఎస్‌బీ\": \"USB Type-C 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 269,
+    "total_tokens": 415,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.65
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"అక్సలరోమీటర్, కంపాస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 196,
+    "total_tokens": 238,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.54
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"8200 mAh\",\n  \"ఛార్జింగ్\": \"18W వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 213,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.12
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"టైలైట్ పర్పుల్, అంత్రాసైట్ గ్రే, టైటానియం సిల్వర్\",\n  \"Models\": \"X1103\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 214,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.56
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,379 @@
+{
+ "id": "test_004",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Lava Smart 4 Plus",
+  "Release Date": "2026-06-25",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 900 / 1800",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "1, 3, 5, 8, 28, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, June 25",
+   "Status": "Available. Released 2026, June 25"
+  },
+  "Body": {
+   "Dimensions": "165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in)",
+   "Weight": "-",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 90Hz",
+   "Size": "6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 15 (Go edition)",
+   "Chipset": "Unisoc SC9863A (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "LED flash",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+   "Bluetooth": "4.2, A2DP",
+   "Positioning": "GPS, GLONASS",
+   "NFC": "No",
+   "Infrared port": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Nilgiri Blue, Himalayan Silver",
+   "Price": "About 90 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Lava Smart 4 Plus",
+  "మోతాదు తేదీ": "2026-06-25",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 900 / 1800",
+   "3G బ్యాండ్‌లు": "HSDPA 900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 5, 8, 28, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన": "2026, జూన్ 25",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడిన 2026, జూన్ 25"
+  },
+  "శరీరం": {
+   "మాపాలు": "165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in)",
+   "భారం": "-",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 90Hz",
+   "Size": "6.75 inches, 110.0 cm 2 (~87.6% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "720 x 1600 పిక్సెల్స్, 20:9 నిష్పత్తి (~260 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 15 (గో ఎడిషన్)",
+   "చిప్‌సెట్": "Unisoc SC9863A (28 nm)",
+   "CPU": "ఆక్టా-కోర్ (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (విశేష స్లాట్)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "13 MP",
+   "సామర్థ్యాలు": "LED ఫ్లాష్",
+   "వీడియో": "1080p@30fps"
+  },
+  "స్వీఫ్ కెమెరా": {
+   "సింగిల్": "5 MP",
+   "వీడియో": "అవును"
+  },
+  "ధ్వని": {
+   "స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "సంభాషణలు": {
+   "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+   "Bluetooth": "4.2, A2DP",
+   "స్థానీయీకరణ": "GPS, GLONASS",
+   "NFC": "లేదు",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "FM రేడియో",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 5000 mAh",
+   "ఛార్జింగ్": "10W వైర్డ్"
+  },
+  "Misc": {
+   "Colors": "నిల్గిరి బ్లూ, హిమాలయన్ సిల్వర్",
+   "Price": "సుమారు 90 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"మోతాదు తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 233,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.64
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 285,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.18
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన\": \"[[T10]], జూన్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడిన [[T12]], జూన్ [[T13]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 258,
+    "total_tokens": 342,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.95
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"శరీరం\": {\n  \"మాపాలు\": \"[[T14]]\",\n  \"భారం\": \"-\",\n  \"[[T15]]\": \"[[T16]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 252,
+    "total_tokens": 305,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.12
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T17]]\",\n  \"Size\": \"[[T18]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"[[T19]] పిక్సెల్స్, [[T20]] నిష్పత్తి ([[T21]] సాంద్రత)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 272,
+    "total_tokens": 364,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.04
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T22]]\": \"[[T23]] (గో ఎడిషన్)\",\n  \"చిప్‌సెట్\": \"[[T24]]\",\n  \"[[T25]]\": \"ఆక్టా-కోర్ ([[T26]]\",\n  \"[[T27]]\": \"[[T28]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 285,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.42
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"Memory\": {\n  \"Card slot\": \"[[T29]] (విశేష స్లాట్)\",\n  \"Internal\": \"[[T30]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 247,
+    "total_tokens": 291,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.99
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"[[T31]]\",\n  \"సామర్థ్యాలు\": \"[[T32]] ఫ్లాష్\",\n  \"వీడియో\": \"[[T33]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 256,
+    "total_tokens": 328,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.69
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"స్వీఫ్ కెమెరా\": {\n  \"సింగిల్\": \"[[T34]]\",\n  \"వీడియో\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 240,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.68
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"స్పీకర్\": \"అవును\",\n  \"[[T35]] జాక్\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 241,
+    "total_tokens": 285,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.51
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణలు\": {\n  \"[[T36]]\": \"[[T37]] b/g/n/ac\",\n  \"[[T38]]\": \"[[T39]]\",\n  \"స్థానీయీకరణ\": \"[[T40]]\",\n  \"[[T41]]\": \"లేదు\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"[[T42]] రేడియో\",\n  \"[[T43]]\": \"[[T44]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 145,
+    "prompt_tokens": 319,
+    "total_tokens": 464,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.98
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలెరోమీటర్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 233,
+    "total_tokens": 291,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.89
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion [[T45]]\",\n  \"ఛార్జింగ్\": \"[[T46]] వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 247,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.22
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"నిల్గిరి బ్లూ, హిమాలయన్ సిల్వర్\",\n  \"Price\": \"సుమారు [[T47]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 246,
+    "total_tokens": 299,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.26
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 48,
+  "restored": 48,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

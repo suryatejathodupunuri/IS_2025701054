@@ -1,0 +1,89 @@
+{
+ "id": "test_041",
+ "back": {
+  "Mobile Name": "ZEED Z-Ultra",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Band": "1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66",
+   "5G Band": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announcement": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)",
+   "Weight": "190 g (6.70 oz)",
+   "Build": "Glass front (Panda Glass), Plastic back, Aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 16M colors, 120Hz, 500 nits (typ), 800 nits (HBM)",
+   "Size": "6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)",
+   "Resolution": "1080 x 2400 pixels, 20:9 ratio (~395 ppi density)",
+   "Protection": "Panda Glass"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Mediatek Dimensity 7300 (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.9, (wide), 1/1.67\", 0.64µm, PDAF 2 MP (macro)",
+   "Features": "LED flash, HDR",
+   "Video": "1080p@30/60fps"
+  },
+  "Selfie Camera": {
+   "Single": "50 MP, f/2.3, (wide), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "Yes"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Radio": "FM Radio, Recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "33W Wired, PD3.0, 100% in 80 min"
+  },
+  "Misc": {
+   "Colors": "Gold, Black"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"ZEED Z-Ultra\",\n \"Release Date\": \"2026-11-03\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Band\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 19, 20, 26, 28, 38, 39, 40, 41, 66\",\n  \"5G Band\": \"1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 66, 77, 78 SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announcement\": \"2026, November 03\",\n  \"Status\": \"Available. Released 2026, November 03\"\n },\n \"Body\": {\n  \"Dimensions\": \"162.2 x 75.3 x 8 mm (6.39 x 2.96 x 0.31 in)\",\n  \"Weight\": \"190 g (6.70 oz)\",\n  \"Build\": \"Glass front (Panda Glass), Plastic back, Aluminum frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"AMOLED, 16M colors, 120Hz, 500 nits (typ), 800 nits (HBM)\",\n  \"Size\": \"6.67 inches, 107.4 cm 2 (~87.9% screen-to-body ratio)\",\n  \"Resolution\": \"1080 x 2400 pixels, 20:9 ratio (~395 ppi density)\",\n  \"Protection\": \"Panda Glass\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16\",\n  \"Chipset\": \"Mediatek Dimensity 7300 (4 nm)\",\n  \"CPU\": \"Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G615 MC2\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 8GB RAM\"\n },\n \"Main Camera\": {\n  \"Dual\": \"108 MP, f/1.9, (wide), 1/1.67\\\", 0.64µm, PDAF 2 MP (macro)\",\n  \"Features\": \"LED flash, HDR\",\n  \"Video\": \"1080p@30/60fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"50 MP, f/2.3, (wide), 1/2.88\\\", 0.61µm\",\n  \"Features\": \"HDR\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, BDS\",\n  \"NFC\": \"Yes\",\n  \"Radio\": \"FM Radio, Recording\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"Li-Ion 5000 mAh\",\n  \"Charging\": \"33W Wired, PD3.0, 100% in 80 min\"\n },\n \"Misc\": {\n  \"Colors\": \"Gold, Black\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1057,
+   "prompt_tokens": 1212,
+   "total_tokens": 2269,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8081",
+  "latency_s": 69.68
+ }
+}

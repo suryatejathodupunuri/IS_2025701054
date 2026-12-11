@@ -1,0 +1,417 @@
+{
+ "id": "test_031",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "vivo V80",
+  "Release Date": "2026-10-13",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 8, 18, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 06",
+   "Status": "Available. Released 2026, October 13"
+  },
+  "Body": {
+   "Dimensions": "157.5 x 74.3 x 7.7 mm (6.20 x 2.93 x 0.30 in)",
+   "Weight": "203 g (7.16 oz)",
+   "Build": "Glass front, aluminum frame, glass back",
+   "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, HDR10+, 4320Hz PWM, 1800 nits (HBM), 5000 nits (peak)",
+   "Size": "6.59 inches, 106.1 cm 2 (~90.7% screen-to-body ratio)",
+   "Resolution": "1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)",
+   "Protection": "Schott Xensation Core"
+  },
+  "Platform": {
+   "OS": "Android 17, OriginOS 7, up to 4 major OS updates",
+   "Chipset": "Qualcomm SM7750-AB Snapdragon 7 Gen 4 (4 nm)",
+   "CPU": "Octa-core (1x2.8 GHz Cortex-720 & 4x2.4 GHz Cortex-720 & 3x1.8 GHz Cortex-520)",
+   "GPU": "Adreno 722"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 50 MP, f/2.7, 73mm (periscope telephoto), 1/1.95\", 0.8µm, PDAF, OIS (CIPA 5.0), 3x optical zoom 8 MP, f/2.2, 15mm, 115˚ (ultrawide)",
+   "Features": "Zeiss optics, Ring-LED flash, panorama, HDR",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS, HDR, LUT"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), 1/2.76\", 0.64µm, AF",
+   "Features": "Zeiss optics, HDR",
+   "Video": "4K@30fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 7200 mAh",
+   "Charging": "90W wired, PD, 50% in 30 min Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Starwish Purple, Sunrise Anthem, Horizon Blue (Wander Green), Stellar Black (Vast Gray)",
+   "Models": "V2648",
+   "Price": "About 580 EUR"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 1300992 (v11), 1392165 (v12) GeekBench: 3583 (v6), 3568 (v7) 3DMark: 1828 (Wild Life Extreme)",
+   "Display": "2107 nits max brightness (measured)",
+   "Loudspeaker": "-26.7 LUFS (Good)",
+   "Battery": "Active use score 17:09h"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "vivo V80",
+  "మోడల్ విడుదల తేదీ": "2026-10-13",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 4, 5, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G బ్యాండ్‌లు": "1, 3, 5, 8, 18, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడినది": "2026, అక్టోబర్ 06",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడినది 2026, అక్టోబర్ 13"
+  },
+  "శరీరం": {
+   "పరిమాణం": "157.5 x 74.3 x 7.7 mm (6.20 x 2.93 x 0.30 in)",
+   "భారం": "203 g (7.16 oz)",
+   "నిర్మాణం": "కాగ్లాస్ ముందు, అల్యూమినియం ఫ్రేమ్, కాగ్లాస్ వెనుక",
+   "SIM": "Nano-SIM + Nano-SIM + eSIM (అత్యధిక 2 ఒకేసారి)"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B రంగులు, 144Hz, HDR10+, 4320Hz PWM, 1800 nits (HBM), 5000 nits (పీక్)",
+   "Size": "6.59 inches, 106.1 cm 2 (~90.7% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "1260 x 2750 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~459 ppi సాంద్రత)",
+   "Protection": "Schott Xensation Core"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "OS": "Android 17, OriginOS 7, 4 మెజర్ OS అప్డేట్‌ల వరకు",
+   "చిప్‌సెట్": "Qualcomm SM7750-AB Snapdragon 7 జనరేషన్ 4 (4 nm)",
+   "CPU": "ఆక్టా-కోర్ (1x2.8 GHz Cortex-720 & 4x2.4 GHz Cortex-720 & 3x1.8 GHz Cortex-520)",
+   "GPU": "Adreno 722"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గతం": "128GB 8GB RAM, 256GB 8GB RAM, 512GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "త్రిపుల్": "50 MP, f/1.9, 23mm (వైడ్), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 50 MP, f/2.7, 73mm (పెరిస్కోప్ టెలిఫోటో), 1/1.95\", 0.8µm, PDAF, OIS (CIPA 5.0), 3x ఆప్టికల్ జూమ్ 8 MP, f/2.2, 15mm, 115˚ (అల్ట్రావైడ్)",
+   "ఫీచర్స్": "Zeiss ఆప్టిక్స్, రింగ్-ఎల్ఈడి ఫ్లాష్, పానోరామా, HDR",
+   "వీడియో": "4K@30/60fps, 1080p@30/60fps, జైరో-ఇఇఎస్, OIS, HDR, LUT"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), 1/2.76\", 0.64µm, AF",
+   "Features": "Zeiss optics, HDR",
+   "Video": "4K@30fps, 1080p@30/60fps"
+  },
+  "ధ్వని": {
+   "స్పీకర్": "అవును, స్టీరియో స్పీకర్‌లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంభాషణ": {
+   "WLAN": "అవును",
+   "Bluetooth": "5.4, A2DP, LE",
+   "స్థాన నిర్ధారణ": "GPS, GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "అవును",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, అల్ట్రాసానిక్), అక్సలెరోమీటర్, జైరో, కాంప్యాస్, ప్రాక్సిమిటీ"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 7200 mAh",
+   "ఛార్జింగ్": "90W వైర్డ్, PD, 50% in 30 min రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "Misc": {
+   "Colors": "స్టార్విష్ పర్పుల్, సన్‌రైజ్ అంథెమ్, హోరైజన్ బ్లూ (వాండర్ గ్రీన్), స్టెలర్ బ్లాక్ (వాస్ట్ గ్రే)",
+   "Models": "V2648",
+   "Price": "సుమారు 580 EUR"
+  },
+  "మామూలు పరీక్షలు": {
+   "ప్రదర్శనం": "AnTuTu: 1300992 (v11), 1392165 (v12) GeekBench: 3583 (v6), 3568 (v7) 3DMark: 1828 (Wild Life Extreme)",
+   "దృశ్యం": "2107 nits గరిష్ట ప్రకాశం (పరిశీలించబడినది)",
+   "ధ్వనిని ప్రసారం చేసే స్పీకర్": "-26.7 LUFS (సరిపోయినది)",
+   "బ్యాటరీ": "సక్రియ ఉపయోగం స్కోర్ 17:09h"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"మోడల్ విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 233,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.48
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 302,
+    "total_tokens": 437,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.62
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడినది\": \"[[T12]], అక్టోబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడినది [[T14]], అక్టోబర్ [[T15]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 92,
+    "prompt_tokens": 258,
+    "total_tokens": 350,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.61
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"శరీరం\": {\n  \"పరిమాణం\": \"[[T16]]\",\n  \"భారం\": \"[[T17]]\",\n  \"నిర్మాణం\": \"కాగ్లాస్ ముందు, అల్యూమినియం ఫ్రేమ్, కాగ్లాస్ వెనుక\",\n  \"[[T18]]\": \"[[T19]] (అత్యధిక [[T20]] ఒకేసారి)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 283,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.5
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T21]] రంగులు, [[T22]] (పీక్)\",\n  \"Size\": \"[[T23]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"[[T24]] పిక్సెల్స్, [[T25]] నిష్పత్తి ([[T26]] సాంద్రత)\",\n  \"Protection\": \"Schott Xensation Core\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 118,
+    "prompt_tokens": 293,
+    "total_tokens": 411,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.46
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫామ్\": {\n  \"[[T27]]\": \"[[T28]], [[T29]] మెజర్ [[T30]] అప్డేట్‌ల వరకు\",\n  \"చిప్‌సెట్\": \"[[T31]] జనరేషన్ [[T32]]\",\n  \"[[T33]]\": \"ఆక్టా-కోర్ ([[T34]]\",\n  \"[[T35]]\": \"[[T36]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 125,
+    "prompt_tokens": 302,
+    "total_tokens": 427,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.24
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గతం\": \"[[T37]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 239,
+    "total_tokens": 285,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.08
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"త్రిపుల్\": \"[[T38]] (వైడ్), [[T39]] (పెరిస్కోప్ టెలిఫోటో), [[T40]] ఆప్టికల్ జూమ్ [[T41]] (అల్ట్రావైడ్)\",\n  \"ఫీచర్స్\": \"[[T42]] ఆప్టిక్స్, రింగ్-ఎల్ఈడి ఫ్లాష్, పానోరామా, [[T43]]\",\n  \"వీడియో\": \"[[T44]], జైరో-ఇఇఎస్, [[T45]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 310,
+    "total_tokens": 476,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.01
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T46]] (wide), [[T47]]\",\n  \"Features\": \"[[T48]] optics, [[T49]]\",\n  \"Video\": \"[[T50]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 271,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.1
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో\",\n  \"[[T51]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 245,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.07
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణ\": {\n  \"[[T52]]\": \"అవును\",\n  \"[[T53]]\": \"[[T54]]\",\n  \"స్థాన నిర్ధారణ\": \"[[T55]]\",\n  \"[[T56]]\": \"అవును\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"[[T57]]\": \"[[T58]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 130,
+    "prompt_tokens": 306,
+    "total_tokens": 436,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.93
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, అల్ట్రాసానిక్), అక్సలెరోమీటర్, జైరో, కాంప్యాస్, ప్రాక్సిమిటీ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 242,
+    "total_tokens": 327,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.02
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion [[T59]]\",\n  \"ఛార్జింగ్\": \"[[T60]] వైర్డ్, [[T61]] రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 260,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.08
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"స్టార్విష్ పర్పుల్, సన్‌రైజ్ అంథెమ్, హోరైజన్ బ్లూ (వాండర్ గ్రీన్), స్టెలర్ బ్లాక్ (వాస్ట్ గ్రే)\",\n  \"Models\": \"[[T62]]\",\n  \"Price\": \"సుమారు [[T63]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 105,
+    "prompt_tokens": 270,
+    "total_tokens": 375,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.54
+  },
+  {
+   "unit": "Our Tests",
+   "content": "{\n \"మామూలు పరీక్షలు\": {\n  \"ప్రదర్శనం\": \"AnTuTu: [[T64]] GeekBench: [[T65]] (Wild Life Extreme)\",\n  \"దృశ్యం\": \"[[T66]] గరిష్ట ప్రకాశం (పరిశీలించబడినది)\",\n  \"ధ్వనిని ప్రసారం చేసే స్పీకర్\": \"[[T67]] (సరిపోయినది)\",\n  \"బ్యాటరీ\": \"సక్రియ ఉపయోగం స్కోర్ [[T68]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 296,
+    "total_tokens": 450,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.37
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 69,
+  "restored": 69,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,169 @@
+{
+ "id": "test_006",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus N6",
+  "Release Date": "2026-07-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, June 30",
+   "Status": "Available. Released 2026, July 04"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "Weight": "224 g (7.90 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "Size": "6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, OxygenOS 16, up to 2 major OS updates",
+   "Chipset": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), PDAF",
+   "Features": "LED flash, panorama",
+   "Video": "1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Features": "Panorama",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Unspecified"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 47 min 5W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Fresh Mint, Midnight Green",
+   "Models": "CPH2955",
+   "Price": "₹ 24,999"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "OnePlus N6",
+  "విడుదల తేదీ": "2026-07-04",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటన": "2026, June 30",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, July 04"
+  },
+  "బాడీ": {
+   "కొలతలు": "166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)",
+   "బరువు": "224 g (7.90 oz)",
+   "నిర్మాణం": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)",
+   "పరిమాణం": "6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 16, OxygenOS 16, up to 2 major OS updates",
+   "Chipset": "Mediatek Dimensity 6360 Apex (6 nm)",
+   "CPU": "Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (uses shared SIM slot)",
+   "ఇంటర్నల్": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, (wide), PDAF",
+   "ఫీచర్లు": "LED flash, panorama",
+   "వీడియో": "1080p@30/60fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "ఫీచర్లు": "Panorama",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "అవును",
+   "Bluetooth": "అవును",
+   "Positioning": "GPS",
+   "NFC": "లేదు",
+   "Radio": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "నిర్దేశించబడలేదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "8000 mAh",
+   "ఛార్జింగ్": "45W wired, 50% in 47 min 5W reverse wired Bypass charging"
+  },
+  "ఇతరాలు": {
+   "రంకులు": "Fresh Mint, Midnight Green",
+   "మోడల్స్": "CPH2955",
+   "ధర": "₹ 24,999"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"OnePlus N6\",\n \"విడుదల తేదీ\": \"2026-07-04\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటన\": \"2026, June 30\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, July 04\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"166.5 x 78.2 x 8.9 mm (6.56 x 3.08 x 0.35 in)\",\n  \"బరువు\": \"224 g (7.90 oz)\",\n  \"నిర్మాణం\": \"Glass front, plastic frame, plastic back\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz, 975 nits (typ), 1200 nits (HBM)\",\n  \"పరిమాణం\": \"6.8 inches, 113.0 cm 2 (~86.8% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1570 pixels, 19.5:9 ratio (~254 ppi density)\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"OS\": \"Android 16, OxygenOS 16, up to 2 major OS updates\",\n  \"Chipset\": \"Mediatek Dimensity 6360 Apex (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.4 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (uses shared SIM slot)\",\n  \"ఇంటర్నల్\": \"128GB 4GB RAM, 128GB 6GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/1.8, (wide), PDAF\",\n  \"ఫీచర్లు\": \"LED flash, panorama\",\n  \"వీడియో\": \"1080p@30/60fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide)\",\n  \"ఫీచర్లు\": \"Panorama\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సౌండ్\": {\n  \"Loudspeaker\": \"అవును\",\n  \"3.5mm jack\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"అవును\",\n  \"Bluetooth\": \"అవును\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"లేదు\",\n  \"Radio\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"నిర్దేశించబడలేదు\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"8000 mAh\",\n  \"ఛార్జింగ్\": \"45W wired, 50% in 47 min 5W reverse wired Bypass charging\"\n },\n \"ఇతరాలు\": {\n  \"రంకులు\": \"Fresh Mint, Midnight Green\",\n  \"మోడల్స్\": \"CPH2955\",\n  \"ధర\": \"₹ 24,999\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 963,
+    "prompt_tokens": 1018,
+    "total_tokens": 1981,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 41.24
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

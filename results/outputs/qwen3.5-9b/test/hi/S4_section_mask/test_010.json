@@ -1,0 +1,385 @@
+{
+ "id": "test_010",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Xiaomi Poco M8 Power",
+  "Release Date": "2026-08-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released 2026, August 07"
+  },
+  "Body": {
+   "Dimensions": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
+   "Weight": "225 g (7.94 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 120Hz, 1800 nits (peak)",
+   "Size": "6.99 inches, 118.7 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1080 x 2396 pixels (~375 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "OS": "Android 16, HyperOS 3, up to 4 major OS updates",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.1, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 8000 mAh",
+   "Charging": "45W wired, PD3.0 22.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Green, Blaze Orange",
+   "Models": "26021PC18I",
+   "Price": "₹ 22,447"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Xiaomi Poco M8 Power",
+  "रिलीज़ तारीख": "2026-08-07",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, अगस्त 04",
+   "स्थिति": "उपलब्ध। 2026, अगस्त 07 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
+   "वजन": "225 g (7.94 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 120Hz, 1800 nits (peak)",
+   "Size": "6.99 inches, 118.7 cm 2 (~88.4% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1080 x 2396 पिक्सेल (~375 ppi घनत्व)",
+   "Protection": "Corning Gorilla ग्लास 7i"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, HyperOS 3, 4 तक OS के OS अपडेट",
+   "चिपसेट": "Qualcomm SM4450-AF Snapdragon 4 जन 4",
+   "CPU": "ऑक्टा-कोर (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "50 MP, f/1.8, 26mm (वाइड), 1/2.76\", 0.64µm, PDAF",
+   "विशेषताएं": "LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, ड्यूल-बैंड",
+   "Bluetooth": "5.1, A2DP, LE",
+   "स्थिति निर्धारण": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "हाँ (बाजार/क्षेत्र पर निर्भर)",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, दिशा-संवेदक"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 8000 mAh",
+   "चार्जिंग": "45W तार द्वारा, PD3.0 22.5W रिवर्स तार द्वारा"
+  },
+  "Misc": {
+   "Colors": "काला, हरा, ब्लेज ऑरेंज",
+   "Models": "26021PC18I",
+   "Price": "₹ 22,447"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 229,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.29
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 298,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.47
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"[[T12]], अगस्त [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। [[T14]], अगस्त [[T15]] को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 254,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.04
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 254,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.03
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T20]] (peak)\",\n  \"Size\": \"[[T21]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"[[T22]] पिक्सेल ([[T23]] घनत्व)\",\n  \"Protection\": \"[[T24]] ग्लास [[T25]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 95,
+    "prompt_tokens": 281,
+    "total_tokens": 376,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.78
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"[[T26]]\": \"[[T27]], [[T28]] तक [[T29]] के [[T29]] अपडेट\",\n  \"चिपसेट\": \"[[T30]] जन [[T31]]\",\n  \"[[T32]]\": \"ऑक्टा-कोर ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 298,
+    "total_tokens": 410,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.58
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"[[T36]] (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"[[T37]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 243,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.26
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"एकल\": \"[[T38]] (वाइड), [[T39]]\",\n  \"विशेषताएं\": \"[[T40]] फ्लैश, [[T41]], पैनोरामा\",\n  \"वीडियो\": \"[[T42]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 267,
+    "total_tokens": 351,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.94
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T43]], (wide)\",\n  \"Video\": \"[[T44]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 242,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.43
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T45]] जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 241,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.31
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"[[T46]]\": \"[[T47]], ड्यूल-बैंड\",\n  \"[[T48]]\": \"[[T49]]\",\n  \"स्थिति निर्धारण\": \"[[T50]]\",\n  \"[[T51]]\": \"हाँ (बाजार/क्षेत्र पर निर्भर)\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T52]]\": \"[[T53]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 132,
+    "prompt_tokens": 313,
+    "total_tokens": 445,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.68
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, दिशा-संवेदक\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 233,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.6
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion [[T54]]\",\n  \"चार्जिंग\": \"[[T55]] तार द्वारा, [[T56]] रिवर्स तार द्वारा\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 253,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.03
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"काला, हरा, ब्लेज ऑरेंज\",\n  \"Models\": \"[[T57]]\",\n  \"Price\": \"[[T58]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 251,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.84
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 59,
+  "restored": 60,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

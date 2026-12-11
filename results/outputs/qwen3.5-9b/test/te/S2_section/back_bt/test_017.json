@@ -1,0 +1,89 @@
+{
+ "id": "test_017",
+ "back": {
+  "Mobile Name": "Tecno Pova 8 Pro",
+  "Release Date": "2026-08-18",
+  "Technical Specifications": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 2100",
+   "4G Bands": "LTE",
+   "5G Bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced Date": "August 13, 2026",
+   "Status": "Available. Released on August 18, 2026"
+  },
+  "Body": {
+   "Dimensions": "162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)",
+   "Weight": "189 g (6.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (Peak)",
+   "Size": "6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio)",
+   "Resolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "Operating System": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7400 Ultimate (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/1.56\", 1.0µm, Dual Pixel PDAF, OIS 8 MP (ultrawide)",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie Camera": {
+   "Single": "13 MP (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm Jack": "No"
+  },
+  "Connectivity": {
+   "Wi-Fi": "Wi-Fi 802.11 a/b/g/n/ac/6, Dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared Port": "Yes",
+   "Radio": "Not specified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired, 50% in 27 minutes, 100% in 60 minutes, 10W reverse wired bypass charging"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Tundra Green, Tonino Lamborghini Black",
+   "Models": "LK7"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Tecno Pova 8 Pro\",\n \"Release Date\": \"2026-08-18\",\n \"Technical Specifications\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 2100\",\n  \"4G Bands\": \"LTE\",\n  \"5G Bands\": \"SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced Date\": \"August 13, 2026\",\n  \"Status\": \"Available. Released on August 18, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)\",\n  \"Weight\": \"189 g (6.67 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"AMOLED, 1B colors, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (Peak)\",\n  \"Size\": \"6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio)\",\n  \"Resolution\": \"1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)\",\n  \"Protection\": \"Corning Gorilla Glass 7i\"\n },\n \"Platform\": {\n  \"Operating System\": \"Android 16, HIOS 16\",\n  \"Chipset\": \"Mediatek Dimensity 7400 Ultimate (4 nm)\",\n  \"CPU\": \"Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G615 MC2\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM\"\n },\n \"Main Camera\": {\n  \"Dual\": \"50 MP, f/1.8, (wide), 1/1.56\\\", 1.0µm, Dual Pixel PDAF, OIS 8 MP (ultrawide)\",\n  \"Features\": \"LED flash\",\n  \"Video\": \"Yes\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"13 MP (wide)\",\n  \"Video\": \"Yes\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers (with Dolby Atmos)\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Connectivity\": {\n  \"Wi-Fi\": \"Wi-Fi 802.11 a/b/g/n/ac/6, Dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, BDS\",\n  \"NFC\": \"Yes\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"Not specified\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"6500 mAh\",\n  \"Charging\": \"45W wired, 50% in 27 minutes, 100% in 60 minutes, 10W reverse wired bypass charging\"\n },\n \"Misc\": {\n  \"Colors\": \"Arc White, Graphite Black, Tundra Green, Tonino Lamborghini Black\",\n  \"Models\": \"LK7\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 963,
+   "prompt_tokens": 1278,
+   "total_tokens": 2241,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8081",
+  "latency_s": 54.8
+ }
+}

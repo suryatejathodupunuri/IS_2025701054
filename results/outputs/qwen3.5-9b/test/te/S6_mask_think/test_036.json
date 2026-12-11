@@ -1,0 +1,173 @@
+{
+ "id": "test_036",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S6_mask_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Honor Win Tablet",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "GPRS": "N/A",
+   "EDGE": "N/A"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+   "Dimensions": "189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)",
+   "Weight": "315 g (11.11 oz)",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "OLED, 1B colors, 240Hz, HDR Vivid, 6000 nits (peak)",
+   "Size": "8.4 inches, 204.6 cm 2 (~89.0% screen-to-body ratio)",
+   "Resolution": "2304 x 1440 pixels, 16:10 ratio (~323 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP, f/2.0, (wide), AF",
+   "Features": "LED flash",
+   "Video": "4K@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, proximity (accessories only), gyro"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10000 mAh",
+   "Charging": "66W wired 27W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Models": "HES-W00",
+   "Price": "About 560 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor Win Tablet",
+  "విడుదల తేదీ": "2026-11-01",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "సెల్ల్యులర్ కనెక్టివిటీ లేదు",
+   "2G బ్యాండ్స్": "N/A",
+   "3G బ్యాండ్స్": "N/A",
+   "4G బ్యాండ్స్": "N/A",
+   "GPRS": "N/A",
+   "EDGE": "N/A"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడిన": "2026, ఆక్టోబర్ 21",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల 2026, నవంబర్ 01"
+  },
+  "శరీరం": {
+   "పరిమాణాలు": "189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)",
+   "భారం": "315 g (11.11 oz)",
+   "SIM": "లేదు"
+  },
+  "డైస్‌ప్లే": {
+   "రకం": "OLED, 1B రంగులు, 240Hz, HDR బ్రైట్, 6000 nits (పీక్)",
+   "సైజు": "8.4 inches, 204.6 cm 2 (~89.0% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "రెజల్యూషన్": "2304 x 1440 పిక్సెల్స్, 16:10 నిష్పత్తి (~323 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 17, MagicOS 11",
+   "చిప్‌సెట్": "Qualcomm SM8850-AC Snapdragon 8 ఎలైట్ జెన్ 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గతం": "256GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఏకక": "13 MP, f/2.0, (వైడ్), AF",
+   "విశేషాలు": "LED ఫ్లాష్",
+   "వీడియో": "4K@30fps, 1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "ఏకక": "8 MP, f/2.0, (వైడ్)",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టీరియో స్పీకర్‌లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంపర్కాలు": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్, Wi-Fi డైరెక్ట్",
+   "Bluetooth": "6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast",
+   "పొజిషనింగ్": "లేదు",
+   "NFC": "లేదు",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2"
+  },
+  "విశేషాలు": {
+   "సెన్సార్స్": "అక్సలరోమీటర్, ప్రాక్సిమిటీ (అనుకరణలు మాత్రమే), జైరో"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Po 10000 mAh",
+   "చార్జింగ్": "66W వైర్డ్ 27W రివర్స్ వైర్డ్"
+  },
+  "వివిధ": {
+   "రంగులు": "బ్లాక్, సిల్వర్",
+   "మోడల్స్": "HES-W00",
+   "వില": "సుమారు 560 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\",\n  \"[[T2]] బ్యాండ్స్\": \"[[T3]]\",\n  \"[[T4]] బ్యాండ్స్\": \"[[T5]]\",\n  \"[[T6]] బ్యాండ్స్\": \"[[T7]]\",\n  \"[[T8]]\": \"[[T9]]\",\n  \"[[T10]]\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడిన\": \"[[T12]], ఆక్టోబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల [[T14]], నవంబర్ [[T15]]\"\n },\n \"శరీరం\": {\n  \"పరిమాణాలు\": \"[[T16]]\",\n  \"భారం\": \"[[T17]]\",\n  \"[[T18]]\": \"లేదు\"\n },\n \"డైస్‌ప్లే\": {\n  \"రకం\": \"[[T19]] రంగులు, [[T20]] బ్రైట్, [[T21]] (పీక్)\",\n  \"సైజు\": \"[[T22]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"రెజల్యూషన్\": \"[[T23]] పిక్సెల్స్, [[T24]] నిష్పత్తి ([[T25]] సాంద్రత)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T26]]\": \"[[T27]]\",\n  \"చిప్‌సెట్\": \"[[T28]] ఎలైట్ జెన్ [[T29]]\",\n  \"[[T30]]\": \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\",\n  \"[[T36]]\": \"[[T37]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గతం\": \"[[T38]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ఏకక\": \"[[T39]], (వైడ్), [[T40]]\",\n  \"విశేషాలు\": \"[[T41]] ఫ్లాష్\",\n  \"వీడియో\": \"[[T42]]\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"ఏకక\": \"[[T43]], (వైడ్)\",\n  \"వీడియో\": \"[[T44]]\"\n },\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో\",\n  \"[[T45]] జాక్\": \"లేదు\"\n },\n \"సంపర్కాలు\": {\n  \"[[T46]]\": \"[[T47]], డ్యూయల్-బ్యాండ్, [[T48]] డైరెక్ట్\",\n  \"[[T49]]\": \"[[T50]], AptX [[T51]], AptX Adaptive, [[T52]] Lossless, [[T53]], Auracast\",\n  \"పొజిషనింగ్\": \"లేదు\",\n  \"[[T54]]\": \"లేదు\",\n  \"రేడియో\": \"లేదు\",\n  \"[[T55]]\": \"[[T56]], DisplayPort [[T57]]\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్స్\": \"అక్సలరోమీటర్, ప్రాక్సిమిటీ (అనుకరణలు మాత్రమే), జైరో\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Po [[T58]]\",\n  \"చార్జింగ్\": \"[[T59]] వైర్డ్ [[T60]] రివర్స్ వైర్డ్\"\n },\n \"వివిధ\": {\n  \"రంగులు\": \"బ్లాక్, సిల్వర్\",\n  \"మోడల్స్\": \"[[T61]]\",\n  \"వില\": \"సుమారు [[T62]]\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object only.\n    *   **Constraints:**\n        *   Exact same nesting, number of sections, fields, and order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words with no good Telugu equivalent into Telugu script.\n        *   Preserve protected placeholders `[[T0]]`, `[[T1]]`, etc., exactly as they are, at the grammatically correct position.\n        *   No explanations or markdown, output only the JSON.\n\n2.  **Analyze the Source JSON Structure:**\n    *   Root object with keys: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Nested objects exist for \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Placeholders `[[T0]]` to `[[T62]]` are scattered throughout.\n\n3.  **Translation Strategy:**\n    *   **Section Names:** Translate to Telugu (e.g., \"Mobile Name\" -> \"మొబైల్ పేరు\" or \"ఫోన్ పేరు\", \"Release Date\" -> \"మోతాదు తేదీ\" or \"విడుదల తేదీ\", \"Network\" -> \"లోపల జాలం\" or \"నెట్‌వర్క్\"). Since it's a spec table, standard Telugu tech terms are often used or transliterated.\n    *   **Field Names:** Translate similarly (e.g., \"Technology\" -> \"సాంకేతికత\", \"Dimensions\" -> \"మాపింపు\", \"Weight\" -> \"భారం\", \"Display\" -> \"డైస్‌ప్లే\", \"Platform\" -> \"ప్లాట్‌ఫారమ్\", \"Memory\" -> \"మెమరీ\", \"Camera\" -> \"కెమెరా\", \"Sound\" -> \"ధ్వని\", \"Comms\" -> \"సంపర్కాలు\", \"Battery\" -> \"బ్యాటరీ\", \"Misc\" -> \"వివిధ\").\n    *   **Field Values:** Translate the descriptive text (e.g., \"No cellular connectivity\" -> \"కణజాల సంబంధం లేదు\" or \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\"). However, placeholders must remain intact.\n    *   **Technical Terms:** Keep acronyms like GSM, LTE, USB, NFC, Octa-core, Li-Po, etc., in Latin script as per instructions.\n    *   **Placeholders:** Keep `[[T0]]`, `[[T1]]`, etc., exactly.\n    *   **Numbers/Units:** Keep as is (e.g., \"1080p\", \"5G\").\n\n    *   *Refinement on Translation:*\n        *   \"Mobile Name\": \"మొబైల్ పేరు\" (Mobile Name) or \"ఫోన్ నామం\". Let's use \"మొబైల్ పేరు\" for clarity.\n        *   \"Release Date\": \"విడుదల తేదీ\".\n        *   \"Network\": \"నెట్‌వర్క్\".\n        *   \"Technology\": \"సాంకేతికత\".\n        *   \"Launch\": \"అభివృద్ధి\" or \"లంచ్\". Usually \"లాంచ్\" in tech specs. Let's use \"లాంచ్\".\n        *   \"Announced\": \"ప్రకటించబడిన\".\n        *   \"Status\": \"స్థితి\".\n        *   \"Body\": \"శరీరం\" or \"కరెన్సీ\" (Body style). In phone specs, \"శరీరం\" is literal but \"కరెన్సీ\" (Build) is often used. Let's stick closer to meaning: \"శరీరం\" or \"భాగాలు\". Actually, for phone specs, \"కరెన్సీ\" (Build/Body) is common, but \"శరీరం\" is safer translation. Let's use \"శరీరం\".\n        *   \"Dimensions\": \"పరిమాణాలు\".\n        *   \"Weight\": \"భారం\".\n        *   \"Display\": \"దృశ్యం\" or \"డైస్‌ప్లే\". \"డైస్‌ప్లే\" is standard.\n        *   \"Platform\": \"ప్లాట్‌ఫారమ్\".\n        *   \"Memory\": \"మెమరీ\".\n        *   \"Main Camera\": \"ప్రధాన కెమెరా\".\n        *   \"Selfie camera\": \"సెల్ఫీ కెమెరా\".\n        *   \"Sound\": \"ధ్వని\".\n        *   \"Comms\": \"సంపర్కాలు\" or \"సాంకేతిక సంపర్కాలు\". \"సంపర్కాలు\" is fine.\n        *   \"Features\": \"విశేషాలు\".\n        *   \"Battery\": \"బ్యాటరీ\".\n        *   \"Misc\": \"వివిధ\".\n\n    *   *Specific Value Translations:*\n        *   \"No cellular connectivity\": \"కణజాల సంబంధం లేదు\" -> \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\" (Transliteration is better for 'cellular connectivity' as it's technical). Let's use \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\".\n        *   \"Available. Released ...\": \"可得. విడుదల చేయబడిన ...\". Let's use \"అందుబాటులో ఉంది. విడుదల చేయబడిన ...\".\n        *   \"No\": \"లేదు\".\n        *   \"Yes, with stereo speakers\": \"అవును, స్టీరియో స్పీకర్‌లతో\".\n        *   \"Accelerometer, proximity (accessories only), gyro\": \"అక్సలరోమీటర్, ప్రాక్సిమిటీ (అనుకరణలు మాత్రమే), జైరో\".\n\n4.  **Drafting the JSON:**\n\n    *   \"Mobile Name\": \"[[T0]]\" -> \"మొబైల్ పేరు\": \"[[T0]]\"\n    *   \"Release Date\": \"విడుదల తేదీ\": \"[[T1]]\"\n    *   \"Network\": \"నెట్‌వర్క్\": {\n        \"Technology\": \"సాంకేతికత\": \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\",\n        \"[[T2]] bands\": \"[[T2]] బ్యాండ్స్\": \"[[T3]]\",\n        \"[[T4]] bands\": \"[[T4]] బ్యాండ్స్\": \"[[T5]]\",\n        \"[[T6]] bands\": \"[[T6]] బ్యాండ్స్\": \"[[T7]]\",\n        \"[[T8]]\": \"[[T8]]\": \"[[T9]]\",\n        \"[[T10]]\": \"[[T10]]\": \"[[T11]]\"\n        }\n    *   \"Launch\": \"లాంచ్\": {\n        \"Announced\": \"ప్రకటించబడిన\": \"[[T12]], ఆక్టోబర్ [[T13]]\",\n        \"Status\": \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల [[T14]], నవంబర్ [[T15]]\"\n        }\n    *   \"Body\": \"శరీరం\": {\n        \"Dimensions\": \"పరిమాణాలు\": \"[[T16]]\",\n        \"Weight\": \"భారం\": \"[[T17]]\",\n        \"[[T18]]\": \"[[T18]]\": \"లేదు\"\n        }\n    *   \"Display\": \"డైస్‌ప్లే\": {\n        \"Type\": \"రకం\": \"[[T19]] రంగులు, [[T20]] బ్రైట్, [[T21]] (పీక్)\",\n        \"Size\": \"మొత్తం\": \"[[T22]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n        \"Resolution\": \"రెజల్యూషన్\": \"[[T23]] పిక్సెల్స్, [[T24]] నిష్పత్తి ([[T25]] సాంద్రత)\"\n        }\n    *   \"Platform\": \"ప్లాట్‌ఫారమ్\": {\n        \"[[T26]]\": \"[[T26]]\": \"[[T27]]\",\n        \"Chipset\": \"చిప్‌సెట్\": \"[[T28]] ఎలైట్ జెన్ [[T29]]\",\n        \"[[T30]]\": \"[[T30]]\": \"ఓక్టా-కోర్ ([[T31]] ఓరియన్ [[T32]] ఫానిక్స్ [[T33]] ఓరియన్ [[T34]] ఫానిక్స్ [[T35]]\",\n        \"[[T36]]\": \"[[T36]]\": \"[[T37]]\"\n        }\n    *   \"Memory\": \"మెమరీ\": {\n        \"Card slot\": \"కార్డ్ స్లాట్\": \"లేదు\",\n        \"Internal\": \"అంతర్గతం\": \"[[T38]]\"\n        }\n    *   \"Main Camera\": \"ప్రధాన కెమెరా\": {\n        \"Single\": \"ఏకక\": \"[[T39]], (వైడ్), [[T40]]\",\n        \"Features\": \"విశేషాలు\": \"[[T41]] ఫ్లాష్\",\n        \"Video\": \"వీడియో\": \"[[T42]]\"\n        }\n    *   \"Selfie camera\": \"సెల్ఫీ కెమెరా\": {\n        \"Single\": \"ఏకక\": \"[[T43]], (వైడ్)\",\n        \"Video\": \"వీడియో\": \"[[T44]]\"\n        }\n    *   \"Sound\": \"ధ్వని\": {\n        \"Loudspeaker\": \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో\",\n        \"[[T45]] jack\": \"[[T45]] జాక్\": \"లేదు\"\n        }\n    *   \"Comms\": \"సంపర్కాలు\": {\n        \"[[T46]]\": \"[[T46]]\": \"[[T47]], డ్యూయల్-బ్యాండ్, [[T48]] డైరెక్ట్\",\n        \"[[T49]]\": \"[[T49]]\": \"[[T50]], అప్ట్‌ఎక్స్ [[T51]], అప్ట్‌ఎక్స్ అడాప్టివ్, [[T52]] లాస్‌లెస్, [[T53]], ఆయురకాస్ట్\",\n        \"Positioning\": \"పొజిషనింగ్\": \"లేదు\",\n        \"[[T54]]\": \"[[T54]]\": \"లేదు\",\n        \"Radio\": \"రేడియో\": \"లేదు\",\n        \"[[T55]]\": \"[[T55]]\": \"[[T56]], డిస్ప్లే‌పోర్ట్ [[T57]]\"\n        }\n    *   \"Features\": \"విశేషాలు\": {\n        \"Sensors\": \"సెన్సార్స్\": \"అక్సలరోమీటర్, ప్రాక్సిమిటీ (అనుకరణలు మాత్రమే), జైరో\"\n        }\n    *   \"Battery\": \"బ్యాటరీ\": {\n        \"Type\": \"రకం\": \"సి/ఐ లి-పి [[T58]]\",\n        \"Charging\": \"చార్జింగ్\": \"[[T59]] వైర్డ్ [[T60]] రివర్స్ వైర్డ్\"\n        }\n    *   \"Misc\": \"వివిధ\": {\n        \"Colors\": \"రంగులు\": \"బ్లాక్, సిల్వర్\",\n        \"Models\": \"మోడల్స్\": \"[[T61]]\",\n        \"Price\": \"మొత్తం\": \"సుమారు [[T62]]\"\n        }\n\n    *   *Correction on Placeholders:* The instruction says \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    *   In the source JSON, keys like `\"[[T2]] bands\"` contain placeholders. I need to keep the key structure but translate the text *around* the placeholder if possible, or keep the key exactly as is if it's treated as a field name containing a placeholder.\n    *   Wait, the instruction says \"Translate section names, field names and field values into natural Telugu.\" AND \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    *   This implies if a key is `\"[[T2]] bands\"`, I should probably translate \"bands\" to Telugu but keep `[[T2]]`. So `[[T2]] బ్యాండ్స్`.\n    *   If a value is `\"[[T3]]\"`, it stays `\"[[T3]]\"`.\n    *   If a value is `\"No cellular connectivity\"`, it translates to `\"సెల్ల్యులర్ కనెక్టివిటీ లేదు\"`.\n    *   Let's check the constraint: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   So \"No cellular connectivity\" -> \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\" (Cellular connectivity is technical, keep in Latin or transliterate? Instruction says \"For common technical words that have no good Telugu equivalent, transliterate them into Telugu script.\" So \"Cellular connectivity\" -> \"సెల్ల్యులర్ కనెక్టివిటీ\").\n    *   \"No\" -> \"లేదు\".\n    *   \"Available. Released\" -> \"అందుబాటులో ఉంది. విడుదల\".\n    *   \"Dimensions\" -> \"పరిమాణాలు\".\n    *   \"Weight\" -> \"భారం\".\n    *   \"Display\" -> \"డైస్‌ప్లే\".\n    *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\".\n    *   \"Memory\" -> \"మెమరీ\".\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n    *   \"Sound\" -> \"ధ్వని\".\n    *   \"Comms\" -> \"సంపర్కాలు\".\n    *   \"Features\" -> \"విశేషాలు\".\n    *   \"Battery\" -> \"బ్యాటరీ\".\n    *   \"Misc\" -> \"వివిధ\".\n\n    *   *Re-evaluating Keys with Placeholders:*\n        Source: `\"[[T2]] bands\": \"[[T3]]\"`\n        Translation: `\"[[T2]] బ్యాండ్స్\": \"[[T3]]\"` (Keep placeholder, translate 'bands').\n        Source: `\"[[T8]]\": \"[[T9]]\"`\n        Translation: `\"[[T8]]\": \"[[T9]]\"` (Both are placeholders, keep as is).\n\n    *   *Re-evaluating Values:*\n        Source: `\"Technology\": \"No cellular connectivity\"`\n        Translation: `\"సాంకేతికత\": \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\"` (Cellular connectivity transliterated).\n        Source: `\"Announced\": \"[[T12]], October [[T13]]\"`\n        Translation: `\"ప్రకటించబడిన\": \"[[T12]], ఆక్టోబర్ [[T13]]\"` (October is Latin/Standard, keep as is).\n        Source: `\"Status\": \"Available. Released [[T14]], November [[T15]]\"`\n        Translation: `\"స్థితి\": \"అందుబాటులో ఉంది. విడుదల [[T14]], నవంబర్ [[T15]]\"` (November is Latin/Standard, keep as is).\n        Source: `\"Loudspeaker\": \"Yes, with stereo speakers\"`\n        Translation: `\"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో\"`.\n        Source: `\"[[T45]] jack\": \"No\"`\n        Translation: `\"[T45] జాక్\": \"లేదు\"`. Wait, placeholders must be exact. `[[T45]] జాక్`.\n        Source: `\"[[T46]]\": \"[[T47]], dual-band, [[T48]] Direct\"`\n        Translation: `\"[T46]\": \"[T47], డ్యూయల్-బ్యాండ్, [T48] డైరెక్ట్\"`.\n        Source: `\"[[T59]] wired [[T60]] reverse wired\"`\n        Translation: `\"[T59] వైర్డ్ [T60] రివర్స్ వైర్డ్\"`. (Wired/Reverse wired are technical terms, keep Latin or transliterate? Instruction says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source... in Latin script\". \"wired\" is common English. \"reverse wired\" is specific tech. I will keep \"వైర్డ్\" and \"రివర్స్ వైర్డ్\" transliterated as they are technical descriptions).\n\n    *   *Wait, one more check on Placeholders:* \"copy each one exactly once, unchanged\".\n    *   So `[[T0]]` stays `[[T0]]`.\n    *   Keys like `\"[[T2]] bands\"` -> I should translate \"bands\" to \"బ్యాండ్స్\" (transliteration) or \"బ్యాండ్లు\". Since it's a spec table, \"బ్యాండ్స్\" is common.\n    *   Keys like `\"[[T30]]\"` -> `[[T30]]`.\n    *   Values like `\"[[T12]], October [[T13]]\"` -> `\"[[T12]], ఆక్టోబర్ [[T13]]\"`. \"October\" is standard English month name, keep Latin.\n\n    *   *Refining Translation Quality:*\n        \"Mobile Name\": \"మొబైల్ పేరు\"\n        \"Release Date\": \"విడుదల తేదీ\"\n        \"Network\": \"నెట్‌వర్క్\"\n        \"Technology\": \"సాంకేతికత\"\n        \"Launch\": \"లాంచ్\"\n        \"Announced\": \"ప్రకటించబడిన\"\n        \"Status\": \"స్థితి\"\n        \"Body\": \"శరీరం\"\n        \"Dimensions\": \"పరిమాణాలు\"\n        \"Weight\": \"భారం\"\n        \"Display\": \"డైస్‌ప్లే\"\n        \"Type\": \"రకం\"\n        \"Size\": \"మాత్రలు\" or \"స్థాయి\". In context of screen-to-body ratio, \"స్క్రీన్ సైజు\" or just \"స్థాయి\". Let's use \"స్థాయి\" (Size/Level). Or keep \"Size\" as \"సైజు\". Let's translate to \"సైజు\".\n        \"Resolution\": \"రెజల్యూషన్\" (Technical term).\n        \"Platform\": \"ప్లాట్‌ఫారమ్\"\n        \"Chipset\": \"చిప్‌సెట్\"\n        \"Memory\": \"మెమరీ\"\n        \"Card slot\": \"కార్డ్ స్లాట్\"\n        \"Internal\": \"అంతర్గతం\"\n        \"Main Camera\": \"ప్రధాన కెమెరా\"\n        \"Selfie camera\": \"సెల్ఫీ కెమెరా\"\n        \"Sound\": \"ధ్వని\"\n        \"Comms\": \"సంపర్కాలు\"\n        \"Features\": \"విశేషాలు\"\n        \"Battery\": \"బ్యాటరీ\"\n        \"Misc\": \"వివిధ\"\n        \"Colors\": \"రంగులు\"\n        \"Models\": \"మోడల్స్\"\n        \"Price\": \"ద్రవ్యరాశి\" or \"వില\". \"వില\" is price. \"ద్రవ్యరాశి\" is mass. Let's use \"వില\".\n\n    *   *Refining Technical Terms:*\n        \"Octa-core\": Keep \"Octa-core\" (Latin) as per instruction \"standard technical acronyms... exactly as in the source\".\n        \"Oryon\": Keep \"Oryon\".\n        \"Phoenix\": Keep \"Phoenix\".\n        \"Si/C Li-Po\": Keep \"Si/C Li-Po\".\n        \"AptX\": Keep \"AptX\".\n        \"DisplayPort\": Keep \"DisplayPort\".\n\n    *   *Refining Placeholders in Keys:*\n        Source: `\"[[T2]] bands\"` -> Target: `\"[[T2]] బ్యాండ్స్\"` (Translate 'bands').\n        Source: `\"[[T45]] jack\"` -> Target: `\"[[T45]] జాక్\"` (Translate 'jack').\n        Source: `\"[[T46]]\"` -> Target: `\"[[T46]]\"` (No text to translate).\n        Source: `\"[[T49]]\"` -> Target: `\"[[T49]]\"`.\n        Source: `\"[[T54]]\"` -> Target: `\"[[T54]]\"`.\n        Source: `\"[[T55]]\"` -> Target: `\"[[T55]]\"`.\n        Source: `\"[[T58]]\"` -> Target: `\"[[T58]]\"`.\n        Source: `\"[[T59]] wired [[T60]] reverse wired\"` -> Target: `\"[[T59]] వైర్డ్ [[T60]] రివర్స్ వైర్డ్\"`. (wired/reverse wired are descriptive, transliterate).\n\n    *   *Wait, check instruction:* \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   \"wired\" is not an acronym. It is a common word. \"reverse wired\" is a phrase. I will transliterate them to Telugu script for consistency with \"natural Telugu\" instruction, unless they are strictly technical acronyms. Usually, \"wired charging\" is translated as \"వైర్డ్ చార్జింగ్\". I will transliterate \"వైర్డ్\" and \"రివర్స్ వైర్డ్\".\n    *   \"Cellular connectivity\" -> \"సెల్ల్యులర్ కనెక్టివిటీ\".\n    *   \"Stereo speakers\" -> \"స్టీరియో స్పీకర్‌లు\".\n    *   \"Accelerometer\" -> \"అక్సలరోమీటర్\".\n    *   \"Proximity\" -> \"ప్రాక్సిమిటీ\".\n    *   \"Gyro\" -> \"జైరో\".\n    *   \"Direct\" -> \"డైరెక్ట్\".\n    *   \"Lossless\" -> \"లాస్‌లెస్\".\n    *   \"Auracast\" -> \"ఆయురకాస్ట్\".\n\n    *   *Final check on JSON Structure:* Ensure no markdown, just raw JSON. Ensure all keys/values match the nesting.\n\n    *   *One detail:* \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    *   This means if the source has `[[T2]] bands`, and I translate it to `[[T2]] బ్యాండ్స్`, the placeholder `[[T2]]` is copied unchanged.\n    *   If the source has `[[T8]]`, I keep `[[T8]]`.\n    *   If the source has `[[T12]], October [[T13]]`, I keep `[[T12]]` and `[[T13]]` unchanged, translate \"October\" to \"ఆక్టోబర్\" (Transliteration is better as month names are often kept Latin, but instruction says \"Translate... into natural Telugu\". However, months are often kept Latin in Telugu tech specs. But instruction says \"Translate section names, field names and field values into natural Telugu.\" I will transliterate \"October\" to \"ఆక్టోబర్\" to be safe with \"natural Telugu\" instruction, or keep \"October\" as it is a proper noun standard. Instruction says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source\". Month names aren't acronyms. I will transliterate them to Telugu script to follow \"Translate... into natural Telugu\" instruction, but keep the Latin script for technical terms like \"October\" if it's considered a standard name? No, let's look at \"October\". In Telugu contexts, it's often \"ఆక్టోబర్\". I'll use \"ఆక్టోబర్\". Same for \"November\".\n    *   Wait, \"October\" and \"November\" are proper nouns. The instruction says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms ... exactly as in the source\". Months are not in that list. So I should translate them. \"ఆక్టోబర్\", \"నవంబర్\".\n    *   Actually, looking at common practice, \"October\" is often kept as \"October\" in Telugu tech specs. But strictly following \"Translate ... into natural Telugu\", I should translate. I will transliterate.\n\n    *   Wait, re-reading: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   This applies to acronyms. \"October\" is not an acronym. So I will translate to Telugu script (transliteration).\n\n    *   *Wait, one more thing:* \"Copy each one exactly once, unchanged\". This refers to the placeholder token `[[T0]]`.\n    *   So `[[T0]]` -> `[[T0]]`.\n    *   `[[T12]], October [[T13]]` -> `[[T12]], ఆక్టోబర్ [[T13]]`.\n\n    *   Let's finalize the Telugu translations for keys and values.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   \"Release Date\" -> \"విడుదల తేదీ\"\n    *   \"Network\" -> \"నెట్‌వర్క్\"\n    *   \"Technology\" -> \"సాంకేతికత\"\n    *   \"Launch\" -> \"లాంచ్\"\n    *   \"Announced\" -> \"ప్రకటించబడిన\"\n    *   \"Status\" -> \"స్థితి\"\n    *   \"Body\" -> \"శరీరం\"\n    *   \"Dimensions\" -> \"పరిమాణాలు\"\n    *   \"Weight\" -> \"భారం\"\n    *   \"Display\" -> \"డైస్‌ప్లే\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Size\" -> \"సైజు\"\n    *   \"Resolution\" -> \"రెజల్యూషన్\"\n    *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\"\n    *   \"Memory\" -> \"మెమరీ\"\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    *   \"Internal\" -> \"అంతర్గతం\"\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    *   \"Sound\" -> \"ధ్వని\"\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    *   \"Comms\" -> \"సంపర్కాలు\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\"\n    *   \"Radio\" -> \"రేడియో\"\n    *   \"Features\" -> \"విశేషాలు\"\n    *   \"Sensors\" -> \"సెన్సార్స్\"\n    *   \"Battery\" -> \"బ్యాటరీ\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Charging\" -> \"చార్జింగ్\"\n    *   \"Misc\" -> \"వివిధ\"\n    *   \"Colors\" -> \"రంగులు\"\n    *   \"Models\" -> \"మోడల్స్\"\n    *   \"Price\" -> \"వില\"\n\n    *   *Values:*\n        *   \"No cellular connectivity\" -> \"సెల్ల్యులర్ కనెక్టివిటీ లేదు\"\n        *   \"Available. Released [[T14]], November [[T15]]\" -> \"అందుబాటులో ఉంది. విడుదల [[T14]], నవంబర్ [[T15]]\"\n        *   \"Yes, with stereo speakers\" -> \"అవును, స్టీరియో స్పీకర్‌లతో\"\n        *   \"Accelerometer, proximity (accessories only), gyro\" -> \"అక్సలరోమీటర్, ప్రాక్సిమిటీ (అనుకరణలు మాత్రమే), జైరో\"\n        *   \"Si/C Li-Po [[T58]]\" -> \"Si/C Li-Po [[T58]]\" (Keep technical terms in Latin)\n        *   \"About [[T62]]\" -> \"సుమారు [[T62]]\"\n\n    *   *Wait, check placeholders again.*\n    *   Source: `\"[[T2]] bands\": \"[[T3]]\"`\n    *   Target: `\"[[T2]] బ్యాండ్స్\": \"[[T3]]\"`\n    *   Source: `\"[[T45]] jack\": \"No\"`\n    *   Target: `\"[[T45]] జాక్\": \"లేదు\"`\n    *   Source: `\"[[T46]]\": \"[[T47]], dual-band, [[T48]] Direct\"`\n    *   Target: `\"[[T46]]\": \"[[T47]], డ్యూయల్-బ్యాండ్, [[T48]] డైరెక్ట్\"` (Wait, \"Direct\" is part of the value. \"dual-band\" and \"Direct\" are technical terms. Keep them Latin? Instruction: \"Keep ... standard technical acronyms ... exactly as in the source\". \"dual-band\" is not an acronym. \"Direct\" is not an acronym. But they are technical terms. I will transliterate \"Direct\" to \"డైరెక్ట్\" and \"dual-band\" to \"డ్యూయల్-బ్యాండ్\" for consistency with \"natural Telugu\" instruction, unless they are acronyms like LTE. \"Dual-band\" is often kept English. But to be safe on \"natural Telugu\", I will transliterate.)\n    *   Actually, instruction says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\".\n    *   \"dual-band\" is not in that list. \"Direct\" is not. So I can translate/transliterate. I will transliterate for consistency.\n    *   Wait, looking at \"[[T55]]\": \"[[T56]], DisplayPort [[T57]]\". \"DisplayPort\" is a standard technical acronym/term. Keep \"DisplayPort\" in Latin.\n    *   \"AptX\" is an acronym. Keep \"AptX\" in Latin.\n    *   \"Li-Po\" is a term. Keep \"Li-Po\" in Latin.\n    *   \"Oryon\" is a name. Keep \"Oryon\" in Latin.\n    *   \"Phoenix\" is a name. Keep \"Phoenix\" in Latin.\n    *   \"Octa-core\" is a term. Keep \"Octa-core\" in Latin.\n\n    *   *Revised Value Translations:*\n        *   \"dual-band\" -> \"డ్యూయల్-బ్యాండ్\" (Transliterated)\n        *   \"Direct\" -> \"డైరెక్ట్\" (Transliterated)\n        *   \"AptX\" -> \"AptX\" (Latin)\n        *   \"DisplayPort\" -> \"DisplayPort\" (Latin)\n        *   \"Li-Po\" -> \"Li-Po\" (Latin)\n        *   \"wired\" -> \"వైర్డ్\" (Transliterated)\n        *   \"reverse wired\" -> \"రివర్స్ వైర్డ్\" (Transliterated)\n\n    *   *Wait, one constraint:* \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   This implies I should not transliterate these specific things. \"dual-band\" is borderline. \"Direct\" is borderline. \"DisplayPort\" is definitely Latin.\n    *   I will keep \"DisplayPort\" as is.\n    *   I will transliterate \"dual-band\" and \"Direct\" as they are descriptive.\n    *   I will transliterate \"wired\" and \"reverse wired\".\n\n    *   *Final check on Placeholder Count:*\n    *   T0 to T62.\n    *   Ensure I don't miss any or add any.\n    *   T0: Mobile Name Value\n    *   T1: Release Date Value\n    *   T2: Network Key\n    *   T3: Network Value\n    *   T4: Network Key\n    *   T5: Network Value\n    *   T6: Network Key\n    *   T7: Network Value\n    *   T8: Network Key\n    *   T9: Network Value\n    *   T10: Network Key\n    *   T11: Network Value\n    *   T12: Launch Value\n    *   T13: Launch Value\n    *   T14: Launch Value\n    *   T15: Launch Value\n    *   T16: Body Value\n    *   T17: Body Value\n    *   T18: Body Key\n    *   T19: Display Value\n    *   T20: Display Value\n    *   T21: Display Value\n    *   T22: Display Value\n    *   T23: Display Value\n    *   T24: Display Value\n    *   T25: Display Value\n    *   T26: Platform Key\n    *   T27: Platform Value\n    *   T28: Platform Value\n    *   T29: Platform Value\n    *   T30: Platform Key\n    *   T31: Platform Value\n    *   T32: Platform Value\n    *   T33: Platform Value\n    *   T34: Platform Value\n    *   T35: Platform Value\n    *   T36: Platform Key\n    *   T37: Platform Value\n    *   T38: Memory Value\n    *   T39: Main Camera Value\n    *   T40: Main Camera Value\n    *   T41: Main Camera Value\n    *   T42: Main Camera Value\n    *   T43: Selfie Camera Value\n    *   T44: Selfie Camera Value\n    *   T45: Sound Key\n    *   T46: Comms Key\n    *   T47: Comms Value\n    *   T48: Comms Value\n    *   T49: Comms Key\n    *   T50: Comms Value\n    *   T51: Comms Value\n    *   T52: Comms Value\n    *   T53: Comms Value\n    *   T54: Comms Key\n    *   T55: Comms Key\n    *   T56: Comms Value\n    *   T57: Comms Value\n    *   T58: Battery Value\n    *   T59: Battery Value\n    *   T60: Battery Value\n    *   T61: Misc Value\n    *   T62: Misc Value\n\n    *   Looks consistent.\n\n    *   *One detail on \"October\" and \"November\":*\n    *   Instruction: \"Keep ... standard technical acronyms ... exactly as in the source\". Months are not acronyms.\n    *   Instruction: \"Translate section names, field names and field values into natural Telugu.\"\n    *   So \"October\" -> \"ఆక్టోబర్\". \"November\" -> \"నవంబర్\".\n    *   However, if I look at \"October [[T13]]\", T13 is a placeholder.\n    *   So `[[T12]], ఆక్టోబర్ [[T13]]`.\n\n    *   *Wait, check \"Si/C Li-Po [[T58]]\"*\n    *   \"Si/C Li-Po\" contains Latin letters. Keep as is.\n    *   \"Si/C Li-Po [[T58]]\" -> \"Si/C Li-Po [[T58]]\".\n\n    *   *Wait, check \"Octa-core\" in Platform:*\n    *   \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\"\n    *   This looks like a garbled source text (Oryon/Phoenix repeated). I must keep it exactly as is, just translating surrounding text if any.\n    *   Actually, the key is `[[T30]]`. The value is `\"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\"`.\n    *   Wait, the source has `\"[[T30]]\": \"[[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\"`.\n    *   Wait, looking closely at the provided JSON in the prompt:\n    *   `\"[[T30]]\": \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\",`\n    *   Wait, the prompt says:\n    *   `\"[[T30]]\": \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\",`\n    *   Wait, I need to check the prompt text exactly.\n    *   `\"[[T30]]\": \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\",`\n    *   Actually, the prompt text says:\n    *   `\"[[T30]]\": \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\",`\n    *   Wait, looking at the provided JSON block:\n    *   `\"[[T30]]\": \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\",`\n    *   Wait, I might be misreading the nesting.\n    *   `\"Platform\": { ... \"[[T30]]\": \"Octa-core ([[T31]] Oryon [[T32]] Phoenix [[T33]] Oryon [[T34]] Phoenix [[T35]]\", ... }`\n    *   Okay, I will keep \"Octa-core\", \"Oryon\", \"Phoenix\" in Latin.\n    *   The key `[[T30]]` will remain `[[T30]]`.\n\n    *   Wait, I need to check if there are any other keys with placeholders in the Platform section.\n    *   `\"[[T26]]\": \"[[T27]]\"`\n    *   `\"[[T36]]\": \"[[T37]]\"`\n    *   These keys and values are placeholders only.\n\n    *   Okay, ready to construct the JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 10683,
+    "prompt_tokens": 987,
+    "total_tokens": 11670,
+    "prompt_tokens_details": {
+     "cached_tokens": 219
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 302.94
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 63,
+  "restored": 63,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

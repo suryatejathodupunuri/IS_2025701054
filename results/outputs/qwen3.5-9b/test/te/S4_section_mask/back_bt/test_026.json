@@ -1,0 +1,81 @@
+{
+ "id": "test_026",
+ "back": {
+  "Mobile Name": "Apple Watch Series 12",
+  "Release Date": "2026-09-18",
+  "Technical Specifications": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71",
+   "5G Bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "September 09, 2026",
+   "Status": "Available. Released on September 18, 2026"
+  },
+  "Body": {
+   "Dimensions": "46 x 40 x 9.7 mm - Titanium 47 x 41 x 9.9 mm - Ceramic",
+   "Weight": "36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)",
+   "Build": "Sapphire crystal front, Zirconia back, Titanium case (Grade 5) or Ceramic case",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "Retina LTPO3 OLED, 2000 nits (peak)",
+   "Size": "1.96 inches",
+   "Resolution": "496 x 416 pixels (~326 ppi density)",
+   "Protection": "Sapphire crystal"
+  },
+  "Platform": {
+   "OS": "watchOS 27, Upgradeable to watchOS 27.2",
+   "Chipset": "Apple S11",
+   "CPU": "Dual-core",
+   "GPU": "PowerVR"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "64GB"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n, Dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, Gyro, Always-on Heart Rate, Barometer, Always-on Altimeter, Compass, SpO2, VO2max, Temperature (Body), Temperature (Water)"
+  },
+  "Battery": {
+   "Type": "Li-Ion 377 mAh",
+   "Charging": "Wireless, 0-80% in 30 min"
+  },
+  "Misc": {
+   "Colors": "Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermes only), Pearl White Ceramic, Night Blue Ceramic",
+   "Models": "A3582, A3587",
+   "Price": "€ 444.00"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Apple Watch Series 12\",\n \"Release Date\": \"2026-09-18\",\n \"Technical Specifications\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Bands\": \"1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71\",\n  \"5G Bands\": \"1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced\": \"September 09, 2026\",\n  \"Status\": \"Available. Released on September 18, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"46 x 40 x 9.7 mm - Titanium 47 x 41 x 9.9 mm - Ceramic\",\n  \"Weight\": \"36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)\",\n  \"Build\": \"Sapphire crystal front, Zirconia back, Titanium case (Grade 5) or Ceramic case\",\n  \"SIM\": \"eSIM\"\n },\n \"Display\": {\n  \"Type\": \"Retina LTPO3 OLED, 2000 nits (peak)\",\n  \"Size\": \"1.96 inches\",\n  \"Resolution\": \"496 x 416 pixels (~326 ppi density)\",\n  \"Protection\": \"Sapphire crystal\"\n },\n \"Platform\": {\n  \"OS\": \"watchOS 27, Upgradeable to watchOS 27.2\",\n  \"Chipset\": \"Apple S11\",\n  \"CPU\": \"Dual-core\",\n  \"GPU\": \"PowerVR\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"64GB\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Comms\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n, Dual-band\",\n  \"Bluetooth\": \"5.3, A2DP, LE\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, QZSS, BDS\",\n  \"NFC\": \"Yes\",\n  \"Radio\": \"No\",\n  \"USB\": \"No\"\n },\n \"Features\": {\n  \"Sensors\": \"Accelerometer, Gyro, Always-on Heart Rate, Barometer, Always-on Altimeter, Compass, SpO2, VO2max, Temperature (Body), Temperature (Water)\"\n },\n \"Battery\": {\n  \"Type\": \"Li-Ion 377 mAh\",\n  \"Charging\": \"Wireless, 0-80% in 30 min\"\n },\n \"Misc\": {\n  \"Colors\": \"Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermes only), Pearl White Ceramic, Night Blue Ceramic\",\n  \"Models\": \"A3582, A3587\",\n  \"Price\": \"€ 444.00\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 933,
+   "prompt_tokens": 1213,
+   "total_tokens": 2146,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8081",
+  "latency_s": 48.95
+ }
+}

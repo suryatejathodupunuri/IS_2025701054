@@ -1,0 +1,240 @@
+{
+  "Mobile Name": "Xiaomi Poco X8",
+  "Release Date": "2026-09-11",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 38, 40, 41, 42, 48, 66, 71",
+    "5G bands": "1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 48, 66, 71, 77, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 01",
+    "Status": "Available. Released 2026, September 11"
+  },
+  "Body": {
+    "Dimensions": "163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in)",
+    "Weight": "223 g (7.87 oz)",
+    "Build": "Glass front (Gorilla Glass Victus 2), plastic back, plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 68B colors, 120Hz, 3840Hz PWM, 1060 nits (typ), 1800 nits (HBM), 3500 nits (peak)",
+    "Size": "6.83 inches, 114.5 cm 2 (~89.5% screen-to-body ratio)",
+    "Resolution": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)",
+    "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "Platform": {
+    "OS": "Android 16, upgradable to Android 17, HyperOS 4",
+    "Chipset": "Qualcomm SM6435-AA Snapdragon 6s Gen 4 (4 nm)",
+    "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55)",
+    "GPU": "Adreno 710"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF, OIS Auxiliary lens",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "16 MP, f/2.4, (wide), 1.0µm",
+    "Features": "HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+    "Bluetooth": "5.1, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c)",
+    "NFC": "Yes (market/region dependent)",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass, proximity"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 8340 mAh - version 1 Si/C Li-Ion 9000 mAh - version 2",
+    "Charging": "67W wired, PD3.0 22.5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Frost White, Fiery Orange",
+    "Models": "2607DPC18G",
+    "Price": "£ 299.00 / € 309.00"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Xiaomi Poco X8 5G",
+        "below": "Launch Announced 2026, September 01 Status Available. Released 2026, September 11 Body Dimensions 163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in) Weight 223 g (7.87 oz) Build Glass front (Gorilla Glass Victus 2), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resis",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 38, 40, 41, 42, 48, 66, 71 5G bands 1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 48, 66, 71, 77, 78 SA/NSA Speed HSPA, LTE, ",
+        "below": "Body Dimensions 163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in) Weight 223 g (7.87 oz) Build Glass front (Gorilla Glass Victus 2), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Manufacturer-rat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 18, 19, 20, 26, 28, 38, 40, 41, 42, 48, 66, 71 5G bands 1, 2, 3, 5, 7, 8, 20, 26, 28, 38, 40, 41, 48, 66, 71, 77, 78 SA/NSA Speed HSPA, LTE, ",
+        "below": "Display Type AMOLED, 68B colors, 120Hz, 3840Hz PWM, 1060 nits (typ), 1800 nits (HBM), 3500 nits (peak) Size 6.83 inches, 114.5 cm 2 (~89.5% screen-to-body ratio) Resolution 1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 16, upgradabl",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in) Weight 223 g (7.87 oz) Build Glass front (Gorilla Glass Victus 2), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Manufacturer-rat",
+        "below": "Platform OS Android 16, upgradable to Android 17, HyperOS 4 Chipset Qualcomm SM6435-AA Snapdragon 6s Gen 4 (4 nm) CPU Octa-core (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55) GPU Adreno 710 Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 - 128GB only U",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163.5 x 78.3 x 8.6 mm (6.44 x 3.08 x 0.34 in) Weight 223 g (7.87 oz) Build Glass front (Gorilla Glass Victus 2), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Manufacturer-rat",
+        "below": "Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 - 128GB only UFS 3.1 Main Camera Dual 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps, gyro-EIS Selfie camera Single 16 MP, f/2.4,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 68B colors, 120Hz, 3840Hz PWM, 1060 nits (typ), 1800 nits (HBM), 3500 nits (peak) Size 6.83 inches, 114.5 cm 2 (~89.5% screen-to-body ratio) Resolution 1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 16, upgradabl",
+        "below": "Main Camera Dual 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps, gyro-EIS Selfie camera Single 16 MP, f/2.4, (wide), 1.0µm Features HDR, panorama Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos)",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, upgradable to Android 17, HyperOS 4 Chipset Qualcomm SM6435-AA Snapdragon 6s Gen 4 (4 nm) CPU Octa-core (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55) GPU Adreno 710 Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 - 128GB only U",
+        "below": "Selfie camera Single 16 MP, f/2.4, (wide), 1.0µm Features HDR, panorama Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Posi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, upgradable to Android 17, HyperOS 4 Chipset Qualcomm SM6435-AA Snapdragon 6s Gen 4 (4 nm) CPU Octa-core (4x2.4 GHz Cortex-A78 & 4x1.8 GHz Cortex-A55) GPU Adreno 710 Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 - 128GB only U",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c) NFC Yes (market/region dependent) Infra",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 2.2 - 128GB only UFS 3.1 Main Camera Dual 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps, gyro-EIS Selfie camera Single 16 MP, f/2.4,",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c) NFC Yes (market/region dependent) Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, gyro, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF, OIS Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps, gyro-EIS Selfie camera Single 16 MP, f/2.4, (wide), 1.0µm Features HDR, panorama Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos)",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, gyro, compass, proximity Battery Type Si/C Li-Ion 8340 mAh - version 1 Si/C Li-Ion 9000 mAh - version 2 Charging 67W wired, PD3.0 22.5W reverse wired Misc Colors Black, Frost White, Fiery Orange Models 2607DPC18G Price £ 299.00 / ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c) NFC Yes (market/region dependent) Infra",
+        "below": "Battery Type Si/C Li-Ion 8340 mAh - version 1 Si/C Li-Ion 9000 mAh - version 2 Charging 67W wired, PD3.0 22.5W reverse wired Misc Colors Black, Frost White, Fiery Orange Models 2607DPC18G Price £ 299.00 / € 309.00 Disclaimer. We can not guarantee that the information on this page is 100% correct. Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c) NFC Yes (market/region dependent) Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, gyro, ",
+        "below": "Misc Colors Black, Frost White, Fiery Orange Models 2607DPC18G Price £ 299.00 / € 309.00 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, QZSS, BDS (B1I+B1c) NFC Yes (market/region dependent) Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, gyro, ",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "dfee0156838b",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_poco_x8_5g-14911.php",
+      "retrieved_at": "2026-12-10T16:16:09+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 11"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi poco x8",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

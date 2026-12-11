@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "Infinix Xpad 30 Pro",
+  "Release Date": "2026-09-07",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, September 07",
+    "Status": "Available. Released 2026, September 07"
+  },
+  "Body": {
+    "Dimensions": "254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in)",
+    "Weight": "476 g (1.05 lb)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "Nano-SIM"
+  },
+  "Display": {
+    "Type": "TFT LCD, 90Hz, 500 nits",
+    "Size": "11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio)",
+    "Resolution": "1600 x 2560 pixels, 16:10 ratio (~274 ppi density)",
+    "Protection": "Panda MN228"
+  },
+  "Platform": {
+    "OS": "Android 16, XOS 16.3",
+    "Chipset": "Mediatek Helio G200 Ultimate (6 nm)",
+    "CPU": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2 (1.1GHz)"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm, AF",
+    "Features": "LED flash, panorama",
+    "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm",
+    "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers with DTS",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.3, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, compass"
+  },
+  "Battery": {
+    "Type": "8200 mAh",
+    "Charging": "18W wired Reverse wired Bypass charging"
+  },
+  "Misc": {
+    "Colors": "Twilight Purple, Anthracite Grey, Titanium Silver",
+    "Models": "X1103"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 07 Status Available. Released 2026, September 07 Body Dimensions 254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in) Weight 476 g (1.05 lb) Build Glass front, aluminum frame, aluminum back SIM Nano-SIM Stylus support Dust protected and splash resistant Display Type TFT LCD,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66 Speed HSPA, LTE",
+        "below": "Body Dimensions 254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in) Weight 476 g (1.05 lb) Build Glass front, aluminum frame, aluminum back SIM Nano-SIM Stylus support Dust protected and splash resistant Display Type TFT LCD, 90Hz, 500 nits Size 11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio) Resolut",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, September 07 Status Available. Released 2026, September 07",
+        "below": "Display Type TFT LCD, 90Hz, 500 nits Size 11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio) Resolution 1600 x 2560 pixels, 16:10 ratio (~274 ppi density) Protection Panda MN228 Platform OS Android 16, XOS 16.3 Chipset Mediatek Helio G200 Ultimate (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, September 07 Status Available. Released 2026, September 07 Body Dime",
+        "below": "Platform OS Android 16, XOS 16.3 Chipset Mediatek Helio G200 Ultimate (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 (1.1GHz) Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Singl",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in) Weight 476 g (1.05 lb) Build Glass front, aluminum frame, aluminum back SIM Nano-SIM Stylus support Dust protected and splash resistant Display Type TFT LCD, 90Hz, 500 nits Size 11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio) Resolut",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm, AF Features LED flash, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD, 90Hz, 500 nits Size 11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio) Resolution 1600 x 2560 pixels, 16:10 ratio (~274 ppi density) Protection Panda MN228 Platform OS Android 16, XOS 16.3 Chipset Mediatek Helio G200 Ultimate (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.",
+        "below": "Main Camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm, AF Features LED flash, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with stereo speakers with DTS 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-b",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD, 90Hz, 500 nits Size 11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio) Resolution 1600 x 2560 pixels, 16:10 ratio (~274 ppi density) Protection Panda MN228 Platform OS Android 16, XOS 16.3 Chipset Mediatek Helio G200 Ultimate (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.",
+        "below": "Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with stereo speakers with DTS 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.3, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Acceleromet",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, XOS 16.3 Chipset Mediatek Helio G200 Ultimate (6 nm) CPU Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55) GPU Mali-G57 MC2 (1.1GHz) Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Singl",
+        "below": "Sound Loudspeaker Yes, with stereo speakers with DTS 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.3, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Accelerometer, compass Battery Type 8200 mAh Charging 18W wired Reverse wired Bypass chargi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm, AF Features LED flash, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.3, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Accelerometer, compass Battery Type 8200 mAh Charging 18W wired Reverse wired Bypass charging Misc Colors Twilight Purple, Anthracite Grey, Titanium Silver Mo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM UFS 2.2 Main Camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm, AF Features LED flash, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1",
+        "below": "Features Sensors Accelerometer, compass Battery Type 8200 mAh Charging 18W wired Reverse wired Bypass charging Misc Colors Twilight Purple, Anthracite Grey, Titanium Silver Models X1103 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Comp",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm, AF Features LED flash, panorama Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with stereo speakers with DTS 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-b",
+        "below": "Battery Type 8200 mAh Charging 18W wired Reverse wired Bypass charging Misc Colors Twilight Purple, Anthracite Grey, Titanium Silver Models X1103 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with stereo speakers with DTS 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.3, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Acceleromet",
+        "below": "Misc Colors Twilight Purple, Anthracite Grey, Titanium Silver Models X1103 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP, f/2.0, 1/4.0\", 1.12µm Video 1440p@30fps, 1080p@30fps Sound Loudspeaker Yes, with stereo speakers with DTS 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.3, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 2.0, OTG Features Sensors Acceleromet",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "f23a6a82a915",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/infinix_xpad_30_pro-14913.php",
+      "retrieved_at": "2026-12-10T16:16:03+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 07"
+    },
+    "release_year": 2026,
+    "family_group": "infinix xpad 30",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

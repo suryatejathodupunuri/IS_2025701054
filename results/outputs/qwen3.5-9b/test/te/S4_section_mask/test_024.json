@@ -1,0 +1,381 @@
+{
+ "id": "test_024",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Infinix Xpad 30 Pro",
+  "Release Date": "2026-09-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 07",
+   "Status": "Available. Released 2026, September 07"
+  },
+  "Body": {
+   "Dimensions": "254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in)",
+   "Weight": "476 g (1.05 lb)",
+   "Build": "Glass front, aluminum frame, aluminum back",
+   "SIM": "Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 90Hz, 500 nits",
+   "Size": "11.0 inches, 350.9 cm 2 (~83.4% screen-to-body ratio)",
+   "Resolution": "1600 x 2560 pixels, 16:10 ratio (~274 ppi density)",
+   "Protection": "Panda MN228"
+  },
+  "Platform": {
+   "OS": "Android 16, XOS 16.3",
+   "Chipset": "Mediatek Helio G200 Ultimate (6 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2 (1.1GHz)"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm, AF",
+   "Features": "LED flash, panorama",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers with DTS",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, compass"
+  },
+  "Battery": {
+   "Type": "8200 mAh",
+   "Charging": "18W wired Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Twilight Purple, Anthracite Grey, Titanium Silver",
+   "Models": "X1103"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Infinix Xpad 30 Pro",
+  "మోతాదు తేదీ": "2026-09-07",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 20, 26, 28, 38, 40, 41, 66",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడినది": "2026, సెప్టెంబర్ 07",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడినది 2026, సెప్టెంబర్ 07"
+  },
+  "శరీరం": {
+   "పరిమాణం": "254 x 165.6 x 6.6 mm (10.0 x 6.52 x 0.26 in)",
+   "భారం": "476 g (1.05 lb)",
+   "నిర్మాణం": "కాగ్లాస్ ముందు, అల్యూమినియం ఫ్రేమ్, అల్యూమినియం వెనుక",
+   "SIM": "Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 90Hz, 500 nits",
+   "Size": "11.0 inches, 350.9 cm 2 (~83.4% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "1600 x 2560 పిక్సెల్స్, 16:10 నిష్పత్తి (~274 ppi సాంద్రత)",
+   "Protection": "పాండా MN228"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, XOS 16.3",
+   "చిప్‌సెట్": "మెడియాటెక్ Helio G200 అల్టిమేట్ (6 nm)",
+   "CPU": "ఆక్టా-కోర్ (2x2.2 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2 (1.1GHz)"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (అమితమైన స్లాట్)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "8 MP, f/2.0, 1/4.0\", 1.12µm, AF",
+   "విశేషాలు": "LED ఫ్లాష్, పానోరామా",
+   "వీడియో": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, 1/4.0\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "ధ్వని": {
+   "స్పీకర్": "అవును, DTSతో స్టీరియో స్పీకర్‌లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, ద్వి-బ్యాండ్",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "లేదు",
+   "NFC": "లేదు",
+   "Radio": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "అక్సలరోమీటర్, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "8200 mAh",
+   "ఛార్జింగ్": "18W వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "Misc": {
+   "Colors": "Twilight Purple, Anthracite Grey, Titanium Silver",
+   "Models": "X1103"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"మోతాదు తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 233,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 229
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.08
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 285,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.78
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడినది\": \"[[T10]], సెప్టెంబర్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడినది [[T12]], సెప్టెంబర్ [[T13]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 258,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.19
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"శరీరం\": {\n  \"పరిమాణం\": \"[[T14]]\",\n  \"భారం\": \"[[T15]] lb)\",\n  \"నిర్మాణం\": \"కాగ్లాస్ ముందు, అల్యూమినియం ఫ్రేమ్, అల్యూమినియం వెనుక\",\n  \"[[T16]]\": \"[[T17]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 109,
+    "prompt_tokens": 274,
+    "total_tokens": 383,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.64
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T18]]\",\n  \"Size\": \"[[T19]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"[[T20]] పిక్సెల్స్, [[T21]] నిష్పత్తి ([[T22]] సాంద్రత)\",\n  \"Protection\": \"పాండా [[T23]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 286,
+    "total_tokens": 394,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.65
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T24]]\": \"[[T25]]\",\n  \"చిప్‌సెట్\": \"మెడియాటెక్ [[T26]] అల్టిమేట్ ([[T27]]\",\n  \"[[T28]]\": \"ఆక్టా-కోర్ ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 291,
+    "total_tokens": 399,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.19
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"Memory\": {\n  \"Card slot\": \"[[T32]] (అమితమైన స్లాట్)\",\n  \"Internal\": \"[[T33]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 247,
+    "total_tokens": 292,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.61
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"[[T34]]\",\n  \"విశేషాలు\": \"[[T35]] ఫ్లాష్, పానోరామా\",\n  \"వీడియో\": \"[[T36]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 258,
+    "total_tokens": 335,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.44
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T37]]\",\n  \"Video\": \"[[T38]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 244,
+    "total_tokens": 281,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.34
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"స్పీకర్\": \"అవును, [[T39]]తో స్టీరియో స్పీకర్‌లతో\",\n  \"[[T40]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 251,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.22
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T41]]\": \"[[T42]] a/b/g/n/ac, ద్వి-బ్యాండ్\",\n  \"[[T43]]\": \"[[T44]]\",\n  \"Positioning\": \"లేదు\",\n  \"[[T45]]\": \"లేదు\",\n  \"Radio\": \"లేదు\",\n  \"[[T46]]\": \"[[T47]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 304,
+    "total_tokens": 410,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.56
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"అక్సలరోమీటర్, కాంప్యాస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 230,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.5
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T48]]\",\n  \"ఛార్జింగ్\": \"[[T49]] వైర్డ్ రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 249,
+    "total_tokens": 321,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.76
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Twilight Purple, Anthracite Grey, Titanium Silver\",\n  \"Models\": \"[[T50]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 248,
+    "total_tokens": 289,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.96
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 51,
+  "restored": 51,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

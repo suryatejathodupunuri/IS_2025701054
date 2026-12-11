@@ -1,0 +1,250 @@
+{
+  "Mobile Name": "Oukitel C17 Plus",
+  "Release Date": "2026-06-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, March",
+    "Status": "Available. Released 2026, June"
+  },
+  "Body": {
+    "Dimensions": "163.8 x 78.3 x 8.8 mm (6.45 x 3.08 x 0.35 in)",
+    "Weight": "205 g (7.23 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 500 nits",
+    "Size": "6.9 inches, 116.9 cm 2 (~91.1% screen-to-body ratio)",
+    "Resolution": "720 x 1560 pixels, 19.5:9 ratio (~249 ppi density)",
+    "Protection": "Panda Glass"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc T615 (12 nm)",
+    "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "128GB 3GB RAM, 128GB 4GB RAM, 256GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+    "Video": "720p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.2, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Li-Po 5000 mAh",
+    "Charging": "18W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Orange, White, Blue, Black"
+  },
+  "EU LABEL": {
+    "Energy": "Class A",
+    "Battery": "53:47h endurance, 1000 cycles",
+    "Free fall": "Class B (215 falls)",
+    "Repairability": "Class B"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, March Status Available. Released 2026, June Body Dimensions 163.8 x 78.3 x 8.8 mm (6.45 x 3.08 x 0.35 in) Weight 205 g (7.23 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 120Hz, 500 nits Size 6.9 inches, 116.9 cm 2 (~91.1% screen-to-body ratio) Resolution 720 x 1560 pixels",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66 Speed HSPA, LTE",
+        "below": "Body Dimensions 163.8 x 78.3 x 8.8 mm (6.45 x 3.08 x 0.35 in) Weight 205 g (7.23 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 120Hz, 500 nits Size 6.9 inches, 116.9 cm 2 (~91.1% screen-to-body ratio) Resolution 720 x 1560 pixels, 19.5:9 ratio (~249 ppi density) Protection Panda Glass Platform O",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, March Status Available. Released 2026, June",
+        "below": "Display Type IPS LCD, 120Hz, 500 nits Size 6.9 inches, 116.9 cm 2 (~91.1% screen-to-body ratio) Resolution 720 x 1560 pixels, 19.5:9 ratio (~249 ppi density) Protection Panda Glass Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66 Speed HSPA, LTE Launch Announced 2026, March Status Available. Released 2026, June Body Dim",
+        "below": "Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 4GB RAM, 256GB 6GB RAM Main Camera Dual 64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens Feat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, March Status Available. Released 2026, June Body Dimensions 163.8 x 78.3 x 8.8 mm (6.45 x 3.08 x 0.35 in) Weight 205 g (7.23 oz) SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 120Hz, 500 nits Size 6.9 inches, 116.9 cm 2 (~91.1% screen-to-body ratio) Resolution 720 x 1560 pixels",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 4GB RAM, 256GB 6GB RAM Main Camera Dual 64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\" Video 720p@30fps Sound Loudspea",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 500 nits Size 6.9 inches, 116.9 cm 2 (~91.1% screen-to-body ratio) Resolution 720 x 1560 pixels, 19.5:9 ratio (~249 ppi density) Protection Panda Glass Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali",
+        "below": "Main Camera Dual 64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 500 nits Size 6.9 inches, 116.9 cm 2 (~91.1% screen-to-body ratio) Resolution 720 x 1560 pixels, 19.5:9 ratio (~249 ppi density) Protection Panda Glass Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali",
+        "below": "Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), acceler",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 4GB RAM, 256GB 6GB RAM Main Camera Dual 64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens Feat",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5000 mAh Charging 18",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T615 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 4GB RAM, 256GB 6GB RAM Main Camera Dual 64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens Feat",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5000 mAh Charging 18W wired Reverse wired Misc Colors Or",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 3GB RAM, 128GB 4GB RAM, 256GB 6GB RAM Main Camera Dual 64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\" Video 720p@30fps Sound Loudspea",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5000 mAh Charging 18W wired Reverse wired Misc Colors Orange, White, Blue, Black EU LABEL Energy Class A Battery 53:47h endurance, 1000 cycles Free fall Class B (215 falls) Repairability Class B Disclai",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 64 MP, f/1.8, (wide), 1/2.0\", AF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning",
+        "below": "Battery Type Li-Po 5000 mAh Charging 18W wired Reverse wired Misc Colors Orange, White, Blue, Black EU LABEL Energy Class A Battery 53:47h endurance, 1000 cycles Free fall Class B (215 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\" Video 720p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), acceler",
+        "below": "Misc Colors Orange, White, Blue, Black EU LABEL Energy Class A Battery 53:47h endurance, 1000 cycles Free fall Class B (215 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel C17 Plus - user opi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5000 mAh Charging 18",
+        "below": "EU LABEL Energy Class A Battery 53:47h endurance, 1000 cycles Free fall Class B (215 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel C17 Plus - user opinions and reviews C CJKitty EU0 27 Oct ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.2, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Po 5000 mAh Charging 18W wired Reverse wired Misc Colors Or",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oukitel C17 Plus - user opinions and reviews C CJKitty EU0 27 Oct 2026 the Anbernic RG Slide is more powerful than ts Reply ? Anonymous vaS 25 Sep 2026 They copied the 17 Pro Max p",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "8dde2c8cf998",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oukitel_c17_plus-14823.php",
+      "retrieved_at": "2026-12-10T16:20:19+05:30",
+      "release_date_evidence": "Released 2026, June 20"
+    },
+    "release_year": 2026,
+    "family_group": "oukitel c17",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

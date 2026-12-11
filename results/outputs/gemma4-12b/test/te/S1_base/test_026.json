@@ -1,0 +1,153 @@
+{
+ "id": "test_026",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Apple Watch Series 12",
+  "Release Date": "2026-09-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71",
+   "5G bands": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, September 09",
+   "Status": "Available. Released 2026, September 18"
+  },
+  "Body": {
+   "Dimensions": "46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic",
+   "Weight": "36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)",
+   "Build": "Sapphire crystal front, zirconia back, titanium case (grade 5) or ceramic case",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "Retina LTPO3 OLED, 2000 nits (peak)",
+   "Size": "1.96 inches",
+   "Resolution": "496 x 416 pixels (~326 ppi density)",
+   "Protection": "Sapphire crystal"
+  },
+  "Platform": {
+   "OS": "watchOS 27, upgradable to watchOS 27.2",
+   "Chipset": "Apple S11",
+   "CPU": "Dual-core",
+   "GPU": "PowerVR"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "64GB"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, QZSS, BDS",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)"
+  },
+  "Battery": {
+   "Type": "Li-Ion 377 mAh",
+   "Charging": "Wireless, 0-80% in 30 min"
+  },
+  "Misc": {
+   "Colors": "Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès only), Pearl White Ceramic, Night Blue Ceramic",
+   "Models": "A3582, A3587",
+   "Price": "€ 444.00"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Apple Watch Series 12",
+  "విడుదల తేదీ": "2026-09-18",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71",
+   "5G బ్యాండ్‌లు": "1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటన": "2026, September 09",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, September 18"
+  },
+  "బాడీ": {
+   "డైమెన్షన్స్": "46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic",
+   "బరువు": "36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)",
+   "నిర్మాణం": "Sapphire crystal front, zirconia back, titanium case (grade 5) లేదా ceramic case",
+   "SIM": "eSIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "Retina LTPO3 OLED, 2000 nits (peak)",
+   "పరిమాణం": "1.96 inches",
+   "రిజల్యూషన్": "496 x 416 pixels (~326 ppi density)",
+   "రక్షణ": "Sapphire crystal"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "watchOS 27, upgradable to watchOS 27.2",
+   "చిప్‌సెట్": "Apple S11",
+   "CPU": "Dual-core",
+   "GPU": "PowerVR"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "64GB"
+  },
+  "సౌండ్": {
+   "లౌడ్స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 b/g/n, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GLONASS, GALILEO, QZSS, BDS",
+   "NFC": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "లేదు"
+  },
+  "ఫీచర్స్": {
+   "సెన్సార్లు": "Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 377 mAh",
+   "ఛార్జింగ్": "Wireless, 0-80% in 30 min"
+  },
+  "ఇతరాలు": {
+   "రంకులు": "Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès only), Pearl White Ceramic, Night Blue Ceramic",
+   "మోడల్స్": "A3582, A3587",
+   "ధర": "€ 444.00"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Apple Watch Series 12\",\n \"విడుదల తేదీ\": \"2026-09-18\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 25, 26, 28, 38, 39, 40, 41, 66, 71\",\n  \"5G బ్యాండ్‌లు\": \"1, 2, 3, 5, 7, 8, 12, 14, 20, 25, 26, 28, 38, 40, 41, 66, 71 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"లాంచ్\": {\n  \"ప్రకటన\": \"2026, September 09\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, September 18\"\n },\n \"బాడీ\": {\n  \"డైమెన్షన్స్\": \"46 x 40 x 9.7 mm - titanium 47 x 41 x 9.9 mm - ceramic\",\n  \"బరువు\": \"36.5/41.7/42.8/44.9/51.3/52.9 g (1.31 oz)\",\n  \"నిర్మాణం\": \"Sapphire crystal front, zirconia back, titanium case (grade 5) లేదా ceramic case\",\n  \"SIM\": \"eSIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"Retina LTPO3 OLED, 2000 nits (peak)\",\n  \"పరిమాణం\": \"1.96 inches\",\n  \"రిజల్యూషన్\": \"496 x 416 pixels (~326 ppi density)\",\n  \"రక్షణ\": \"Sapphire crystal\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"OS\": \"watchOS 27, upgradable to watchOS 27.2\",\n  \"చిప్‌సెట్\": \"Apple S11\",\n  \"CPU\": \"Dual-core\",\n  \"GPU\": \"PowerVR\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"64GB\"\n },\n \"సౌండ్\": {\n  \"లౌడ్స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n, dual-band\",\n  \"Bluetooth\": \"5.3, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GLONASS, GALILEO, QZSS, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"లేదు\"\n },\n \"ఫీచర్స్\": {\n  \"సెన్సార్లు\": \"Accelerometer, gyro, always-on heart rate, barometer, always-on altimeter, compass, SpO2, VO2max, temperature (body), temperature (water)\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion 377 mAh\",\n  \"ఛార్జింగ్\": \"Wireless, 0-80% in 30 min\"\n },\n \"ఇతరాలు\": {\n  \"రంకులు\": \"Radiant Gold Titanium, Natural Titanium, Silver Titanium (Hermès only), Pearl White Ceramic, Night Blue Ceramic\",\n  \"మోడల్స్\": \"A3582, A3587\",\n  \"ధర\": \"€ 444.00\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1030,
+    "prompt_tokens": 1096,
+    "total_tokens": 2126,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 48.2
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

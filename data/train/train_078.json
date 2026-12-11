@@ -1,0 +1,238 @@
+{
+  "Mobile Name": "Honor Turbo",
+  "Release Date": "2026-08-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 20",
+    "Status": "Available. Released 2026, August 20"
+  },
+  "Body": {
+    "Dimensions": "161.9 x 76.1 x 7.8 mm (6.37 x 3.00 x 0.31 in)",
+    "Weight": "196 g (6.91 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 800 nits (typ), 1800 nits (HBM), 6000 nits (peak)",
+    "Size": "6.79 inches, 112.1 cm 2 (~90.9% screen-to-body ratio)",
+    "Resolution": "1200 x 2640 pixels (~427 ppi density)",
+    "Protection": "Aluminosilicate glass"
+  },
+  "Platform": {
+    "OS": "Android 16, Magic OS 10",
+    "Chipset": "Qualcomm Snapdragon 6 Gen 4 (4 nm)",
+    "CPU": "Octa-core (1x2.3 GHz Cortex-A720s & 3x2.2 GHz Cortex-A720s & 4x1.8 GHz Cortex-A520s)",
+    "GPU": "Adreno 810"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, (wide), PDAF, OIS 5 MP, f/2.2, (ultrawide)",
+    "Features": "LED flash, panorama, HDR",
+    "Video": "4K@30fps, 1080p@30fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "16 MP, f/2.5, 24mm (wide)",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+    "Bluetooth": "5.2, A2DP, LE, aptX HD, aptX Adaptive",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, compass, gyro, proximity"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Po 8560 mAh",
+    "Charging": "80W wired 7.5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Green, Beige",
+    "Price": "About 320 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August 20 Status Available. Released 2026, August 20 Body Dimensions 161.9 x 76.1 x 7.8 mm (6.37 x 3.00 x 0.31 in) Weight 196 g (6.91 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets;",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 161.9 x 76.1 x 7.8 mm (6.37 x 3.00 x 0.31 in) Weight 196 g (6.91 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 6m) Drop resistant up to 2.5m Display Type AMOLED, 1B colo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 20 Status Available. Released 2026, August 20",
+        "below": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 800 nits (typ), 1800 nits (HBM), 6000 nits (peak) Size 6.79 inches, 112.1 cm 2 (~90.9% screen-to-body ratio) Resolution 1200 x 2640 pixels (~427 ppi density) Protection Aluminosilicate glass Platform OS Android 16, Magic OS 10 Chipset Qualcomm ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August 20 Status Available. Released 2026, August 20 Body Dimensions 161.9 x 76.1 x 7.8 mm (6.37 x 3.00 x 0.31 in) Weight 196 g (6.91 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets;",
+        "below": "Platform OS Android 16, Magic OS 10 Chipset Qualcomm Snapdragon 6 Gen 4 (4 nm) CPU Octa-core (1x2.3 GHz Cortex-A720s & 3x2.2 GHz Cortex-A720s & 4x1.8 GHz Cortex-A520s) GPU Adreno 810 Memory Card slot No Internal 256GB 8GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF, OIS 5 MP, f/2.2, (ultrawide) ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 161.9 x 76.1 x 7.8 mm (6.37 x 3.00 x 0.31 in) Weight 196 g (6.91 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 6m) Drop resistant up to 2.5m Display Type AMOLED, 1B colo",
+        "below": "Memory Card slot No Internal 256GB 8GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF, OIS 5 MP, f/2.2, (ultrawide) Features LED flash, panorama, HDR Video 4K@30fps, 1080p@30fps, gyro-EIS Selfie camera Single 16 MP, f/2.5, 24mm (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 800 nits (typ), 1800 nits (HBM), 6000 nits (peak) Size 6.79 inches, 112.1 cm 2 (~90.9% screen-to-body ratio) Resolution 1200 x 2640 pixels (~427 ppi density) Protection Aluminosilicate glass Platform OS Android 16, Magic OS 10 Chipset Qualcomm ",
+        "below": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF, OIS 5 MP, f/2.2, (ultrawide) Features LED flash, panorama, HDR Video 4K@30fps, 1080p@30fps, gyro-EIS Selfie camera Single 16 MP, f/2.5, 24mm (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR, 800 nits (typ), 1800 nits (HBM), 6000 nits (peak) Size 6.79 inches, 112.1 cm 2 (~90.9% screen-to-body ratio) Resolution 1200 x 2640 pixels (~427 ppi density) Protection Aluminosilicate glass Platform OS Android 16, Magic OS 10 Chipset Qualcomm ",
+        "below": "Selfie camera Single 16 MP, f/2.5, 24mm (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.2, A2DP, LE, aptX HD, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Infrared port Yes Radi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, Magic OS 10 Chipset Qualcomm Snapdragon 6 Gen 4 (4 nm) CPU Octa-core (1x2.3 GHz Cortex-A720s & 3x2.2 GHz Cortex-A720s & 4x1.8 GHz Cortex-A520s) GPU Adreno 810 Memory Card slot No Internal 256GB 8GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF, OIS 5 MP, f/2.2, (ultrawide) ",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.2, A2DP, LE, aptX HD, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, Magic OS 10 Chipset Qualcomm Snapdragon 6 Gen 4 (4 nm) CPU Octa-core (1x2.3 GHz Cortex-A720s & 3x2.2 GHz Cortex-A720s & 4x1.8 GHz Cortex-A520s) GPU Adreno 810 Memory Card slot No Internal 256GB 8GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF, OIS 5 MP, f/2.2, (ultrawide) ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.2, A2DP, LE, aptX HD, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, compass, gyro, proximity",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 8GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF, OIS 5 MP, f/2.2, (ultrawide) Features LED flash, panorama, HDR Video 4K@30fps, 1080p@30fps, gyro-EIS Selfie camera Single 16 MP, f/2.5, 24mm (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, compass, gyro, proximity Battery Type Si/C Li-Po 8560 mAh Charging 80W wired 7.5W reverse wired Misc Colors Black, Green, Beige Price About 320 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 16 MP, f/2.5, 24mm (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.2, A2DP, LE, aptX HD, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Infrared port Yes Radi",
+        "below": "Battery Type Si/C Li-Po 8560 mAh Charging 80W wired 7.5W reverse wired Misc Colors Black, Green, Beige Price About 320 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Turbo - user opinions and reviews 1 1o K3h 11 Oct 2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.2, A2DP, LE, aptX HD, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under ",
+        "below": "Misc Colors Black, Green, Beige Price About 320 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Turbo - user opinions and reviews 1 1o K3h 11 Oct 2026 Great this is another X9d how many times will honor make an X9d we ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.2, A2DP, LE, aptX HD, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (under display, optical), accelerometer, compass, gyro, proximity",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Turbo - user opinions and reviews 1 1o K3h 11 Oct 2026 Great this is another X9d how many times will honor make an X9d we have the Magic8 Lite, The Honor X70 and now this? Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "11dca437ce81",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_turbo_5g-14881.php",
+      "retrieved_at": "2026-12-10T16:17:30+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 20"
+    },
+    "release_year": 2026,
+    "family_group": "honor turbo",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

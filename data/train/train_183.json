@@ -1,0 +1,237 @@
+{
+  "Mobile Name": "Huawei Enjoy 100 Pro",
+  "Release Date": "2026-11-08",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "LTE",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, October 28",
+    "Status": "Available. Released 2026, November 08"
+  },
+  "Body": {
+    "Dimensions": "161.4 x 74.8 x 7.9 mm (6.35 x 2.94 x 0.31 in)",
+    "Weight": "192 g (6.77 oz)",
+    "Build": "Glass front, aluminum back, plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM)",
+    "Size": "6.7 inches, 108.0 cm 2 (~89.5% screen-to-body ratio)",
+    "Resolution": "1080 x 2412 pixels, 20:9 ratio (~394 ppi density)",
+    "Protection": "Aluminosilicate glass (2x tougher)"
+  },
+  "Platform": {
+    "OS": "HarmonyOS 7.0",
+    "Chipset": "Kirin 8020A"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, f/1.8, (wide), PDAF",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "4K, 1080p@120fps"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, f/2.2, (wide)",
+    "Features": "HDR, Panorama",
+    "Video": "4K, 1080p"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+    "Bluetooth": "6.0, A2DP, LE, L2HC (320-960 kbps HD audio)",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 6100 mAh",
+    "Charging": "40W wired 5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, White, Blue, Pink",
+    "Models": "CHZ-AL60",
+    "Price": "About 240 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 28 Status Available. Released 2026, November 08 Body Dimensions 161.4 x 74.8 x 7.9 mm (6.35 x 2.94 x 0.31 in) Weight 192 g (6.77 oz) Build Glass front, aluminum back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Typ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE",
+        "below": "Body Dimensions 161.4 x 74.8 x 7.9 mm (6.35 x 2.94 x 0.31 in) Weight 192 g (6.77 oz) Build Glass front, aluminum back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM) Size 6.7 inches, 108.0 cm",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, October 28 Status Available. Released 2026, November 08",
+        "below": "Display Type OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM) Size 6.7 inches, 108.0 cm 2 (~89.5% screen-to-body ratio) Resolution 1080 x 2412 pixels, 20:9 ratio (~394 ppi density) Protection Aluminosilicate glass (2x tougher) Platform OS HarmonyOS 7.0 Chipset Kirin 8020A Memory Card slot No Inte",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, October 28 Status Available. Released 2026, November 08 Body Dimensions 161.4 x 74.8 x 7.9 mm (6.35 x 2.94 x 0.31 in) Weight 192 g (6.77 oz) Bu",
+        "below": "Platform OS HarmonyOS 7.0 Chipset Kirin 8020A Memory Card slot No Internal 128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash, HDR, panorama Video 4K, 1080p@120fps Selfie camera Single 32 MP, f/2.2, (wide) Features HDR, Panorama Video 4K, 108",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 161.4 x 74.8 x 7.9 mm (6.35 x 2.94 x 0.31 in) Weight 192 g (6.77 oz) Build Glass front, aluminum back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM) Size 6.7 inches, 108.0 cm",
+        "below": "Memory Card slot No Internal 128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash, HDR, panorama Video 4K, 1080p@120fps Selfie camera Single 32 MP, f/2.2, (wide) Features HDR, Panorama Video 4K, 1080p Sound Loudspeaker Yes 3.5mm jack No Comms W",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 161.4 x 74.8 x 7.9 mm (6.35 x 2.94 x 0.31 in) Weight 192 g (6.77 oz) Build Glass front, aluminum back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM) Size 6.7 inches, 108.0 cm",
+        "below": "Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash, HDR, panorama Video 4K, 1080p@120fps Selfie camera Single 32 MP, f/2.2, (wide) Features HDR, Panorama Video 4K, 1080p Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM) Size 6.7 inches, 108.0 cm 2 (~89.5% screen-to-body ratio) Resolution 1080 x 2412 pixels, 20:9 ratio (~394 ppi density) Protection Aluminosilicate glass (2x tougher) Platform OS HarmonyOS 7.0 Chipset Kirin 8020A Memory Card slot No Inte",
+        "below": "Selfie camera Single 32 MP, f/2.2, (wide) Features HDR, Panorama Video 4K, 1080p Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes Infrared port Yes Radio No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM) Size 6.7 inches, 108.0 cm 2 (~89.5% screen-to-body ratio) Resolution 1080 x 2412 pixels, 20:9 ratio (~394 ppi density) Protection Aluminosilicate glass (2x tougher) Platform OS HarmonyOS 7.0 Chipset Kirin 8020A Memory Card slot No Inte",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), acceleromet",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type OLED, 1B colors, 120Hz, 2160Hz PWM, 1300 nits (HBM) Size 6.7 inches, 108.0 cm 2 (~89.5% screen-to-body ratio) Resolution 1080 x 2412 pixels, 20:9 ratio (~394 ppi density) Protection Aluminosilicate glass (2x tougher) Platform OS HarmonyOS 7.0 Chipset Kirin 8020A Memory Card slot No Inte",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual proximity sensin",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS HarmonyOS 7.0 Chipset Kirin 8020A Memory Card slot No Internal 128GB 6GB RAM, 256GB 6GB RAM, 512GB 6GB RAM Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash, HDR, panorama Video 4K, 1080p@120fps Selfie camera Single 32 MP, f/2.2, (wide) Features HDR, Panorama Video 4K, 108",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual proximity sensing Battery Type Si/C Li-Ion 6100 mAh Charging 40W wired 5W reverse wired Misc Colors Black, White, Blue, Pink Models CHZ-AL60 Price About 240 EUR Disclaimer. We can not guarantee that the information on this p",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 32 MP, f/2.2, (wide) Features HDR, Panorama Video 4K, 1080p Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes Infrared port Yes Radio No",
+        "below": "Battery Type Si/C Li-Ion 6100 mAh Charging 40W wired 5W reverse wired Misc Colors Black, White, Blue, Pink Models CHZ-AL60 Price About 240 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Enjoy 100 Pro - user opinions ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual proximity sensin",
+        "below": "Misc Colors Black, White, Blue, Pink Models CHZ-AL60 Price About 240 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Enjoy 100 Pro - user opinions and reviews ? Anonymous xjH 12 Nov 2026 It looks nice Reply o our stor",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual proximity sensin",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Enjoy 100 Pro - user opinions and reviews ? Anonymous xjH 12 Nov 2026 It looks nice Reply o our story onwards vxr 30 Oct 2026 Is this phone enjoyable Reply ? Anonymous DEP 2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "235909558cc3",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_enjoy_100_pro-15036.php",
+      "retrieved_at": "2026-12-10T16:10:25+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 08"
+    },
+    "release_year": 2026,
+    "family_group": "huawei enjoy 100",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

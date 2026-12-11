@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Xiaomi Poco M8x",
+  "Release Date": "2026-08-27",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 3, 5, 8, 28, 40, 41",
+    "5G bands": "1, 3, 5, 8, 28, 40, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 21",
+    "Status": "Available. Released 2026, August 27"
+  },
+  "Body": {
+    "Dimensions": "170.1 x 78.4 x 8.8 mm (6.70 x 3.09 x 0.35 in)",
+    "Weight": "232 g (8.18 oz)",
+    "Build": "Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather), plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz",
+    "Size": "6.9 inches, 114.9 cm 2 (~86.2% screen-to-body ratio)",
+    "Resolution": "720 x 1600 pixels, 20:9 ratio (~254 ppi density)",
+    "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+    "OS": "Android 16, HyperOS 3, up to 4 major OS updates",
+    "Chipset": "Qualcomm Snapdragon 4 Gen 5 (4 nm)",
+    "CPU": "Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Adreno 613"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, (wide), PDAF Auxiliary lens",
+    "Features": "LED flash, HDR",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.0, (wide), 1/4.0\", 1.12µm",
+    "Features": "HDR",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Yes",
+    "Bluetooth": "5.1, A2DP, LE",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS",
+    "NFC": "No",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "7900 mAh",
+    "Charging": "45W wired, PD 22.5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Leather Green, Black, Blue",
+    "Models": "MZB0PXPIN",
+    "Price": "About 190 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August 21 Status Available. Released 2026, August 27 Body Dimensions 170.1 x 78.4 x 8.8 mm (6.70 x 3.09 x 0.35 in) Weight 232 g (8.18 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather), plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 40, 41 5G bands 1, 3, 5, 8, 28, 40, 78 SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 170.1 x 78.4 x 8.8 mm (6.70 x 3.09 x 0.35 in) Weight 232 g (8.18 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather), plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.9 i",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 40, 41 5G bands 1, 3, 5, 8, 28, 40, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 21 Status Available. Released 2026, August 27",
+        "below": "Display Type IPS LCD, 120Hz Size 6.9 inches, 114.9 cm 2 (~86.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~254 ppi density) Protection Corning Gorilla Glass 7i Platform OS Android 16, HyperOS 3, up to 4 major OS updates Chipset Qualcomm Snapdragon 4 Gen 5 (4 nm) CPU Octa-core (",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August 21 Status Available. Released 2026, August 27 Body Dimensions 170.1 x 78.4 x 8.8 mm (6.70 x 3.09 x 0.35 in) Weight 232 g (8.18 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather), plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight",
+        "below": "Platform OS Android 16, HyperOS 3, up to 4 major OS updates Chipset Qualcomm Snapdragon 4 Gen 5 (4 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adreno 613 Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 170.1 x 78.4 x 8.8 mm (6.70 x 3.09 x 0.35 in) Weight 232 g (8.18 oz) Build Glass front (Gorilla Glass 7i), plastic back or silicone polymer (eco leather), plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.9 i",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.9 inches, 114.9 cm 2 (~86.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~254 ppi density) Protection Corning Gorilla Glass 7i Platform OS Android 16, HyperOS 3, up to 4 major OS updates Chipset Qualcomm Snapdragon 4 Gen 5 (4 nm) CPU Octa-core (",
+        "below": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Yes Bluetooth ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.9 inches, 114.9 cm 2 (~86.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~254 ppi density) Protection Corning Gorilla Glass 7i Platform OS Android 16, HyperOS 3, up to 4 major OS updates Chipset Qualcomm Snapdragon 4 Gen 5 (4 nm) CPU Octa-core (",
+        "below": "Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Yes Bluetooth 5.1, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Fe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, HyperOS 3, up to 4 major OS updates Chipset Qualcomm Snapdragon 4 Gen 5 (4 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adreno 613 Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Yes Bluetooth 5.1, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Typ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, HyperOS 3, up to 4 major OS updates Chipset Qualcomm Snapdragon 4 Gen 5 (4 nm) CPU Octa-core (2x2.4 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adreno 613 Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (",
+        "below": "Comms WLAN Yes Bluetooth 5.1, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 7900 mAh Charging 45W wired, PD 22.5W reverse wired Misc Colors Leather Green, Black",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 128GB 4GB RAM, 128GB 6GB RAM UFS 2.2 Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 7900 mAh Charging 45W wired, PD 22.5W reverse wired Misc Colors Leather Green, Black, Blue Models MZB0PXPIN Price About 190 EUR Disclaimer. We can not guarantee that the information on this page is 100% corre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR Video 1080p@30fps Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Yes Bluetooth ",
+        "below": "Battery Type 7900 mAh Charging 45W wired, PD 22.5W reverse wired Misc Colors Leather Green, Black, Blue Models MZB0PXPIN Price About 190 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Poco M8x - user opinions and rev",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP, f/2.0, (wide), 1/4.0\", 1.12µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Yes Bluetooth 5.1, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Fe",
+        "below": "Misc Colors Leather Green, Black, Blue Models MZB0PXPIN Price About 190 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Poco M8x - user opinions and reviews s st 2@y 30 Nov 2026 in india pocom8x has low blue light har",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack Yes 24-bit/192kHz Hi-Res audio Comms WLAN Yes Bluetooth 5.1, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC No Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Typ",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Poco M8x - user opinions and reviews s st 2@y 30 Nov 2026 in india pocom8x has low blue light hardware & redmi 17 has sofware solutions Reply ? Anonymous rKg 30 Oct 2026 Bot",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "52ed854ff16f",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_poco_m8x_5g-14879.php",
+      "retrieved_at": "2026-12-10T16:17:33+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 27"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi poco m8x",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

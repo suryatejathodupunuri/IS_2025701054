@@ -1,0 +1,349 @@
+{
+ "id": "test_013",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Release Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announced": "2026, August 21",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, removable",
+   "Charging": "10W wired 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "About 50 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Nokia 300 Charge",
+  "విడుదల తేదీ": "2026-08-13",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM",
+   "2G బ్యాండ్‌లు": "GSM 900 / 1800",
+   "GPRS": "అవును",
+   "EDGE": "అవును"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, August 21",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, August"
+  },
+  "బాడీ": {
+   "కొలతలు": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "బరువు": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT",
+   "పరిమాణం": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "రిజల్యూషన్": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "చిప్‌సెట్": "Unisoc SC6531E"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDHC",
+   "ఫోన్ బుక్": "అవును",
+   "కాల్ రికార్డ్స్": "అవును",
+   "ఇంటర్నల్": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "లేదు",
+   "Bluetooth": "నిర్దేశించబడలేదు",
+   "పొజిషనింగ్": "లేదు",
+   "NFC": "లేదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్లు": {
+   "మెసేజింగ్": "SMS",
+   "గేమ్స్": "అవును",
+   "Java": "కాదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "3700 mAh, తొలగించదగినది",
+   "ఛార్జింగ్": "10W వైర్డ్ 10W రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Green, Sandstone, Black",
+   "ధర": "సుమారుగా 50 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.66
+  },
+  {
+   "unit": "Network",
+   "content": "```json\n{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]]\": \"అవును\",\n  \"[[T6]]\": \"అవును\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 77,
+    "prompt_tokens": 264,
+    "total_tokens": 341,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.33
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T7]], August [[T8]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released [[T9]], August\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 248,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.3
+  },
+  {
+   "unit": "Body",
+   "content": "```json\n{\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T10]]\",\n  \"బరువు\": \"[[T11]]\",\n  \"[[T12]]\": \"Dual [[T13]] (Mini-SIM, dual stand-by)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 266,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.11
+  },
+  {
+   "unit": "Display",
+   "content": "```json\n{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T14]]\",\n  \"పరిమాణం\": \"[[T15]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T16]] pixels, [[T17]] ratio ([[T18]] density)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 272,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.48
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"చిప్‌సెట్\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 31,
+    "prompt_tokens": 229,
+    "total_tokens": 260,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.86
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDHC\",\n  \"ఫోన్ బుక్\": \"అవును\",\n  \"కాల్ రికార్డ్స్\": \"అవును\",\n  \"ఇంటర్నల్\": \"[[T20]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 257,
+    "total_tokens": 329,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.07
+  },
+  {
+   "unit": "Main Camera",
+   "content": "```json\n{\n \"Main Camera\": {\n  \"No\": \"[[T21]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 29,
+    "prompt_tokens": 229,
+    "total_tokens": 258,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.45
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"[[T22]] jack\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 239,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.33
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"[[T23]]\": \"లేదు\",\n  \"[[T24]]\": \"నిర్దేశించబడలేదు\",\n  \"పొజిషనింగ్\": \"లేదు\",\n  \"[[T25]]\": \"లేదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"[[T26]]\": \"[[T27]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 288,
+    "total_tokens": 391,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.16
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"మెసేజింగ్\": \"[[T28]]\",\n  \"గేమ్స్\": \"అవును\",\n  \"Java\": \"కాదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 244,
+    "total_tokens": 293,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.1
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T29]], తొలగించదగినది\",\n  \"ఛార్జింగ్\": \"[[T30]] వైర్డ్ [[T31]] రివర్స్ వైర్డ్\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 249,
+    "total_tokens": 316,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.59
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Green, Sandstone, Black\",\n  \"ధర\": \"సుమారుగా [[T32]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 242,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.36
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 33,
+  "restored": 33,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

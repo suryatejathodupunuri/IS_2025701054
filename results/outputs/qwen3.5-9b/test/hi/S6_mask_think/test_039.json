@@ -1,0 +1,179 @@
+{
+ "id": "test_039",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S6_mask_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "ZEED Z-Pro Max",
+  "Release Date": "2026-11-03",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+   "Dimensions": "169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in)",
+   "Weight": "221 g (7.80 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 144Hz, 600 nits (typ), 800 nits (HBM)",
+   "Size": "6.9 inches, 116.9 cm 2 (~85.7% screen-to-body ratio)",
+   "Resolution": "1080 x 2340 pixels, 19.5:9 ratio (~374 ppi density)",
+   "Protection": "Oleophobic coating"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "48 MP, f/1.8, (wide), 1/2.0\", PDAF 8 MP, f/2.2, (ultrawide), 1/4.0\"",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1440p@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.2, (wide), 1/3.0\"",
+   "Features": "HDR",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 6000 mAh",
+   "Charging": "40W wired, PD, PPS, PE2.0, UFCS"
+  },
+  "Misc": {
+   "Colors": "Orange, Black",
+   "SAR": "1.44 W/kg (head) 1.79 W/kg (body)",
+   "Price": "About 410 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "ZEED Z-Pro Max",
+  "रिलीज़ तारीख": "2026-11-03",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 42, 43",
+   "5G बैंड": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, नवंबर 03",
+   "स्थिति": "उपलब्ध. रिलीज़ 2026, नवंबर 03"
+  },
+  "बॉडी": {
+   "आयाम": "169.4 x 80.5 x 8.2 mm (6.67 x 3.17 x 0.32 in)",
+   "वजन": "221 g (7.80 oz)",
+   "निर्माण": "ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 144Hz, 600 nits (टाइप), 800 nits (HBM)",
+   "आकार": "6.9 inches, 116.9 cm 2 (~85.7% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1080 x 2340 पिक्सेल, 19.5:9 अनुपात (~374 ppi घनत्व)",
+   "सुरक्षा": "ओलेओफ़ॉबिक कोटिंग"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16",
+   "चिपसेट": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "ऑक्टा-कोर (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "डबल": "48 MP, f/1.8, (वाइड), 1/2.0\", PDAF 8 MP, f/2.2, (अल्ट्रावाइड), 1/4.0\"",
+   "फ़ीचर्स": "LED फ़्लैश, HDR, पैनोरामा",
+   "वीडियो": "1440p@30fps, 1080p@30/60fps, ज़ायरो-EIS"
+  },
+  "सैल्फी कैमरा": {
+   "सिंगल": "13 MP, f/2.2, (वाइड), 1/3.0\"",
+   "फ़ीचर्स": "HDR",
+   "वीडियो": "1440p@30fps, 1080p@30/60fps"
+  },
+  "ऑडियो": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, डबल-बैंड, Wi-Fi डायरेक्ट",
+   "Bluetooth": "5.4, A2DP, LE",
+   "पोज़िशनिंग": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "हाँ",
+   "रेडियो": "FM रेडियो",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "फ़ीचर्स": {
+   "सेंसर्स": "फ़िंगरप्रिंट (साइड-माउंटेड), एक्सेलरमीटर, ज़ायरो, प्रॉक्सिमिटी, कम्पास"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Po 6000 mAh",
+   "चार्जिंग": "40W वायरड, PD, PPS, PE2.0, UFCS"
+  },
+  "अन्य": {
+   "रंग": "ऑरेंज, काला",
+   "SAR": "1.44 W/kg (हेड) 1.79 W/kg (बॉडी)",
+   "कीमत": "लगभग 410 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n },\n \"लांच\": {\n  \"घोषित\": \"[[T12]], नवंबर [[T13]]\",\n  \"स्थिति\": \"उपलब्ध. रिलीज़ [[T14]], नवंबर [[T15]]\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"निर्माण\": \"ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T20]] (टाइप), [[T21]]\",\n  \"आकार\": \"[[T22]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\",\n  \"सुरक्षा\": \"ओलेओफ़ॉबिक कोटिंग\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"[[T26]]\": \"[[T27]]\",\n  \"चिपसेट\": \"Mediatek [[T28]]\",\n  \"[[T29]]\": \"ऑक्टा-कोर ([[T30]]\",\n  \"[[T31]]\": \"[[T32]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"[[T33]] (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"[[T34]]\"\n },\n \"मुख्य कैमरा\": {\n  \"डबल\": \"[[T35]], (वाइड), [[T36]], (अल्ट्रावाइड), [[T37]]\",\n  \"फ़ीचर्स\": \"[[T38]] फ़्लैश, [[T39]], पैनोरामा\",\n  \"वीडियो\": \"[[T40]], ज़ायरो-EIS\"\n },\n \"सैल्फी कैमरा\": {\n  \"सिंगल\": \"[[T41]], (वाइड), [[T42]]\",\n  \"फ़ीचर्स\": \"[[T43]]\",\n  \"वीडियो\": \"[[T44]]\"\n },\n \"ऑडियो\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T45]] जैक\": \"हाँ\"\n },\n \"संचार\": {\n  \"[[T46]]\": \"[[T47]], डबल-बैंड, [[T48]] डायरेक्ट\",\n  \"[[T49]]\": \"[[T50]]\",\n  \"पोज़िशनिंग\": \"[[T51]]\",\n  \"[[T52]]\": \"हाँ\",\n  \"रेडियो\": \"[[T53]] रेडियो\",\n  \"[[T54]]\": \"[[T55]]\"\n },\n \"फ़ीचर्स\": {\n  \"सेंसर्स\": \"फ़िंगरप्रिंट (साइड-माउंटेड), एक्सेलरमीटर, ज़ायरो, प्रॉक्सिमिटी, कम्पास\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Po [[T56]]\",\n  \"चार्जिंग\": \"[[T57]] वायरड, [[T58]]\"\n },\n \"अन्य\": {\n  \"रंग\": \"ऑरेंज, काला\",\n  \"[[T59]]\": \"[[T60]] W/kg (हेड) [[T61]] W/kg (बॉडी)\",\n  \"कीमत\": \"लगभग [[T62]]\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Input:** A JSON object representing the table structure with placeholders like `[[T0]]`, `[[T1]]`, etc.\n    *   **Constraints:**\n        *   Return ONLY a JSON object.\n        *   Exactly the same nesting, number of sections, fields, and order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (GSM, LTE, USB, NFC, etc.) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words without good Hindi equivalents into Hindi script.\n        *   Copy placeholders `[[T0]]`, `[[T1]]`, etc., exactly once, unchanged, at grammatically correct positions.\n        *   No explanations or markdown.\n\n2.  **Analyze the Input JSON Structure:**\n    *   Root object containing keys like \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Many keys and values contain placeholders `[[Tx]]`.\n    *   Some values are static text (e.g., \"Glass front, plastic back, plastic frame\").\n    *   Some values are mixed (e.g., \"Available. Released [[T14]], November [[T15]]\").\n\n3.  **Translation Strategy:**\n    *   **Keys (Section Names & Field Names):** Translate to Hindi.\n    *   **Values:** Translate static text to Hindi. Keep placeholders `[[Tx]]` exactly as is. Keep technical specs (numbers, units, acronyms) in Latin/Western.\n    *   **Placeholders:** Insert `[[Tx]]` exactly where they appear in the source structure.\n    *   **Grammar:** Ensure the Hindi translation flows naturally around the placeholders.\n\n4.  **Step-by-Step Translation & Mapping:**\n\n    *   **\"Mobile Name\"** -> \"मोबाइल का नाम\" (Mobile Name)\n    *   **\"Release Date\"** -> \"रिलीज़ तारीख\" (Release Date)\n    *   **\"Network\"** -> \"नेटवर्क\" (Network)\n        *   **\"Technology\"** -> \"प्रौद्योगिकी\" (Technology) -> Often kept as GSM/4G etc., but key should be translated. \"तकनीक\" or \"प्रौद्योगिकी\". Let's use \"तकनीक\".\n        *   **\"[T2] bands\"** -> \"[[T2]] बैंड\" (T2 bands)\n        *   **\"[T3] bands\"** -> \"[[T3]] बैंड\"\n        *   ...\n        *   **\"Speed\"** -> \"गति\" (Speed)\n    *   **\"Launch\"** -> \"लांच\" (Launch)\n        *   **\"Announced\"** -> \"जानकारी जारी की गई\" (Announced) -> \"घोषित\" (Announced). Let's use \"घोषित\" or \"अनुसूचित\". \"जानकारी जारी\" is better for \"Announced\". Actually, \"Announced\" usually means \"घोषित\".\n        *   **\"Status\"** -> \"स्थिति\" (Status)\n    *   **\"Body\"** -> \"शरीर\" (Body) -> \"बॉडी\" or \"बाहरी हिस्सा\". In specs, \"बॉडी\" is common. Let's use \"बॉडी\".\n        *   **\"Dimensions\"** -> \"आयाम\" (Dimensions)\n        *   **\"Weight\"** -> \"वजन\" (Weight)\n        *   **\"Build\"** -> \"निर्माण\" (Build) -> \"निर्माण\" or \"बनावट\". \"निर्माण\" is fine.\n        *   **\"[T18]\"** -> \"[[T18]]\"\n    *   **\"Display\"** -> \"प्रदर्शन\" (Display) -> \"डिस्प्ले\" or \"प्रदर्शन\". \"डिस्प्ले\" is common in tech. Let's use \"डिस्प्ले\".\n        *   **\"Type\"** -> \"प्रकार\" (Type)\n        *   **\"Size\"** -> \"आकार\" (Size)\n        *   **\"Resolution\"** -> \"रिज़ॉल्यूशन\" (Resolution) -> \"रिज़ॉल्यूशन\" or \"विवरण\". Keep as \"रिज़ॉल्यूशन\".\n        *   **\"Protection\"** -> \"रक्षा\" (Protection) -> \"रक्षा\" or \"सुरक्षा\". \"सुरक्षा\" is better.\n    *   **\"Platform\"** -> \"प्लेटफ़ॉर्म\" (Platform)\n        *   **\"[T26]\"** -> \"[[T26]]\" (e.g., OS)\n    *   **\"Memory\"** -> \"याददाश्त\" (Memory) -> \"मेमोरी\" or \"स्टोरेज\". In specs, \"मेमोरी\" is understood, but \"स्टोरेज\" is common. Let's use \"मेमोरी\".\n        *   **\"Card slot\"** -> \"कार्ड स्लॉट\" (Card slot)\n        *   **\"Internal\"** -> \"आंतरिक\" (Internal)\n    *   **\"Main Camera\"** -> \"मुख्य कैमरा\" (Main Camera)\n        *   **\"Dual\"** -> \"द्वैध\" (Dual) -> \"दुई\" or \"डबल\". \"डबल\" is common. Let's use \"डबल\".\n        *   **\"Features\"** -> \"विशेषताएं\" (Features) -> \"फ़ीचर्स\". \"फ़ीचर्स\" is common.\n        *   **\"Video\"** -> \"वीडियो\" (Video)\n    *   **\"Selfie camera\"** -> \"सैफ़ी कैमरा\" (Selfie camera) -> \"आत्मचित्र कैमरा\" or \"सैल्फी कैमरा\". \"सैल्फी कैमरा\" is standard.\n        *   **\"Single\"** -> \"एकल\" (Single) -> \"सिंगल\".\n        *   **\"Features\"** -> \"फ़ीचर्स\"\n        *   **\"Video\"** -> \"वीडियो\"\n    *   **\"Sound\"** -> \"स्वर\" (Sound) -> \"साउंड\" or \"ऑडियो\". \"ऑडियो\" is better.\n        *   **\"Loudspeaker\"** -> \"लूडस्पीकर\" (Loudspeaker) -> \"लॉउडस्पीकर\".\n        *   **\"[T45] jack\"** -> \"[[T45]] जैक\" (e.g., headphone jack)\n    *   **\"Comms\"** -> \"संचार\" (Comms) -> \"संचार\" or \"कम्युनिकेशन\". \"संचार\" is formal.\n        *   **\"[T46]\"** -> \"[[T46]]\" (e.g., Wi-Fi)\n        *   **\"[T49]\"** -> \"[[T49]]\"\n        *   **\"Positioning\"** -> \"स्थिति निर्धारण\" (Positioning) -> \"लोकेशन\" or \"पोज़िशनिंग\". \"पोज़िशनिंग\" is common.\n        *   **\"[T52]\"** -> \"[[T52]]\"\n        *   **\"Radio\"** -> \"रेडियो\" (Radio)\n        *   **\"[T54]\"** -> \"[[T54]]\"\n    *   **\"Features\"** -> \"विशेषताएं\" (Features) -> \"फ़ीचर्स\".\n        *   **\"Sensors\"** -> \"सेंसर्स\" (Sensors)\n    *   **\"Battery\"** -> \"बैटरी\" (Battery)\n        *   **\"Type\"** -> \"प्रकार\" (Type)\n        *   **\"Charging\"** -> \"चार्जिंग\" (Charging)\n    *   **\"Misc\"** -> \"अन्य\" (Misc) -> \"अन्य\" or \"मिश्र\". \"अन्य\" is fine.\n        *   **\"Colors\"** -> \"रंग\" (Colors)\n        *   **\"[T59]\"** -> \"[[T59]]\"\n        *   **\"Price\"** -> \"मूल्य\" (Price) -> \"कीमत\" (Price). \"कीमत\" is better.\n\n5.  **Refining Translations for Natural Hindi:**\n    *   \"Mobile Name\" -> \"फ़ोन का नाम\" (Phone Name) is more natural than \"मोबाइल का नाम\".\n    *   \"Release Date\" -> \"रिलीज़ तारीख\".\n    *   \"Network\" -> \"नेटवर्क\".\n    *   \"Technology\" -> \"तकनीक\".\n    *   \"bands\" -> \"बैंड\" (transliterated as it's technical).\n    *   \"Launch\" -> \"लांच\".\n    *   \"Announced\" -> \"घोषित\".\n    *   \"Status\" -> \"स्थिति\".\n    *   \"Body\" -> \"बॉडी\".\n    *   \"Dimensions\" -> \"आयाम\".\n    *   \"Weight\" -> \"वजन\".\n    *   \"Build\" -> \"निर्माण\".\n    *   \"Display\" -> \"डिस्प्ले\".\n    *   \"Type\" -> \"प्रकार\".\n    *   \"Size\" -> \"आकार\".\n    *   \"Resolution\" -> \"रिज़ॉल्यूशन\".\n    *   \"Protection\" -> \"सुरक्षा\".\n    *   \"Platform\" -> \"प्लेटफ़ॉर्म\".\n    *   \"Memory\" -> \"मेमोरी\".\n    *   \"Card slot\" -> \"कार्ड स्लॉट\".\n    *   \"Internal\" -> \"आंतरिक\".\n    *   \"Main Camera\" -> \"मुख्य कैमरा\".\n    *   \"Dual\" -> \"डबल\".\n    *   \"Features\" -> \"फ़ीचर्स\".\n    *   \"Video\" -> \"वीडियो\".\n    *   \"Selfie camera\" -> \"सैल्फी कैमरा\".\n    *   \"Single\" -> \"सिंगल\".\n    *   \"Sound\" -> \"ऑडियो\".\n    *   \"Loudspeaker\" -> \"लॉउडस्पीकर\".\n    *   \"jack\" -> \"जैक\".\n    *   \"Comms\" -> \"संचार\".\n    *   \"Positioning\" -> \"पोज़िशनिंग\".\n    *   \"Radio\" -> \"रेडियो\".\n    *   \"Features\" -> \"फ़ीचर्स\".\n    *   \"Sensors\" -> \"सेंसर्स\".\n    *   \"Battery\" -> \"बैटरी\".\n    *   \"Type\" -> \"प्रकार\".\n    *   \"Charging\" -> \"चार्जिंग\".\n    *   \"Misc\" -> \"अन्य\".\n    *   \"Colors\" -> \"रंग\".\n    *   \"Price\" -> \"कीमत\".\n\n6.  **Handling Placeholders:**\n    *   Must keep `[[T0]]`, `[[T1]]`, etc., exactly as is.\n    *   Must ensure they are placed correctly in the Hindi sentence structure.\n    *   Example: \"Announced\": \"[[T12]], November [[T13]]\" -> \"घोषित\": \"[[T12]], नवंबर [[T13]]\".\n    *   Example: \"Status\": \"Available. Released [[T14]], November [[T15]]\" -> \"स्थिति\": \"उपलब्ध. रिलीज़ [[T14]], नवंबर [[T15]]\".\n    *   Example: \"Speed\": \"[[T11]]\" -> \"गति\": \"[[T11]]\".\n    *   Example: \"Dimensions\": \"[[T16]]\" -> \"आयाम\": \"[[T16]]\".\n    *   Example: \"Weight\": \"[[T17]]\" -> \"वजन\": \"[[T17]]\".\n    *   Example: \"Resolution\": \"[[T23]] pixels, [[T24]] ratio ([[T25]] density)\" -> \"रिज़ॉल्यूशन\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\".\n    *   Example: \"Chipset\": \"Mediatek [[T28]]\" -> \"चिपसेट\": \"Mediatek [[T28]]\".\n    *   Example: \"Card slot\": \"[[T33]] (dedicated slot)\" -> \"कार्ड स्लॉट\": \"[[T33]] (विशिष्ट स्लॉट)\".\n    *   Example: \"Internal\": \"[[T34]]\" -> \"आंतरिक\": \"[[T34]]\".\n    *   Example: \"Dual\": \"[[T35]], (wide), [[T36]], (ultrawide), [[T37]]\" -> \"डबल\": \"[[T35]], (वाइड), [[T36]], (अल्ट्रावाइड), [[T37]]\".\n    *   Example: \"Features\": \"[[T38]] flash, [[T39]], panorama\" -> \"फ़ीचर्स\": \"[[T38]] फ़्लैश, [[T39]], पैनोरामा\".\n    *   Example: \"Video\": \"[[T40]], gyro-EIS\" -> \"वीडियो\": \"[[T40]], ज़ायरो-EIS\".\n    *   Example: \"Single\": \"[[T41]], (wide), [[T42]]\" -> \"सिंगल\": \"[[T41]], (वाइड), [[T42]]\".\n    *   Example: \"Features\": \"[[T43]]\" -> \"फ़ीचर्स\": \"[[T43]]\".\n    *   Example: \"Video\": \"[[T44]]\" -> \"वीडियो\": \"[[T44]]\".\n    *   Example: \"Loudspeaker\": \"Yes, with stereo speakers\" -> \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\".\n    *   Example: \"[[T45]] jack\": \"[[T46]]\" -> \"जैक\": \"हाँ\". Wait, key is \"[[T45]] jack\". Value is \"[[T47]]\".\n    *   Example: \"[[T46]]\": \"[[T47]], dual-band, [[T48]] Direct\" -> \"[[T46]]\": \"[[T47]], डबल-बैंड, [[T48]] डायरेक्ट\".\n    *   Example: \"[[T49]]\": \"[[T50]]\" -> \"[[T49]]\": \"[[T50]]\".\n    *   Example: \"Positioning\": \"[[T51]]\" -> \"पोज़िशनिंग\": \"[[T51]]\".\n    *   Example: \"[[T52]]\": \"Yes\" -> \"[[T52]]\": \"हाँ\".\n    *   Example: \"Radio\": \"[[T53]] radio\" -> \"रेडियो\": \"[[T53]] रेडियो\".\n    *   Example: \"[[T54]]\": \"[[T55]]\" -> \"[[T54]]\": \"[[T55]]\".\n    *   Example: \"Sensors\": \"Fingerprint (side-mounted), accelerometer, gyro, proximity, compass\" -> \"सेंसर्स\": \"फ़िंगरप्रिंट (साइड-माउंटेड), एक्सेलरमीटर, ज़ायरो, प्रॉक्सिमिटी, कम्पास\".\n    *   Example: \"Type\": \"Li-Po [[T56]]\" -> \"प्रकार\": \"Li-Po [[T56]]\".\n    *   Example: \"Charging\": \"[[T57]] wired, [[T58]]\" -> \"चार्जिंग\": \"[[T57]] वायरड, [[T58]]\".\n    *   Example: \"Colors\": \"Orange, Black\" -> \"रंग\": \"ऑरेंज, काला\".\n    *   Example: \"[[T59]]\": \"[[T60]] W/kg (head) [[T61]] W/kg (body)\" -> \"[[T59]]\": \"[[T60]] W/kg (हेड) [[T61]] W/kg (बॉडी)\".\n    *   Example: \"Price\": \"About [[T62]]\" -> \"कीमत\": \"लगभग [[T62]]\".\n\n    *Wait, I need to check the placeholders carefully.*\n    The prompt says: \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    This means if the source has `[[T0]]`, the output must have `[[T0]]`.\n    I need to make sure I don't accidentally translate the placeholder itself.\n\n    *Correction on \"Network\" section fields:*\n    Source:\n    \"Technology\": \"[[T2]]\",\n    \"[[T3]] bands\": \"[[T4]]\",\n    \"[[T5]] bands\": \"[[T6]]\",\n    \"[[T7]] bands\": \"[[T8]]\",\n    \"[[T9]] bands\": \"[[T10]]\",\n    \"Speed\": \"[[T11]]\"\n\n    Translation:\n    \"तकनीक\": \"[[T2]]\",\n    \"[[T3]] बैंड\": \"[[T4]]\",\n    \"[[T5]] बैंड\": \"[[T6]]\",\n    \"[[T7]] बैंड\": \"[[T8]]\",\n    \"[[T9]] बैंड\": \"[[T10]]\",\n    \"गति\": \"[[T11]]\"\n\n    *Correction on \"Launch\" section:*\n    Source:\n    \"Announced\": \"[[T12]], November [[T13]]\",\n    \"Status\": \"Available. Released [[T14]], November [[T15]]\"\n\n    Translation:\n    \"घोषित\": \"[[T12]], नवंबर [[T13]]\",\n    \"स्थिति\": \"उपलब्ध. रिलीज़ [[T14]], नवंबर [[T15]]\"\n\n    *Correction on \"Body\" section:*\n    Source:\n    \"Dimensions\": \"[[T16]]\",\n    \"Weight\": \"[[T17]]\",\n    \"Build\": \"Glass front, plastic back, plastic frame\",\n    \"[[T18]]\": \"[[T19]]\"\n\n    Translation:\n    \"आयाम\": \"[[T16]]\",\n    \"वजन\": \"[[T17]]\",\n    \"निर्माण\": \"ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम\", (Keep technical terms like Glass, plastic, frame as is or transliterate? Prompt says \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source... For common technical words that have no good Hindi equivalent, transliterate them\". Glass, plastic, frame are materials. \"Glass\" -> \"ग्लास\", \"plastic\" -> \"प्लास्टिक\". \"frame\" -> \"फ्रेम\". This is safer for technical specs.)\n    \"[[T18]]\": \"[[T19]]\"\n\n    *Correction on \"Display\" section:*\n    Source:\n    \"Type\": \"[[T20]] (typ), [[T21]]\",\n    \"Size\": \"[[T22]] screen-to-body ratio)\",\n    \"Resolution\": \"[[T23]] pixels, [[T24]] ratio ([[T25]] density)\",\n    \"Protection\": \"Oleophobic coating\"\n\n    Translation:\n    \"प्रकार\": \"[[T20]] (टाइप), [[T21]]\", (Typ is usually kept as is or translated. \"typ\" -> \"टाइप\".)\n    \"आकार\": \"[[T22]] स्क्रीन-टू-बॉडी अनुपात)\",\n    \"रिज़ॉल्यूशन\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\",\n    \"सुरक्षा\": \"ओलेओफ़ॉबिक कोटिंग\" (Oleophobic is technical, keep as is or transliterate. Prompt says \"standard technical acronyms... exactly as in the source\". Oleophobic is a word. I will transliterate \"ओलेओफ़ॉबिक कोटिंग\" to be safe as it's a chemical property, but often kept in English. Let's transliterate for \"natural Hindi\" instruction. \"ओलेओफ़ॉबिक कोटिंग\".) Actually, standard practice is to keep Oleophobic in English often. But instruction says \"Translate... into natural Hindi\". I will transliterate \"ओलेओफ़ॉबिक\".)\n\n    *Correction on \"Platform\" section:*\n    Source:\n    \"[[T26]]\": \"[[T27]]\",\n    \"Chipset\": \"Mediatek [[T28]]\",\n    \"[[T29]]\": \"Octa-core ([[T30]]\",\n    \"[[T31]]\": \"[[T32]]\"\n\n    Translation:\n    \"[[T26]]\": \"[[T27]]\",\n    \"चिपसेट\": \"Mediatek [[T28]]\",\n    \"[[T29]]\": \"ऑक्टा-कोर ([[T30]]\",\n    \"[[T31]]\": \"[[T32]]\"\n\n    *Correction on \"Memory\" section:*\n    Source:\n    \"Card slot\": \"[[T33]] (dedicated slot)\",\n    \"Internal\": \"[[T34]]\"\n\n    Translation:\n    \"कार्ड स्लॉट\": \"[[T33]] (विशिष्ट स्लॉट)\",\n    \"आंतरिक\": \"[[T34]]\"\n\n    *Correction on \"Main Camera\" section:*\n    Source:\n    \"Dual\": \"[[T35]], (wide), [[T36]], (ultrawide), [[T37]]\",\n    \"Features\": \"[[T38]] flash, [[T39]], panorama\",\n    \"Video\": \"[[T40]], gyro-EIS\"\n\n    Translation:\n    \"डबल\": \"[[T35]], (वाइड), [[T36]], (अल्ट्रावाइड), [[T37]]\",\n    \"फ़ीचर्स\": \"[[T38]] फ़्लैश, [[T39]], पैनोरामा\",\n    \"वीडियो\": \"[[T40]], ज़ायरो-EIS\"\n\n    *Correction on \"Selfie camera\" section:*\n    Source:\n    \"Single\": \"[[T41]], (wide), [[T42]]\",\n    \"Features\": \"[[T43]]\",\n    \"Video\": \"[[T44]]\"\n\n    Translation:\n    \"सिंगल\": \"[[T41]], (वाइड), [[T42]]\",\n    \"फ़ीचर्स\": \"[[T43]]\",\n    \"वीडियो\": \"[[T44]]\"\n\n    *Correction on \"Sound\" section:*\n    Source:\n    \"Loudspeaker\": \"Yes, with stereo speakers\",\n    \"[[T45]] jack\": \"Yes\"\n\n    Translation:\n    \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n    \"[[T45]] जैक\": \"हाँ\"\n\n    *Correction on \"Comms\" section:*\n    Source:\n    \"[[T46]]\": \"[[T47]], dual-band, [[T48]] Direct\",\n    \"[[T49]]\": \"[[T50]]\",\n    \"Positioning\": \"[[T51]]\",\n    \"[[T52]]\": \"Yes\",\n    \"Radio\": \"[[T53]] radio\",\n    \"[[T54]]\": \"[[T55]]\"\n\n    Translation:\n    \"[[T46]]\": \"[[T47]], डबल-बैंड, [[T48]] डायरेक्ट\",\n    \"[[T49]]\": \"[[T50]]\",\n    \"पोज़िशनिंग\": \"[[T51]]\",\n    \"[[T52]]\": \"हाँ\",\n    \"रेडियो\": \"[[T53]] रेडियो\",\n    \"[[T54]]\": \"[[T55]]\"\n\n    *Correction on \"Features\" section:*\n    Source:\n    \"Sensors\": \"Fingerprint (side-mounted), accelerometer, gyro, proximity, compass\"\n\n    Translation:\n    \"सेंसर्स\": \"फ़िंगरप्रिंट (साइड-माउंटेड), एक्सेलरमीटर, ज़ायरो, प्रॉक्सिमिटी, कम्पास\"\n\n    *Correction on \"Battery\" section:*\n    Source:\n    \"Type\": \"Li-Po [[T56]]\",\n    \"Charging\": \"[[T57]] wired, [[T58]]\"\n\n    Translation:\n    \"प्रकार\": \"Li-Po [[T56]]\",\n    \"चार्जिंग\": \"[[T57]] वायरड, [[T58]]\"\n\n    *Correction on \"Misc\" section:*\n    Source:\n    \"Colors\": \"Orange, Black\",\n    \"[[T59]]\": \"[[T60]] W/kg (head) [[T61]] W/kg (body)\",\n    \"Price\": \"About [[T62]]\"\n\n    Translation:\n    \"रंग\": \"ऑरेंज, काला\",\n    \"[[T59]]\": \"[[T60]] W/kg (हेड) [[T61]] W/kg (बॉडी)\",\n    \"कीमत\": \"लगभग [[T62]]\"\n\n    *Final check on placeholders:*\n    I need to ensure `[[T0]]` through `[[T62]]` are all present and unchanged.\n    I need to ensure the structure (keys and nesting) is identical.\n    I need to ensure only JSON is output.\n\n    *One detail:* \"Size\": \"[[T22]] screen-to-body ratio)\".\n    Source has a closing parenthesis `)` at the end. I should keep it.\n    Source: \"Size\": \"[[T22]] screen-to-body ratio)\"\n    Translation: \"आकार\": \"[[T22]] स्क्रीन-टू-बॉडी अनुपात)\"\n\n    *One detail:* \"Type\": \"[[T20]] (typ), [[T21]]\".\n    Source has \"(typ)\". I should keep it.\n    Translation: \"प्रकार\": \"[[T20]] (टाइप), [[T21]]\"\n\n    *One detail:* \"Build\": \"Glass front, plastic back, plastic frame\".\n    Translation: \"निर्माण\": \"ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम\" (Keeping English terms for materials is standard in Hindi tech specs for clarity, but instruction says \"Translate... into natural Hindi\". However, \"Glass front\" is a specific design term. I will transliterate \"ग्लास\" to fit \"natural Hindi\" requirement better while keeping the technical feel). Actually, \"Glass\" is often kept as \"ग्लास\". Let's use \"ग्लास\". \"Plastic\" -> \"प्लास्टिक\". \"Frame\" -> \"फ्रेम\".\n\n    *One detail:* \"Oleophobic coating\".\n    Translation: \"ओलेओफ़ॉबिक कोटिंग\".\n\n    *One detail:* \"gyro-EIS\".\n    Translation: \"ज़ायरो-EIS\".\n\n    *One detail:* \"Fingerprint (side-mounted)\".\n    Translation: \"फ़िंगरप्रिंट (साइड-माउंटेड)\".\n\n    *One detail:* \"Li-Po\".\n    Translation: \"Li-Po\".\n\n    *One detail:* \"Wired\".\n    Translation: \"वायरड\".\n\n    *One detail:* \"About\".\n    Translation: \"लगभग\".\n\n    *One detail:* \"head/body\".\n    Translation: \"हेड/बॉडी\".\n\n    *One detail:* \"October/November\".\n    Source: \"November\".\n    Translation: \"नवंबर\".\n\n    *One detail:* \"Announced\".\n    Translation: \"घोषित\".\n\n    *One detail:* \"Available\".\n    Translation: \"उपलब्ध\".\n\n    *One detail:* \"Released\".\n    Translation: \"रिलीज़\". (Keep as is or \"अनावृत\"? \"रिलीज़\" is standard).\n\n    *One detail:* \"Status\".\n    Translation: \"स्थिति\".\n\n    *One detail:* \"Network\".\n    Translation: \"नेटवर्क\".\n\n    *One detail:* \"Technology\".\n    Translation: \"तकनीक\".\n\n    *One detail:* \"Speed\".\n    Translation: \"गति\".\n\n    *One detail:* \"Launch\".\n    Translation: \"लांच\".\n\n    *One detail:* \"Body\".\n    Translation: \"बॉडी\".\n\n    *One detail:* \"Dimensions\".\n    Translation: \"आयाम\".\n\n    *One detail:* \"Weight\".\n    Translation: \"वजन\".\n\n    *One detail:* \"Display\".\n    Translation: \"डिस्प्ले\".\n\n    *One detail:* \"Platform\".\n    Translation: \"प्लेटफ़ॉर्म\".\n\n    *One detail:* \"Memory\".\n    Translation: \"मेमोरी\".\n\n    *One detail:* \"Main Camera\".\n    Translation: \"मुख्य कैमरा\".\n\n    *One detail:* \"Selfie camera\".\n    Translation: \"सैल्फी कैमरा\".\n\n    *One detail:* \"Sound\".\n    Translation: \"ऑडियो\".\n\n    *One detail:* \"Comms\".\n    Translation: \"संचार\".\n\n    *One detail:* \"Features\".\n    Translation: \"फ़ीचर्स\".\n\n    *One detail:* \"Battery\".\n    Translation: \"बैटरी\".\n\n    *One detail:* \"Misc\".\n    Translation: \"अन्य\".\n\n    *Check nesting:*\n    Root -> Object.\n    Keys: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    Nested Objects: \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    Wait, \"Features\" is a top-level key, and \"Sensors\" is inside it.\n    In source: \"Features\": { \"Sensors\": ... }\n    In translation: \"फ़ीचर्स\": { \"सेंसर्स\": ... }\n    Correct.\n\n    *Check placeholders count:*\n    T0 to T62.\n    I need to make sure I don't miss any or add extra.\n    I will iterate through the source JSON to verify.\n\n    Source:\n    [[T0]] - Mobile Name\n    [[T1]] - Release Date\n    [[T2]] - Network -> Technology\n    [[T3]] - Network -> bands 1\n    [[T4]] - Network -> bands 1 value\n    [[T5]] - Network -> bands 2\n    [[T6]] - Network -> bands 2 value\n    [[T7]] - Network -> bands 3\n    [[T8]] - Network -> bands 3 value\n    [[T9]] - Network -> bands 4\n    [[T10]] - Network -> bands 4 value\n    [[T11]] - Network -> Speed\n    [[T12]] - Launch -> Announced\n    [[T13]] - Launch -> Announced\n    [[T14]] - Launch -> Status\n    [[T15]] - Launch -> Status\n    [[T16]] - Body -> Dimensions\n    [[T17]] - Body -> Weight\n    [[T18]] - Body -> Field\n    [[T19]] - Body -> Field Value\n    [[T20]] - Display -> Type\n    [[T21]] - Display -> Type\n    [[T22]] - Display -> Size\n    [[T23]] - Display -> Resolution\n    [[T24]] - Display -> Resolution\n    [[T25]] - Display -> Resolution\n    [[T26]] - Platform -> Field\n    [[T27]] - Platform -> Field Value\n    [[T28]] - Platform -> Chipset\n    [[T29]] - Platform -> Field\n    [[T30]] - Platform -> Field Value\n    [[T31]] - Platform -> Field\n    [[T32]] - Platform -> Field Value\n    [[T33]] - Memory -> Card slot\n    [[T34]] - Memory -> Internal\n    [[T35]] - Main Camera -> Dual\n    [[T36]] - Main Camera -> Dual\n    [[T37]] - Main Camera -> Dual\n    [[T38]] - Main Camera -> Features\n    [[T39]] - Main Camera -> Features\n    [[T40]] - Main Camera -> Video\n    [[T41]] - Selfie camera -> Single\n    [[T42]] - Selfie camera -> Single\n    [[T43]] - Selfie camera -> Features\n    [[T44]] - Selfie camera -> Video\n    [[T45]] - Sound -> Field\n    [[T46]] - Comms -> Field\n    [[T47]] - Comms -> Field Value\n    [[T48]] - Comms -> Field Value\n    [[T49]] - Comms -> Field\n    [[T50]] - Comms -> Field Value\n    [[T51]] - Comms -> Positioning\n    [[T52]] - Comms -> Field\n    [[T53]] - Comms -> Radio\n    [[T54]] - Comms -> Field\n    [[T55]] - Comms -> Field Value\n    [[T56]] - Battery -> Type\n    [[T57]] - Battery -> Charging\n    [[T58]] - Battery -> Charging\n    [[T59]] - Misc -> Field\n    [[T60]] - Misc -> Field Value\n    [[T61]] - Misc -> Field Value\n    [[T62]] - Misc -> Price\n\n    Total placeholders: T0 to T62.\n    I must ensure I output valid JSON.\n\n    *Final check on constraints:*\n    \"Return ONLY a JSON object\".\n    \"Do not add explanations or markdown\".\n    \"Copy each one exactly once, unchanged\".\n\n    Let's construct the JSON string.\n\n    One nuance: \"[[T3]] bands\" key.\n    Translation: \"[[T3]] बैंड\".\n    Source: \"[[T3]] bands\": \"[[T4]]\".\n    So key is `[[T3]] bands`, value is `[[T4]]`.\n    Hindi: `[[T3]] बैंड`: `[[T4]]`.\n    Wait, \"bands\" is plural. \"बैंड\" is singular/collective. \"बैंड\" works.\n    Source: \"[[T3]] bands\".\n    Hindi Key: \"[[T3]] बैंड\".\n\n    Source: \"Announced\": \"[[T12]], November [[T13]]\".\n    Hindi Value: \"[[T12]], नवंबर [[T13]]\".\n\n    Source: \"Status\": \"Available. Released [[T14]], November [[T15]]\".\n    Hindi Value: \"उपलब्ध. रिलीज़ [[T14]], नवंबर [[T15]]\".\n\n    Source: \"Build\": \"Glass front, plastic back, plastic frame\".\n    Hindi Value: \"ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम\".\n\n    Source: \"Protection\": \"Oleophobic coating\".\n    Hindi Value: \"ओलेओफ़ॉबिक कोटिंग\".\n\n    Source: \"Loudspeaker\": \"Yes, with stereo speakers\".\n    Hindi Value: \"हाँ, स्टीरियो स्पीकर के साथ\".\n\n    Source: \"[[T45]] jack\": \"Yes\".\n    Hindi Key: \"[[T45]] जैक\".\n    Hindi Value: \"हाँ\".\n\n    Source: \"[[T59]]\": \"[[T60]] W/kg (head) [[T61]] W/kg (body)\".\n    Hindi Key: \"[[T59]]\".\n    Hindi Value: \"[[T60]] W/kg (हेड) [[T61]] W/kg (बॉडी)\".\n\n    Source: \"Price\": \"About [[T62]]\".\n    Hindi Key: \"कीमत\".\n    Hindi Value: \"लगभग [[T62]]\".\n\n    Double check T0, T1 keys.\n    \"Mobile Name\": \"[[T0]]\".\n    \"रिलीज़ तारीख\": \"[[T1]]\".\n    Wait, \"Release Date\" -> \"रिलीज़ तारीख\".\n    \"Mobile Name\" -> \"मोबाइल का नाम\".\n\n    Wait, I missed \"Release Date\" key in my list above.\n    \"Release Date\": \"[[T1]]\".\n    Translation: \"रिलीज़ तारीख\": \"[[T1]]\".\n\n    Wait, I need to check if I should translate \"Mobile Name\" to \"फ़ोन का नाम\" or \"मोबाइल नाम\". \"फ़ोन का नाम\" is better.\n    \"Release Date\" -> \"रिलीज़ तारीख\".\n    \"Network\" -> \"नेटवर्क\".\n    \"Launch\" -> \"लांच\".\n    \"Body\" -> \"बॉडी\".\n    \"Display\" -> \"डिस्प्ले\".\n    \"Platform\" -> \"प्लेटफ़ॉर्म\".\n    \"Memory\" -> \"मेमोरी\".\n    \"Main Camera\" -> \"मुख्य कैमरा\".\n    \"Selfie camera\" -> \"सैल्फी कैमरा\".\n    \"Sound\" -> \"ऑडियो\".\n    \"Comms\" -> \"संचार\".\n    \"Features\" -> \"फ़ीचर्स\".\n    \"Battery\" -> \"बैटरी\".\n    \"Misc\" -> \"अन्य\".\n\n    Okay, ready to generate JSON.\n\n    Wait, one more check on \"Size\".\n    Source: \"Size\": \"[[T22]] screen-to-body ratio)\"\n    Hindi: \"आकार\": \"[[T22]] स्क्रीन-टू-बॉडी अनुपात)\"\n    Note: The source has a closing parenthesis `)` at the end of the value string. I must keep it.\n\n    Check \"Type\": \"[[T20]] (typ), [[T21]]\".\n    Hindi: \"प्रकार\": \"[[T20]] (टाइप), [[T21]]\".\n\n    Check \"Resolution\": \"[[T23]] pixels, [[T24]] ratio ([[T25]] density)\".\n    Hindi: \"रिज़ॉल्यूशन\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\".\n\n    Check \"Chipset\": \"Mediatek [[T28]]\".\n    Hindi: \"चिपसेट\": \"Mediatek [[T28]]\".\n\n    Check \"[[T29]]\": \"Octa-core ([[T30]]\".\n    Hindi: \"[[T29]]\": \"ऑक्टा-कोर ([[T30]]\". (Note: Source has no closing parenthesis here, it's open `(`. I must keep it open).\n    Wait, Source: \"[[T29]]\": \"Octa-core ([[T30]]\".\n    Actually, looking at the source JSON provided in the prompt:\n    \"[[T29]]\": \"Octa-core ([[T30]]\",\n    There is no closing parenthesis. I must preserve the string exactly.\n    Wait, looking closer at the prompt text:\n    \"[[T29]]\": \"Octa-core ([[T30]]\",\n    It ends with a comma.\n    So value is `Octa-core ([[T30]]`.\n    Hindi value: `ऑक्टा-कोर ([[T30]]`.\n\n    Check \"Selfie camera\": \"Single\": \"[[T41]], (wide), [[T42]]\".\n    Hindi: \"सिंगल\": \"[[T41]], (वाइड), [[T42]]\".\n\n    Check \"Video\": \"[[T40]], gyro-EIS\".\n    Hindi: \"वीडियो\": \"[[T40]], ज़ायरो-EIS\".\n\n    Check \"Sensors\": \"Fingerprint (side-mounted), accelerometer, gyro, proximity, compass\".\n    Hindi: \"सेंसर्स\": \"फ़िंगरप्रिंट (साइड-माउंटेड), एक्सेलरमीटर, ज़ायरो, प्रॉक्सिमिटी, कम्पास\".\n\n    Check \"Charging\": \"[[T57]] wired, [[T58]]\".\n    Hindi: \"चार्जिंग\": \"[[T57]] वायरड, [[T58]]\".\n\n    Check \"Positioning\": \"[[T51]]\".\n    Hindi: \"पोज़िशनिंग\": \"[[T51]]\".\n\n    Okay, I think I have everything mapped.\n    I will write the JSON carefully.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 10606,
+    "prompt_tokens": 1011,
+    "total_tokens": 11617,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 302.46
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 63,
+  "restored": 63,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,179 @@
+{
+ "id": "test_044",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor 700 Pro",
+  "Release Date": "2026-11-27",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 23",
+   "Status": "Available. Released 2026, November 27"
+  },
+  "Body": {
+   "Dimensions": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+   "Weight": "213 g (7.51 oz)",
+   "Build": "Glass front, glass back, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (local HDR peak)",
+   "Size": "6.57 inches, 106.2 cm 2 (~91.2% screen-to-body ratio)",
+   "Resolution": "1264 x 2728 pixels, 19.5:9 ratio (~458 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 829"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x optical zoom 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF",
+   "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm",
+   "Features": "HDR",
+   "Video": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA",
+   "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 9000 mAh",
+   "Charging": "80W wired 50W wireless 27W reverse wired"
+  },
+  "Misc": {
+   "Colors": "White, Dark blue, Blue, Pink",
+   "Models": "FAP-AN00",
+   "Price": "About 630 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor 700 Pro",
+  "रिलीज़ की तारीख": "2026-11-27",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, नवंबर 23",
+   "स्थिति": "उपलब्ध। रिलीज़ 2026, नवंबर 27"
+  },
+  "बॉडी": {
+   "आयाम": "156 x 74.7 x 8 mm (6.14 x 2.94 x 0.31 in)",
+   "वजन": "213 g (7.51 oz)",
+   "बनावट": "ग्लास फ्रंट, ग्लास बैक, एल्युमीनियम फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 1B कलर्स, 120Hz, 3840Hz PWM, HDR Vivid, 1800 nits (HBM), 8000 nits (लोकल HDR पीक)",
+   "आकार": "6.57 inches, 106.2 cm 2 (~91.2% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1264 x 2728 पिक्सल, 19.5:9 अनुपात (~458 ppi घनत्व)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 17, MagicOS 11",
+   "चिपसेट": "Qualcomm SM8845 Snapdragon 8 Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x3.8 GHz Oryon V3 Phoenix L + 6x3.32 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 829"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ट्रिपल": "200 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 6.5) 50 MP, f/2.9, 80mm (periscope telephoto), PDAF, OIS (CIPA 6.5), 3.5x ऑप्टिकल ज़ूम 12 MP, f/2.2, 16mm, 112˚ (ultrawide), PDAF",
+   "विशेषताएं": "कलर स्पेक्ट्रम सेंसर, LED फ्लैश, HDR, पैनोरमा",
+   "वीडियो": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, OIS"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "50 MP, f/2.0, 21mm (wide), 1/2.88\", 0.61µm",
+   "विशेषताएं": "HDR",
+   "वीडियो": "4K@30fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "ध्वनि": {
+   "लउडस्पीकर": "हाँ, स्टीरियो स्पीकर्स के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, ASHA",
+   "पोजीशनिंग": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर": "फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, जाइरो, प्रॉक्सिमिटी, कंपास"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Po 9000 mAh",
+   "चार्जिंग": "80W वायर्ड 50W वायरलेस 27W रिवर्स वायर्ड"
+  },
+  "विविध": {
+   "रंग": "सफ़ेद, डार्क ब्लू, ब्लू, पिंक",
+   "मॉडल": "FAP-AN00",
+   "कीमत": "लगभग 630 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T12]], नवंबर [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ [[T14]], नवंबर [[T15]]\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"बनावट\": \"ग्लास फ्रंट, ग्लास बैक, एल्युमीनियम फ्रेम\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T20]] कलर्स, [[T21]] Vivid, [[T22]] (लोकल [[T23]] पीक)\",\n  \"आकार\": \"[[T24]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T25]] पिक्सल, [[T26]] अनुपात ([[T27]] घनत्व)\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"[[T28]]\": \"[[T29]]\",\n  \"चिपसेट\": \"[[T30]] Gen [[T31]]\",\n  \"[[T32]]\": \"Octa-core ([[T33]] Oryon [[T34]] Phoenix [[T35]] Oryon [[T36]] Phoenix [[T37]]\",\n  \"[[T38]]\": \"[[T39]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"[[T40]]\"\n },\n \"मुख्य कैमरा\": {\n  \"ट्रिपल\": \"[[T41]] (wide), [[T42]] (periscope telephoto), [[T43]] ऑप्टिकल ज़ूम [[T44]] (ultrawide), [[T45]]\",\n  \"विशेषताएं\": \"कलर स्पेक्ट्रम सेंसर, [[T46]] फ्लैश, [[T47]], पैनोरमा\",\n  \"वीडियो\": \"[[T48]], gyro-EIS, [[T49]]\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"[[T50]] (wide), [[T51]]\",\n  \"विशेषताएं\": \"[[T52]]\",\n  \"वीडियो\": \"[[T53]], gyro-EIS\"\n },\n \"ध्वनि\": {\n  \"लउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर्स के साथ\",\n  \"[[T54]] जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"[[T55]]\": \"[[T56]], dual-band, [[T57]] Direct\",\n  \"[[T58]]\": \"[[T59]] Adaptive, [[T60]] Lossless, [[T61]]\",\n  \"पोजीशनिंग\": \"[[T62]]\",\n  \"[[T63]]\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T64]]\": \"[[T65]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, जाइरो, प्रॉक्सिमिटी, कंपास\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Po [[T66]]\",\n  \"चार्जिंग\": \"[[T67]] वायर्ड [[T68]] वायरलेस [[T69]] रिवर्स वायर्ड\"\n },\n \"विविध\": {\n  \"रंग\": \"सफ़ेद, डार्क ब्लू, ब्लू, पिंक\",\n  \"मॉडल\": \"[[T70]]\",\n  \"कीमत\": \"लगभग [[T71]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 982,
+    "prompt_tokens": 1091,
+    "total_tokens": 2073,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 46.07
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 72,
+  "restored": 72,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

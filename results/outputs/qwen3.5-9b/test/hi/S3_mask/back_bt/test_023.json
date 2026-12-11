@@ -1,0 +1,88 @@
+{
+ "id": "test_023",
+ "back": {
+  "Mobile Name": "Tecno Spark Go 3 Pro",
+  "Release Date": "2026-09-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 900 / 2100",
+   "4G Band": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 28",
+   "Status": "Available. Released 2026, September 04"
+  },
+  "Body": {
+   "Dimensions": "-",
+   "Weight": "-",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "Dual-LED",
+   "Video": "Yes"
+  },
+  "Selfie Camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "Yes"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, Dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Infrared Port": "Yes",
+   "Radio": "FM Radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Po 5200 mAh",
+   "Charging": "15W wired"
+  },
+  "Others": {
+   "Colors": "Black, Grey, Orange, Burgundy Red",
+   "Price": "Approx. 140 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Tecno Spark Go 3 Pro\",\n \"Release Date\": \"2026-09-04\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 900 / 2100\",\n  \"4G Band\": \"LTE\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, August 28\",\n  \"Status\": \"Available. Released 2026, September 04\"\n },\n \"Body\": {\n  \"Dimensions\": \"-\",\n  \"Weight\": \"-\",\n  \"Build\": \"Glass front, plastic back, plastic frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 120Hz\",\n  \"Size\": \"6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1600 pixels, 20:9 ratio (~259 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16, HIOS 16\",\n  \"Chipset\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"13 MP\",\n  \"Features\": \"Dual-LED\",\n  \"Video\": \"Yes\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"8 MP\",\n  \"Video\": \"Yes\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, Dual-band\",\n  \"Bluetooth\": \"Yes\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"No\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"FM Radio\",\n  \"USB\": \"USB Type-C, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted), accelerometer\"\n },\n \"Battery\": {\n  \"Type\": \"Li-Po 5200 mAh\",\n  \"Charging\": \"15W wired\"\n },\n \"Others\": {\n  \"Colors\": \"Black, Grey, Orange, Burgundy Red\",\n  \"Price\": \"Approx. 140 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 732,
+   "prompt_tokens": 872,
+   "total_tokens": 1604,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8081",
+  "latency_s": 36.8
+ }
+}

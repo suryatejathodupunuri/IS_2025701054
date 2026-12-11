@@ -1,0 +1,399 @@
+{
+ "id": "test_001",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Blackview Wave 7C",
+  "Release Date": "2026-04-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, April",
+   "Status": "Available. Released 2026, April"
+  },
+  "Body": {
+   "Dimensions": "165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)",
+   "Weight": "202 g (7.13 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 430 nits",
+   "Size": "6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, DokeOS 5",
+   "Chipset": "Unisoc Tiger T310 (12 nm)",
+   "CPU": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+   "GPU": "PowerVR GE8300"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "32 MP, f/2.0, (wide), 1/3.0\", AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Accelerometer"
+  },
+  "Battery": {
+   "Type": "5000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Vitality Orange, Phantom Black, Arctic Blue"
+  },
+  "EU LABEL": {
+   "Energy": "Class B",
+   "Battery": "47:45h endurance, 800 cycles",
+   "Free fall": "Class C (90 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Blackview Wave 7C",
+  "रिलीज़ तारीख": "2026-04-20",
+  "जाल": {
+   "तकनीक": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "गति": "HSPA, LTE"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, अप्रैल",
+   "स्थिति": "उपलब्ध। 2026, अप्रैल में जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "165.3 x 76.7 x 8.9 मिमी (6.51 x 3.02 x 0.35 इंच)",
+   "वजन": "202 ग्राम (7.13 औंस)",
+   "SIM": "नैनो-SIM + नैनो-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 430 nits",
+   "Size": "6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 16, DokeOS 5",
+   "चिपसेट": "Unisoc Tiger T310 (12 nm)",
+   "CPU": "क्वाड-कोर (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+   "GPU": "PowerVR GE8300"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "32 MP, f/2.0, (वाइड), 1/3.0\", AF",
+   "विशेषताएं": "LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "ध्वनि": {
+   "लूडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, ड्यूल-बैंड",
+   "Bluetooth": "5.0, A2DP, LE",
+   "स्थिति निर्धारण": "GPS, GLONASS, GALILEO",
+   "NFC": "नहीं",
+   "रेडियो": "FM रेडियो",
+   "USB": "USB टाइप-C, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "जड़त्वात्वरणमापी"
+  },
+  "बैटरी": {
+   "प्रकार": "5000 mAh",
+   "चार्जिंग": "10W वायरल"
+  },
+  "अन्य": {
+   "रंग": "विविधता नारंगी, भूत काला, ध्रुवीय नीला"
+  },
+  "यूरोपीय लेबल": {
+   "ऊर्जा": "श्रेणी B",
+   "बैटरी": "47:45 घंटे की टिकाऊपन, 800 चक्र",
+   "मुक्त गिरावट": "श्रेणी C (90 गिरावट)",
+   "सुधारणीयता": "श्रेणी B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Blackview Wave 7C\",\n \"रिलीज़ तारीख\": \"2026-04-20\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 203,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.51
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"जाल\": {\n  \"तकनीक\": \"GSM / HSPA / LTE\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66\",\n  \"गति\": \"HSPA, LTE\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 190,
+    "prompt_tokens": 351,
+    "total_tokens": 541,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 20.27
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"2026, अप्रैल\",\n  \"स्थिति\": \"उपलब्ध। 2026, अप्रैल में जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 211,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.5
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"165.3 x 76.7 x 8.9 मिमी (6.51 x 3.02 x 0.35 इंच)\",\n  \"वजन\": \"202 ग्राम (7.13 औंस)\",\n  \"SIM\": \"नैनो-SIM + नैनो-SIM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 253,
+    "total_tokens": 350,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.96
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"IPS LCD, 430 nits\",\n  \"Size\": \"6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1612 pixels, 20:9 ratio (~269 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 259,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.48
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 16, DokeOS 5\",\n  \"चिपसेट\": \"Unisoc Tiger T310 (12 nm)\",\n  \"CPU\": \"क्वाड-कोर (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)\",\n  \"GPU\": \"PowerVR GE8300\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 262,
+    "total_tokens": 374,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.16
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"microSDXC (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 219,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.36
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"एकल\": \"32 MP, f/2.0, (वाइड), 1/3.0\\\", AF\",\n  \"विशेषताएं\": \"LED फ्लैश, HDR, पैनोरामा\",\n  \"वीडियो\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 238,
+    "total_tokens": 327,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.73
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"13 MP, f/2.0, (wide), 1/4.0\\\"\",\n  \"Features\": \"HDR\",\n  \"Video\": \"1080p@30fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 232,
+    "total_tokens": 295,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.46
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लूडस्पीकर\": \"हाँ\",\n  \"3.5mm जैक\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 202,
+    "total_tokens": 242,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.36
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, ड्यूल-बैंड\",\n  \"Bluetooth\": \"5.0, A2DP, LE\",\n  \"स्थिति निर्धारण\": \"GPS, GLONASS, GALILEO\",\n  \"NFC\": \"नहीं\",\n  \"रेडियो\": \"FM रेडियो\",\n  \"USB\": \"USB टाइप-C, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 117,
+    "prompt_tokens": 270,
+    "total_tokens": 387,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.97
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"जड़त्वात्वरणमापी\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 190,
+    "total_tokens": 225,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.62
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"5000 mAh\",\n  \"चार्जिंग\": \"10W वायरल\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 204,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.45
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"अन्य\": {\n  \"रंग\": \"विविधता नारंगी, भूत काला, ध्रुवीय नीला\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 197,
+    "total_tokens": 242,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.21
+  },
+  {
+   "unit": "EU LABEL",
+   "content": "{\n \"यूरोपीय लेबल\": {\n  \"ऊर्जा\": \"श्रेणी B\",\n  \"बैटरी\": \"47:45 घंटे की टिकाऊपन, 800 चक्र\",\n  \"मुक्त गिरावट\": \"श्रेणी C (90 गिरावट)\",\n  \"सुधारणीयता\": \"श्रेणी B\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 234,
+    "total_tokens": 337,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.74
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

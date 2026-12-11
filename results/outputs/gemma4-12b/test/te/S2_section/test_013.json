@@ -1,0 +1,343 @@
+{
+ "id": "test_013",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Release Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announced": "2026, August 21",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, removable",
+   "Charging": "10W wired 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "About 50 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Nokia 300 Charge",
+  "విడుదల తేదీ": "2026-08-13",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM",
+   "2G బ్యాండ్‌లు": "GSM 900 / 1800",
+   "GPRS": "అవును",
+   "EDGE": "అవును"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, August 21",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, August"
+  },
+  "బాడీ": {
+   "కొలతలు": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "బరువు": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT",
+   "పరిమాణం": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "రిజల్యూషన్": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "చిప్‌సెట్": "Unisoc SC6531E"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDHC",
+   "ఫోన్ బుక్": "అవును",
+   "కాల్ రికార్డ్స్": "అవును",
+   "ఇంటర్నల్": "4 MB 4 MB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సంఖ్య": "QVGA"
+  },
+  "ధ్వని": {
+   "Loudspeaker": "అవును",
+   "3.5mm jack": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "లేదు",
+   "Bluetooth": "నిర్దేశించబడలేదు",
+   "Positioning": "లేదు",
+   "NFC": "లేదు",
+   "Radio": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్లు": {
+   "మెసేజింగ్": "SMS",
+   "గేమ్స్": "అవును",
+   "Java": "కాదు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "3700 mAh, తొలగించదగినది",
+   "ఛార్జింగ్": "10W వైర్డ్ 10W రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంకులు": "Green, Sandstone, Black",
+   "ధర": "సుమారుగా 50 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"Nokia 300 Charge\",\n \"విడుదల తేదీ\": \"2026-08-13\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 206,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.08
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM\",\n  \"2G బ్యాండ్‌లు\": \"GSM 900 / 1800\",\n  \"GPRS\": \"అవును\",\n  \"EDGE\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 227,
+    "total_tokens": 296,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.01
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"2026, August 21\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, August\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 216,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.97
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n  \"బరువు\": \"138 g (4.87 oz)\",\n  \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 256,
+    "total_tokens": 345,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.66
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"డిస్ప్లే\": {\n  \"రకం\": \"TFT\",\n  \"పరిమాణం\": \"2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 252,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 7.04
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"చిప్‌సెట్\": \"Unisoc SC6531E\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 34,
+    "prompt_tokens": 198,
+    "total_tokens": 232,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.34
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDHC\",\n  \"ఫోన్ బుక్\": \"అవును\",\n  \"కాల్ రికార్డ్స్\": \"అవును\",\n  \"ఇంటర్నల్\": \"4 MB 4 MB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 224,
+    "total_tokens": 297,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 10.41
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"సంఖ్య\": \"QVGA\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 25,
+    "prompt_tokens": 192,
+    "total_tokens": 217,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.37
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"Loudspeaker\": \"అవును\",\n  \"3.5mm jack\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 204,
+    "total_tokens": 243,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.87
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"లేదు\",\n  \"Bluetooth\": \"నిర్దేశించబడలేదు\",\n  \"Positioning\": \"లేదు\",\n  \"NFC\": \"లేదు\",\n  \"Radio\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 239,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.44
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"మెసేజింగ్\": \"SMS\",\n  \"గేమ్స్\": \"అవును\",\n  \"Java\": \"కాదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 206,
+    "total_tokens": 251,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.02
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"3700 mAh, తొలగించదగినది\",\n  \"ఛార్జింగ్\": \"10W వైర్డ్ 10W రివర్స్ వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 213,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.75
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"ఇతర వివరాలు\": {\n  \"రంకులు\": \"Green, Sandstone, Black\",\n  \"ధర\": \"సుమారుగా 50 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 207,
+    "total_tokens": 250,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.39
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

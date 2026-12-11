@@ -1,0 +1,214 @@
+{
+  "Mobile Name": "Xiaomi Watch S5 41mm",
+  "Release Date": "2026-11-06",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, November 06",
+    "Status": "Available. Released 2026, November 06"
+  },
+  "Body": {
+    "Dimensions": "41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in)",
+    "Weight": "36 g (1.27 oz)",
+    "Build": "Glass front (Xiaomi Crystal Glass), stainless steel frame, stainless steel or ceramic bezel, glass back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "AMOLED, 1500 nits (HBM), 3000 nits (peak)",
+    "Size": "1.32 inches",
+    "Resolution": "466 x 466 pixels (~352 ppi density)",
+    "Protection": "Xiaomi Crystal Glass"
+  },
+  "Platform": {
+    "OS": "HyperOS 4"
+  },
+  "Memory": {
+    "Card slot": "No"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Yes (file transfer only)",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+    "NFC": "Yes (market/region dependent)",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, compass, barometer, heart rate, SpO2, thermometer (skin temperature)"
+  },
+  "Battery": {
+    "Type": "Li-Po 590 mAh"
+  },
+  "Misc": {
+    "Colors": "Gray, Silver, Ceramic, Transparent",
+    "Models": "M2606W1, M2607W1",
+    "Price": "€ 194.99"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 41mm 41mm TR Versions: Xiaomi Watch S5 41mm Transparent Edition",
+        "below": "Launch Announced 2026, November 06 Status Available. Released 2026, November 06 Body Dimensions 41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in) Weight 36 g (1.27 oz) Build Glass front (Xiaomi Crystal Glass), stainless steel frame, stainless steel or ceramic bezel, glass back SIM No Waterproof (5ATM) Di",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 41mm 41mm TR Versions: Xiaomi Watch S5 41mm Transparent Edition Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in) Weight 36 g (1.27 oz) Build Glass front (Xiaomi Crystal Glass), stainless steel frame, stainless steel or ceramic bezel, glass back SIM No Waterproof (5ATM) Display Type AMOLED, 1500 nits (HBM), 3000 nits (peak) Size 1.32 inches Resolution",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "ALL VERSIONS 41mm 41mm TR Versions: Xiaomi Watch S5 41mm Transparent Edition Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, November 06 Status Available. Released 2026, November 06",
+        "below": "Display Type AMOLED, 1500 nits (HBM), 3000 nits (peak) Size 1.32 inches Resolution 466 x 466 pixels (~352 ppi density) Protection Xiaomi Crystal Glass Platform OS HyperOS 4 Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, November 06 Status Available. Released 2026, November 06 Body Dimensions 41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in) Weight 36 g (1.27 oz) Build Glass front (Xiaomi Crystal Glas",
+        "below": "Platform OS HyperOS 4 Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in) Weight 36 g (1.27 oz) Build Glass front (Xiaomi Crystal Glass), stainless steel frame, stainless steel or ceramic bezel, glass back SIM No Waterproof (5ATM) Display Type AMOLED, 1500 nits (HBM), 3000 nits (peak) Size 1.32 inches Resolution",
+        "below": "Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2, the",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in) Weight 36 g (1.27 oz) Build Glass front (Xiaomi Crystal Glass), stainless steel frame, stainless steel or ceramic bezel, glass back SIM No Waterproof (5ATM) Display Type AMOLED, 1500 nits (HBM), 3000 nits (peak) Size 1.32 inches Resolution",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2, thermometer (skin tempe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in) Weight 36 g (1.27 oz) Build Glass front (Xiaomi Crystal Glass), stainless steel frame, stainless steel or ceramic bezel, glass back SIM No Waterproof (5ATM) Display Type AMOLED, 1500 nits (HBM), 3000 nits (peak) Size 1.32 inches Resolution",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2, thermometer (skin temperature) Ba",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 41.4 x 41.4 x 9.9 mm (1.63 x 1.63 x 0.39 in) Weight 36 g (1.27 oz) Build Glass front (Xiaomi Crystal Glass), stainless steel frame, stainless steel or ceramic bezel, glass back SIM No Waterproof (5ATM) Display Type AMOLED, 1500 nits (HBM), 3000 nits (peak) Size 1.32 inches Resolution",
+        "below": "Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2, thermometer (skin temperature) Battery Type Li-Po 590 mAh Misc Colors",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1500 nits (HBM), 3000 nits (peak) Size 1.32 inches Resolution 466 x 466 pixels (~352 ppi density) Protection Xiaomi Crystal Glass Platform OS HyperOS 4 Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2, thermometer (skin temperature) Battery Type Li-Po 590 mAh Misc Colors Gray, Silver, Ceramic, Transparent Models M2606W1, M2607W1 Price € 194.99 Disclaimer. We can not guarantee that the information on this page is 100% corre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS HyperOS 4 Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No",
+        "below": "Battery Type Li-Po 590 mAh Misc Colors Gray, Silver, Ceramic, Transparent Models M2606W1, M2607W1 Price € 194.99 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2, thermometer (skin tempe",
+        "below": "Misc Colors Gray, Silver, Ceramic, Transparent Models M2606W1, M2607W1 Price € 194.99 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Yes (file transfer only) Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS, QZSS NFC Yes (market/region dependent) Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2, thermometer (skin temperature) Ba",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "e52c30ec2350",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_watch_s5_41mm-15062.php",
+      "retrieved_at": "2026-12-10T16:09:17+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 06"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi watch s5 41mm",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,271 @@
+{
+  "Mobile Name": "Google Pixel 11 Pro XL",
+  "Release Date": "2026-08-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 12",
+    "Status": "Available. Released 2026, August 20"
+  },
+  "Body": {
+    "Dimensions": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+    "Weight": "226 g (7.97 oz)",
+    "Build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+    "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 at a time; USA)"
+  },
+  "Display": {
+    "Type": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+    "Size": "6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)",
+    "Resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+    "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "Platform": {
+    "OS": "Android 17, up to 7 major OS updates",
+    "Chipset": "Google Tensor G6 (3 nm)",
+    "CPU": "7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+    "GPU": "IMG CXTP-48-1536"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+    "Features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+    "Video": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+  },
+  "Selfie camera": {
+    "Single": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+    "Features": "HDR, panorama",
+    "Video": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+    "Bluetooth": "6.0, A2DP, LE, aptX HD",
+    "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+    "Type": "Li-Ion 5115 mAh",
+    "Charging": "45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging"
+  },
+  "Misc": {
+    "Colors": "Canyon, Olive, Fog, Obsidian",
+    "Models": "G4HCD, GBC0H",
+    "Price": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+    "Display": "2333 nits max brightness (measured)",
+    "Loudspeaker": "-25.0 LUFS (Very good)",
+    "Battery": "Active use score 16:45h"
+  },
+  "EU LABEL": {
+    "Energy": "Class B",
+    "Battery": "50:10h endurance, 1000 cycles",
+    "Free fall": "Class A (270 falls)",
+    "Repairability": "Class B"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August 12 Status Available. Released 2026, August 20 Body Dimensions 162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in) Weight 226 g (7.97 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM · Nano-SIM + eSIM · eSIM + eSIM (8 or m",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International 1, 2, 3, 4, 5, 7, 8, 12, 13,",
+        "below": "Body Dimensions 162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in) Weight 226 g (7.97 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM · Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 at a time; USA) IP68 dust tight and water resistant (immersible u",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International 1, 2, 3, 4, 5, 7, 8, 12, 13,",
+        "below": "Display Type LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak) Size 6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio) Resolution 1344 x 2992 pixels, 20:9 ratio (~486 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 17, up to 7 major OS updates Chipset Google Te",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in) Weight 226 g (7.97 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM · Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 at a time; USA) IP68 dust tight and water resistant (immersible u",
+        "below": "Platform OS Android 17, up to 7 major OS updates Chipset Google Tensor G6 (3 nm) CPU 7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro) GPU IMG CXTP-48-1536 Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.x Main Camera Triple 50 MP, f/1.7, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in) Weight 226 g (7.97 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM · Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 at a time; USA) IP68 dust tight and water resistant (immersible u",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.x Main Camera Triple 50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultraw",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak) Size 6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio) Resolution 1344 x 2992 pixels, 20:9 ratio (~486 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 17, up to 7 major OS updates Chipset Google Te",
+        "below": "Main Camera Triple 50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF Features Multi-zone Laser AF, LED fla",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak) Size 6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio) Resolution 1344 x 2992 pixels, 20:9 ratio (~486 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 17, up to 7 major OS updates Chipset Google Te",
+        "below": "Selfie camera Single 42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF Features HDR, panorama Video 4K@30/60fps, 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band Bluetooth 6.0, A2DP, LE, aptX HD Positioning GPS (L1+",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF Features Multi-zone Laser AF, LED fla",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band Bluetooth 6.0, A2DP, LE, aptX HD Positioning GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC NFC Yes Radio No USB USB Type-C 3.2 Features Sensors Fingerprint (under display, ultrasonic), accel",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF Features Multi-zone Laser AF, LED fla",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band Bluetooth 6.0, A2DP, LE, aptX HD Positioning GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC NFC Yes Radio No USB USB Type-C 3.2 Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer Ultra Wideba",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF Features Multi-zone Laser AF, LED fla",
+        "below": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer Ultra Wideband (UWB) support Satellite SOS service Battery Type Li-Ion 5115 mAh Charging 45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging Misc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF Features HDR, panorama Video 4K@30/60fps, 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band Bluetooth 6.0, A2DP, LE, aptX HD Positioning GPS (L1+",
+        "below": "Battery Type Li-Ion 5115 mAh Charging 45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging Misc Colors Canyon, Olive, Fog, Obsidian Models G4HCD, GBC0H Price ₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63 Our Tests Performance AnTuTu: 1610941 (v10), 1994033",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band Bluetooth 6.0, A2DP, LE, aptX HD Positioning GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC NFC Yes Radio No USB USB Type-C 3.2 Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer Ultra Wideba",
+        "below": "Misc Colors Canyon, Olive, Fog, Obsidian Models G4HCD, GBC0H Price ₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63 Our Tests Performance AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme) Display 2333 nits max brightness (measured) Loudspeaker -25.0 LU",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band Bluetooth 6.0, A2DP, LE, aptX HD Positioning GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC NFC Yes Radio No USB USB Type-C 3.2 Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer Ultra Wideba",
+        "below": "Our Tests Performance AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme) Display 2333 nits max brightness (measured) Loudspeaker -25.0 LUFS (Very good) Battery Active use score 16:45h EU LABEL Energy Class B Battery 50:10h endurance, 1000 cycles Fre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer Ultra Wideband (UWB) support Satellite SOS service Battery Type Li-Ion 5115 mAh Charging 45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging Misc",
+        "below": "EU LABEL Energy Class B Battery 50:10h endurance, 1000 cycles Free fall Class A (270 falls) Repairability Class B Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_15",
+      "caption": "",
+      "context": {
+        "above": "Misc Colors Canyon, Olive, Fog, Obsidian Models G4HCD, GBC0H Price ₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63 Our Tests Performance AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme) Display 2333 nits max brightness (measured) Loudspeaker -25.0 LU",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "9c6329d67498",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/google_pixel_11_pro_xl_5g-14800.php",
+      "retrieved_at": "2026-12-10T16:21:23+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 20"
+    },
+    "release_year": 2026,
+    "family_group": "google pixel 11 xl",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

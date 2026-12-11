@@ -1,0 +1,383 @@
+{
+ "id": "test_033",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Realme C01",
+  "Release Date": "2026-10-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "1, 3, 5, 8, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, October 20",
+   "Status": "Available. Released 2026, October"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)",
+   "Weight": "210 g (7.41 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (peak)",
+   "Size": "6.81 inches, 115.8 cm 2 (~88.9% screen-to-body ratio)",
+   "Resolution": "720 x 1520 pixels, 19:9 ratio (~247 ppi density)",
+   "Protection": "Panda MN228"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP, f/2.0, (wide), AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "15W wired, 15W PD, QC Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Midnight Black, Skyline Silver, Orange",
+   "Price": "About 210 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Realme C01",
+  "మోతాదు తేదీ": "2026-10-21",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 5, 8, 28, 38, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడినది": "2026, అక్టోబర్ 20",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, అక్టోబర్ విడుదలైంది"
+  },
+  "శరీరం": {
+   "మాపాలు": "166.5 x 78.2 x 8.7 mm (6.56 x 3.08 x 0.34 in)",
+   "భారం": "210 g (7.41 oz)",
+   "నిర్మాణం": "కాంతి ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (peak)",
+   "Size": "6.81 inches, 115.8 cm 2 (~88.9% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "720 x 1520 పిక్సెల్స్, 19:9 నిష్పత్తి (~247 ppi సాంద్రత)",
+   "Protection": "పాండా MN228"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T7250 (12 nm)",
+   "CPU": "ఆక్టా-కోర్ (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC",
+   "అంతర్గతం": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒక్కటి": "8 MP, f/2.0, (వైడ్), AF",
+   "సామర్థ్యాలు": "LED ఫ్లాష్, HDR, పానోరామా",
+   "వీడియో": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "ధ్వని": {
+   "స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, ద్వి-బ్యాండ్",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "Radio": "నిర్ధారించలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (వైపున ఉండేది), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "6500 mAh",
+   "ఛార్జింగ్": "15W వైర్డ్, 15W PD, QC రివర్స్ వైర్డ్"
+  },
+  "Misc": {
+   "Colors": "మిడ్‌నైట్ బ్లాక్, స్కై‌లైన్ సిల్వర్, ఆరంజ్",
+   "Price": "సుమారు 210 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"మోతాదు తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 233,
+    "total_tokens": 272,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.98
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 113,
+    "prompt_tokens": 285,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.92
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడినది\": \"[[T10]], అక్టోబర్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. [[T12]], అక్టోబర్ విడుదలైంది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 83,
+    "prompt_tokens": 253,
+    "total_tokens": 336,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.57
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"శరీరం\": {\n  \"మాపాలు\": \"[[T13]]\",\n  \"భారం\": \"[[T14]]\",\n  \"నిర్మాణం\": \"కాంతి ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\",\n  \"[[T15]]\": \"[[T16]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 273,
+    "total_tokens": 371,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.29
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T17]] (peak)\",\n  \"Size\": \"[[T18]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"[[T19]] పిక్సెల్స్, [[T20]] నిష్పత్తి ([[T21]] సాంద్రత)\",\n  \"Protection\": \"పాండా [[T22]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 288,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.7
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T23]]\": \"[[T24]]\",\n  \"చిప్‌సెట్\": \"[[T25]]\",\n  \"[[T26]]\": \"ఆక్టా-కోర్ ([[T27]]\",\n  \"[[T28]]\": \"[[T29]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 282,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.7
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T30]]\",\n  \"అంతర్గతం\": \"[[T31]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 49,
+    "prompt_tokens": 243,
+    "total_tokens": 292,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.76
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"ఒక్కటి\": \"[[T32]], (వైడ్), [[T33]]\",\n  \"సామర్థ్యాలు\": \"[[T34]] ఫ్లాష్, [[T35]], పానోరామా\",\n  \"వీడియో\": \"[[T36]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 271,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.2
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T37]], (wide)\",\n  \"Features\": \"Panorama\",\n  \"Video\": \"[[T38]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 255,
+    "total_tokens": 303,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.71
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"స్పీకర్\": \"అవును\",\n  \"[[T39]] జాక్\": \"అవును\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 241,
+    "total_tokens": 285,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.47
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T40]]\": \"[[T41]] a/b/g/n/ac, ద్వి-బ్యాండ్\",\n  \"[[T42]]\": \"[[T43]]\",\n  \"Positioning\": \"[[T44]]\",\n  \"[[T45]]\": \"అవును\",\n  \"Radio\": \"నిర్ధారించలేదు\",\n  \"[[T46]]\": \"[[T47]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 309,
+    "total_tokens": 424,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.73
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (వైపున ఉండేది), అక్సలెరోమీటర్, ప్రాక్సిమిటీ, కాంప్యాస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 70,
+    "prompt_tokens": 237,
+    "total_tokens": 307,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.22
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T48]]\",\n  \"ఛార్జింగ్\": \"[[T49]] వైర్డ్, [[T50]] రివర్స్ వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 252,
+    "total_tokens": 318,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.67
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"మిడ్‌నైట్ బ్లాక్, స్కై‌లైన్ సిల్వర్, ఆరంజ్\",\n  \"Price\": \"సుమారు [[T51]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 247,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.44
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 52,
+  "restored": 52,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

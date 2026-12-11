@@ -1,0 +1,413 @@
+{
+ "id": "test_005",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Pova 8",
+  "Release Date": "2026-07-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, June 11",
+   "Status": "Available. Released 2026, July 01"
+  },
+  "Body": {
+   "Dimensions": "165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)",
+   "Weight": "225 g (7.94 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 144Hz",
+   "Size": "6.76 inches, 112.6 cm 2 (~86.6% screen-to-body ratio)",
+   "Resolution": "1080 x 2344 pixels, 19.5:9 ratio (~381 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot) - India model only",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, 23mm (wide), 1/1.95\", 0.8µm, PDAF Auxiliary lens",
+   "Features": "Dual-LED flash",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.2, 24mm (wide), 1/3.06\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "FM radio, recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 35 min 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)",
+   "Models": "LK6",
+   "Price": "About 270 EUR"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)",
+   "Display": "991 nits max brightness (measured)",
+   "Loudspeaker": "-27.8 LUFS (Good)",
+   "Battery": "Active use score 17:17h"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Tecno Pova 8",
+  "रिलीज़ की तारीख": "2026-07-01",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, जून 11",
+   "स्थिति": "उपलब्ध। रिलीज़ किया गया 2026, जुलाई 01"
+  },
+  "बॉडी": {
+   "आयाम": "165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)",
+   "वजन": "225 g (7.94 oz)",
+   "बनावट": "ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 144Hz",
+   "आकार": "6.76 inches, 112.6 cm 2 (~86.6% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1080 x 2344 पिक्सल, 19.5:9 अनुपात (~381 ppi डेंसिटी)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, HIOS 16",
+   "चिपसेट": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (साझा SIM स्लॉट का उपयोग करता है) - केवल India मॉडल",
+   "इंटरनल": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "डुअल": "50 MP, f/1.8, 23mm (wide), 1/1.95\", 0.8µm, PDAF सहायक लेंस",
+   "विशेषताएं": "Dual-LED फ्लैश",
+   "वीडियो": "1440p@30fps, 1080p@30/60fps"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "13 MP, f/2.2, 24mm (wide), 1/3.06\", 1.12µm",
+   "वीडियो": "1440p@30fps, 1080p@60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "हाँ, स्टीरियो स्पीकर्स के साथ (Dolby Atmos) के साथ)",
+   "3.5mm jack": "नहीं"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "स्थिति निर्धारण",
+   "NFC": "हाँ",
+   "Infrared port": "इन्फ्रारेड पोर्ट",
+   "Radio": "FM रेडियो, रिकॉर्डिंग",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "बैटरी": {
+   "प्रकार": "8000 mAh",
+   "चार्जिंग": "45W वायर्ड, 50% in 35 min 10W रिवर्स वायर्ड"
+  },
+  "विविध": {
+   "रंग": "Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)",
+   "मॉडल": "LK6",
+   "कीमत": "लगभग 270 EUR"
+  },
+  "हमारे परीक्षण": {
+   "परफॉरमेंस": "AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)",
+   "डिस्प्ले": "991 nits अधिकतम ब्राइटनेस (मापा गया)",
+   "लाउडस्पीकर": "-27.8 LUFS (अच्छा)",
+   "बैटरी": "एक्टिव उपयोग स्कोर 17:17h"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "```json\n{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\"\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 231,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.52
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 300,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.01
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T12]], जून [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ किया गया [[T14]], जुलाई [[T15]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 256,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.29
+  },
+  {
+   "unit": "Body",
+   "content": "```json\n{\n \"बॉडी\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"बनावट\": \"ग्लास फ्रंट, प्लास्टिक बैक, प्लास्टिक फ्रेम\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 271,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.85
+  },
+  {
+   "unit": "Display",
+   "content": "```json\n{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T20]]\",\n  \"आकार\": \"[[T21]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T22]] पिक्सल, [[T23]] अनुपात ([[T24]] डेंसिटी)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 272,
+    "total_tokens": 354,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.58
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"प्लेटफ़ॉर्म\": {\n  \"[[T25]]\": \"[[T26]]\",\n  \"चिपसेट\": \"Mediatek [[T27]]\",\n  \"[[T28]]\": \"Octa-core ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 88,
+    "prompt_tokens": 284,
+    "total_tokens": 372,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.92
+  },
+  {
+   "unit": "Memory",
+   "content": "```json\n{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"[[T32]] (साझा [[T33]] स्लॉट का उपयोग करता है) - केवल India मॉडल\",\n  \"इंटरनल\": \"[[T34]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 255,
+    "total_tokens": 318,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.14
+  },
+  {
+   "unit": "Main Camera",
+   "content": "```json\n{\n \"मुख्य कैमरा\": {\n  \"डुअल\": \"[[T35]] (wide), [[T36]] सहायक लेंस\",\n  \"विशेषताएं\": \"Dual-LED फ्लैश\",\n  \"वीडियो\": \"[[T37]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 262,
+    "total_tokens": 327,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.46
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"[[T38]] (wide), [[T39]]\",\n  \"वीडियो\": \"[[T40]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 250,
+    "total_tokens": 301,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.27
+  },
+  {
+   "unit": "Sound",
+   "content": "```json\n{\n \"Sound\": {\n  \"Loudspeaker\": \"हाँ, स्टीरियो स्पीकर्स के साथ ([[T41]] के साथ)\",\n  \"[[T42]] jack\": \"नहीं\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 250,
+    "total_tokens": 305,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.63
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T43]]\": \"[[T44]] a/b/g/n/ac, dual-band\",\n  \"[[T45]]\": \"[[T46]]\",\n  \"Positioning\": \"स्थिति निर्धारण\",\n  \"[[T48]]\": \"हाँ\",\n  \"Infrared port\": \"इन्फ्रारेड पोर्ट\",\n  \"Radio\": \"[[T49]] रेडियो, रिकॉर्डिंग\",\n  \"[[T50]]\": \"[[T51]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 328,
+    "total_tokens": 454,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 9.24
+  },
+  {
+   "unit": "Features",
+   "content": "```json\n{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Fingerprint (side-mounted), accelerometer, gyro, proximity, compass\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 41,
+    "prompt_tokens": 238,
+    "total_tokens": 279,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.89
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"बैटरी\": {\n  \"प्रकार\": \"[[T52]]\",\n  \"चार्जिंग\": \"[[T53]] वायर्ड, [[T54]] रिवर्स वायर्ड\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 55,
+    "prompt_tokens": 249,
+    "total_tokens": 304,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.53
+  },
+  {
+   "unit": "Misc",
+   "content": "```json\n{\n \"विविध\": {\n  \"रंग\": \"Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)\",\n  \"मॉडल\": \"[[T55]]\",\n  \"कीमत\": \"लगभग [[T56]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 269,
+    "total_tokens": 343,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.09
+  },
+  {
+   "unit": "Our Tests",
+   "content": "```json\n{\n \"हमारे परीक्षण\": {\n  \"परफॉरमेंस\": \"AnTuTu: [[T57]] GeekBench: [[T58]] (Wild Life Extreme)\",\n  \"डिस्प्ले\": \"[[T59]] अधिकतम ब्राइटनेस (मापा गया)\",\n  \"लाउडस्पीकर\": \"[[T60]] (अच्छा)\",\n  \"बैटरी\": \"एक्टिव उपयोग स्कोर [[T61]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 292,
+    "total_tokens": 400,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 7.43
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 62,
+  "restored": 61,
+  "missing": 1,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,385 @@
+{
+ "id": "test_045",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "vivo V80 FE",
+  "Release Date": "2026-12-02",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, December 02"
+  },
+  "Body": {
+   "Dimensions": "157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)",
+   "Weight": "201 g (7.09 oz)",
+   "Build": "Glass front, plastic frame, glass back",
+   "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)",
+   "Size": "6.59 inches, 106.1 cm 2 (~90.3% screen-to-body ratio)",
+   "Resolution": "1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, OriginOS 7",
+   "Chipset": "Mediatek Dimensity 7400 Turbo (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (ultrawide), AF",
+   "Features": "Zeiss optics, Ring-LED flash, HDR, panorama",
+   "Video": "4K, 1080p, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), AF",
+   "Video": "4K, 1080p"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 7000 mAh",
+   "Charging": "90W wired, 50% in 29 min, 100% in 60 min Reverse wired Bypass Charging"
+  },
+  "Misc": {
+   "Colors": "Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black",
+   "Models": "V2624",
+   "Price": "About 530 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "vivo V80 FE",
+  "విడుదల తేదీ": "2026-12-02",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66",
+   "5G బ్యాండ్‌లు": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించిన తేదీ": "2026, నవంబర్ 03",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, డిసెంబర్ 02"
+  },
+  "బాడీ": {
+   "కొలతలు": "157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)",
+   "బరువు": "201 g (7.09 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, గ్లాస్ బ్యాక్",
+   "SIM": "Nano-SIM + Nano-SIM + eSIM (ఒకేసారి గరిష్టంగా 2)"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 1B రంగులు, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)",
+   "పరిమాణం": "6.59 inches, 106.1 cm 2 (~90.3% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "1260 x 2750 పిక్సెల్స్, 19.5:9 రేషియో (~459 ppi డెన్సిటీ)"
+  },
+  "Platform": {
+   "OS": "Android 17, OriginOS 7",
+   "Chipset": "Mediatek Dimensity 7400 Turbo (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "50 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (ultrawide), AF",
+   "ఫీచర్లు": "Zeiss optics, Ring-LED flash, HDR, panorama",
+   "వీడియో": "4K, 1080p, gyro-EIS, OIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "50 MP, f/2.0, 21mm (wide), AF",
+   "వీడియో": "4K, 1080p"
+  },
+  "ధ్వని": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "అవును, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "పొజిషనింగ్",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం మీద ఆధారపడి ఉంటుంది)",
+   "Infrared port": "ఇన్‌ఫ్రారెడ్ పోర్ట్",
+   "Radio": "రేడియో",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 7000 mAh",
+   "ఛార్జింగ్": "90W వైర్డ్, 50% in 29 min, 100% in 60 min రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "Misc": {
+   "Colors": "Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black",
+   "Models": "V2624",
+   "Price": "సుమారుగా 530 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 32,
+    "prompt_tokens": 231,
+    "total_tokens": 263,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.05
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 114,
+    "prompt_tokens": 300,
+    "total_tokens": 414,
+    "prompt_tokens_details": {
+     "cached_tokens": 295
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.11
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"ప్రారంభం\": {\n  \"ప్రకటించిన తేదీ\": \"[[T12]], నవంబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T14]], డిసెంబర్ [[T15]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 256,
+    "total_tokens": 332,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.68
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ ఫ్రేమ్, గ్లాస్ బ్యాక్\",\n  \"[[T18]]\": \"[[T19]] (ఒకేసారి గరిష్టంగా [[T20]])\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 281,
+    "total_tokens": 380,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.59
+  },
+  {
+   "unit": "Display",
+   "content": "```json\n{\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T21]] రంగులు, [[T22]] (peak)\",\n  \"పరిమాణం\": \"[[T23]] స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"[[T24]] పిక్సెల్స్, [[T25]] రేషియో ([[T26]] డెన్సిటీ)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 281,
+    "total_tokens": 388,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.07
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"Platform\": {\n  \"[[T27]]\": \"[[T28]]\",\n  \"Chipset\": \"Mediatek [[T29]] Turbo ([[T30]]\",\n  \"[[T31]]\": \"Octa-core ([[T32]]\",\n  \"[[T33]]\": \"[[T34]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 85,
+    "prompt_tokens": 290,
+    "total_tokens": 375,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.83
+  },
+  {
+   "unit": "Memory",
+   "content": "```json\n{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T35]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 237,
+    "total_tokens": 283,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 37.87
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"[[T36]] (wide), [[T37]] (ultrawide), [[T38]]\",\n  \"ఫీచర్లు\": \"[[T39]] optics, Ring-LED flash, [[T40]], panorama\",\n  \"వీడియో\": \"[[T41]], gyro-EIS, [[T42]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 97,
+    "prompt_tokens": 293,
+    "total_tokens": 390,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 9.93
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T43]] (wide), [[T44]]\",\n  \"వీడియో\": \"[[T45]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 250,
+    "total_tokens": 306,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.92
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"[[T46]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 243,
+    "total_tokens": 295,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.81
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T47]]\": \"అవును, డ్యూయల్-బ్యాండ్\",\n  \"[[T48]]\": \"[[T49]]\",\n  \"Positioning\": \"పొజిషనింగ్\",\n  \"[[T51]]\": \"అవును (మార్కెట్/ప్రాంతం మీద ఆధారపడి ఉంటుంది)\",\n  \"Infrared port\": \"ఇన్‌ఫ్రారెడ్ పోర్ట్\",\n  \"Radio\": \"రేడియో\",\n  \"[[T52]]\": \"[[T53]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 313,
+    "total_tokens": 448,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 46.45
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 38,
+    "prompt_tokens": 239,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 234
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.76
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion [[T54]]\",\n  \"ఛార్జింగ్\": \"[[T55]] వైర్డ్, [[T56]] రివర్స్ వైర్డ్ బైపాస్ ఛార్జింగ్\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 74,
+    "prompt_tokens": 257,
+    "total_tokens": 331,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.99
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black\",\n  \"Models\": \"[[T57]]\",\n  \"Price\": \"సుమారుగా [[T58]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 263,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.11
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 59,
+  "restored": 58,
+  "missing": 1,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

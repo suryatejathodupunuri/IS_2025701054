@@ -1,0 +1,212 @@
+{
+  "Mobile Name": "Motorola Moto Watch 2 Fit",
+  "Release Date": "2026-11-28",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, November 05",
+    "Status": "Available. Released 2026, November"
+  },
+  "Body": {
+    "Dimensions": "42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in)",
+    "Weight": "28 g (0.99 oz)",
+    "Build": "Glass front (Gorilla Glass 3), aluminum frame, plastic back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "LTPO OLED, 1500 nits (peak)",
+    "Size": "1.85 inches",
+    "Resolution": "390 x 450 pixels (~322 ppi density)",
+    "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+    "OS": "RTOS"
+  },
+  "Memory": {
+    "Card slot": "No"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "GPS (L1+L5)",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, compass, PPG (SpO2, heart rate)"
+  },
+  "Battery": {
+    "Type": "400 mAh"
+  },
+  "Misc": {
+    "Colors": "Tracing Gray, Elegance",
+    "Models": "XT2649-1",
+    "Price": "About 120 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, November 05 Status Available. Released 2026, November Body Dimensions 42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in) Weight 28 g (0.99 oz) Build Glass front (Gorilla Glass 3), aluminum frame, plastic back SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 mi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in) Weight 28 g (0.99 oz) Build Glass front (Gorilla Glass 3), aluminum frame, plastic back SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) 5 ATM Display Type LTPO OLED, 1500 nits (peak) Size 1.85 inches Resolution",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A GPRS No EDGE No Launch Announced 2026, November 05 Status Available. Released 2026, November",
+        "below": "Display Type LTPO OLED, 1500 nits (peak) Size 1.85 inches Resolution 390 x 450 pixels (~322 ppi density) Protection Corning Gorilla Glass 3 Platform OS RTOS Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, November 05 Status Available. Released 2026, November Body Dimensions 42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in) Weight 28 g (0.99 oz) Build Glass front (Gorilla Glass 3), aluminum frame, plastic back SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 mi",
+        "below": "Platform OS RTOS Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in) Weight 28 g (0.99 oz) Build Glass front (Gorilla Glass 3), aluminum frame, plastic back SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) 5 ATM Display Type LTPO OLED, 1500 nits (peak) Size 1.85 inches Resolution",
+        "below": "Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No Features Sensors Accelerometer, gyro, compass, PPG (SpO2, heart rate)",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in) Weight 28 g (0.99 oz) Build Glass front (Gorilla Glass 3), aluminum frame, plastic back SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) 5 ATM Display Type LTPO OLED, 1500 nits (peak) Size 1.85 inches Resolution",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No Features Sensors Accelerometer, gyro, compass, PPG (SpO2, heart rate) Battery Type 400 mAh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in) Weight 28 g (0.99 oz) Build Glass front (Gorilla Glass 3), aluminum frame, plastic back SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) 5 ATM Display Type LTPO OLED, 1500 nits (peak) Size 1.85 inches Resolution",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No Features Sensors Accelerometer, gyro, compass, PPG (SpO2, heart rate) Battery Type 400 mAh Misc Colors Tracing Gray, Elegance Models XT2649-1 Price About 120 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 42.9 x 38.7 x 10 mm (1.69 x 1.52 x 0.39 in) Weight 28 g (0.99 oz) Build Glass front (Gorilla Glass 3), aluminum frame, plastic back SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) 5 ATM Display Type LTPO OLED, 1500 nits (peak) Size 1.85 inches Resolution",
+        "below": "Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No Features Sensors Accelerometer, gyro, compass, PPG (SpO2, heart rate) Battery Type 400 mAh Misc Colors Tracing Gray, Elegance Models XT2649-1 Price About 120 EUR Disclaimer. We can not guarantee that the information",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1500 nits (peak) Size 1.85 inches Resolution 390 x 450 pixels (~322 ppi density) Protection Corning Gorilla Glass 3 Platform OS RTOS Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, gyro, compass, PPG (SpO2, heart rate) Battery Type 400 mAh Misc Colors Tracing Gray, Elegance Models XT2649-1 Price About 120 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS RTOS Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No",
+        "below": "Battery Type 400 mAh Misc Colors Tracing Gray, Elegance Models XT2649-1 Price About 120 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Motorola Moto Watch 2 Fit - user opinions and reviews B Bussilium.UL 3$Y 09 Nov 2026 Not",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No Features Sensors Accelerometer, gyro, compass, PPG (SpO2, heart rate)",
+        "below": "Misc Colors Tracing Gray, Elegance Models XT2649-1 Price About 120 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Motorola Moto Watch 2 Fit - user opinions and reviews B Bussilium.UL 3$Y 09 Nov 2026 Not even a bad watch for",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning GPS (L1+L5) NFC No Radio No USB No Features Sensors Accelerometer, gyro, compass, PPG (SpO2, heart rate) Battery Type 400 mAh",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Motorola Moto Watch 2 Fit - user opinions and reviews B Bussilium.UL 3$Y 09 Nov 2026 Not even a bad watch for the price. Costs as much as normal watches do Reply ? Anonymous EjS 07",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "c54be6d04816",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/motorola_moto_watch_2_fit-15067.php",
+      "retrieved_at": "2026-12-10T16:09:01+05:30",
+      "release_date_evidence": "Released 2026, November 28"
+    },
+    "release_year": 2026,
+    "family_group": "motorola moto watch 2 fit",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

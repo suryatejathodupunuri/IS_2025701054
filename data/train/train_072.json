@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "ZTE nubia A77 4G",
+  "Release Date": "2026-08-19",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "LTE",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, July 30",
+    "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+    "Dimensions": "8.0 mm thickness",
+    "Weight": "193 g (6.81 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 740 nits",
+    "Size": "6.75 inches, 111.4 cm 2",
+    "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc T7250 (12 nm)",
+    "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, (wide), PDAF Auxiliary lenses",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS",
+    "NFC": "No",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "5000 mAh",
+    "Charging": "22.5W wired"
+  },
+  "Misc": {
+    "Colors": "Black, Blue, Gold",
+    "Models": "Z2582",
+    "Price": "About 160 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, July 30 Status Available. Released 2026, August Body Dimensions 8.0 mm thickness Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 740 nits Size 6.75 i",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE Speed HSPA, LTE",
+        "below": "Body Dimensions 8.0 mm thickness Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 740 nits Size 6.75 inches, 111.4 cm 2 Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, July 30 Status Available. Released 2026, August",
+        "below": "Display Type IPS LCD, 120Hz, 740 nits Size 6.75 inches, 111.4 cm 2 Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, July 30 Status Available. Released 2026, August Body Dimensions 8.0 mm thickness Weight 193 g (6.81 oz) Build Glass front, plastic frame",
+        "below": "Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB 4GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie c",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 8.0 mm thickness Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 740 nits Size 6.75 inches, 111.4 cm 2 Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi ",
+        "below": "Memory Card slot microSDXC Internal 128GB 4GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 8.0 mm thickness Weight 193 g (6.81 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz, 740 nits Size 6.75 inches, 111.4 cm 2 Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi ",
+        "below": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS NF",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 740 nits Size 6.75 inches, 111.4 cm 2 Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB ",
+        "below": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 740 nits Size 6.75 inches, 111.4 cm 2 Resolution 720 x 1570 pixels, 19.5:9 ratio (~256 ppi density) Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB 4GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie c",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W wired Misc Colors Black, Blue, Gold ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB 4GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie c",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W wired Misc Colors Black, Blue, Gold Models Z2582 Price About 160 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opin",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lenses Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS NF",
+        "below": "Battery Type 5000 mAh Charging 22.5W wired Misc Colors Black, Blue, Gold Models Z2582 Price About 160 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, ",
+        "below": "Misc Colors Black, Blue, Gold Models Z2582 Price About 160 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS NFC No Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type 5000 mAh Charging 22.5W",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "17b1ec02604a",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/zte_nubia_a77-14909.php",
+      "retrieved_at": "2026-12-10T16:16:15+05:30",
+      "release_date_evidence": "Released 2026, August 19"
+    },
+    "release_year": 2026,
+    "family_group": "zte nubia a77",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

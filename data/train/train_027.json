@@ -1,0 +1,272 @@
+{
+  "Mobile Name": "vivo X Fold6",
+  "Release Date": "2026-07-01",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 18, 20, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78, 79 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, June 26",
+    "Status": "Available. Released 2026, July 01"
+  },
+  "Body": {
+    "Dimensions": "Unfolded: 157.2 x 145.7 x 4.4 mm or 4.8 mm Folded: 157.2 x 74.3 x 9.4 mm or 9.9 mm",
+    "Weight": "228 g or 235 g (8.04 oz)",
+    "Build": "Glass front (closed), aluminum frame, glass-fiber reinforced plastic back",
+    "SIM": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "Foldable LTPO AMOLED, 1B colors, 120Hz, HDR10+, HDR Vivid, Dolby Vision",
+    "Size": "8.02 inches, 207.8 cm 2 (~90.7% screen-to-body ratio)",
+    "Resolution": "2312 x 2504 pixels (~424 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, OriginOS 7 Fold (INT) Android 16, OriginOS 6 Fold (CN)",
+    "Chipset": "Mediatek Dimensity 9500 Super (3 nm)",
+    "CPU": "Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro)",
+    "GPU": "Mali G1-Ultra MC12"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 5.0) 50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS (CIPA 4.5), 3x optical zoom 50 MP, f/2.1, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, PDAF",
+    "Features": "Color spectrum sensor, Laser AF, Zeiss optics, Zeiss T* lens coating, Dual-LED flash, panorama",
+    "Video": "8K@30fps, 4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Selfie camera": {
+    "Single": "20 MP, f/2.4, 21mm (wide), 1/3.6\", 0.61µm Cover camera: 20 MP, f/2.4, 21mm (wide), 1/3.6\", 0.61µm",
+    "Features": "HDR",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct",
+    "Bluetooth": "5.4/6.0, A2DP, LE, aptX HD, LHDC 5",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2 Gen2, OTG, Display Port"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 6900 mAh or 7000 mAh",
+    "Charging": "80W wired, 55W PPS 40W wireless Reverse wired 5W reverse wireless"
+  },
+  "Misc": {
+    "Colors": "Nebula Teal, Prism Black, White",
+    "Models": "V2545A, V2559",
+    "SAR": "0.93 W/kg (head) 0.91 W/kg (body)",
+    "Price": "About 2070 EUR"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 2751330 (v10), 3551394 (v11) GeekBench: 3390 (v6) 3DMark: 5090 (Wild Life Extreme)",
+    "Display": "1516 nits max brightness (measured)",
+    "Loudspeaker": "-25.9 LUFS (Very good)",
+    "Battery": "Active use score 14:45h"
+  },
+  "EU LABEL": {
+    "Energy": "Class B",
+    "Battery": "58:57h endurance, 1000 cycles",
+    "Free fall": "Class B (140 falls)",
+    "Repairability": "Class C"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, June 26 Status Available. Released 2026, July 01 Body Dimensions Unfolded: 157.2 x 145.7 x 4.4 mm or 4.8 mm Folded: 157.2 x 74.3 x 9.4 mm or 9.9 mm Weight 228 g or 235 g (8.04 oz) Build Glass front (closed), aluminum frame, glass-fiber reinforced plastic back SIM · Nano-SIM + ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 12, 18, 20, 25, 26, 28, 34, 38, 39, 40, 4",
+        "below": "Body Dimensions Unfolded: 157.2 x 145.7 x 4.4 mm or 4.8 mm Folded: 157.2 x 74.3 x 9.4 mm or 9.9 mm Weight 228 g or 235 g (8.04 oz) Build Glass front (closed), aluminum frame, glass-fiber reinforced plastic back SIM · Nano-SIM + Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM IP58/IP59 dust p",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 12, 18, 20, 25, 26, 28, 34, 38, 39, 40, 4",
+        "below": "Display Type Foldable LTPO AMOLED, 1B colors, 120Hz, HDR10+, HDR Vivid, Dolby Vision Size 8.02 inches, 207.8 cm 2 (~90.7% screen-to-body ratio) Resolution 2312 x 2504 pixels (~424 ppi density) Cover display: LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 5000 nits (peak) 6.51 inches, 1120 x 25",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions Unfolded: 157.2 x 145.7 x 4.4 mm or 4.8 mm Folded: 157.2 x 74.3 x 9.4 mm or 9.9 mm Weight 228 g or 235 g (8.04 oz) Build Glass front (closed), aluminum frame, glass-fiber reinforced plastic back SIM · Nano-SIM + Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM IP58/IP59 dust p",
+        "below": "Platform OS Android 17, OriginOS 7 Fold (INT) Android 16, OriginOS 6 Fold (CN) Chipset Mediatek Dimensity 9500 Super (3 nm) CPU Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro) GPU Mali G1-Ultra MC12 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Display Type Foldable LTPO AMOLED, 1B colors, 120Hz, HDR10+, HDR Vivid, Dolby Vision Size 8.02 inches, 207.8 cm 2 (~90.7% screen-to-body ratio) Resolution 2312 x 2504 pixels (~424 ppi density) Cover display: LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 5000 nits (peak) 6.51 inches, 1120 x 25",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 5.0) 50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS (CIPA 4.5), 3x",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type Foldable LTPO AMOLED, 1B colors, 120Hz, HDR10+, HDR Vivid, Dolby Vision Size 8.02 inches, 207.8 cm 2 (~90.7% screen-to-body ratio) Resolution 2312 x 2504 pixels (~424 ppi density) Cover display: LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 5000 nits (peak) 6.51 inches, 1120 x 25",
+        "below": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 5.0) 50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS (CIPA 4.5), 3x optical zoom 50 MP, f/2.1, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, PDAF Features Color spectrum ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, OriginOS 7 Fold (INT) Android 16, OriginOS 6 Fold (CN) Chipset Mediatek Dimensity 9500 Super (3 nm) CPU Octa-core (1x4.21 GHz C1-Ultra & 3x3.5 GHz C1-Premium & 4x2.7 GHz C1-Pro) GPU Mali G1-Ultra MC12 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM",
+        "below": "Selfie camera Single 20 MP, f/2.4, 21mm (wide), 1/3.6\", 0.61µm Cover camera: 20 MP, f/2.4, 21mm (wide), 1/3.6\", 0.61µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, W",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 5.0) 50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS (CIPA 4.5), 3x optical zoom 50 MP, f/2.1, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, PDAF Features Color spectrum ",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct Bluetooth 5.4/6.0, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 5.0) 50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS (CIPA 4.5), 3x optical zoom 50 MP, f/2.1, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, PDAF Features Color spectrum ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct Bluetooth 5.4/6.0, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG, Displa",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.4\", 0.56µm, multi-directional PDAF, OIS (CIPA 5.0) 50 MP, f/2.6, 70mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS (CIPA 4.5), 3x optical zoom 50 MP, f/2.1, 15mm, 119˚ (ultrawide), 1/2.76\", 0.64µm, PDAF Features Color spectrum ",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer Battery Type Si/C Li-Ion 6900 mAh or 7000 mAh Charging 80W wired, 55W PPS 40W wireless Reverse wired 5W reverse wireless Misc Colors Nebula Teal, Prism Black, White Models V2545A, V2559 SAR 0.93 W/kg (hea",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct Bluetooth 5.4/6.0, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG, Displa",
+        "below": "Battery Type Si/C Li-Ion 6900 mAh or 7000 mAh Charging 80W wired, 55W PPS 40W wireless Reverse wired 5W reverse wireless Misc Colors Nebula Teal, Prism Black, White Models V2545A, V2559 SAR 0.93 W/kg (head) 0.91 W/kg (body) Price About 2070 EUR Our Tests Performance AnTuTu: 2751330 (v10), 3551394 (v",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct Bluetooth 5.4/6.0, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG, Displa",
+        "below": "Misc Colors Nebula Teal, Prism Black, White Models V2545A, V2559 SAR 0.93 W/kg (head) 0.91 W/kg (body) Price About 2070 EUR Our Tests Performance AnTuTu: 2751330 (v10), 3551394 (v11) GeekBench: 3390 (v6) 3DMark: 5090 (Wild Life Extreme) Display 1516 nits max brightness (measured) Loudspeaker -25.9 L",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band or tri-band, Wi-Fi Direct Bluetooth 5.4/6.0, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L1+L5), GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG, Displa",
+        "below": "Our Tests Performance AnTuTu: 2751330 (v10), 3551394 (v11) GeekBench: 3390 (v6) 3DMark: 5090 (Wild Life Extreme) Display 1516 nits max brightness (measured) Loudspeaker -25.9 LUFS (Very good) Battery Active use score 14:45h EU LABEL Energy Class B Battery 58:57h endurance, 1000 cycles Free fall Clas",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer Battery Type Si/C Li-Ion 6900 mAh or 7000 mAh Charging 80W wired, 55W PPS 40W wireless Reverse wired 5W reverse wireless Misc Colors Nebula Teal, Prism Black, White Models V2545A, V2559 SAR 0.93 W/kg (hea",
+        "below": "EU LABEL Energy Class B Battery 58:57h endurance, 1000 cycles Free fall Class B (140 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_15",
+      "caption": "",
+      "context": {
+        "above": "Misc Colors Nebula Teal, Prism Black, White Models V2545A, V2559 SAR 0.93 W/kg (head) 0.91 W/kg (body) Price About 2070 EUR Our Tests Performance AnTuTu: 2751330 (v10), 3551394 (v11) GeekBench: 3390 (v6) 3DMark: 5090 (Wild Life Extreme) Display 1516 nits max brightness (measured) Loudspeaker -25.9 L",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "66ca482bb6e7",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/vivo_x_fold6_5g-14748.php",
+      "retrieved_at": "2026-12-10T16:23:46+05:30",
+      "release_date_evidence": "Status Available. Released 2026, July 01"
+    },
+    "release_year": 2026,
+    "family_group": "vivo x fold6",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

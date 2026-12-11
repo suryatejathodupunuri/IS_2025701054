@@ -1,0 +1,163 @@
+{
+ "id": "test_011",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Lava Smart 4",
+  "Release Date": "2026-08-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 900 / 1800",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "1, 3, 5, 8, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 10",
+   "Status": "Available. Released 2026, August 10"
+  },
+  "Body": {
+   "Dimensions": "165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)",
+   "Weight": "197 g (6.95 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio)",
+   "Resolution": "540 x 1210 pixels, 20:9 ratio (~202 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16 (Go edition)",
+   "Chipset": "Unisoc SC9863A (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "32GB 3GB RAM"
+  },
+  "Main Camera": {
+   "Single": "8 MP",
+   "Features": "LED flash, panorama",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "5 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2, A2DP",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Ajanta Grey, Konark Gold",
+   "Price": "About 80 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Lava Smart 4",
+  "విడుదల తేదీ": "2026-08-10",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 900 / 1800",
+   "3G బ్యాండ్‌లు": "HSDPA 900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 3, 5, 8, 40, 41",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, August 10",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, August 10న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)",
+   "బరువు": "197 g (6.95 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT",
+   "పరిమాణం": "6.56 ఇంచులు, 103.3 cm 2 (~81.9% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "540 x 1210 పిక్సెల్స్, 20:9 రేషియో (~202 ppi డెన్సిటీ)"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 16 (Go edition)",
+   "చిప్‌సెట్": "Unisoc SC9863A (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (డెడికేటెడ్ స్లాట్)",
+   "ఇంటర్నల్": "32GB 3GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "8 MP",
+   "ఫీచర్లు": "LED ఫ్లాష్, పనోరమా",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP",
+   "వీడియో": "అవును"
+  },
+  "సౌండ్": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2, A2DP",
+   "పొజిషనింగ్": "GPS",
+   "NFC": "లేదు",
+   "రేడియో": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్ ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ, కంపాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Ion 5000 mAh",
+   "ఛార్జింగ్": "10W వైర్డ్"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "Ajanta Grey, Konark Gold",
+   "ధర": "సుమారు 80 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Lava Smart 4\",\n \"విడుదల తేదీ\": \"2026-08-10\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 900 / 1800\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 3, 5, 8, 40, 41\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"2026, August 10\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, August 10న విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)\",\n  \"బరువు\": \"197 g (6.95 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"TFT\",\n  \"పరిమాణం\": \"6.56 ఇంచులు, 103.3 cm 2 (~81.9% స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"540 x 1210 పిక్సెల్స్, 20:9 రేషియో (~202 ppi డెన్సిటీ)\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"OS\": \"Android 16 (Go edition)\",\n  \"చిప్‌సెట్\": \"Unisoc SC9863A (28 nm)\",\n  \"CPU\": \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\",\n  \"GPU\": \"IMG8322\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (డెడికేటెడ్ స్లాట్)\",\n  \"ఇంటర్నల్\": \"32GB 3GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"8 MP\",\n  \"ఫీచర్లు\": \"LED ఫ్లాష్, పనోరమా\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"5 MP\",\n  \"వీడియో\": \"అవును\"\n },\n \"సౌండ్\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n\",\n  \"Bluetooth\": \"4.2, A2DP\",\n  \"పొజిషనింగ్\": \"GPS\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"FM radio\",\n  \"USB\": \"USB Type-C, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్ ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ, కంపాస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Ion 5000 mAh\",\n  \"ఛార్జింగ్\": \"10W వైర్డ్\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"Ajanta Grey, Konark Gold\",\n  \"ధర\": \"సుమారు 80 EUR\"\n }\n}",
+   "reasoning": "*   Source: English mobile phone specification table (JSON).\n    *   Target: Telugu.\n    *   Output Format: JSON only (no markdown, no explanations).\n    *   Constraints:\n        *   Maintain nesting, number of sections, and number of fields.\n        *   Translate section names, field names, and field values.\n        *   Keep numbers, units, model numbers, chipsets/brands/product names, and technical acronyms (GSM, LTE, USB, NFC, etc.) in Latin script with Western digits.\n        *   Transliterate common technical words without good Telugu equivalents.\n        *   Natural Telugu translation.\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Peru)\n    *   \"Release Date\" -> \"విడుదల తేదీ\" (Vidula Tedhi)\n    *   \"Network\" -> \"నెట్‌వర్క్\" (Network)\n    *   \"Technology\" -> \"టెక్నాలజీ\" (Technology)\n    *   \"2G bands\" -> \"2G బ్యాండ్‌లు\" (2G Bandlu)\n    *   \"3G bands\" -> \"3G బ్యాండ్‌లు\" (3G Bandlu)\n    *   \"4G bands\" -> \"4G బ్యాండ్‌లు\" (4G Bandlu)\n    *   \"Speed\" -> \"వేగం\" (Vegam)\n    *   \"Launch\" -> \"లాంచ్\" (Launch)\n    *   \"Announced\" -> \"ప్రకటించబడింది\" (Prakatinchabadindi)\n    *   \"Status\" -> \"స్థితి\" (Sthiti)\n    *   \"Available. Released 2026, August 10\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టు 10న విడుదల చేయబడింది\"\n    *   \"Body\" -> \"బాడీ\" (Body)\n    *   \"Dimensions\" -> \"కొలతలు\" (Kolatalu)\n    *   \"Weight\" -> \"బరువు\" (Baruvu)\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్ప్లే\" (Display)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Size\" -> \"పరిమాణం\" (Parimanam)\n    *   \"Resolution\" -> \"రిజల్యూషన్\" (Resolution)\n    *   \"Platform\" -> \"ప్లాట్‌ఫాం\" (Platform)\n    *   \"OS\" -> \"OS\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\" (Chipset)\n    *   \"CPU\" -> \"CPU\"\n    *   \"GPU\" -> \"GPU\"\n    *   \"Memory\" -> \"మెమరీ\" (Memory)\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\" (Card Slot)\n    *   \"Internal\" -> \"ఇంటర్నల్\" (Internal)\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\" (Pradhana Camera)\n    *   \"Single\" -> \"సింగిల్\" (Single)\n    *   \"Features\" -> \"ఫీచర్లు\" (Features)\n    *   \"Video\" -> \"వీడియో\" (Video)\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\" (Selfie Camera)\n    *   \"Sound\" -> \"సౌండ్\" (Sound)\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\" (Loudspeaker)\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\" (3.5mm Jack)\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\" (Communications)\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"పొజిషనింగ్\" (Positioning)\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\" (Radio)\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" (Sensors) -> \"ఫీచర్లు\" (Features)\n    *   \"Sensors\" -> \"సెన్సార్లు\" (Sensors)\n    *   \"Fingerprint (side-mounted)\" -> \"ఫింగర్ ప్రింట్ (సైడ్-మౌంటెడ్)\"\n    *   \"accelerometer\" -> \"యాక్సిలెరోమీటర్\" (Accelerometer)\n    *   \"proximity\" -> \"ప్రॉक्सిమిటీ\" (Proximity)\n    *   \"compass\" -> \"కంపాస్\" (Compass)\n    *   \"Battery\" -> \"బ్యాటరీ\" (Battery)\n    *   \"Type\" -> \"రకం\" (Rakam)\n    *   \"Charging\" -> \"ఛార్జింగ్\" (Charging)\n    *   \"Misc\" -> \"ఇతరాలు\" (Itharalu)\n    *   \"Colors\" -> \"రంగులు\" (Rangulu)\n    *   \"Price\" -> \"ధర\" (Dhara)\n\n    *   \"Lava Smart 4\" (Keep as is)\n    *   \"2026-08-10\" (Keep as is)\n    *   \"GSM / HSPA / LTE\" (Keep as is)\n    *   \"GSM 900 / 1800\" (Keep as is)\n    *   \"HSDPA 900 / 2100\" (Keep as is)\n    *   \"1, 3, 5, 8, 40, 41\" (Keep as is)\n    *   \"HSPA, LTE\" (Keep as is)\n    *   \"2026, August 10\" (Keep as is)\n    *   \"165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)\" (Keep as is)\n    *   \"197 g (6.95 oz)\" (Keep as is)\n    *   \"Nano-SIM + Nano-SIM\" (Keep as is)\n    *   \"TFT\" (Keep as is)\n    *   \"6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio)\" -> \"6.56 ఇంచులు, 103.3 cm 2 (~81.9% స్క్రీన్-టు-బాడీ రేషియో)\"\n    *   \"540 x 1210 pixels, 20:9 ratio (~202 ppi density)\" -> \"540 x 1210 పిక్సెల్స్, 20:9 రేషియో (~202 ppi డెన్సిటీ)\"\n    *   \"Android 16 (Go edition)\" (Keep as is)\n    *   \"Unisoc SC9863A (28 nm)\" (Keep as is)\n    *   \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\" (Keep as is)\n    *   \"IMG8322\" (Keep as is)\n    *   \"microSDXC (dedicated slot)\" -> \"microSDXC (డెడికేటెడ్ స్లాట్)\"\n    *   \"32GB 3GB RAM\" (Keep as is)\n    *   \"8 MP\" (Keep as is)\n    *   \"LED flash, panorama\" -> \"LED ఫ్లాష్, పనోరమా\"\n    *   \"Yes\" -> \"అవును\"\n    *   \"5 MP\" (Keep as is)\n    *   \"Wi-Fi 802.11 b/g/n\" (Keep as is)\n    *   \"4.2, A2DP\" (Keep as is)\n    *   \"GPS\" (Keep as is)\n    *   \"No\" -> \"లేదు\"\n    *   \"FM radio\" (Keep as is)\n    *   \"USB Type-C, OTG\" (Keep as is)\n    *   \"Fingerprint (side-mounted), accelerometer, proximity, compass\" -> \"ఫింగర్ ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ, కంపాస్\"\n    *   \"Li-Ion 5000 mAh\" (Keep as is)\n    *   \"10W wired\" (Keep as is)\n    *   \"Ajanta Grey, Konark Gold\" (Keep as is)\n    *   \"About 80 EUR\" -> \"సుమారు 80 EUR\"\n\n    *   Check: \"Return ONLY a JSON object\".\n    *   Check: \"Same nesting, same number of sections, same number of fields in the same order\".\n    *   Check: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms ... in Latin script\".\n\n    *Drafting JSON:*\n    {\n      \"మొబైల్ పేరు\": \"Lava Smart 4\",\n      \"విడుదల తేదీ\": \"2026-08-10\",\n      \"నెట్‌వర్క్\": {\n        \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n        \"2G బ్యాండ్‌లు\": \"GSM 900 / 1800\",\n        \"3G బ్యాండ్‌లు\": \"HSDPA 900 / 2100\",\n        \"4G బ్యాండ్‌లు\": \"1, 3, 5, 8, 40, 41\",\n        \"వేగం\": \"HSPA, LTE\"\n      },\n      \"లాంచ్\": {\n        \"ప్రకటించబడింది\": \"2026, August 10\",\n        \"స్థితి\": \"అందుబాటులో ఉంది. 2026, August 10న విడుదల చేయబడింది\"\n      },\n      \"బాడీ\": {\n        \"కొలతలు\": \"165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)\",\n        \"బరువు\": \"197 g (6.95 oz)\",\n        \"SIM\": \"Nano-SIM + Nano-SIM\"\n      },\n      \"డిస్ప్లే\": {\n        \"రకం\": \"TFT\",\n        \"పరిమాణం\": \"6.56 ఇంచులు, 103.3 cm 2 (~81.9% స్క్రీన్-టు-బాడీ రేషియో)\",\n        \"రిజల్యూషన్\": \"540 x 1210 పిక్సెల్స్, 20:9 రేషియో (~202 ppi డెన్సిటీ)\"\n      },\n      \"ప్లాట్‌ఫాం\": {\n        \"OS\": \"Android 16 (Go edition)\",\n        \"చిప్‌సెట్\": \"Unisoc SC9863A (28 nm)\",\n        \"CPU\": \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\",\n        \"GPU\": \"IMG8322\"\n      },\n      \"మెమరీ\": {\n        \"కార్డ్ స్లాట్\": \"microSDXC (డెడికేటెడ్ స్లాట్)\",\n        \"ఇంటర్నల్\": \"32GB 3GB RAM\"\n      },\n      \"ప్రధాన కెమెరా\": {\n        \"సింగిల్\": \"8 MP\",\n        \"ఫీచర్లు\": \"LED ఫ్లాష్, పనోరమా\",\n        \"వీడియో\": \"అవును\"\n      },\n      \"సెల్ఫీ కెమెరా\": {\n        \"సింగిల్\": \"5 MP\",\n        \"వీడియో\": \"అవును\"\n      },\n      \"సౌండ్\": {\n        \"లౌడ్‌స్పీకర్\": \"అవును\",\n        \"3.5mm జాక్\": \"అవును\"\n      },\n      \"కమ్యూనికేషన్స్\": {\n        \"WLAN\": \"Wi-Fi 802.11 b/g/n\",\n        \"Bluetooth\": \"4.2, A2DP\",\n        \"పొజిషనింగ్\": \"GPS\",\n        \"NFC\": \"లేదు\",\n        \"రేడియో\": \"FM radio\",\n        \"USB\": \"USB Type-C, OTG\"\n      },\n      \"ఫీచర్లు\": {\n        \"సెన్సార్లు\": \"ఫింగర్ ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ, కంపాస్\"\n      },\n      \"బ్యాటరీ\": {\n        \"రకం\": \"Li-Ion 5000 mAh\",\n        \"ఛార్జింగ్\": \"10W wired\"\n      },\n      \"ఇతరాలు\": {\n        \"రంగులు\": \"Ajanta Grey, Konark Gold\",\n        \"ధర\": \"సుమారు 80 EUR\"\n      }\n    }\n\n    *Refining \"Screen-to-body ratio\" and \"density\":*\n    - \"Screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\" (Transliterated as requested for technical terms)\n    - \"Density\" -> \"డెన్సిటీ\" (Transliterated)\n\n    *Refining \"Status\":*\n    - \"Available. Released 2026, August 10\" -> \"అందుబాటులో ఉంది. 2026, August 10న విడుదల చేయబడింది\"\n\n    *Checking \"Comms\" translation:*\n    - \"Comms\" is short for Communications. \"కమ్యూనికేషన్స్\" is standard.\n\n    *Checking \"Misc\":*\n    - \"Misc\" (Miscellaneous) -> \"ఇతరాలు\"\n\n    *Checking \"Features\" (Sensors):*\n    - The source has \"Features\" as a section containing \"Sensors\".\n    - Translation: \"ఫీచర్లు\" (Features) -> \"సెన్సార్లు\" (Sensors).\n\n    *Final check on Latin script requirement:*\n    - GSM, HSPA, LTE, 2G, 3G, 4G, 1, 3, 5, 8, 40, 41, HSPA, LTE, 2026, August 10, 165 x 76.5 x 8.8 mm, 6.50 x 3.01 x 0.35 in, 197 g, 6.95 oz, Nano-SIM, TFT, 6.56 inches, 103.3 cm 2, 81.9%, 540 x 1210 pixels, 20:9, 202 ppi, Android 16, Go edition, Unisoc SC9863A, 28 nm, Octa-core, 4x1.6 GHz, Cortex-A55, 4x1.2 GHz, IMG8322, microSDXC, 32GB, 3GB RAM, 8 MP, LED, FM radio, USB Type-C, OTG, Li-Ion 5000 mAh, 10W, Ajanta Grey, Konark Gold, 80 EUR.\n    - All these stay in Latin script.\n\n    *Double check JSON keys:*\n    - Mobile Name -> మొబైల్ పేరు\n    - Release Date -> విడుదల తేదీ\n    - Network -> నెట్‌వర్క్\n    - Technology -> టెక్నాలజీ\n    - 2G bands -> 2G బ్యాండ్‌లు\n    - 3G bands -> 3G బ్యాండ్‌లు\n    - 4G bands -> 4G బ్యాండ్‌లు\n    - Speed -> వేగం\n    - Launch -> లాంచ్\n    - Announced -> ప్రకటించబడింది\n    - Status -> స్థితి\n    - Body -> బాడీ\n    - Dimensions -> కొలతలు\n    - Weight -> బరువు\n    - SIM -> SIM\n    - Display -> డిస్ప్లే\n    - Type -> రకం\n    - Size -> పరిమాణం\n    - Resolution -> రిజల్యూషన్\n    - Platform -> ప్లాట్‌ఫాం\n    - OS -> OS\n    - Chipset -> చిప్‌సెట్\n    - CPU -> CPU\n    - GPU -> GPU\n    - Memory -> మెమరీ\n    - Card slot -> కార్డ్ స్లాట్\n    - Internal -> ఇంటర్నల్\n    - Main Camera -> ప్రధాన కెమెరా\n    - Single -> సింగిల్\n    - Features -> ఫీచర్లు\n    - Video -> వీడియో\n    - Selfie camera -> సెల్ఫీ కెమెరా\n    - Sound -> సౌండ్\n    - Loudspeaker -> లౌడ్‌స్పీకర్\n    - 3.5mm jack -> 3.5mm జాక్\n    - Comms -> కమ్యూనికేషన్స్\n    - WLAN -> WLAN\n    - Bluetooth -> Bluetooth\n    - Positioning -> పొజిషనింగ్\n    - NFC -> NFC\n    - Radio -> రేడియో\n    - USB -> USB\n    - Features -> ఫీచర్లు\n    - Sensors -> సెన్సార్లు\n    - Battery -> బ్యాటరీ\n    - Charging -> ఛార్జింగ్\n    - Misc -> ఇతరాలు\n    - Colors -> రంగులు\n    - Price -> ధర\n\n    *Final check on \"Available. Released 2026, August 10\":*\n    \"అందుబాటులో ఉంది. 2026, August 10న విడుదల చేయబడింది\"\n\n    *Final check on \"Screen-to-body ratio\":*\n    \"స్క్రీన్-టు-బాడీ రేషియో\"\n\n    *Final check on \"Density\":*\n    \"డెన్సిటీ\"\n\n    *Final check on \"Side-mounted\":*\n    \"సైడ్-మౌంటెడ్\"\n\n    *Final check on \"Dedicated slot\":*\n    \"డెడికేటెడ్ స్లాట్\"\n\n    *Final check on \"Wired\":*\n    \"వైర్డ్\" (or \"వైర్డ్\" is better as transliteration for technical spec)\n\n    Everything looks good.\n\n    One small detail: \"6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio)\"\n    The \"cm 2\" is likely \"cm²\". I will keep \"cm 2\" as it is in the source.\n\n    One small detail: \"Android 16 (Go edition)\"\n    Keep as is.\n\n    Wait, \"Comms\" -> \"కమ్యూనికేషన్స్\".\n    Wait, \"Misc\" -> \"ఇతరాలు\".\n    Wait, \"Features\" (the section with Sensors) -> \"ఫీచర్లు\".\n\n    Wait, \"Single\" (under Main Camera and Selfie camera) -> \"సింగిల్\".\n\n    Let's ensure the JSON structure is identical.\n\n    Source:\n    \"Mobile Name\"\n    \"Release Date\"\n    \"Network\"\n      \"Technology\"\n      \"2G bands\"\n      \"3G bands\"\n      \"4G bands\"\n      \"Speed\"\n    \"Launch\"\n      \"Announced\"\n      \"Status\"\n    \"Body\"\n      \"Dimensions\"\n      \"Weight\"\n      \"SIM\"\n    \"Display\"\n      \"Type\"\n      \"Size\"\n      \"Resolution\"\n    \"Platform\"\n      \"OS\"\n      \"Chipset\"\n      \"CPU\"\n      \"GPU\"\n    \"Memory\"\n      \"Card slot\"\n      \"Internal\"\n    \"Main Camera\"\n      \"Single\"\n      \"Features\"\n      \"Video\"\n    \"Selfie camera\"\n      \"Single\"\n      \"Video\"\n    \"Sound\"\n      \"Loudspeaker\"\n      \"3.5mm jack\"\n    \"Comms\"\n      \"WLAN\"\n      \"Bluetooth\"\n      \"Positioning\"\n      \"NFC\"\n      \"Radio\"\n      \"USB\"\n    \"Features\"\n      \"Sensors\"\n    \"Battery\"\n      \"Type\"\n      \"Charging\"\n    \"Misc\"\n      \"Colors\"\n      \"Price\"\n\n    JSON structure check:\n    \"Mobile Name\": \"Lava Smart 4\"\n    \"Release Date\": \"2026-08-10\"\n    \"Network\": { ... }\n    ...\n    \"Misc\": { ... }\n\n    Yes, the structure is exactly the same.\n\n    One last look at \"Available. Released 2026, August 10\".\n    \"అందుబాటులో ఉంది. 2026, August 10న విడుదల చేయబడింది\"\n    \"Available\" -> \"అందుబాటులో ఉంది\"\n    \"Released\" -> \"విడుదల చేయబడింది\"\n\n    One last look at \"About 80 EUR\".\n    \"సుమారు 80 EUR\"\n\n    One last look at \"Wired\".\n    \"వైర్డ్\"\n\n    One last look at \"Dedicated slot\".\n    \"డెడికేటెడ్ స్లాట్\"\n\n    Wait, \"3.5mm jack\" -> \"3.5mm జాక్\".\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n\n    Check: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    - \"103.3 cm 2\" -> \"103.3 cm 2\"\n    - \"80 EUR\" -> \"80 EUR\"\n    - \"10W\" -> \"10W\"\n    - \"5000 mAh\" -> \"5000 mAh\"\n    - \"32GB 3GB RAM\" -> \"32GB 3GB RAM\"\n    - \"Unisoc SC9863A (28 nm)\" -> \"Unisoc SC9863A (28 nm)\"\n    - \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\" -> \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\"\n    - \"IMG8322\" -> \"IMG8322\"\n    - \"Wi-Fi 802.11 b/g/n\" -> \"Wi-Fi 802.11 b/g/n\"\n    - \"4.2, A2DP\" -> \"4.2, A2DP\"\n    - \"GPS\" -> \"GPS\"\n    - \"USB Type-C, OTG\" -> \"USB Type-C, OTG\"\n\n    Everything seems correct.\n\n    Final check on Telugu grammar:\n    \"మొబైల్ పేరు\" (Mobile Name)\n    \"విడుదల తేదీ\" (Release Date)\n    \"నెట్‌వర్క్\" (Network)\n    \"టెక్నాలజీ\" (Technology)\n    \"2G బ్యాండ్‌లు\" (2G bands)\n    \"3G బ్యాండ్‌లు\" (3G bands)\n    \"4G బ్యాండ్‌లు\" (4G bands)\n    \"వేగం\" (Speed)\n    \"లాంచ్\" (Launch)\n    \"ప్రకటించబడింది\" (Announced)\n    \"స్థితి\" (Status)\n    \"బాడీ\" (Body)\n    \"కొలతలు\" (Dimensions)\n    \"బరువు\" (Weight)\n    \"SIM\" (SIM)\n    \"డిస్ప్లే\" (Display)\n    \"రకం\" (Type)\n    \"పరిమాణం\" (Size)\n    \"రిజల్యూషన్\" (Resolution)\n    \"ప్లాట్‌ఫాం\" (Platform)\n    \"OS\" (OS)\n    \"చిప్‌సెట్\" (Chipset)\n    \"CPU\" (CPU)\n    \"GPU\" (GPU)\n    \"మెమరీ\" (Memory)\n    \"కార్డ్ స్లాట్\" (Card slot)\n    \"ఇంటర్నల్\" (Internal)\n    \"ప్రధాన కెమెరా\" (Main Camera)\n    \"సింగిల్\" (Single)\n    \"ఫీచర్లు\" (Features)\n    \"వీడియో\" (Video)\n    \"సెల్ఫీ కెమెరా\" (Selfie camera)\n    \"సౌండ్\" (Sound)\n    \"లౌడ్‌స్పీకర్\" (Loudspeaker)\n    \"3.5mm జాక్\" (3.5mm jack)\n    \"కమ్యూనికేషన్స్\" (Comms)\n    \"WLAN\" (WLAN)\n    \"Bluetooth\" (Bluetooth)\n    \"పొజిషనింగ్\" (Positioning)\n    \"NFC\" (NFC)\n    \"రేడియో\" (Radio)\n    \"USB\" (USB)\n    \"సెన్సార్లు\" (Sensors)\n    \"బ్యాటరీ\" (Battery)\n    \"ఛార్జింగ్\" (Charging)\n    \"ఇతరాలు\" (Misc)\n    \"రంగులు\" (Colors)\n    \"ధర\" (Price)\n\n    Translation of values:\n    \"అందుబాటులో ఉంది. 2026, August 10న విడుదల చేయబడింది\"\n    \"6.56 ఇంచులు, 103.3 cm 2 (~81.9% స్క్రీన్-టు-బాడీ రేషియో)\"\n    \"540 x 1210 పిక్సెల్స్, 20:9 రేషియో (~202 ppi డెన్సిటీ)\"\n    \"microSDXC (డెడికేటెడ్ స్లాట్)\"\n    \"LED ఫ్లాష్, పనోరమా\"\n    \"ఫింగర్ ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సిలెరోమీటర్, ప్రాక్సిమిటీ, కంపాస్\"\n    \"సుమారు 80 EUR\"\n\n    One thing: \"screen-to-body ratio\"\n    \"స్క్రీన్-టు-బాడీ రేషియో\" is accurate.\n\n    One thing: \"density\"\n    \"డెన్సిటీ\" is accurate.\n\n    The JSON should be returned without any markdown.\n\n    Wait, \"Comms\" -> \"కమ్యూనికేషన్స్\".\n    \"Misc\" -> \"ఇతరాలు\".\n    \"Launch\" -> \"లాంచ్\".\n\n    Everything seems ready.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 6906,
+    "prompt_tokens": 900,
+    "total_tokens": 7806,
+    "prompt_tokens_details": {
+     "cached_tokens": 17
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 316.66
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

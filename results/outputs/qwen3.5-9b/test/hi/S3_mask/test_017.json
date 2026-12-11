@@ -1,0 +1,175 @@
+{
+ "id": "test_017",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Pova 8 Pro",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 13",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)",
+   "Weight": "189 g (6.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (peak)",
+   "Size": "6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio)",
+   "Resolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7400 Ultimate (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "Unspecified",
+   "Internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS 8 MP (ultrawide)",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "13 MP (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired, 50% in 27 min, 100% in 60 min 10W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Tundra Green, Tonino Lamborghini Black",
+   "Models": "LK7"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Tecno Pova 8 Pro",
+  "रिलीज़ तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, अगस्त 13",
+   "स्थिति": "उपलब्ध। रिलीज़ 2026, अगस्त 18"
+  },
+  "शरीर": {
+   "आकार": "162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)",
+   "वजन": "189 g (6.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 1B रंग, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (पिक)",
+   "आकार": "6.78 inches, 112.1 cm 2 (~89.2% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1208 x 2644 पिक्सेल, 19.5:9 अनुपात (~429 ppi घनत्व)",
+   "रक्षा": "Corning Gorilla ग्लास 7i"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, HIOS 16",
+   "चिपसेट": "Mediatek Dimensity 7400 अल्टीमेट (4 nm)",
+   "CPU": "ऑक्टा-कोर (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "अनिर्दिष्ट",
+   "आंतरिक": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ड्यूल": "50 MP, f/1.8, (वाइड), 1/1.56\", 1.0µm, ड्यूल पिक्सेल PDAF, OIS 8 MP (अल्ट्रावाइड)",
+   "विशेषताएं": "LED फ्लैश",
+   "वीडियो": "हाँ"
+  },
+  "स्वैफ़ी कैमरा": {
+   "सिंगल": "13 MP (वाइड)",
+   "वीडियो": "हाँ"
+  },
+  "साउंड": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ (Dolby Atmos)",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, ड्यूल-बैंड",
+   "Bluetooth": "5.4, A2DP, LE",
+   "स्थिति निर्धारण": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "अनिर्दिष्ट",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, ज़ाय्रो, प्रॉक्सिमिटी, कंपास"
+  },
+  "बैटरी": {
+   "प्रकार": "6500 mAh",
+   "चार्जिंग": "45W वायरड, 50% in 27 min, 100% in 60 min 10W रिवर्स वायरड बायपास चार्जिंग"
+  },
+  "अन्य": {
+   "रंग": "आर्क व्हाइट, ग्राफ़ाइट ब्लैक, टंड्रा ग्रीन, टोनिनो लाम्बोर्गिनी ब्लैक",
+   "मॉडल": "LK7"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n },\n \"लांच\": {\n  \"घोषित\": \"[[T12]], अगस्त [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ [[T14]], अगस्त [[T15]]\"\n },\n \"शरीर\": {\n  \"आकार\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T20]] रंग, [[T21]] (पिक)\",\n  \"आकार\": \"[[T22]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\",\n  \"रक्षा\": \"[[T26]] ग्लास [[T27]]\"\n },\n \"प्लेटफॉर्म\": {\n  \"[[T28]]\": \"[[T29]]\",\n  \"चिपसेट\": \"Mediatek [[T30]] अल्टीमेट ([[T31]]\",\n  \"[[T32]]\": \"ऑक्टा-कोर ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"अनिर्दिष्ट\",\n  \"आंतरिक\": \"[[T36]]\"\n },\n \"मुख्य कैमरा\": {\n  \"ड्यूल\": \"[[T37]], (वाइड), [[T38]], ड्यूल पिक्सेल [[T39]] (अल्ट्रावाइड)\",\n  \"विशेषताएं\": \"[[T40]] फ्लैश\",\n  \"वीडियो\": \"हाँ\"\n },\n \"स्वैफ़ी कैमरा\": {\n  \"सिंगल\": \"[[T41]] (वाइड)\",\n  \"वीडियो\": \"हाँ\"\n },\n \"साउंड\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ ([[T42]]\",\n  \"[[T43]] जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"[[T44]]\": \"[[T45]], ड्यूल-बैंड\",\n  \"[[T46]]\": \"[[T47]]\",\n  \"स्थिति निर्धारण\": \"[[T48]]\",\n  \"[[T49]]\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"अनिर्दिष्ट\",\n  \"[[T50]]\": \"[[T51]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, ऑप्टिकल), एक्सेलेरोमीटर, ज़ाय्रो, प्रॉक्सिमिटी, कंपास\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"[[T52]]\",\n  \"चार्जिंग\": \"[[T53]] वायरड, [[T54]] रिवर्स वायरड बायपास चार्जिंग\"\n },\n \"अन्य\": {\n  \"रंग\": \"आर्क व्हाइट, ग्राफ़ाइट ब्लैक, टंड्रा ग्रीन, टोनिनो लाम्बोर्गिनी ब्लैक\",\n  \"मॉडल\": \"[[T55]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1014,
+    "prompt_tokens": 961,
+    "total_tokens": 1975,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 34.15
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 56,
+  "restored": 56,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

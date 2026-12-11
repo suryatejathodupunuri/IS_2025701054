@@ -1,0 +1,167 @@
+{
+ "id": "test_036",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Win Tablet",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "GPRS": "N/A",
+   "EDGE": "N/A"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+   "Dimensions": "189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)",
+   "Weight": "315 g (11.11 oz)",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "OLED, 1B colors, 240Hz, HDR Vivid, 6000 nits (peak)",
+   "Size": "8.4 inches, 204.6 cm 2 (~89.0% screen-to-body ratio)",
+   "Resolution": "2304 x 1440 pixels, 16:10 ratio (~323 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP, f/2.0, (wide), AF",
+   "Features": "LED flash",
+   "Video": "4K@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, proximity (accessories only), gyro"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10000 mAh",
+   "Charging": "66W wired 27W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Models": "HES-W00",
+   "Price": "About 560 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor Win Tablet",
+  "విడుదల తేదీ": "2026-11-01",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "సెల్యులార్ కనెక్టివిటీ లేదు",
+   "2G బ్యాండ్స్": "N/A",
+   "3G బ్యాండ్స్": "N/A",
+   "4G బ్యాండ్స్": "N/A",
+   "GPRS": "N/A",
+   "EDGE": "N/A"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, October 21",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, November 01న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "డైమెన్షన్స్": "189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)",
+   "బరువు": "315 g (11.11 oz)",
+   "SIM": "లేదు"
+  },
+  "డిస్ప్లే": {
+   "రకం": "OLED, 1B colors, 240Hz, HDR Vivid, 6000 nits (peak)",
+   "పరిమాణం": "8.4 inches, 204.6 cm 2 (~89.0% screen-to-body ratio)",
+   "రిజల్యూషన్": "2304 x 1440 pixels, 16:10 ratio (~323 ppi density)"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 17, MagicOS 11",
+   "చిప్‌సెట్": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "256GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "మెయిన్ కెమెరా": {
+   "సింగిల్": "13 MP, f/2.0, (wide), AF",
+   "ఫీచర్స్": "LED ఫ్లాష్",
+   "వీడియో": "4K@30fps, 1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast",
+   "పొజిషనింగ్": "లేదు",
+   "NFC": "లేదు",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2"
+  },
+  "ఫీచర్స్": {
+   "సెన్సార్లు": "Accelerometer, proximity (accessories only), gyro"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Po 10000 mAh",
+   "ఛార్జింగ్": "66W వైర్డ్ 27W రివర్స్ వైర్డ్"
+  },
+  "ఇతరాలు": {
+   "రంకులు": "Black, Silver",
+   "మోడల్స్": "HES-W00",
+   "ధర": "సుమారుగా 560 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Honor Win Tablet\",\n \"విడుదల తేదీ\": \"2026-11-01\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"సెల్యులార్ కనెక్టివిటీ లేదు\",\n  \"2G బ్యాండ్స్\": \"N/A\",\n  \"3G బ్యాండ్స్\": \"N/A\",\n  \"4G బ్యాండ్స్\": \"N/A\",\n  \"GPRS\": \"N/A\",\n  \"EDGE\": \"N/A\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"2026, October 21\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, November 01న విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"డైమెన్షన్స్\": \"189.3 x 121.5 x 6.1 mm (7.45 x 4.78 x 0.24 in)\",\n  \"బరువు\": \"315 g (11.11 oz)\",\n  \"SIM\": \"లేదు\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"OLED, 1B colors, 240Hz, HDR Vivid, 6000 nits (peak)\",\n  \"పరిమాణం\": \"8.4 inches, 204.6 cm 2 (~89.0% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"2304 x 1440 pixels, 16:10 ratio (~323 ppi density)\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"OS\": \"Android 17, MagicOS 11\",\n  \"చిప్‌సెట్\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"256GB 12GB RAM, 512GB 16GB RAM\"\n },\n \"మెయిన్ కెమెరా\": {\n  \"సింగిల్\": \"13 MP, f/2.0, (wide), AF\",\n  \"ఫీచర్స్\": \"LED ఫ్లాష్\",\n  \"వీడియో\": \"4K@30fps, 1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.0, A2DP, LE, AptX HD, AptX Adaptive, aptX Lossless, LHDC 5.0, Auracast\",\n  \"పొజిషనింగ్\": \"లేదు\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 3.2 Gen2, OTG, DisplayPort 1.2\"\n },\n \"ఫీచర్స్\": {\n  \"సెన్సార్లు\": \"Accelerometer, proximity (accessories only), gyro\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Po 10000 mAh\",\n  \"ఛార్జింగ్\": \"66W వైర్డ్ 27W రివర్స్ వైర్డ్\"\n },\n \"ఇతరాలు\": {\n  \"రంకులు\": \"Black, Silver\",\n  \"మోడల్స్\": \"HES-W00\",\n  \"ధర\": \"సుమారుగా 560 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1004,
+    "prompt_tokens": 1037,
+    "total_tokens": 2041,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 47.07
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

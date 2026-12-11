@@ -1,0 +1,383 @@
+{
+ "id": "test_017",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Pova 8 Pro",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 13",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)",
+   "Weight": "189 g (6.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (peak)",
+   "Size": "6.78 inches, 112.1 cm 2 (~89.2% screen-to-body ratio)",
+   "Resolution": "1208 x 2644 pixels, 19.5:9 ratio (~429 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7400 Ultimate (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "Unspecified",
+   "Internal": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), 1/1.56\", 1.0µm, dual pixel PDAF, OIS 8 MP (ultrawide)",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "13 MP (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired, 50% in 27 min, 100% in 60 min 10W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Tundra Green, Tonino Lamborghini Black",
+   "Models": "LK7"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Tecno Pova 8 Pro",
+  "रिलीज़ तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, अगस्त 13",
+   "स्थिति": "उपलब्ध। 2026, अगस्त 18 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "162.5 x 77.3 x 7.4 mm (6.40 x 3.04 x 0.29 in)",
+   "वजन": "189 g (6.67 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B रंग, 144Hz, HDR, 2592Hz PWM, 1600 nits (HBM), 4500 nits (शिखर)",
+   "Size": "6.78 inches, 112.1 cm 2 (~89.2% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1208 x 2644 पिक्सेल, 19.5:9 अनुपात (~429 ppi घनत्व)",
+   "Protection": "Corning Gorilla कांच 7i"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, HIOS 16",
+   "चिपसेट": "Mediatek Dimensity 7400 अल्टीमेट (4 nm)",
+   "CPU": "ऑक्टा-कोर (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "अनिर्दिष्ट",
+   "आंतरिक": "256GB 8GB RAM, 256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "द्वैत": "50 MP, f/1.8, (वाइड), 1/1.56\", 1.0µm, ड्यूल पिक्सेल PDAF, OIS 8 MP (अल्ट्रावाइड)",
+   "विशेषताएं": "LED फ्लैश",
+   "वीडियो": "हाँ"
+  },
+  "Selfie camera": {
+   "Single": "13 MP (wide)",
+   "Video": "Haan"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ (Dolby Atmos) के साथ)",
+   "3.5mm जैक": "नहीं"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, दो-बैंड",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "हाँ",
+   "Infrared port": "हाँ",
+   "Radio": "अनिर्दिष्ट",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, ज्योस्कोप, निकटता, दिशा-दर्शी"
+  },
+  "बैटरी": {
+   "प्रकार": "6500 mAh",
+   "चार्जिंग": "45W वायर्ड, 50% in 27 min, 100% in 60 min 10W रिवर्स वायर्ड बायपास चार्जिंग"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Tundra Green, Tonino Lamborghini Black",
+   "Models": "LK7"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 229,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.25
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 298,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 294
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.83
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"[[T12]], अगस्त [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। [[T14]], अगस्त [[T15]] को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 254,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.65
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]]\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 56,
+    "prompt_tokens": 254,
+    "total_tokens": 310,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.87
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T20]] रंग, [[T21]] (शिखर)\",\n  \"Size\": \"[[T22]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"[[T23]] पिक्सेल, [[T24]] अनुपात ([[T25]] घनत्व)\",\n  \"Protection\": \"[[T26]] कांच [[T27]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 295,
+    "total_tokens": 407,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.39
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"[[T28]]\": \"[[T29]]\",\n  \"चिपसेट\": \"Mediatek [[T30]] अल्टीमेट ([[T31]]\",\n  \"[[T32]]\": \"ऑक्टा-कोर ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 100,
+    "prompt_tokens": 287,
+    "total_tokens": 387,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.52
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"अनिर्दिष्ट\",\n  \"आंतरिक\": \"[[T36]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 236,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.64
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"द्वैत\": \"[[T37]], (वाइड), [[T38]], ड्यूल पिक्सेल [[T39]] (अल्ट्रावाइड)\",\n  \"विशेषताएं\": \"[[T40]] फ्लैश\",\n  \"वीडियो\": \"हाँ\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 268,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.56
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T41]] (wide)\",\n  \"Video\": \"Haan\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 238,
+    "total_tokens": 274,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.04
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ ([[T42]] के साथ)\",\n  \"[[T43]] जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 61,
+    "prompt_tokens": 248,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.03
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T44]]\": \"[[T45]], दो-बैंड\",\n  \"[[T46]]\": \"[[T47]]\",\n  \"Positioning\": \"[[T48]]\",\n  \"[[T49]]\": \"हाँ\",\n  \"Infrared port\": \"हाँ\",\n  \"Radio\": \"अनिर्दिष्ट\",\n  \"[[T50]]\": \"[[T51]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 309,
+    "total_tokens": 421,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.78
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, ज्योस्कोप, निकटता, दिशा-दर्शी\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 237,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.76
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"[[T52]]\",\n  \"चार्जिंग\": \"[[T53]] वायर्ड, [[T54]] रिवर्स वायर्ड बायपास चार्जिंग\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 251,
+    "total_tokens": 316,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.84
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Arc White, Graphite Black, Tundra Green, Tonino Lamborghini Black\",\n  \"Models\": \"[[T55]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 248,
+    "total_tokens": 293,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.94
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 56,
+  "restored": 56,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,177 @@
+{
+ "id": "test_037",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Win2",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+   "Dimensions": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "Weight": "237 g (8.36 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+   "Size": "6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio)",
+   "Resolution": "1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K, 1080p, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10100 mAh",
+   "Charging": "100W wired 80W wireless 27W reverse wired Reverse wireless"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue/Red",
+   "Models": "BRM-AN00",
+   "Price": "About 730 EUR"
+  }
+ },
+ "pred": {
+  "Mobile Name": "Honor Win2",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "उपलब्ध। 2026, November 01 को जारी किया गया"
+  },
+  "Body": {
+   "Dimensions": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "Weight": "237 g (8.36 oz)",
+   "Build": "ग्लास फ्रंट, एल्यूमीनियम फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B रंग, 185Hz, 5920Hz PWM, Dolby विजन, HDR विविड, 2000 nits (HBM), 10000 nits (स्थानीय HDR शिखर)",
+   "Size": "6.89 inches, 116.9 cm 2 (~92.0% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1440 x 3104 पिक्सेल, 19.5:9 अनुपात (~497 ppi घनत्व)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 एलिटे एक्सट्रीम जन 6 (2 nm)",
+   "CPU": "ऑक्टा-कोर (2x5.01 GHz प्रोम + 3x4.03 GHz परफॉरमेंस + 3x3.74 GHz परफॉरमेंस)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "नहीं",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.9, (वाइड), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (अल्ट्रावाइड), AF",
+   "Features": "LED फ्लैश, HDR, पैनोरामा",
+   "Video": "4K@30/60fps, 1080p@30/60/120/240fps; जyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (वाइड)",
+   "Video": "4K, 1080p, जyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल-बैंड, Wi-Fi डायरेक्ट",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX एडाप्टिव, aptX लॉसलेस, LHDC 5, ऑरैकास्ट, ASHA",
+   "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "हाँ",
+   "Infrared port": "हाँ",
+   "Radio": "नहीं",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, जyro, कंपास, प्रॉक्सिमिटी (अल्ट्रासाउंड)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10100 mAh",
+   "Charging": "100W वायर्ड 80W वायरलेस 27W रिवर्स वायर्ड रिवर्स वायरलेस"
+  },
+  "Misc": {
+   "Colors": "काला, सफेद, नीला/लाल",
+   "Models": "BRM-AN00",
+   "Price": "लगभग 730 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"Mobile Name\": \"[[T0]]\",\n \"Release Date\": \"[[T1]]\",\n \"Network\": {\n  \"Technology\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"Speed\": \"[[T11]]\"\n },\n \"Launch\": {\n  \"Announced\": \"[[T12]], October [[T13]]\",\n  \"Status\": \"उपलब्ध। [[T14]], November [[T15]] को जारी किया गया\"\n },\n \"Body\": {\n  \"Dimensions\": \"[[T16]]\",\n  \"Weight\": \"[[T17]]\",\n  \"Build\": \"ग्लास फ्रंट, एल्यूमीनियम फ्रेम\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"Display\": {\n  \"Type\": \"[[T20]] रंग, [[T21]] विजन, [[T22]] विविड, [[T23]] (स्थानीय [[T24]] शिखर)\",\n  \"Size\": \"[[T25]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"[[T26]] पिक्सेल, [[T27]] अनुपात ([[T28]] घनत्व)\"\n },\n \"Platform\": {\n  \"[[T29]]\": \"[[T30]]\",\n  \"Chipset\": \"[[T31]] एलिटे एक्सट्रीम जन [[T32]]\",\n  \"[[T33]]\": \"ऑक्टा-कोर ([[T34]] प्रोम + [[T35]] परफॉरमेंस + [[T36]] परफॉरमेंस)\",\n  \"[[T37]]\": \"[[T38]]\"\n },\n \"Memory\": {\n  \"Card slot\": \"नहीं\",\n  \"Internal\": \"[[T39]]\"\n },\n \"Main Camera\": {\n  \"Dual\": \"[[T40]], (वाइड), [[T41]] (अल्ट्रावाइड), [[T42]]\",\n  \"Features\": \"[[T43]] फ्लैश, [[T44]], पैनोरामा\",\n  \"Video\": \"[[T45]]; जyro-EIS, [[T46]]\"\n },\n \"Selfie camera\": {\n  \"Single\": \"[[T47]] (वाइड)\",\n  \"Video\": \"[[T48]], जyro-EIS\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T49]] जैक\": \"नहीं\"\n },\n \"Comms\": {\n  \"[[T50]]\": \"[[T51]], ड्यूल-बैंड, [[T52]] डायरेक्ट\",\n  \"[[T53]]\": \"[[T54]] एडाप्टिव, [[T55]] लॉसलेस, [[T56]], ऑरैकास्ट, [[T57]]\",\n  \"Positioning\": \"[[T58]]\",\n  \"[[T59]]\": \"हाँ\",\n  \"Infrared port\": \"हाँ\",\n  \"Radio\": \"नहीं\",\n  \"[[T60]]\": \"[[T61]]\"\n },\n \"Features\": {\n  \"Sensors\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, जyro, कंपास, प्रॉक्सिमिटी (अल्ट्रासाउंड)\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Po [[T62]]\",\n  \"Charging\": \"[[T63]] वायर्ड [[T64]] वायरलेस [[T65]] रिवर्स वायर्ड रिवर्स वायरलेस\"\n },\n \"Misc\": {\n  \"Colors\": \"काला, सफेद, नीला/लाल\",\n  \"Models\": \"[[T66]]\",\n  \"Price\": \"लगभग [[T67]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1023,
+    "prompt_tokens": 1056,
+    "total_tokens": 2079,
+    "prompt_tokens_details": {
+     "cached_tokens": 230
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 29.33
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 68,
+  "restored": 68,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

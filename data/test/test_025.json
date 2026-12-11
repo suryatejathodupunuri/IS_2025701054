@@ -1,0 +1,216 @@
+{
+  "Mobile Name": "Motorola Watch Ultra",
+  "Release Date": "2026-09-10",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, September 03",
+    "Status": "Available. Released 2026, September 10"
+  },
+  "Body": {
+    "Dimensions": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+    "Weight": "51 g (1.80 oz)",
+    "Build": "Glass front, stainless steel case",
+    "SIM": "eSIM"
+  },
+  "Display": {
+    "Type": "LTPO pOLED, 2700 nits (peak)",
+    "Size": "1.5 inches",
+    "Resolution": "466 x 466 pixels (~439 ppi density)",
+    "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+    "OS": "Android Wear OS 6",
+    "Chipset": "Qualcomm Snapdragon W5+ Gen 1 (4 nm)",
+    "CPU": "Quad-core (4x1.7 GHz Cortex-A53)",
+    "GPU": "Adreno 702"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "32GB 2GB RAM"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n",
+    "Bluetooth": "5.3, A2DP, LE",
+    "Positioning": "GPS (L1+L5)",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, heart rate, compass, barometer, SpO2"
+  },
+  "Battery": {
+    "Type": "550 mAh"
+  },
+  "Misc": {
+    "Colors": "Black, Silver",
+    "Price": "About 430 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 03 Status Available. Released 2026, September 10 Body Dimensions 46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in) Weight 51 g (1.80 oz) Build Glass front, stainless steel case SIM eSIM IP68/5ATM dust tight and water resistant Display Type LTPO pOLED, 2700 nits (peak) Si",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE Speed HSPA, LTE",
+        "below": "Body Dimensions 46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in) Weight 51 g (1.80 oz) Build Glass front, stainless steel case SIM eSIM IP68/5ATM dust tight and water resistant Display Type LTPO pOLED, 2700 nits (peak) Size 1.5 inches Resolution 466 x 466 pixels (~439 ppi density) Protection Corning Go",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, September 03 Status Available. Released 2026, September 10",
+        "below": "Display Type LTPO pOLED, 2700 nits (peak) Size 1.5 inches Resolution 466 x 466 pixels (~439 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android Wear OS 6 Chipset Qualcomm Snapdragon W5+ Gen 1 (4 nm) CPU Quad-core (4x1.7 GHz Cortex-A53) GPU Adreno 702 Memory Card slot No Internal 32GB",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, September 03 Status Available. Released 2026, September 10 Body Dimensions 46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in) Wei",
+        "below": "Platform OS Android Wear OS 6 Chipset Qualcomm Snapdragon W5+ Gen 1 (4 nm) CPU Quad-core (4x1.7 GHz Cortex-A53) GPU Adreno 702 Memory Card slot No Internal 32GB 2GB RAM Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Y",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in) Weight 51 g (1.80 oz) Build Glass front, stainless steel case SIM eSIM IP68/5ATM dust tight and water resistant Display Type LTPO pOLED, 2700 nits (peak) Size 1.5 inches Resolution 466 x 466 pixels (~439 ppi density) Protection Corning Go",
+        "below": "Memory Card slot No Internal 32GB 2GB RAM Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, compass, barometer, SpO2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in) Weight 51 g (1.80 oz) Build Glass front, stainless steel case SIM eSIM IP68/5ATM dust tight and water resistant Display Type LTPO pOLED, 2700 nits (peak) Size 1.5 inches Resolution 466 x 466 pixels (~439 ppi density) Protection Corning Go",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, compass, barometer, SpO2 Battery Type 550 mAh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO pOLED, 2700 nits (peak) Size 1.5 inches Resolution 466 x 466 pixels (~439 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android Wear OS 6 Chipset Qualcomm Snapdragon W5+ Gen 1 (4 nm) CPU Quad-core (4x1.7 GHz Cortex-A53) GPU Adreno 702 Memory Card slot No Internal 32GB",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, compass, barometer, SpO2 Battery Type 550 mAh Misc Colors Black, Silver Price About 430 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO pOLED, 2700 nits (peak) Size 1.5 inches Resolution 466 x 466 pixels (~439 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android Wear OS 6 Chipset Qualcomm Snapdragon W5+ Gen 1 (4 nm) CPU Quad-core (4x1.7 GHz Cortex-A53) GPU Adreno 702 Memory Card slot No Internal 32GB",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, compass, barometer, SpO2 Battery Type 550 mAh Misc Colors Black, Silver Price About 430 EUR Disclaimer. We can not guarantee that the information ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO pOLED, 2700 nits (peak) Size 1.5 inches Resolution 466 x 466 pixels (~439 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android Wear OS 6 Chipset Qualcomm Snapdragon W5+ Gen 1 (4 nm) CPU Quad-core (4x1.7 GHz Cortex-A53) GPU Adreno 702 Memory Card slot No Internal 32GB",
+        "below": "Features Sensors Accelerometer, gyro, heart rate, compass, barometer, SpO2 Battery Type 550 mAh Misc Colors Black, Silver Price About 430 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android Wear OS 6 Chipset Qualcomm Snapdragon W5+ Gen 1 (4 nm) CPU Quad-core (4x1.7 GHz Cortex-A53) GPU Adreno 702 Memory Card slot No Internal 32GB 2GB RAM Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Y",
+        "below": "Battery Type 550 mAh Misc Colors Black, Silver Price About 430 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Motorola Watch Ultra - user opinions and reviews v vitalinx7 Pic 13 Sep 2026 Finally motorola uses wearO",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 32GB 2GB RAM Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, compass, barometer, SpO2",
+        "below": "Misc Colors Black, Silver Price About 430 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Motorola Watch Ultra - user opinions and reviews v vitalinx7 Pic 13 Sep 2026 Finally motorola uses wearOS again Reply ? Anony",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n Bluetooth 5.3, A2DP, LE Positioning GPS (L1+L5) NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, compass, barometer, SpO2 Battery Type 550 mAh",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Motorola Watch Ultra - user opinions and reviews v vitalinx7 Pic 13 Sep 2026 Finally motorola uses wearOS again Reply ? Anonymous gDT 06 Sep 2026 They forgot to add the re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "35f81d5ff0a3",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/motorola_watch_ultra-14921.php",
+      "retrieved_at": "2026-12-10T16:15:39+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 10"
+    },
+    "release_year": 2026,
+    "family_group": "motorola watch",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "Lava Virat V1 Pro",
+  "Release Date": "2026-08-24",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 24",
+    "Status": "Available. Released 2026, August 24"
+  },
+  "Body": {
+    "Dimensions": "168.3 x 77.6 x 8.7 mm (6.63 x 3.06 x 0.34 in)",
+    "Weight": "207 g (7.30 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz",
+    "Size": "6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio)",
+    "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16",
+    "Chipset": "Unisoc T8200 (6 nm)",
+    "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "128GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, AF",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "GPS, GLONASS",
+    "NFC": "No",
+    "Infrared port": "Yes",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Li-Ion 6000 mAh",
+    "Charging": "18W wired"
+  },
+  "Misc": {
+    "Colors": "Sikkim Midnight, Spiti Frost, Lilac (Bold N4 Pro only)",
+    "Price": "About 140 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Virat V1 5G, Lava Bold N4 Pro 5G, Lava Shark 2 Pro 5G",
+        "below": "Launch Announced 2026, August 24 Status Available. Released 2026, August 24 Body Dimensions 168.3 x 77.6 x 8.7 mm (6.63 x 3.06 x 0.34 in) Weight 207 g (7.30 oz) SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 (~84.",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Virat V1 5G, Lava Bold N4 Pro 5G, Lava Shark 2 Pro 5G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 168.3 x 77.6 x 8.7 mm (6.63 x 3.06 x 0.34 in) Weight 207 g (7.30 oz) SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Virat V1 5G, Lava Bold N4 Pro 5G, Lava Shark 2 Pro 5G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 24 Status Available. Released 2026, Au",
+        "below": "Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDX",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 24 Status Available. Released 2026, August 24 Body Dimensions 168.3 x 77.6 x 8.7 mm (6.63 x 3.06 x 0.34 in) Wei",
+        "below": "Platform OS Android 16 Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 6GB RAM Main Camera Single 50 MP, AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Sing",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 168.3 x 77.6 x 8.7 mm (6.63 x 3.06 x 0.34 in) Weight 207 g (7.30 oz) SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi ",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 6GB RAM Main Camera Single 50 MP, AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 168.3 x 77.6 x 8.7 mm (6.63 x 3.06 x 0.34 in) Weight 207 g (7.30 oz) SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi ",
+        "below": "Main Camera Single 50 MP, AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDX",
+        "below": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, comp",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 16 Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDX",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Ion 6000 mAh Cha",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 6GB RAM Main Camera Single 50 MP, AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Sing",
+        "below": "Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Ion 6000 mAh Charging 18W wired Misc Colors Sikkim Mi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 6GB RAM Main Camera Single 50 MP, AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Sing",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Ion 6000 mAh Charging 18W wired Misc Colors Sikkim Midnight, Spiti Frost, Lilac (Bold N4 Pro only) Price About 140 EUR Disclaimer. We can not guarantee that the information on this page is 100% corre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 128GB 6GB RAM Main Camera Single 50 MP, AF Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS,",
+        "below": "Battery Type Li-Ion 6000 mAh Charging 18W wired Misc Colors Sikkim Midnight, Spiti Frost, Lilac (Bold N4 Pro only) Price About 140 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Virat V1 Pro - user opinions and reviews",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, comp",
+        "below": "Misc Colors Sikkim Midnight, Spiti Frost, Lilac (Bold N4 Pro only) Price About 140 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Virat V1 Pro - user opinions and reviews ? Anonymous rK@ 19 Oct 2026 GM 26 One Reply ? A",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type Li-Ion 6000 mAh Cha",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Virat V1 Pro - user opinions and reviews ? Anonymous rK@ 19 Oct 2026 GM 26 One Reply ? Anonymous HsL 20 Sep 2026 Next in lineup, Lava Virat Curve. Reply S SonuRathore Dke 30 A",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "7d1567e103f2",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/lava_virat_v1_pro_5g-14901.php",
+      "retrieved_at": "2026-12-10T16:16:39+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 24"
+    },
+    "release_year": 2026,
+    "family_group": "lava virat v1",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

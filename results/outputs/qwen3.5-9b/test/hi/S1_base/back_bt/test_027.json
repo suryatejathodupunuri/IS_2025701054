@@ -1,0 +1,89 @@
+{
+ "id": "test_027",
+ "back": {
+  "Mobile Name": "OnePlus N6 Lite",
+  "Release Date": "2026-09-22",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 850 / 900 / 2100",
+   "4G Band": "1, 3, 5, 7, 8, 28, 38, 40, 41",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 22",
+   "Status": "Available. Released on September 22, 2026"
+  },
+  "Body": {
+   "Dimensions": "166.5 x 78.2 x 9 mm (6.56 x 3.08 x 0.35 in)",
+   "Weight": "215 g (7.58 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 900 nits (HBM)",
+   "Size": "6.75 inches, 111.4 cm 2 (~85.5% screen-to-body ratio)",
+   "Resolution": "720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "Operating System": "Android 16, OxygenOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP, f/2.2, (wide), AF",
+   "Features": "LED flash, Panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie Camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Features": "Panorama",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "Yes"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, Dual-band",
+   "Bluetooth": "5.2, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "7000 mAh",
+   "Charging": "15W wired 5W reverse wired"
+  },
+  "Others": {
+   "Colors": "Midnight Hype, Neo Green",
+   "SAR": "1.04 W/kg (head) 0.56 W/kg (body)",
+   "Price": "Approx 160 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"OnePlus N6 Lite\",\n \"Release Date\": \"2026-09-22\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 850 / 900 / 2100\",\n  \"4G Band\": \"1, 3, 5, 7, 8, 28, 38, 40, 41\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, September 22\",\n  \"Status\": \"Available. Released on September 22, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"166.5 x 78.2 x 9 mm (6.56 x 3.08 x 0.35 in)\",\n  \"Weight\": \"215 g (7.58 oz)\",\n  \"Build\": \"Glass front, plastic frame, plastic back\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 120Hz, 900 nits (HBM)\",\n  \"Size\": \"6.75 inches, 111.4 cm 2 (~85.5% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1570 pixels, 19.5:9 ratio (~256 ppi density)\"\n },\n \"Platform\": {\n  \"Operating System\": \"Android 16, OxygenOS 16\",\n  \"Chipset\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"64GB 4GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"13 MP, f/2.2, (wide), AF\",\n  \"Features\": \"LED flash, Panorama\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"5 MP, f/2.2, (wide)\",\n  \"Features\": \"Panorama\",\n  \"Video\": \"720p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, Dual-band\",\n  \"Bluetooth\": \"5.2, A2DP, LE, aptX HD, LHDC 5\",\n  \"Positioning\": \"GPS, GALILEO, GLONASS, BDS, QZSS\",\n  \"NFC\": \"No\",\n  \"Radio\": \"Unspecified\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"7000 mAh\",\n  \"Charging\": \"15W wired 5W reverse wired\"\n },\n \"Others\": {\n  \"Colors\": \"Midnight Hype, Neo Green\",\n  \"SAR\": \"1.04 W/kg (head) 0.56 W/kg (body)\",\n  \"Price\": \"Approx 160 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 906,
+   "prompt_tokens": 1058,
+   "total_tokens": 1964,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8082",
+  "latency_s": 43.76
+ }
+}

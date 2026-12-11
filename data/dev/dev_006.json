@@ -1,0 +1,214 @@
+{
+  "Mobile Name": "Honor Watch 6",
+  "Release Date": "2026-06-18",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "Speed": "No",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, June 18",
+    "Status": "Available. Released 2026, June 18"
+  },
+  "Body": {
+    "Dimensions": "46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in)",
+    "Weight": "41 g or 50 g (1.45 oz)",
+    "Build": "Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "AMOLED, 3000 nits (peak)",
+    "Size": "1.46 inches",
+    "Resolution": "464 x 464 pixels (~317 ppi density)"
+  },
+  "Platform": {
+    "OS": "MagicOS"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "4GB"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "5.4, LE, EDR",
+    "Positioning": "GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, compass, barometer, heart rate, SpO2"
+  },
+  "Battery": {
+    "Type": "980 mAh"
+  },
+  "Misc": {
+    "Colors": "Shadow Black, Twilight Brown",
+    "Price": "About 250 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, June 18 Status Available. Released 2026, June 18 Body Dimensions 46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in) Weight 41 g or 50 g (1.45 oz) Build Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back SIM No P68/IP69 dust tight and water resistan",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No",
+        "below": "Body Dimensions 46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in) Weight 41 g or 50 g (1.45 oz) Build Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back SIM No P68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) 5 ATM wat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, June 18 Status Available. Released 2026, June 18",
+        "below": "Display Type AMOLED, 3000 nits (peak) Size 1.46 inches Resolution 464 x 464 pixels (~317 ppi density) Platform OS MagicOS Memory Card slot No Internal 4GB Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in) Weight 41 g or 50 g (1.45 oz) Build Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back SIM No P68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) 5 ATM wat",
+        "below": "Platform OS MagicOS Memory Card slot No Internal 4GB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in) Weight 41 g or 50 g (1.45 oz) Build Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back SIM No P68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) 5 ATM wat",
+        "below": "Memory Card slot No Internal 4GB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in) Weight 41 g or 50 g (1.45 oz) Build Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back SIM No P68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) 5 ATM wat",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2 Battery Type 980 mAh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in) Weight 41 g or 50 g (1.45 oz) Build Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back SIM No P68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) 5 ATM wat",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2 Battery Type 980 mAh Misc Colors Shadow Black, Twilight Brown Price About 2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 46.5 x 46.5 x 10.8 mm (1.83 x 1.83 x 0.43 in) Weight 41 g or 50 g (1.45 oz) Build Glass front, stainless steel frame (316L) or aluminum frame, reinforced plastic back SIM No P68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) 5 ATM wat",
+        "below": "Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2 Battery Type 980 mAh Misc Colors Shadow Black, Twilight Brown Price About 250 EUR Disclaimer. We can not guaran",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 3000 nits (peak) Size 1.46 inches Resolution 464 x 464 pixels (~317 ppi density) Platform OS MagicOS Memory Card slot No Internal 4GB Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2 Battery Type 980 mAh Misc Colors Shadow Black, Twilight Brown Price About 250 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS MagicOS Memory Card slot No Internal 4GB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No",
+        "below": "Battery Type 980 mAh Misc Colors Shadow Black, Twilight Brown Price About 250 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Honor Watch 6 - user opinions and reviews A Anto B0@ 23 Aug 2026 The watch is not syncing",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 4GB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2",
+        "below": "Misc Colors Shadow Black, Twilight Brown Price About 250 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Honor Watch 6 - user opinions and reviews A Anto B0@ 23 Aug 2026 The watch is not syncing with Strava... Reply",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, LE, EDR Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, compass, barometer, heart rate, SpO2 Battery Type 980 mAh",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Hands-on Pictures Compare Opinions Honor Watch 6 - user opinions and reviews A Anto B0@ 23 Aug 2026 The watch is not syncing with Strava... Reply m mokolino29 La8 27 Jul 2026 Intensity of vibration on my br",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "46be5ebc1975",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_watch_6-14737.php",
+      "retrieved_at": "2026-12-10T16:24:19+05:30",
+      "release_date_evidence": "Status Available. Released 2026, June 18"
+    },
+    "release_year": 2026,
+    "family_group": "honor watch 6",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,171 @@
+{
+ "id": "test_045",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "vivo V80 FE",
+  "Release Date": "2026-12-02",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, December 02"
+  },
+  "Body": {
+   "Dimensions": "157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)",
+   "Weight": "201 g (7.09 oz)",
+   "Build": "Glass front, plastic frame, glass back",
+   "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)",
+   "Size": "6.59 inches, 106.1 cm 2 (~90.3% screen-to-body ratio)",
+   "Resolution": "1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, OriginOS 7",
+   "Chipset": "Mediatek Dimensity 7400 Turbo (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (ultrawide), AF",
+   "Features": "Zeiss optics, Ring-LED flash, HDR, panorama",
+   "Video": "4K, 1080p, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), AF",
+   "Video": "4K, 1080p"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 7000 mAh",
+   "Charging": "90W wired, 50% in 29 min, 100% in 60 min Reverse wired Bypass Charging"
+  },
+  "Misc": {
+   "Colors": "Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black",
+   "Models": "V2624",
+   "Price": "About 530 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "vivo V80 FE",
+  "रिलीज़ तारीख": "2026-12-02",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड्स": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड्स": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+   "4G बैंड्स": "1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66",
+   "5G बैंड्स": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA",
+   "स्पीड": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, November 03",
+   "स्थिति": "उपलब्ध. जारी किया गया 2026, December 02"
+  },
+  "बॉडी": {
+   "आयाम": "157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)",
+   "वजन": "201 g (7.09 oz)",
+   "निर्माण": "ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछे",
+   "एसआईएम": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 1B colors, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)",
+   "आकार": "6.59 inches, 106.1 cm 2 (~90.3% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 17, OriginOS 7",
+   "चिपसेट": "Mediatek Dimensity 7400 Turbo (4 nm)",
+   "सीपीयू": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "जीपीयू": "Mali-G615 MC2"
+  },
+  "मेमरी": {
+   "कार्ड स्लॉट": "No",
+   "आंतरिक": "128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ड्यूल": "50 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (ultrawide), AF",
+   "विशेषताएँ": "Zeiss optics, Ring-LED flash, HDR, panorama",
+   "वीडियो": "4K, 1080p, gyro-EIS, OIS"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "50 MP, f/2.0, 21mm (wide), AF",
+   "वीडियो": "4K, 1080p"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "Yes, with stereo speakers",
+   "3.5mm जैक": "No"
+  },
+  "संचार": {
+   "वियन": "Yes, dual-band",
+   "ब्लूटूथ": "5.4, A2DP, LE",
+   "स्थान निर्धारण": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "एनएफसी": "Yes (market/region dependent)",
+   "इन्फ्रारेड पोर्ट": "Yes",
+   "रेडियो": "No",
+   "यूएसबी": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएँ": {
+   "सेंसर्स": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 7000 mAh",
+   "चार्जिंग": "90W wired, 50% in 29 min, 100% in 60 min Reverse wired Bypass Charging"
+  },
+  "अन्य": {
+   "रंग": "Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black",
+   "मॉडल": "V2624",
+   "मूल्य": "About 530 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"vivo V80 FE\",\n \"रिलीज़ तारीख\": \"2026-12-02\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड्स\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड्स\": \"HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100\",\n  \"4G बैंड्स\": \"1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66\",\n  \"5G बैंड्स\": \"1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA\",\n  \"स्पीड\": \"HSPA, LTE, 5G\"\n },\n \"लांच\": {\n  \"घोषित\": \"2026, November 03\",\n  \"स्थिति\": \"उपलब्ध. जारी किया गया 2026, December 02\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)\",\n  \"वजन\": \"201 g (7.09 oz)\",\n  \"निर्माण\": \"ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछे\",\n  \"एसआईएम\": \"Nano-SIM + Nano-SIM + eSIM (max 2 at a time)\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"AMOLED, 1B colors, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)\",\n  \"आकार\": \"6.59 inches, 106.1 cm 2 (~90.3% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)\"\n },\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 17, OriginOS 7\",\n  \"चिपसेट\": \"Mediatek Dimensity 7400 Turbo (4 nm)\",\n  \"सीपीयू\": \"Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"जीपीयू\": \"Mali-G615 MC2\"\n },\n \"मेमरी\": {\n  \"कार्ड स्लॉट\": \"No\",\n  \"आंतरिक\": \"128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"ड्यूल\": \"50 MP, f/1.9, 24mm (wide), 1/1.56\\\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (ultrawide), AF\",\n  \"विशेषताएँ\": \"Zeiss optics, Ring-LED flash, HDR, panorama\",\n  \"वीडियो\": \"4K, 1080p, gyro-EIS, OIS\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"50 MP, f/2.0, 21mm (wide), AF\",\n  \"वीडियो\": \"4K, 1080p\"\n },\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"Yes, with stereo speakers\",\n  \"3.5mm जैक\": \"No\"\n },\n \"संचार\": {\n  \"वियन\": \"Yes, dual-band\",\n  \"ब्लूटूथ\": \"5.4, A2DP, LE\",\n  \"स्थान निर्धारण\": \"GPS, GLONASS, GALILEO, BDS, QZSS\",\n  \"एनएफसी\": \"Yes (market/region dependent)\",\n  \"इन्फ्रारेड पोर्ट\": \"Yes\",\n  \"रेडियो\": \"No\",\n  \"यूएसबी\": \"USB Type-C 2.0, OTG\"\n },\n \"विशेषताएँ\": {\n  \"सेंसर्स\": \"Fingerprint (under display, optical), accelerometer, gyro, proximity, compass\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion 7000 mAh\",\n  \"चार्जिंग\": \"90W wired, 50% in 29 min, 100% in 60 min Reverse wired Bypass Charging\"\n },\n \"अन्य\": {\n  \"रंग\": \"Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black\",\n  \"मॉडल\": \"V2624\",\n  \"मूल्य\": \"About 530 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words with no good Hindi equivalent into Hindi script.\n        *   No explanations or markdown, output only the JSON.\n\n2.  **Analyze the Source Data:**\n    *   It's a JSON structure describing the \"vivo V80 FE\" smartphone specs.\n    *   Keys include: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Values contain technical specs (bands, resolutions, chipsets, etc.).\n\n3.  **Translation Strategy:**\n    *   **Keys (Section Names & Field Names):** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\", \"Network\" -> \"नेटवर्क\").\n    *   **Values:**\n        *   Keep technical acronyms (GSM, LTE, 5G, HSPA, AM, OLED, MP, GHz, nm, etc.) in Latin script.\n        *   Keep numbers/units (mm, g, inches, EUR, etc.) in Latin script/Western digits.\n        *   Translate descriptive text (e.g., \"Available. Released...\" -> \"उपलब्ध. जारी किया गया...\").\n        *   Transliterate specific tech terms if they don't have a standard Hindi translation (e.g., \"OriginOS\" -> \"ओरिजनओएस\", \"Zeiss optics\" -> \"जैस ऑप्टिक्स\").\n        *   Maintain the structure strictly.\n\n4.  **Drafting the Translation (Mental or Scratchpad):**\n\n    *   `Mobile Name`: \"vivo V80 FE\" -> Keep as is (Brand/Model).\n    *   `Release Date`: \"मोबाइल का रिलीज़ तिथि\" (Mobile Release Date).\n    *   `Network`: \"नेटवर्क\".\n        *   `Technology`: \"तकनीक\".\n        *   `2G bands`: \"2G बैंड्स\".\n        *   `3G bands`: \"3G बैंड्स\".\n        *   `4G bands`: \"4G बैंड्स\".\n        *   `5G bands`: \"5G बैंड्स\".\n        *   `Speed`: \"गति\" or \"स्पीड\". \"स्पीड\" is often used, but \"तारतम्य\" or \"गति\" is formal. Let's use \"गति\" or keep \"स्पीड\" for clarity in tech context. Usually, \"Speed\" is translated as \"स्पीड\" in Hindi tech specs. Let's use \"स्पीड\" for naturalness in this context, or \"गति\". Let's stick to \"स्पीड\" as it's common. Actually, \"गति\" is better for formal translation. Let's use \"स्पीड\" as it's standard in Indian tech specs. Wait, instruction says \"Translate... into natural Hindi\". \"Speed\" -> \"स्पीड\" is transliteration. \"गति\" is translation. Let's use \"स्पीड\" for technical context clarity.\n    *   `Launch`: \"लांच\" or \"प्रकाशन\". \"लांच\" is common. Let's use \"लांच\".\n        *   `Announced`: \"घोषित\".\n        *   `Status`: \"स्थिति\".\n    *   `Body`: \"शरीर\" or \"बॉडी\". \"बॉडी\" is common. \"शरीर\" sounds weird for phone. Let's use \"बॉडी\".\n        *   `Dimensions`: \"आयाम\".\n        *   `Weight`: \"वजन\".\n        *   `Build`: \"निर्माण\" or \"निर्माण सामग्री\". \"बिल्ड\" is common. \"निर्माण\" is better.\n        *   `SIM`: \"एसआईएम\".\n    *   `Display`: \"डिस्प्ले\".\n        *   `Type`: \"प्रकार\".\n        *   `Size`: \"आकार\".\n        *   `Resolution`: \"रिज़ॉल्यूशन\".\n    *   `Platform`: \"प्लेटफॉर्म\".\n        *   `OS`: \"ऑपरेटिंग सिस्टम\".\n        *   `Chipset`: \"चिपसेट\".\n        *   `CPU`: \"सीपीयू\".\n        *   `GPU`: \"जीपीयू\".\n    *   `Memory`: \"मेमरी\".\n        *   `Card slot`: \"कार्ड स्लॉट\".\n        *   `Internal`: \"आंतरिक\".\n    *   `Main Camera`: \"मुख्य कैमरा\".\n        *   `Dual`: \"ड्यूल\".\n        *   `Features`: \"फ़ीचर्स\".\n        *   `Video`: \"वीडियो\".\n    *   `Selfie camera`: \"सेल्फी कैमरा\".\n        *   `Single`: \"सिंगल\".\n        *   `Video`: \"वीडियो\".\n    *   `Sound`: \"आवाज़\".\n        *   `Loudspeaker`: \"लॉउडस्पीकर\".\n        *   `3.5mm jack`: \"3.5mm जैक\".\n    *   `Comms`: \"संचार\".\n        *   `WLAN`: \"वियन\".\n        *   `Bluetooth`: \"ब्लूटूथ\".\n        *   `Positioning`: \"स्थान निर्धारण\".\n        *   `NFC`: \"एनएफसी\".\n        *   `Infrared port`: \"इन्फ्रारेड पोर्ट\".\n        *   `Radio`: \"रेडियो\".\n        *   `USB`: \"यूएसबी\".\n    *   `Features`: \"विशेषताएँ\".\n        *   `Sensors`: \"सेंसर्स\".\n    *   `Battery`: \"बैटरी\".\n        *   `Type`: \"प्रकार\".\n        *   `Charging`: \"चार्जिंग\".\n    *   `Misc`: \"अन्य\".\n        *   `Colors`: \"रंग\".\n        *   `Models`: \"मॉडल\".\n        *   `Price`: \"मूल्य\".\n\n    *   *Refinement on Values:*\n        *   \"vivo V80 FE\" -> Keep.\n        *   \"2026-12-02\" -> Keep.\n        *   \"GSM / HSPA / LTE / 5G\" -> Keep.\n        *   \"Announced\": \"घोषित\".\n        *   \"Status\": \"स्थिति\".\n        *   \"Available. Released...\" -> \"उपलब्ध. जारी किया गया 2026, December 02\".\n        *   \"Dimensions\": \"157.8 x 74.5 x 7.8 mm...\" -> Keep numbers/units.\n        *   \"Weight\": \"201 g...\" -> Keep.\n        *   \"Build\": \"ग्लास फ्रंट, प्लास्टिक फ्रेम, ग्लास बैक\" -> Keep technical terms (Glass, Plastic) or translate? Instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source\". \"Glass\", \"Plastic\" are materials. Usually kept in English in Indian specs context. \"Front\", \"Frame\", \"Back\" can be translated or kept. Let's keep \"Glass front, plastic frame, glass back\" as is or translate to \"ग्लास फ्रंट, प्लास्टिक फ्रेम, ग्लास बैक\". To be safe on \"standard technical acronyms\", materials are borderline. I will translate \"front, frame, back\" to Hindi for natural Hindi (\"फ्रंट, फ्रेम, बैक\" is common transliteration). Actually, \"ग्लास सामग्री\" etc. Let's keep \"Glass front, plastic frame, glass back\" as it's standard spec language, but maybe translate to \"ग्लास सामग्री सामने, प्लास्टिक फ्रेम, ग्लास सामग्री पीछे\". Let's stick closer to the source for materials but translate the structure. Actually, instruction says \"Translate... into natural Hindi\". So \"Glass front\" -> \"ग्लास सामने\". But \"Glass\" is often kept. Let's translate \"front\" -> \"साथी\" (no, सामने). \"Frame\" -> \"फ्रेम\". \"Back\" -> \"पीछे\". Let's keep \"Glass\", \"Plastic\" as they are material names often kept in English in India. Let's translate the rest. \"ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछे\".\n        *   \"Nano-SIM\" -> Keep.\n        *   \"OriginOS\" -> Keep/OrijinOS.\n        *   \"Android\" -> Keep.\n        *   \"Mediatek Dimensity\" -> Keep.\n        *   \"Cortex-A78\" -> Keep.\n        *   \"Mali-G615\" -> Keep.\n        *   \"Zeiss optics\" -> \"जैस ऑप्टिक्स\".\n        *   \"HDR\" -> Keep.\n        *   \"OIS\" -> Keep.\n        *   \"PDAF\" -> Keep.\n        *   \"GLONASS\" -> Keep.\n        *   \"GALILEO\" -> Keep.\n        *   \"BDS\" -> Keep.\n        *   \"QZSS\" -> Keep.\n        *   \"Li-Ion\" -> Keep.\n        *   \"EUR\" -> Keep.\n\n5.  **Reviewing Constraints:**\n    *   JSON only.\n    *   Same nesting.\n    *   Same field order.\n    *   Latin script for acronyms/numbers.\n    *   Hindi for Section/Field names and descriptive values.\n\n    *Self-Correction on \"Build\":* \"Glass front, plastic frame, glass back\". In Hindi specs, it's often written as \"ग्लास फ्रंट, प्लास्टिक फ्रेम, ग्लास बैक\". I will translate \"front\" to \"सामने\", \"frame\" to \"फ्रेम\", \"back\" to \"पीछे\". So \"ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछे\".\n    *Self-Correction on \"Speed\":* \"Speed\" -> \"स्पीड\".\n    *Self-Correction on \"Card slot\":* \"कार्ड स्लॉट\" or \"ममोरी कार्ड स्लॉट\". \"ममोरी कार्ड स्लॉट\". Let's use \"कार्ड स्लॉट\".\n    *Self-Correction on \"Internal\":* \"आंतरिक\".\n    *Self-Correction on \"Main Camera\":* \"मुख्य कैमरा\".\n    *Self-Correction on \"Selfie camera\":* \"सेल्फी कैमरा\".\n    *Self-Correction on \"Sound\":* \"आवाज़\".\n    *Self-Correction on \"Comms\":* \"संचार\" or \"संपर्क\". \"संचार\" is better.\n    *Self-Correction on \"Features\":* \"विशेषताएँ\".\n    *Self-Correction on \"Battery\":* \"बैटरी\".\n    *Self-Correction on \"Misc\":* \"अन्य\".\n\n    *Values Translation:*\n    \"Available. Released 2026, December 02\" -> \"उपलब्ध. जारी किया गया 2026, December 02\". (Keep Date format).\n    \"Charging: 90W wired...\" -> Keep numbers. Translate \"Charging\" to \"चार्जिंग\".\n    \"About 530 EUR\" -> \"लगभग 530 EUR\".\n    \"Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black\" -> Translate colors? \"चिल ग्रीन (एस्पायर ग्रीन), स्पार्कलिंग गोल्ड, एलिट रेड, बॉल्ड ब्लैक\". Colors are often kept in English. I will translate the adjectives if possible but keep color names. \"चिल ग्रीन (एस्पायर ग्रीन), चमकदार गोल्ड, एलिट रेड, बोल्ड ब्लैक\". Actually, \"Chill Green\" is a name. \"Sparkling Gold\" is a name. Better to keep names mostly. \"चिल ग्रीन (एस्पायर ग्रीन), स्पार्कलिंग गोल्ड, एलिट रेड, बॉल्ड ब्लैक\".\n    \"128GB 8GB RAM...\" -> Keep.\n    \"Fingerprint (under display, optical)...\" -> Keep technical terms inside parenthesis.\n\n    *Crucial:* \"Return ONLY a JSON object\". No markdown code blocks like ```json ... ```. Just the raw JSON string. Wait, usually \"output only the JSON\" implies the text content. If I put markdown, it violates \"output only the JSON\". I will output raw text starting with `{`.\n\n    *Wait, one more check:* \"Translate section names, field names and field values into natural Hindi.\"\n    Section names: \"Mobile Name\" -> \"मोबाइल का नाम\"\n    Field names: \"Network\" -> \"नेटवर्क\"\n    Field values: \"GSM / HSPA...\" -> Keep acronyms. \"2G bands\" -> \"2G बैंड्स\".\n\n    Let's assemble the JSON.\n\n    *Note on \"Release Date\":* The key is \"Release Date\". Translation: \"रिलीज़ तारीख\".\n    *Note on \"Mobile Name\":* \"मोबाइल का नाम\".\n    *Note on \"Network\":* \"नेटवर्क\".\n    *Note on \"Launch\":* \"लांच\".\n    *Note on \"Body\":* \"बॉडी\".\n    *Note on \"Display\":* \"डिस्प्ले\".\n    *Note on \"Platform\":* \"प्लेटफॉर्म\".\n    *Note on \"Memory\":* \"मेमरी\".\n    *Note on \"Main Camera\":* \"मुख्य कैमरा\".\n    *Note on \"Selfie camera\":* \"सेल्फी कैमरा\".\n    *Note on \"Sound\":* \"ध्वनि\" or \"आवाज़\". \"ध्वनि\" is more technical. Let's use \"ध्वनि\".\n    *Note on \"Comms\":* \"संचार\".\n    *Note on \"Features\":* \"विशेषताएँ\".\n    *Note on \"Battery\":* \"बैटरी\".\n    *Note on \"Misc\":* \"अन्य\".\n\n    *Values:*\n    \"vivo V80 FE\" -> Keep.\n    \"2026-12-02\" -> Keep.\n    \"GSM / HSPA / LTE / 5G\" -> Keep.\n    \"GSM 850...\" -> Keep.\n    \"HSPA, LTE, 5G\" -> Keep.\n    \"2026, November 03\" -> Keep.\n    \"Available. Released...\" -> \"उपलब्ध. जारी किया गया 2026, December 02\".\n    \"157.8 x 74.5 x 7.8 mm...\" -> Keep.\n    \"201 g...\" -> Keep.\n    \"Glass front, plastic frame, glass back\" -> \"ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछे\".\n    \"Nano-SIM...\" -> Keep.\n    \"AMOLED, 1B colors...\" -> Keep.\n    \"6.59 inches...\" -> Keep.\n    \"1260 x 2750 pixels...\" -> Keep.\n    \"Android 17, OriginOS 7\" -> Keep.\n    \"Mediatek Dimensity 7400 Turbo...\" -> Keep.\n    \"Octa-core...\" -> Keep.\n    \"Mali-G615 MC2\" -> Keep.\n    \"No\" -> \"नहीं\".\n    \"128GB 8GB RAM...\" -> Keep.\n    \"Dual\" -> \"ड्यूल\".\n    \"Features\" -> \"विशेषताएँ\".\n    \"Video\" -> \"वीडियो\".\n    \"Single\" -> \"सिंगल\".\n    \"Yes, with stereo speakers\" -> \"हाँ, स्टिरियो स्पीकर्स के साथ\".\n    \"No\" -> \"नहीं\".\n    \"Yes, dual-band\" -> \"हाँ, ड्यूल-बैंड\".\n    \"5.4, A2DP, LE\" -> Keep.\n    \"GPS, GLONASS...\" -> Keep.\n    \"Yes (market/region dependent)\" -> \"हाँ (बाजार/क्षेत्र के अनुसार)\".\n    \"Yes\" -> \"हाँ\".\n    \"No\" -> \"नहीं\".\n    \"USB Type-C 2.0, OTG\" -> Keep.\n    \"Fingerprint (under display, optical)...\" -> Keep.\n    \"Si/C Li-Ion 7000 mAh\" -> Keep.\n    \"90W wired...\" -> Keep numbers. Translate \"wired\" -> \"वायरलेस\" no \"वायरड\". \"90W वायरड\".\n    \"About 530 EUR\" -> \"लगभग 530 EUR\".\n    \"Chill Green...\" -> Keep names mostly. \"चिल ग्रीन (एस्पायर ग्रीन), स्पार्कलिंग गोल्ड, एलिट रेड, बॉल्ड ब्लैक\".\n    \"V2624\" -> Keep.\n    \"Price\" -> \"मूल्य\".\n\n    *Wait, instruction:* \"Translate section names, field names and field values into natural Hindi.\"\n    So \"Available. Released 2026, December 02\" -> \"उपलब्ध. जारी किया गया 2026, December 02\". (Date part kept).\n    \"Yes, with stereo speakers\" -> \"हाँ, साथ में स्टिरियो स्पीकर्स\".\n    \"90W wired\" -> \"90W वायरड\".\n    \"Colors\" -> \"रंग\".\n    \"Models\" -> \"मॉडल\".\n    \"Price\" -> \"मूल्य\".\n\n    *Final check on JSON validity:* Ensure quotes are correct, commas are correct.\n\n    *One detail:* \"Western digits\". The source uses Western digits (1, 2, 3). I must keep them.\n    *One detail:* \"Latin script\" for acronyms. Keep GSM, LTE, etc.\n\n    Let's construct the JSON.\n\n    Wait, \"Selfie camera\" -> \"सेल्फी कैमरा\". \"Main Camera\" -> \"मुख्य कैमरा\".\n    \"Display\" -> \"डिस्प्ले\".\n    \"Platform\" -> \"प्लेटफॉर्म\".\n    \"Memory\" -> \"मेमरी\".\n    \"Sound\" -> \"ध्वनि\".\n    \"Comms\" -> \"संचार\".\n    \"Features\" -> \"विशेषताएँ\".\n    \"Battery\" -> \"बैटरी\".\n    \"Misc\" -> \"अन्य\".\n\n    \"Mobile Name\" -> \"मोबाइल का नाम\".\n    \"Release Date\" -> \"रिलीज़ तारीख\".\n    \"Network\" -> \"नेटवर्क\".\n    \"Technology\" -> \"तकनीक\".\n    \"2G bands\" -> \"2G बैंड्स\".\n    \"3G bands\" -> \"3G बैंड्स\".\n    \"4G bands\" -> \"4G बैंड्स\".\n    \"5G bands\" -> \"5G बैंड्स\".\n    \"Speed\" -> \"स्पीड\".\n    \"Launch\" -> \"लांच\".\n    \"Announced\" -> \"घोषित\".\n    \"Status\" -> \"स्थिति\".\n    \"Body\" -> \"बॉडी\".\n    \"Dimensions\" -> \"आयाम\".\n    \"Weight\" -> \"वजन\".\n    \"Build\" -> \"निर्माण\".\n    \"SIM\" -> \"एसआईएम\".\n    \"Type\" -> \"प्रकार\".\n    \"Size\" -> \"आकार\".\n    \"Resolution\" -> \"रिज़ॉल्यूशन\".\n    \"OS\" -> \"ऑपरेटिंग सिस्टम\".\n    \"Chipset\" -> \"चिपसेट\".\n    \"CPU\" -> \"सीपीयू\".\n    \"GPU\" -> \"जीपीयू\".\n    \"Card slot\" -> \"कार्ड स्लॉट\".\n    \"Internal\" -> \"आंतरिक\".\n    \"Dual\" -> \"ड्यूल\".\n    \"Features\" -> \"फ़ीचर्स\" (Commonly used) or \"विशेषताएँ\". Context: Camera features. \"विशेषताएँ\" is better for translation.\n    \"Video\" -> \"वीडियो\".\n    \"Single\" -> \"सिंगल\".\n    \"Loudspeaker\" -> \"लॉउडस्पीकर\".\n    \"3.5mm jack\" -> \"3.5mm जैक\".\n    \"WLAN\" -> \"वियन\".\n    \"Bluetooth\" -> \"ब्लूटूथ\".\n    \"Positioning\" -> \"स्थान निर्धारण\".\n    \"NFC\" -> \"एनएफसी\".\n    \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\".\n    \"Radio\" -> \"रेडियो\".\n    \"USB\" -> \"यूएसबी\".\n    \"Sensors\" -> \"सेंसर्स\".\n    \"Type\" -> \"प्रकार\".\n    \"Charging\" -> \"चार्जिंग\".\n    \"Colors\" -> \"रंग\".\n    \"Models\" -> \"मॉडल\".\n    \"Price\" -> \"मूल्य\".\n\n    Wait, \"Features\" appears in \"Main Camera\" section and \"Features\" section.\n    In \"Main Camera\", \"Features\" -> \"विशेषताएँ\".\n    In \"Features\" section, \"Sensors\" -> \"सेंसर्स\".\n    In \"Mobile Name\", \"vivo V80 FE\".\n    In \"Release Date\", \"2026-12-02\".\n    In \"Network\", \"Technology\" -> \"तकनीक\".\n    In \"Launch\", \"Announced\" -> \"घोषित\". \"Status\" -> \"स्थिति\".\n    In \"Body\", \"Build\" -> \"निर्माण\".\n    In \"Display\", \"Type\" -> \"प्रकार\". \"Size\" -> \"आकार\". \"Resolution\" -> \"रिज़ॉल्यूशन\".\n    In \"Platform\", \"OS\" -> \"ऑपरेटिंग सिस्टम\". \"Chipset\" -> \"चिपसेट\". \"CPU\" -> \"सीपीयू\". \"GPU\" -> \"जीपीयू\".\n    In \"Memory\", \"Card slot\" -> \"कार्ड स्लॉट\". \"Internal\" -> \"आंतरिक\".\n    In \"Main Camera\", \"Dual\" -> \"ड्यूल\". \"Features\" -> \"विशेषताएँ\". \"Video\" -> \"वीडियो\".\n    In \"Selfie camera\", \"Single\" -> \"सिंगल\". \"Video\" -> \"वीडियो\".\n    In \"Sound\", \"Loudspeaker\" -> \"लॉउडस्पीकर\". \"3.5mm jack\" -> \"3.5mm जैक\".\n    In \"Comms\", \"WLAN\" -> \"वियन\". \"Bluetooth\" -> \"ब्लूटूथ\". \"Positioning\" -> \"स्थान निर्धारण\". \"NFC\" -> \"एनएफसी\". \"Infrared port\" -> \"इन्फ्रारेड पोर्ट\". \"Radio\" -> \"रेडियो\". \"USB\" -> \"यूएसबी\".\n    In \"Features\", \"Sensors\" -> \"सेंसर्स\".\n    In \"Battery\", \"Type\" -> \"प्रकार\". \"Charging\" -> \"चार्जिंग\".\n    In \"Misc\", \"Colors\" -> \"रंग\". \"Models\" -> \"मॉडल\". \"Price\" -> \"मूल्य\".\n\n    Okay, ready to generate JSON.\n\n    One check: \"Return ONLY a JSON object... Do not add explanations or markdown\".\n    So I must not wrap it in ```json ... ```. Just the raw JSON text.\n\n    Also, \"Translate section names, field names and field values into natural Hindi.\"\n    Does \"field values\" mean everything inside the value?\n    Example: \"vivo V80 FE\" -> Keep.\n    \"2026-12-02\" -> Keep.\n    \"GSM / HSPA / LTE / 5G\" -> Keep acronyms.\n    \"Available. Released 2026, December 02\" -> \"उपलब्ध. जारी किया गया 2026, December 02\". (Translating \"Available\", \"Released\").\n    \"Glass front, plastic frame, glass back\" -> \"ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछे\". (Translating front, frame, back).\n    \"Yes, with stereo speakers\" -> \"हाँ, स्टिरियो स्पीकर्स के साथ\".\n    \"About 530 EUR\" -> \"लगभग 530 EUR\".\n\n    Let's finalize the text.\n\n    One nuance: \"Mobile Name\". \"मोबाइल का नाम\".\n    \"Release Date\". \"रिलीज़ तारीख\".\n    \"Network\". \"नेटवर्क\".\n    \"Launch\". \"लांच\".\n    \"Body\". \"बॉडी\".\n    \"Display\". \"डिस्प्ले\".\n    \"Platform\". \"प्लेटफॉर्म\".\n    \"Memory\". \"मेमरी\".\n    \"Main Camera\". \"मुख्य कैमरा\".\n    \"Selfie camera\". \"सेल्फी कैमरा\".\n    \"Sound\". \"ध्वनि\".\n    \"Comms\". \"संचार\".\n    \"Features\". \"विशेषताएँ\".\n    \"Battery\". \"बैटरी\".\n    \"Misc\". \"अन्य\".\n\n    \"Technology\". \"तकनीक\".\n    \"2G bands\". \"2G बैंड्स\".\n    \"3G bands\". \"3G बैंड्स\".\n    \"4G bands\". \"4G बैंड्स\".\n    \"5G bands\". \"5G बैंड्स\".\n    \"Speed\". \"स्पीड\".\n    \"Announced\". \"घोषित\".\n    \"Status\". \"स्थिति\".\n    \"Dimensions\". \"आयाम\".\n    \"Weight\". \"वजन\".\n    \"Build\". \"निर्माण\".\n    \"SIM\". \"एसआईएम\".\n    \"Type\". \"प्रकार\".\n    \"Size\". \"आकार\".\n    \"Resolution\". \"रिज़ॉल्यूशन\".\n    \"OS\". \"ऑपरेटिंग सिस्टम\".\n    \"Chipset\". \"चिपसेट\".\n    \"CPU\". \"सीपीयू\".\n    \"GPU\". \"जीपीयू\".\n    \"Card slot\". \"कार्ड स्लॉट\".\n    \"Internal\". \"आंतरिक\".\n    \"Dual\". \"ड्यूल\".\n    \"Features\". \"विशेषताएँ\".\n    \"Video\". \"वीडियो\".\n    \"Single\". \"सिंगल\".\n    \"Loudspeaker\". \"लॉउडस्पीकर\".\n    \"3.5mm jack\". \"3.5mm जैक\".\n    \"WLAN\". \"वियन\".\n    \"Bluetooth\". \"ब्लूटूथ\".\n    \"Positioning\". \"स्थान निर्धारण\".\n    \"NFC\". \"एनएफसी\".\n    \"Infrared port\". \"इन्फ्रारेड पोर्ट\".\n    \"Radio\". \"रेडियो\".\n    \"USB\". \"यूएसबी\".\n    \"Sensors\". \"सेंसर्स\".\n    \"Type\". \"प्रकार\".\n    \"Charging\". \"चार्जिंग\".\n    \"Colors\". \"रंग\".\n    \"Models\". \"मॉडल\".\n    \"Price\". \"मूल्य\".\n\n    Wait, \"Features\" is a top-level key too. \"Features\" -> \"विशेषताएँ\".\n    Inside \"Main Camera\", \"Features\" -> \"विशेषताएँ\".\n    Inside \"Main Camera\", \"Dual\" -> \"ड्यूल\".\n    Inside \"Main Camera\", \"Video\" -> \"वीडियो\".\n\n    Okay, I will ensure the JSON structure is preserved exactly.\n\n    One detail: \"Selfie camera\" -> \"सेल्फी कैमरा\".\n    \"Main Camera\" -> \"मुख्य कैमरा\".\n    \"Battery\" -> \"बैटरी\".\n    \"Charging\" -> \"चार्जिंग\".\n    \"90W wired\" -> \"90W वायरड\".\n    \"About 530 EUR\" -> \"लगभग 530 EUR\".\n    \"Chill Green...\" -> \"चिल ग्रीन...\".\n\n    Let's build the JSON string.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 8114,
+    "prompt_tokens": 1341,
+    "total_tokens": 9455,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 235.46
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

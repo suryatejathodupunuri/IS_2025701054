@@ -1,0 +1,389 @@
+{
+ "id": "test_035",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus 16",
+  "Release Date": "2026-10-31",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 12",
+   "Status": "Available. Released 2026, October 31"
+  },
+  "Body": {
+   "Dimensions": "161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)",
+   "Weight": "217 g or 220 g (7.65 oz)",
+   "Build": "Glass front (Crystal Shield Glass), aluminum frame, glass back (Crystal Shield Glass) or glass-fiber reinforced plastic back",
+   "SIM": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)",
+   "Size": "6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.61µm, PDAF",
+   "Features": "Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 18mm (ultrawide), AF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual or tri-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (exc. China)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W wired, 44/100W UFCS, 55W PPS, 18W PD/QC 50W wireless Reverse wireless 5W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Orange",
+   "Models": "PYB110",
+   "Price": "About 800 EUR (price in China)"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "OnePlus 16",
+  "रिलीज़ की तारीख": "2026-10-31",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G बैंड": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, अक्टूबर 12",
+   "स्थिति": "उपलब्ध। रिलीज़ किया गया 2026, अक्टूबर 31"
+  },
+  "बॉडी": {
+   "आयाम": "161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)",
+   "वजन": "217 g या 220 g (7.65 oz)",
+   "बनावट": "ग्लास फ्रंट (Crystal Shield Glass), एल्युमीनियम फ्रेम, ग्लास बैक (Crystal Shield Glass) या ग्लास-फाइबर रीइन्फोर्स्ड प्लास्टिक बैक",
+   "SIM": "· Nano-SIM + Nano-SIM + eSIM (एक समय में अधिकतम 2) · Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)",
+   "आकार": "6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "सुरक्षा": "Crystal Shield Glass"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 17, ColorOS 17",
+   "चिपसेट": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ट्रिपल": "200 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.61µm, PDAF",
+   "विशेषताएं": "Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview",
+   "वीडियो": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "50 MP, f/2.0, 18mm (ultrawide), AF",
+   "विशेषताएं": "HDR, panorama",
+   "वीडियो": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, स्टीरियो स्पीकर्स के साथ",
+   "3.5mm jack": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual या tri-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "पोजीशनिंग": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (exc. China)"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 9000 mAh",
+   "चार्जिंग": "100W वायर्ड, 44/100W UFCS, 55W PPS, 18W PD/QC 50W वायरलेस रिवर्स वायरलेस 5W रिवर्स वायर्ड बाईपास चार्जिंग"
+  },
+  "विविध": {
+   "रंग": "Black, Silver, Orange",
+   "मॉडल": "PYB110",
+   "कीमत": "लगभग 800 EUR (कीमत in China)"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "```json\n{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\"\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 35,
+    "prompt_tokens": 231,
+    "total_tokens": 266,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.45
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 300,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 295
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.68
+  },
+  {
+   "unit": "Launch",
+   "content": "```json\n{\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T12]], अक्टूबर [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ किया गया [[T14]], अक्टूबर [[T15]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 64,
+    "prompt_tokens": 256,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.8
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"[[T16]]\",\n  \"वजन\": \"[[T17]] या [[T18]]\",\n  \"बनावट\": \"ग्लास फ्रंट (Crystal Shield Glass), एल्युमीनियम फ्रेम, ग्लास बैक (Crystal Shield Glass) या ग्लास-फाइबर रीइन्फोर्स्ड प्लास्टिक बैक\",\n  \"[[T19]]\": \"· [[T20]] (एक समय में अधिकतम [[T21]]) · [[T22]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 311,
+    "total_tokens": 431,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.44
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T23]] colors, [[T24]] Vision, [[T25]] Vivid, [[T26]]\",\n  \"आकार\": \"[[T27]] screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"[[T28]] pixels, [[T29]] ratio ([[T30]] density)\",\n  \"सुरक्षा\": \"Crystal Shield Glass\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 106,
+    "prompt_tokens": 303,
+    "total_tokens": 409,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.01
+  },
+  {
+   "unit": "Platform",
+   "content": "```json\n{\n \"प्लेटफ़ॉर्म\": {\n  \"[[T31]]\": \"[[T32]]\",\n  \"चिपसेट\": \"[[T33]] Elite Extreme Gen [[T34]]\",\n  \"[[T35]]\": \"Octa-core ([[T36]] Prime + [[T37]] Performance + [[T38]] Performance)\",\n  \"[[T39]]\": \"[[T40]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 304,
+    "total_tokens": 412,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 8.12
+  },
+  {
+   "unit": "Memory",
+   "content": "```json\n{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"[[T41]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 40,
+    "prompt_tokens": 237,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.75
+  },
+  {
+   "unit": "Main Camera",
+   "content": "```json\n{\n \"मुख्य कैमरा\": {\n  \"ट्रिपल\": \"[[T42]] (wide), [[T43]] (telephoto), [[T44]] optical zoom, [[T45]] (ultrawide), [[T46]]\",\n  \"विशेषताएं\": \"Laser focus, color spectrum sensor, [[T47]] flash, [[T48]], panorama, [[T49]] preview\",\n  \"वीडियो\": \"[[T50]], gyro-EIS, [[T51]] Vision, [[T52]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 128,
+    "prompt_tokens": 326,
+    "total_tokens": 454,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 8.8
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "```json\n{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"[[T53]] (ultrawide), [[T54]]\",\n  \"विशेषताएं\": \"[[T55]], panorama\",\n  \"वीडियो\": \"[[T56]], gyro-EIS, [[T57]]\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 76,
+    "prompt_tokens": 274,
+    "total_tokens": 350,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.71
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, स्टीरियो स्पीकर्स के साथ\",\n  \"[[T58]] jack\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 243,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.13
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"[[T59]]\": \"[[T60]], dual या tri-band, [[T61]] Direct\",\n  \"[[T62]]\": \"[[T63]] Adaptive, [[T64]]\",\n  \"पोजीशनिंग\": \"[[T65]]\",\n  \"[[T66]]\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T67]]\": \"[[T68]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 126,
+    "prompt_tokens": 327,
+    "total_tokens": 453,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.4
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (exc. China)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 48,
+    "prompt_tokens": 250,
+    "total_tokens": 298,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.44
+  },
+  {
+   "unit": "Battery",
+   "content": "```json\n{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion [[T69]]\",\n  \"चार्जिंग\": \"[[T70]] वायर्ड, [[T71]] वायरलेस रिवर्स वायरलेस [[T72]] रिवर्स वायर्ड बाईपास चार्जिंग\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 265,
+    "total_tokens": 338,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.67
+  },
+  {
+   "unit": "Misc",
+   "content": "```json\n{\n \"विविध\": {\n  \"रंग\": \"Black, Silver, Orange\",\n  \"मॉडल\": \"[[T73]]\",\n  \"कीमत\": \"लगभग [[T74]] (कीमत [[T75]] China)\"\n }\n}\n```",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 67,
+    "prompt_tokens": 261,
+    "total_tokens": 328,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.86
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 76,
+  "restored": 76,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,153 @@
+{
+ "id": "test_025",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Motorola Watch Ultra",
+  "Release Date": "2026-09-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, September 03",
+   "Status": "Available. Released 2026, September 10"
+  },
+  "Body": {
+   "Dimensions": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+   "Weight": "51 g (1.80 oz)",
+   "Build": "Glass front, stainless steel case",
+   "SIM": "eSIM"
+  },
+  "Display": {
+   "Type": "LTPO pOLED, 2700 nits (peak)",
+   "Size": "1.5 inches",
+   "Resolution": "466 x 466 pixels (~439 ppi density)",
+   "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+   "OS": "Android Wear OS 6",
+   "Chipset": "Qualcomm Snapdragon W5+ Gen 1 (4 nm)",
+   "CPU": "Quad-core (4x1.7 GHz Cortex-A53)",
+   "GPU": "Adreno 702"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "32GB 2GB RAM"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS (L1+L5)",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, heart rate, compass, barometer, SpO2"
+  },
+  "Battery": {
+   "Type": "550 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Silver",
+   "Price": "About 430 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Motorola Watch Ultra",
+  "रिलीज़ की तारीख": "2026-09-10",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, सितंबर 03",
+   "स्थिति": "उपलब्ध। रिलीज़ 2026, सितंबर 10"
+  },
+  "बॉडी": {
+   "आयाम": "46.3 x 46.3 x 12.1 mm (1.82 x 1.82 x 0.48 in)",
+   "वजन": "51 g (1.80 oz)",
+   "बनावट": "ग्लास फ्रंट, स्टेनलेस स्टील केस",
+   "SIM": "eSIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "LTPO pOLED, 2700 nits (पीक)",
+   "आकार": "1.5 inches",
+   "रिज़ॉल्यूशन": "466 x 466 पिक्सल (~439 ppi घनत्व)",
+   "सुरक्षा": "Corning Gorilla ग्लास 3"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android Wear OS 6",
+   "चिपसेट": "Qualcomm Snapdragon W5+ Gen 1 (4 nm)",
+   "CPU": "Quad-core (4x1.7 GHz Cortex-A53)",
+   "GPU": "Adreno 702"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "32GB 2GB RAM"
+  },
+  "ध्वनि": {
+   "लउडस्पीकर": "हाँ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n",
+   "Bluetooth": "5.3, A2DP, LE",
+   "पोजीशनिंग": "GPS (L1+L5)",
+   "NFC": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "नहीं"
+  },
+  "विशेषताएं": {
+   "सेंसर": "Accelerometer, gyro, heart rate, compass, barometer, SpO2"
+  },
+  "बैटरी": {
+   "प्रकार": "550 mAh"
+  },
+  "विविध": {
+   "रंग": "Black, Silver",
+   "कीमत": "लगभग 430 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"गति\": \"[[T9]]\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T10]], सितंबर [[T11]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ [[T12]], सितंबर [[T13]]\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"[[T14]]\",\n  \"वजन\": \"[[T15]]\",\n  \"बनावट\": \"ग्लास फ्रंट, स्टेनलेस स्टील केस\",\n  \"[[T16]]\": \"[[T17]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T18]] pOLED, [[T19]] (पीक)\",\n  \"आकार\": \"[[T20]]\",\n  \"रिज़ॉल्यूशन\": \"[[T21]] पिक्सल ([[T22]] घनत्व)\",\n  \"सुरक्षा\": \"[[T23]] ग्लास [[T24]]\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"[[T25]]\": \"[[T26]] Wear [[T27]]\",\n  \"चिपसेट\": \"[[T28]] Gen [[T29]]\",\n  \"[[T30]]\": \"Quad-core ([[T31]]\",\n  \"[[T32]]\": \"[[T33]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"[[T34]]\"\n },\n \"ध्वनि\": {\n  \"लउडस्पीकर\": \"हाँ\",\n  \"[[T35]] जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"[[T36]]\": \"[[T37]] a/b/g/n\",\n  \"[[T38]]\": \"[[T39]]\",\n  \"पोजीशनिंग\": \"[[T40]]\",\n  \"[[T41]]\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T42]]\": \"नहीं\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"Accelerometer, gyro, heart rate, compass, barometer, [[T43]]\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"[[T44]]\"\n },\n \"विविध\": {\n  \"रंग\": \"Black, Silver\",\n  \"कीमत\": \"लगभग [[T45]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 650,
+    "prompt_tokens": 804,
+    "total_tokens": 1454,
+    "prompt_tokens_details": {
+     "cached_tokens": 233
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 38.48
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 46,
+  "restored": 46,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

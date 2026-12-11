@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "Honor Play10",
+  "Release Date": "2026-05-20",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, May",
+    "Status": "Available. Released 2026, May"
+  },
+  "Body": {
+    "Dimensions": "166.9 x 76.8 x 8.2 mm (6.57 x 3.02 x 0.32 in)",
+    "Weight": "207 g (7.30 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "TFT LCD, 120Hz",
+    "Size": "6.8 inches, 111.3 cm 2 (~86.8% screen-to-body ratio)",
+    "Resolution": "1080 x 2412 pixels, 20:9 ratio (~389 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 15, Magic OS 9",
+    "Chipset": "Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm)",
+    "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Adreno 619"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, (wide), PDAF Auxiliary lens",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP, f/2.2, (wide)",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+    "Bluetooth": "5.1, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, compass"
+  },
+  "Battery": {
+    "Type": "Li-Po 7000 mAh",
+    "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Gold",
+    "Models": "LOG-AN10",
+    "Price": "About 180 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Honor Play10 5G. Not to be confused with Honor Play10 4G",
+        "below": "Launch Announced 2026, May Status Available. Released 2026, May Body Dimensions 166.9 x 76.8 x 8.2 mm (6.57 x 3.02 x 0.32 in) Weight 207 g (7.30 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Drop resistant up to 2m Display Type TFT LCD, 120Hz Size 6.8 inch",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Honor Play10 5G. Not to be confused with Honor Play10 4G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 166.9 x 76.8 x 8.2 mm (6.57 x 3.02 x 0.32 in) Weight 207 g (7.30 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Drop resistant up to 2m Display Type TFT LCD, 120Hz Size 6.8 inches, 111.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1080 x 2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Honor Play10 5G. Not to be confused with Honor Play10 4G Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, May Status Available. Released 2026, May",
+        "below": "Display Type TFT LCD, 120Hz Size 6.8 inches, 111.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1080 x 2412 pixels, 20:9 ratio (~389 ppi density) Platform OS Android 15, Magic OS 9 Chipset Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, May Status Available. Released 2026, May Body Dimensions 166.9 x 76.8 x 8.2 mm (6.57 x 3.02 x 0.32 in) Weight 2",
+        "below": "Platform OS Android 15, Magic OS 9 Chipset Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adreno 619 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Featur",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 166.9 x 76.8 x 8.2 mm (6.57 x 3.02 x 0.32 in) Weight 207 g (7.30 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Drop resistant up to 2m Display Type TFT LCD, 120Hz Size 6.8 inches, 111.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1080 x 2",
+        "below": "Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 5 MP, f/2.2, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack N",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD, 120Hz Size 6.8 inches, 111.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1080 x 2412 pixels, 20:9 ratio (~389 ppi density) Platform OS Android 15, Magic OS 9 Chipset Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adr",
+        "below": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 5 MP, f/2.2, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT LCD, 120Hz Size 6.8 inches, 111.3 cm 2 (~86.8% screen-to-body ratio) Resolution 1080 x 2412 pixels, 20:9 ratio (~389 ppi density) Platform OS Android 15, Magic OS 9 Chipset Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adr",
+        "below": "Selfie camera Single 5 MP, f/2.2, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15, Magic OS 9 Chipset Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adreno 619 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Featur",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual pr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15, Magic OS 9 Chipset Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adreno 619 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Featur",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual proximity sensing Battery Type Li-Po 7000 mAh Charging 45W w",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15, Magic OS 9 Chipset Qualcomm SM6375 Snapdragon 6s Gen 3 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A78 & 6x2.0 GHz Cortex-A55) GPU Adreno 619 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Featur",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual proximity sensing Battery Type Li-Po 7000 mAh Charging 45W wired 7.5W reverse wired Misc Colors Black, Gold Models LOG-AN10 Price About 180 EUR Disclaimer. We can not guarantee that the information on this page is 100% corre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 5 MP, f/2.2, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.",
+        "below": "Battery Type Li-Po 7000 mAh Charging 45W wired 7.5W reverse wired Misc Colors Black, Gold Models LOG-AN10 Price About 180 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Play10 - user opinions and reviews i idfk StN 03",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual pr",
+        "below": "Misc Colors Black, Gold Models LOG-AN10 Price About 180 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Play10 - user opinions and reviews i idfk StN 03 Dec 2026 My dad wanted me to get this phone and he said it's \"ver",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.1, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, compass Virtual proximity sensing Battery Type Li-Po 7000 mAh Charging 45W w",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Play10 - user opinions and reviews i idfk StN 03 Dec 2026 My dad wanted me to get this phone and he said it's \"very good\"🫩 Reply m minne HkV 02 Aug 2026 This phone is need to",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "ee75634a623b",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_play10_5g-14713.php",
+      "retrieved_at": "2026-12-10T16:25:31+05:30",
+      "release_date_evidence": "Released 2026, May 20"
+    },
+    "release_year": 2026,
+    "family_group": "honor play10",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

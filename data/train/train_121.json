@@ -1,0 +1,238 @@
+{
+  "Mobile Name": "Xiaomi Pad 9",
+  "Release Date": "2026-09-23",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "GPRS": "N/A",
+    "EDGE": "N/A"
+  },
+  "Launch": {
+    "Announced": "2026, September 23",
+    "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+    "Dimensions": "251.2 x 173.4 x 5.8 mm (9.89 x 6.83 x 0.23 in)",
+    "Weight": "485 g or 494 g (1.07 lb)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 800 nits (peak)",
+    "Size": "11.2 inches, 373.7 cm 2 (~85.8% screen-to-body ratio)",
+    "Resolution": "3200 x 2136 pixels, 3:2 ratio (~344 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, HyperOS 4",
+    "Chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+    "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+    "GPU": "Adreno 825"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP",
+    "Features": "Color spectrum sensor, LED flash, HDR",
+    "Video": "4K@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Features": "HDR",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers, Dolby Atmos (4 speakers)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, LHDC 5",
+    "Positioning": "No",
+    "NFC": "No",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "9720 mAh",
+    "Charging": "45W wired, PD3.0, QC3+ 22.5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Gray, Silver, Green, Pink",
+    "Models": "26103RP65G, 26103RP65I, M656BA",
+    "Price": "About 390 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 23 Status Available. Released 2026, September 23 Body Dimensions 251.2 x 173.4 x 5.8 mm (9.89 x 6.83 x 0.23 in) Weight 485 g or 494 g (1.07 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolb",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A GPRS N/A EDGE N/A",
+        "below": "Body Dimensions 251.2 x 173.4 x 5.8 mm (9.89 x 6.83 x 0.23 in) Weight 485 g or 494 g (1.07 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 800 nits (peak) Size 11.2 inches, 373.7 cm 2 (~85.8% screen-t",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A GPRS N/A EDGE N/A Launch Announced 2026, September 23 Status Available. Released 2026, September 23",
+        "below": "Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 800 nits (peak) Size 11.2 inches, 373.7 cm 2 (~85.8% screen-to-body ratio) Resolution 3200 x 2136 pixels, 3:2 ratio (~344 ppi density) Platform OS Android 17, HyperOS 4 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Oct",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A GPRS N/A EDGE N/A Launch Announced 2026, September 23 Status Available. Released 2026, September 23 Body Dimensions 251.2 x 173.4 x 5.8 mm (9.89 x 6.83 x 0.23 in) Weight 485 g or 494 g (1.07 lb) Build Glass front, aluminum frame, ",
+        "below": "Platform OS Android 17, HyperOS 4 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 4.1 UFS 3.1 (",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 251.2 x 173.4 x 5.8 mm (9.89 x 6.83 x 0.23 in) Weight 485 g or 494 g (1.07 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 800 nits (peak) Size 11.2 inches, 373.7 cm 2 (~85.8% screen-t",
+        "below": "Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 4.1 UFS 3.1 (128GB only) Main Camera Single 13 MP Features Color spectrum sensor, LED flash, HDR Video 4K@30fps, 1080p@30/60fps Selfie camera Single 8 MP Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo sp",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 68B colors, 144Hz, HDR10, Dolby Vision, HDR Vivid, 800 nits (peak) Size 11.2 inches, 373.7 cm 2 (~85.8% screen-to-body ratio) Resolution 3200 x 2136 pixels, 3:2 ratio (~344 ppi density) Platform OS Android 17, HyperOS 4 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Oct",
+        "below": "Main Camera Single 13 MP Features Color spectrum sensor, LED flash, HDR Video 4K@30fps, 1080p@30/60fps Selfie camera Single 8 MP Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (4 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, HyperOS 4 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 4.1 UFS 3.1 (",
+        "below": "Selfie camera Single 8 MP Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (4 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, HyperOS 4 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 4.1 UFS 3.1 (",
+        "below": "Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (4 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2, OTG Fe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, HyperOS 4 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 4.1 UFS 3.1 (",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 9720 mAh Charging 45W wired, PD3.",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM UFS 4.1 UFS 3.1 (128GB only) Main Camera Single 13 MP Features Color spectrum sensor, LED flash, HDR Video 4K@30fps, 1080p@30/60fps Selfie camera Single 8 MP Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo sp",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 9720 mAh Charging 45W wired, PD3.0, QC3+ 22.5W reverse wired Misc Colors Gray, Silver, Green, Pink Models 26103RP65G, 26103RP65I, M656BA Price About 390 EUR Disclaimer. We can not guarantee that the inf",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (4 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC",
+        "below": "Battery Type 9720 mAh Charging 45W wired, PD3.0, QC3+ 22.5W reverse wired Misc Colors Gray, Silver, Green, Pink Models 26103RP65G, 26103RP65I, M656BA Price About 390 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Pad",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos (4 speakers) 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res Wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2, OTG Fe",
+        "below": "Misc Colors Gray, Silver, Green, Pink Models 26103RP65G, 26103RP65I, M656BA Price About 390 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Pad 9 - user opinions and reviews K KSDINI INT 05 Dec 2026 ram and storage pr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning No NFC No Infrared port Yes Radio No USB USB Type-C 3.2, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 9720 mAh Charging 45W wired, PD3.",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Pad 9 - user opinions and reviews K KSDINI INT 05 Dec 2026 ram and storage price hike and bad economy Reply H HolyCole dP@ 01 Nov 2026 It is the same as the Pad 8, but with ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "b4b806fad8f0",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_pad_9-14961.php",
+      "retrieved_at": "2026-12-10T16:13:37+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 23"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi pad 9",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "TCL P80",
+  "Release Date": "2026-09-17",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 03",
+    "Status": "Available. Released 2026, September"
+  },
+  "Body": {
+    "Dimensions": "163.3 x 77.7 x 8.3 mm (6.43 x 3.06 x 0.33 in)",
+    "Weight": "178 g (6.28 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 120Hz, HDR, 3200 nits (peak)",
+    "Size": "6.83 inches, 114.5 cm 2 (~90.3% screen-to-body ratio)",
+    "Resolution": "1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, up to 3 major OS updates",
+    "Chipset": "Mediatek Dimensity 7300 Elite (4 nm)",
+    "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, 120˚, (ultrawide), 1/4.0\", 1.12µm, AF",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "4K@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, f/2.0, 28mm (wide), 1/3.0\", 0.7µm",
+    "Features": "HDR",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "GPS, GLONASS, GALILEO, BDS",
+    "NFC": "Yes (market/region dependent)",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "5000 mAh",
+    "Charging": "45W wired"
+  },
+  "Misc": {
+    "Colors": "Sunlit Gold, Midnight Blue",
+    "Price": "£ 219.53 / € 259.99"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 03 Status Available. Released 2026, September Body Dimensions 163.3 x 77.7 x 8.3 mm (6.43 x 3.06 x 0.33 in) Weight 178 g (6.28 oz) SIM Nano-SIM + Nano-SIM IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H compliant* * does not guaran",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 163.3 x 77.7 x 8.3 mm (6.43 x 3.06 x 0.33 in) Weight 178 g (6.28 oz) SIM Nano-SIM + Nano-SIM IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Display Type AMOLED, 1B colors, 120",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, September 03 Status Available. Released 2026, September",
+        "below": "Display Type AMOLED, 1B colors, 120Hz, HDR, 3200 nits (peak) Size 6.83 inches, 114.5 cm 2 (~90.3% screen-to-body ratio) Resolution 1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density) Platform OS Android 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300 Elite (4 nm) CPU Octa-core (4x2.5 GH",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, September 03 Status Available. Released 2026, September Body Dimensions 163.3 x 77.7 x 8.3 mm (6.43 x 3.06 x 0.33 in) Weight 178 g (6.28 oz) SIM Nano-SIM + Nano-SIM IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H compliant* * does not guaran",
+        "below": "Platform OS Android 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300 Elite (4 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G615 MC2 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM Main Camera Dual 50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163.3 x 77.7 x 8.3 mm (6.43 x 3.06 x 0.33 in) Weight 178 g (6.28 oz) SIM Nano-SIM + Nano-SIM IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Display Type AMOLED, 1B colors, 120",
+        "below": "Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM Main Camera Dual 50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, 120˚, (ultrawide), 1/4.0\", 1.12µm, AF Features LED flash, HDR, panorama Video 4K@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.0, 28mm (wide), 1/3.0\", 0.7µm Feat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, HDR, 3200 nits (peak) Size 6.83 inches, 114.5 cm 2 (~90.3% screen-to-body ratio) Resolution 1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density) Platform OS Android 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300 Elite (4 nm) CPU Octa-core (4x2.5 GH",
+        "below": "Main Camera Dual 50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, 120˚, (ultrawide), 1/4.0\", 1.12µm, AF Features LED flash, HDR, panorama Video 4K@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.0, 28mm (wide), 1/3.0\", 0.7µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with ste",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, HDR, 3200 nits (peak) Size 6.83 inches, 114.5 cm 2 (~90.3% screen-to-body ratio) Resolution 1280 x 2772 pixels, 19.5:9 ratio (~447 ppi density) Platform OS Android 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300 Elite (4 nm) CPU Octa-core (4x2.5 GH",
+        "below": "Selfie camera Single 32 MP, f/2.0, 28mm (wide), 1/3.0\", 0.7µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes (market/region d",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, up to 3 major OS updates Chipset Mediatek Dimensity 7300 Elite (4 nm) CPU Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55) GPU Mali-G615 MC2 Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM Main Camera Dual 50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS ",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounte",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 128GB 8GB RAM, 256GB 8GB RAM Main Camera Dual 50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, 120˚, (ultrawide), 1/4.0\", 1.12µm, AF Features LED flash, HDR, panorama Video 4K@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.0, 28mm (wide), 1/3.0\", 0.7µm Feat",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 5",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.9, 24mm (wide), 1/1.56\", 1.0µm, PDAF, OIS 8 MP, 120˚, (ultrawide), 1/4.0\", 1.12µm, AF Features LED flash, HDR, panorama Video 4K@30fps, 1080p@30fps Selfie camera Single 32 MP, f/2.0, 28mm (wide), 1/3.0\", 0.7µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with ste",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 5000 mAh Charging 45W wired Misc Colors Sunlit Gold, Midnight Blue Price £ 219.53 / € 259.99 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 32 MP, f/2.0, 28mm (wide), 1/3.0\", 0.7µm Features HDR Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes (market/region d",
+        "below": "Battery Type 5000 mAh Charging 45W wired Misc Colors Sunlit Gold, Midnight Blue Price £ 219.53 / € 259.99 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounte",
+        "below": "Misc Colors Sunlit Gold, Midnight Blue Price £ 219.53 / € 259.99 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6, dual-band, Wi-Fi Direct Bluetooth 5.4, A2DP, LE Positioning GPS, GLONASS, GALILEO, BDS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 5",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "6f0ba1351a5a",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/tcl_p80_5g-14868.php",
+      "retrieved_at": "2026-12-10T16:18:07+05:30",
+      "release_date_evidence": "Released 2026, September 17"
+    },
+    "release_year": 2026,
+    "family_group": "tcl p80",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

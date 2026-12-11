@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "itel City 300",
+  "Release Date": "2026-10-08",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 3, 5, 8, 28, 38, 40, 41",
+    "5G bands": "1, 3, 5, 8, 28, 38, 40, 41, 77, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, October 14",
+    "Status": "Available. Released 2026, October"
+  },
+  "Body": {
+    "Dimensions": "165.9 x 76.9 x 8.4 mm (6.53 x 3.03 x 0.33 in)",
+    "Weight": "-",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz",
+    "Size": "6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio)",
+    "Resolution": "720 x 1600 pixels, 20:9 ratio (~263 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16 (Go edition)",
+    "Chipset": "Unisoc T8200 (6 nm)",
+    "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "64GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP, AF",
+    "Features": "LED flash",
+    "Video": "1440p@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "5.0, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS",
+    "NFC": "No",
+    "Radio": "FM radio",
+    "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+    "Type": "5000 mAh",
+    "Charging": "10W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Indigo Blue, Dark Ruby, Mist Beige",
+    "Models": "C672N",
+    "Price": "About 140 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 14 Status Available. Released 2026, October Body Dimensions 165.9 x 76.9 x 8.4 mm (6.53 x 3.03 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 120Hz Size 6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 38, 40, 41 5G bands 1, 3, 5, 8, 28, 38, 40, 41, 77, 78 SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 165.9 x 76.9 x 8.4 mm (6.53 x 3.03 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 120Hz Size 6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~263 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 38, 40, 41 5G bands 1, 3, 5, 8, 28, 38, 40, 41, 77, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, October 14 Status Available. Released 2026, October",
+        "below": "Display Type IPS LCD, 120Hz Size 6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~263 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 8, 28, 38, 40, 41 5G bands 1, 3, 5, 8, 28, 38, 40, 41, 77, 78 SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, October 14 Status Available. Released 2026, October Body Dim",
+        "below": "Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 6GB RAM Main Camera Single 13 MP, AF Features LED flash Video 1440p@30fps, 1080p@30fps Selfie camera Si",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, October 14 Status Available. Released 2026, October Body Dimensions 165.9 x 76.9 x 8.4 mm (6.53 x 3.03 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 120Hz Size 6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~",
+        "below": "Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 6GB RAM Main Camera Single 13 MP, AF Features LED flash Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GP",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 165.9 x 76.9 x 8.4 mm (6.53 x 3.03 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM Display Type IPS LCD, 120Hz Size 6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~263 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (",
+        "below": "Main Camera Single 13 MP, AF Features LED flash Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C, O",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~263 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card ",
+        "below": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 5000",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.67 inches, 107.4 cm 2 (~84.2% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~263 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 5000 mAh Charging 10W wired Reverse wire",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 6GB RAM Main Camera Single 13 MP, AF Features LED flash Video 1440p@30fps, 1080p@30fps Selfie camera Si",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 5000 mAh Charging 10W wired Reverse wired Misc Colors Indigo Blue, Dark Ruby,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 (Go edition) Chipset Unisoc T8200 (6 nm) CPU Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55) GPU Mali-G57 MC2 Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 6GB RAM Main Camera Single 13 MP, AF Features LED flash Video 1440p@30fps, 1080p@30fps Selfie camera Si",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 5000 mAh Charging 10W wired Reverse wired Misc Colors Indigo Blue, Dark Ruby, Mist Beige Models C672N Price About 140 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Com",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 64GB 4GB RAM, 128GB 6GB RAM Main Camera Single 13 MP, AF Features LED flash Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GP",
+        "below": "Battery Type 5000 mAh Charging 10W wired Reverse wired Misc Colors Indigo Blue, Dark Ruby, Mist Beige Models C672N Price About 140 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 13 MP, AF Features LED flash Video 1440p@30fps, 1080p@30fps Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C, O",
+        "below": "Misc Colors Indigo Blue, Dark Ruby, Mist Beige Models C672N Price About 140 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 5.0, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 5000",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "054c6c53b1d4",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/itel_city_300_5g-15092.php",
+      "retrieved_at": "2026-12-10T16:07:59+05:30",
+      "release_date_evidence": "Released 2026, October 8"
+    },
+    "release_year": 2026,
+    "family_group": "itel city 300",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

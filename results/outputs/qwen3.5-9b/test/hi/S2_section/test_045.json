@@ -1,0 +1,379 @@
+{
+ "id": "test_045",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "vivo V80 FE",
+  "Release Date": "2026-12-02",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, November 03",
+   "Status": "Available. Released 2026, December 02"
+  },
+  "Body": {
+   "Dimensions": "157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)",
+   "Weight": "201 g (7.09 oz)",
+   "Build": "Glass front, plastic frame, glass back",
+   "SIM": "Nano-SIM + Nano-SIM + eSIM (max 2 at a time)"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)",
+   "Size": "6.59 inches, 106.1 cm 2 (~90.3% screen-to-body ratio)",
+   "Resolution": "1260 x 2750 pixels, 19.5:9 ratio (~459 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, OriginOS 7",
+   "Chipset": "Mediatek Dimensity 7400 Turbo (4 nm)",
+   "CPU": "Octa-core (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 24mm (wide), 1/1.56\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (ultrawide), AF",
+   "Features": "Zeiss optics, Ring-LED flash, HDR, panorama",
+   "Video": "4K, 1080p, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), AF",
+   "Video": "4K, 1080p"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Yes, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 7000 mAh",
+   "Charging": "90W wired, 50% in 29 min, 100% in 60 min Reverse wired Bypass Charging"
+  },
+  "Misc": {
+   "Colors": "Chill Green (Aspire Green), Sparkling Gold, Elite Red, Bold Black",
+   "Models": "V2624",
+   "Price": "About 530 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "vivo V80 FE",
+  "रिलीज़ तारीख": "2026-12-02",
+  "जाल": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66",
+   "5G बैंड": "1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, नवंबर 03",
+   "स्थिति": "उपलब्ध। 2026, दिसंबर 02 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)",
+   "वजन": "201 g (7.09 oz)",
+   "निर्माण": "ग्लास फ्रंट, प्लास्टिक फ्रेम, ग्लास बैक",
+   "SIM": "नैनो-SIM + नैनो-SIM + eSIM (एक साथ अधिकतम 2)"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B रंग, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)",
+   "Size": "6.59 इंच, 106.1 cm 2 (~90.3% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1260 x 2750 पिक्सेल, 19.5:9 अनुपात (~459 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 17, OriginOS 7",
+   "चिपसेट": "Mediatek Dimensity 7400 Turbo (4 nm)",
+   "CPU": "ऑक्टा-कोर (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "द्वैत": "50 MP, f/1.9, 24mm (वाइड), 1/1.56\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (अल्ट्रावाइड), AF",
+   "विशेषताएं": "Zeiss ऑप्टिक्स, रिंग-LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "4K, 1080p, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 21mm (wide), AF",
+   "Video": "4K, 1080p"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "हाँ, ड्यूल-बैंड",
+   "Bluetooth": "5.4, A2DP, LE",
+   "स्थिति निर्धारण": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "हाँ (बाजार/क्षेत्र पर निर्भर)",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB टाइप-सी 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, जिरॉस्कोप, निकटता, दिशा-दर्शी"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 7000 mAh",
+   "चार्जिंग": "90W वायरड, 50% 29 मिनट में, 100% 60 मिनट में Reverse वायरड Bypass चार्जिंग"
+  },
+  "Misc": {
+   "Colors": "चिल ग्रीन (एस्पायर ग्रीन), स्पर्कलिंग गोल्ड, एलिट रेड, बॉल्ड ब्लैक",
+   "Models": "V2624",
+   "Price": "लगभग 530 यूरो"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"vivo V80 FE\",\n \"रिलीज़ तारीख\": \"2026-12-02\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 44,
+    "prompt_tokens": 203,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.13
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"जाल\": {\n  \"तकनीक\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1700(AWS) / 1800 / 1900 / 2100\",\n  \"4G बैंड\": \"1, 2, 3, 4, 5, 7, 8, 19, 20, 25, 28, 32, 38, 40, 41, 42, 43, 48, 66\",\n  \"5G बैंड\": \"1, 2, 3, 5, 7, 8, 20, 25, 28, 38, 40, 41, 48, 66, 75, 77, 78 SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 282,
+    "prompt_tokens": 442,
+    "total_tokens": 724,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 9.46
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"2026, नवंबर 03\",\n  \"स्थिति\": \"उपलब्ध। 2026, दिसंबर 02 को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 217,
+    "total_tokens": 282,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.03
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"157.8 x 74.5 x 7.8 mm (6.21 x 2.93 x 0.31 in)\",\n  \"वजन\": \"201 g (7.09 oz)\",\n  \"निर्माण\": \"ग्लास फ्रंट, प्लास्टिक फ्रेम, ग्लास बैक\",\n  \"SIM\": \"नैनो-SIM + नैनो-SIM + eSIM (एक साथ अधिकतम 2)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 134,
+    "prompt_tokens": 278,
+    "total_tokens": 412,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.19
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"AMOLED, 1B रंग, 120Hz, HDR10+, 1800 nits (HBM), 3000 nits (peak)\",\n  \"Size\": \"6.59 इंच, 106.1 cm 2 (~90.3% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"1260 x 2750 पिक्सेल, 19.5:9 अनुपात (~459 ppi घनत्व)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 291,
+    "total_tokens": 431,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 7.43
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 17, OriginOS 7\",\n  \"चिपसेट\": \"Mediatek Dimensity 7400 Turbo (4 nm)\",\n  \"CPU\": \"ऑक्टा-कोर (4x2.6 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G615 MC2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 266,
+    "total_tokens": 381,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.8
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"128GB 8GB RAM, 256GB 6GB RAM, 256GB 8GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 224,
+    "total_tokens": 290,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.08
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"द्वैत\": \"50 MP, f/1.9, 24mm (वाइड), 1/1.56\\\", PDAF, OIS (CIPA 4.5) 50 MP, f/2.1, 120˚ (अल्ट्रावाइड), AF\",\n  \"विशेषताएं\": \"Zeiss ऑप्टिक्स, रिंग-LED फ्लैश, HDR, पैनोरामा\",\n  \"वीडियो\": \"4K, 1080p, gyro-EIS, OIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 153,
+    "prompt_tokens": 293,
+    "total_tokens": 446,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.28
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"50 MP, f/2.0, 21mm (wide), AF\",\n  \"Video\": \"4K, 1080p\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 223,
+    "total_tokens": 277,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.26
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"3.5mm जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 52,
+    "prompt_tokens": 206,
+    "total_tokens": 258,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.8
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"हाँ, ड्यूल-बैंड\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"स्थिति निर्धारण\": \"GPS, GLONASS, GALILEO, BDS, QZSS\",\n  \"NFC\": \"हाँ (बाजार/क्षेत्र पर निर्भर)\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB टाइप-सी 2.0, OTG\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 137,
+    "prompt_tokens": 281,
+    "total_tokens": 418,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.46
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, जिरॉस्कोप, निकटता, दिशा-दर्शी\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 203,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.56
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion 7000 mAh\",\n  \"चार्जिंग\": \"90W वायरड, 50% 29 मिनट में, 100% 60 मिनट में Reverse वायरड Bypass चार्जिंग\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 84,
+    "prompt_tokens": 236,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.92
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"चिल ग्रीन (एस्पायर ग्रीन), स्पर्कलिंग गोल्ड, एलिट रेड, बॉल्ड ब्लैक\",\n  \"Models\": \"V2624\",\n  \"Price\": \"लगभग 530 यूरो\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 82,
+    "prompt_tokens": 229,
+    "total_tokens": 311,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.89
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

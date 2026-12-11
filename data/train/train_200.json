@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Huawei Mate 90 Air",
+  "Release Date": "2026-12-05",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, November 23",
+    "Status": "Available. Released 2026, December 05"
+  },
+  "Body": {
+    "Dimensions": "165 x 81.4 x 6.6 mm (6.50 x 3.20 x 0.26 in)",
+    "Weight": "208 g (7.34 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "LTPO OLED, 1B colors, 120Hz, 2160Hz PWM, HDR Vivid, 4000 nits (peak)",
+    "Size": "7.0 inches, 121.9 cm 2 (~90.8% screen-to-body ratio)",
+    "Resolution": "1320 x 2760 pixels, 19:9 ratio (~439 ppi density)",
+    "Protection": "Kunlun Glass"
+  },
+  "Platform": {
+    "OS": "HarmonyOS 7.0",
+    "Chipset": "Kirin 9020 (7 nm)",
+    "CPU": "Octa-core (1x2.5GHz & 3x2.15 GHz & 4x1.6GHz)",
+    "GPU": "Maleoon 920"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.8, 24mm (wide), 1/1.3\", PDAF, OIS 12 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom 8 MP, f/2.2, 16mm (ultrawide)",
+    "Features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+    "Video": "4K, 1080p, HDR, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+    "Single": "10.7 MP, f/2.2, (wide)",
+    "Features": "HDR, panorama",
+    "Video": "4K, 1080p"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, L2HC",
+    "Positioning": "GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 6500 mAh",
+    "Charging": "66W wired 5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, White, Gold",
+    "Models": "SUP-AL91",
+    "Price": "About 690 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, November 23 Status Available. Released 2026, December 05 Body Dimensions 165 x 81.4 x 6.6 mm (6.50 x 3.20 x 0.26 in) Weight 208 g (7.34 oz) SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) Stylus suppor",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 165 x 81.4 x 6.6 mm (6.50 x 3.20 x 0.26 in) Weight 208 g (7.34 oz) SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) Stylus support Display Type LTPO OLED, 1B colors, 120Hz, 2160Hz PWM, HDR Vivid, 4000 nits (pe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, November 23 Status Available. Released 2026, December 05",
+        "below": "Display Type LTPO OLED, 1B colors, 120Hz, 2160Hz PWM, HDR Vivid, 4000 nits (peak) Size 7.0 inches, 121.9 cm 2 (~90.8% screen-to-body ratio) Resolution 1320 x 2760 pixels, 19:9 ratio (~439 ppi density) Protection Kunlun Glass Platform OS HarmonyOS 7.0 Chipset Kirin 9020 (7 nm) CPU Octa-core (1x2.5GHz",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, November 23 Status Available. Released 2026, December 05 Body Dimensions 165 x 81.4 x 6.6 mm (6.50 x 3.20 x 0.26 in) Weight 208 g (7.34 oz) SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) Stylus suppor",
+        "below": "Platform OS HarmonyOS 7.0 Chipset Kirin 9020 (7 nm) CPU Octa-core (1x2.5GHz & 3x2.15 GHz & 4x1.6GHz) GPU Maleoon 920 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 50 MP, f/1.8, 24mm (wide), 1/1.3\", PDAF, OIS 12 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 165 x 81.4 x 6.6 mm (6.50 x 3.20 x 0.26 in) Weight 208 g (7.34 oz) SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 2m for 30 min) Stylus support Display Type LTPO OLED, 1B colors, 120Hz, 2160Hz PWM, HDR Vivid, 4000 nits (pe",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 50 MP, f/1.8, 24mm (wide), 1/1.3\", PDAF, OIS 12 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom 8 MP, f/2.2, 16mm (ultrawide) Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, HDR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1B colors, 120Hz, 2160Hz PWM, HDR Vivid, 4000 nits (peak) Size 7.0 inches, 121.9 cm 2 (~90.8% screen-to-body ratio) Resolution 1320 x 2760 pixels, 19:9 ratio (~439 ppi density) Protection Kunlun Glass Platform OS HarmonyOS 7.0 Chipset Kirin 9020 (7 nm) CPU Octa-core (1x2.5GHz",
+        "below": "Main Camera Triple 50 MP, f/1.8, 24mm (wide), 1/1.3\", PDAF, OIS 12 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom 8 MP, f/2.2, 16mm (ultrawide) Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, HDR, gyro-EIS, OIS Selfie camera Single 10.7 MP, f/2.2, (wide) ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1B colors, 120Hz, 2160Hz PWM, HDR Vivid, 4000 nits (peak) Size 7.0 inches, 121.9 cm 2 (~90.8% screen-to-body ratio) Resolution 1320 x 2760 pixels, 19:9 ratio (~439 ppi density) Protection Kunlun Glass Platform OS HarmonyOS 7.0 Chipset Kirin 9020 (7 nm) CPU Octa-core (1x2.5GHz",
+        "below": "Selfie camera Single 10.7 MP, f/2.2, (wide) Features HDR, panorama Video 4K, 1080p Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No High-bitrate audio support Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1),",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 50 MP, f/1.8, 24mm (wide), 1/1.3\", PDAF, OIS 12 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom 8 MP, f/2.2, 16mm (ultrawide) Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, HDR",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No High-bitrate audio support Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.8, 24mm (wide), 1/1.3\", PDAF, OIS 12 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom 8 MP, f/2.2, 16mm (ultrawide) Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, HDR, gyro-EIS, OIS Selfie camera Single 10.7 MP, f/2.2, (wide) ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted)",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.8, 24mm (wide), 1/1.3\", PDAF, OIS 12 MP, f/2.4, 69mm (telephoto), PDAF, OIS, 3x optical zoom 8 MP, f/2.2, 16mm (ultrawide) Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, HDR, gyro-EIS, OIS Selfie camera Single 10.7 MP, f/2.2, (wide) ",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer BDS Satellite Messaging (Two-way) - China only Battery Type Si/C Li-Ion 6500 mAh Charging 66W wired 5W reverse wired Misc Colors Black, White, Gold Models SUP-AL91 Price About 690 EUR Disclaimer. We can n",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No High-bitrate audio support Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared ",
+        "below": "Battery Type Si/C Li-Ion 6500 mAh Charging 66W wired 5W reverse wired Misc Colors Black, White, Gold Models SUP-AL91 Price About 690 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted)",
+        "below": "Misc Colors Black, White, Gold Models SUP-AL91 Price About 690 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC Positioning GPS (L1+L5), GLONASS (L1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted)",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "b21e267365e9",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_mate_90_air_5g-15099.php",
+      "retrieved_at": "2026-12-10T16:07:49+05:30",
+      "release_date_evidence": "Status Available. Released 2026, December 05"
+    },
+    "release_year": 2026,
+    "family_group": "huawei mate 90 air",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

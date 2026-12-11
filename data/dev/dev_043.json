@@ -1,0 +1,215 @@
+{
+  "Mobile Name": "Huawei Watch Air",
+  "Release Date": "2026-11-24",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "Speed": "No",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, November 24",
+    "Status": "Available. Released 2026, November 24"
+  },
+  "Body": {
+    "Dimensions": "43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in)",
+    "Weight": "27 g (0.95 oz)",
+    "Build": "Sapphire crystal front, titanium case, glass back (sensors zone)",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "LTPO2 AMOLED, 3500 nits (80% APL)",
+    "Size": "1.92 inches",
+    "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+    "OS": "HarmonyOS 7 (for watches)"
+  },
+  "Memory": {
+    "Card slot": "No"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "6.0, LE",
+    "Positioning": "GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (body temperature), electrocardiogram"
+  },
+  "Battery": {
+    "Type": "Li-Ion 350 mAh",
+    "Charging": "Wireless charging"
+  },
+  "Misc": {
+    "Colors": "Silver, Black, Gold",
+    "Models": "KTA-B19",
+    "Price": "About 370 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, November 24 Status Available. Released 2026, November 24 Body Dimensions 43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in) Weight 27 g (0.95 oz) Build Sapphire crystal front, titanium case, glass back (sensors zone) SIM No 5 ATM water resistant IP6X dust tight ECG certified Display",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No",
+        "below": "Body Dimensions 43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in) Weight 27 g (0.95 oz) Build Sapphire crystal front, titanium case, glass back (sensors zone) SIM No 5 ATM water resistant IP6X dust tight ECG certified Display Type LTPO2 AMOLED, 3500 nits (80% APL) Size 1.92 inches Resolution 480 x 408 pi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, November 24 Status Available. Released 2026, November 24",
+        "below": "Display Type LTPO2 AMOLED, 3500 nits (80% APL) Size 1.92 inches Resolution 480 x 408 pixels (~328 ppi density) Platform OS HarmonyOS 7 (for watches) Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, November 24 Status Available. Released 2026, November 24 Body Dimensions 43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in) Weight 27 g (0.95 oz) Build Sapphire crystal front,",
+        "below": "Platform OS HarmonyOS 7 (for watches) Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in) Weight 27 g (0.95 oz) Build Sapphire crystal front, titanium case, glass back (sensors zone) SIM No 5 ATM water resistant IP6X dust tight ECG certified Display Type LTPO2 AMOLED, 3500 nits (80% APL) Size 1.92 inches Resolution 480 x 408 pi",
+        "below": "Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in) Weight 27 g (0.95 oz) Build Sapphire crystal front, titanium case, glass back (sensors zone) SIM No 5 ATM water resistant IP6X dust tight ECG certified Display Type LTPO2 AMOLED, 3500 nits (80% APL) Size 1.92 inches Resolution 480 x 408 pi",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (body temperature),",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in) Weight 27 g (0.95 oz) Build Sapphire crystal front, titanium case, glass back (sensors zone) SIM No 5 ATM water resistant IP6X dust tight ECG certified Display Type LTPO2 AMOLED, 3500 nits (80% APL) Size 1.92 inches Resolution 480 x 408 pi",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (body temperature), electroca",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 43.1 x 39.2 x 6.9 mm (1.70 x 1.54 x 0.27 in) Weight 27 g (0.95 oz) Build Sapphire crystal front, titanium case, glass back (sensors zone) SIM No 5 ATM water resistant IP6X dust tight ECG certified Display Type LTPO2 AMOLED, 3500 nits (80% APL) Size 1.92 inches Resolution 480 x 408 pi",
+        "below": "Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (body temperature), electrocardiogram Pulse wave arrhythmia analy",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO2 AMOLED, 3500 nits (80% APL) Size 1.92 inches Resolution 480 x 408 pixels (~328 ppi density) Platform OS HarmonyOS 7 (for watches) Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (body temperature), electrocardiogram Pulse wave arrhythmia analysis Battery Type Li-Ion 350 mAh Charging Wireless charging Misc Colors Silver, Black, Gold Models KTA-B19 Price About 370 EUR Disclaimer. We can no",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS HarmonyOS 7 (for watches) Memory Card slot No Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No",
+        "below": "Battery Type Li-Ion 350 mAh Charging Wireless charging Misc Colors Silver, Black, Gold Models KTA-B19 Price About 370 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch Air - user opinions and reviews S Subro XQP 8",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (body temperature), electrocardiogram Pulse wave arrhythmia analy",
+        "below": "Misc Colors Silver, Black, Gold Models KTA-B19 Price About 370 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch Air - user opinions and reviews S Subro XQP 8 hours ago falce talking / i use huawei watch fit 5 pro",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN No Bluetooth 6.0, LE Positioning GPS (L1+L5), GALILEO (E1+E5a), QZSS (L1+L5), BDS (B1l+B1C+B2a), GLONASS, NavIC NFC Yes Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2, compass, barometer, thermometer (body temperature), electrocardiogram Pulse wave arrhythmia analy",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei Watch Air - user opinions and reviews S Subro XQP 8 hours ago falce talking / i use huawei watch fit 5 pro & i see there is left hand/right hand mode available and i see als",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "cf8ae0940c1d",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_watch_air-15100.php",
+      "retrieved_at": "2026-12-10T16:07:46+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 24"
+    },
+    "release_year": 2026,
+    "family_group": "huawei watch air",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "test_009",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus",
+  "Release Date": "2026-07-28",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, July 28",
+   "Status": "Available. Released 2026, July 28"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "216.5 g (7.65 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Gold",
+   "Models": "MRK-NX1",
+   "Price": "About 220 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor X7e Plus",
+  "విడుదల తేదీ": "2026-07-28",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, July 28",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, July 28"
+  },
+  "బాడీ": {
+   "కొలతలు": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "బరువు": "216.5 g (7.65 oz)",
+   "నిర్మాణం": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "పరిమాణం": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "128GB 6GB RAM, 256GB 6GB RAM, 256GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "Dual": "50 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "ఫీచర్లు": "LED flash, panorama, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "Loudspeaker": "అవును, stereo speakers తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "5.1, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)",
+   "Radio": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer, proximity"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 8100 mAh",
+   "ఛార్జింగ్": "45W wired 7.5W reverse wired"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "Black, Silver, Gold",
+   "మోడల్స్": "MRK-NX1",
+   "ధర": "సుమారుగా 220 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"[[T12]], July [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released [[T14]], July [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"నిర్మాణం\": \"Glass front, plastic frame, plastic back\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T20]]\",\n  \"పరిమాణం\": \"[[T21]] screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"[[T22]] pixels ([[T23]] density)\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"[[T24]]\": \"[[T25]]\",\n  \"Chipset\": \"[[T26]] Gen [[T27]]\",\n  \"[[T28]]\": \"Octa-core ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"[[T32]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"Dual\": \"[[T33]], (wide), [[T34]] Auxiliary Lens\",\n  \"ఫీచర్లు\": \"[[T35]] flash, panorama, [[T36]]\",\n  \"వీడియో\": \"[[T37]]\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"Single\": \"[[T38]], (wide)\",\n  \"వీడియో\": \"[[T39]]\"\n },\n \"సౌండ్\": {\n  \"Loudspeaker\": \"అవును, stereo speakers తో\",\n  \"[[T40]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T41]]\": \"[[T42]] a/b/g/n/ac, dual-band, [[T43]] Direct\",\n  \"[[T44]]\": \"[[T45]]\",\n  \"Positioning\": \"[[T46]]\",\n  \"[[T47]]\": \"అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)\",\n  \"Radio\": \"నిర్దేశించబడలేదు\",\n  \"[[T48]]\": \"[[T49]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer, proximity\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po [[T50]]\",\n  \"ఛార్జింగ్\": \"[[T51]] wired [[T52]] reverse wired\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"Black, Silver, Gold\",\n  \"మోడల్స్\": \"[[T53]]\",\n  \"ధర\": \"సుమారుగా [[T54]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 867,
+    "prompt_tokens": 951,
+    "total_tokens": 1818,
+    "prompt_tokens_details": {
+     "cached_tokens": 328
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 39.4
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 55,
+  "restored": 55,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

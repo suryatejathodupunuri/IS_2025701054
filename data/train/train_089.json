@@ -1,0 +1,237 @@
+{
+  "Mobile Name": "vivo Y31t",
+  "Release Date": "2026-08-28",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 19",
+    "Status": "Available. Released 2026, August 28"
+  },
+  "Body": {
+    "Dimensions": "166.6 x 78.4 x 8.4 mm (6.56 x 3.09 x 0.33 in)",
+    "Weight": "219 g (7.72 oz)",
+    "Build": "Glass front, plastic frame, plastic back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz, 1000 nits (HBM), 1200 nits (peak)",
+    "Size": "6.75 inches, 109.6 cm 2 (~83.9% screen-to-body ratio)",
+    "Resolution": "720 x 1608 pixels, 20:9 ratio (~261 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, OriginOS 6",
+    "Chipset": "Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm)",
+    "CPU": "Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+    "GPU": "Adreno 613"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.8, (wide), PDAF Auxiliary lens",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.1, (wide)",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+    "Bluetooth": "4.2, A2DP, aptX Adaptive",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+    "NFC": "Unspecified",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 7200 mAh",
+    "Charging": "44W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Crimson Red, Seashore Green, Golden Mist",
+    "Price": "About 230 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August 19 Status Available. Released 2026, August 28 Body Dimensions 166.6 x 78.4 x 8.4 mm (6.56 x 3.09 x 0.33 in) Weight 219 g (7.72 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 166.6 x 78.4 x 8.4 mm (6.56 x 3.09 x 0.33 in) Weight 219 g (7.72 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type IPS LCD, 120Hz, 1000 nits (HB",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, August 19 Status Available. Released 2026, August 28",
+        "below": "Display Type IPS LCD, 120Hz, 1000 nits (HBM), 1200 nits (peak) Size 6.75 inches, 109.6 cm 2 (~83.9% screen-to-body ratio) Resolution 720 x 1608 pixels, 20:9 ratio (~261 ppi density) Platform OS Android 16, OriginOS 6 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August 19 Status Available. Released 2026, August 28 Body Dimensions 166.6 x 78.4 x 8.4 mm (6.56 x 3.09 x 0.33 in) Weight 219 g (7.72 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; ",
+        "below": "Platform OS Android 16, OriginOS 6 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot No Internal 128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Feature",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 166.6 x 78.4 x 8.4 mm (6.56 x 3.09 x 0.33 in) Weight 219 g (7.72 oz) Build Glass front, plastic frame, plastic back SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type IPS LCD, 120Hz, 1000 nits (HB",
+        "below": "Memory Card slot No Internal 128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 1000 nits (HBM), 1200 nits (peak) Size 6.75 inches, 109.6 cm 2 (~83.9% screen-to-body ratio) Resolution 720 x 1608 pixels, 20:9 ratio (~261 ppi density) Platform OS Android 16, OriginOS 6 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A",
+        "below": "Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Features LED flash, HDR, panorama Video 1080p@30fps Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 4.2, A2DP, aptX ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz, 1000 nits (HBM), 1200 nits (peak) Size 6.75 inches, 109.6 cm 2 (~83.9% screen-to-body ratio) Resolution 720 x 1608 pixels, 20:9 ratio (~261 ppi density) Platform OS Android 16, OriginOS 6 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A",
+        "below": "Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 4.2, A2DP, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Unspecified Infrared port Yes Radio No USB USB Type-C",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, OriginOS 6 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot No Internal 128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Feature",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 4.2, A2DP, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Unspecified Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), acce",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, OriginOS 6 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot No Internal 128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Feature",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 4.2, A2DP, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Unspecified Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Si/C Li-Ion 720",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, OriginOS 6 Chipset Qualcomm SM4450 Snapdragon 4 Gen 2 (4 nm) CPU Octa-core (2x2.2 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55) GPU Adreno 613 Memory Card slot No Internal 128GB 4GB RAM, 128GB 6GB RAM, 256GB 6GB RAM Main Camera Dual 50 MP, f/1.8, (wide), PDAF Auxiliary lens Feature",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Si/C Li-Ion 7200 mAh Charging 44W wired Reverse wired Misc Colors Crimson Red, Seashore Green, Golden Mist Price About 230 EUR Disclaimer. We can not guarantee that the information on this page is 100% correc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 8 MP, f/2.1, (wide) Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 4.2, A2DP, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Unspecified Infrared port Yes Radio No USB USB Type-C",
+        "below": "Battery Type Si/C Li-Ion 7200 mAh Charging 44W wired Reverse wired Misc Colors Crimson Red, Seashore Green, Golden Mist Price About 230 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 4.2, A2DP, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Unspecified Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), acce",
+        "below": "Misc Colors Crimson Red, Seashore Green, Golden Mist Price About 230 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band Bluetooth 4.2, A2DP, aptX Adaptive Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Unspecified Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Si/C Li-Ion 720",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "3f0e5df596ef",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/vivo_y31t_5g-14884.php",
+      "retrieved_at": "2026-12-10T16:17:24+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 28"
+    },
+    "release_year": 2026,
+    "family_group": "vivo y31t",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

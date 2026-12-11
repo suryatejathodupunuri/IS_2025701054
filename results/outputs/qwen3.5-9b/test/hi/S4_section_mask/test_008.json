@@ -1,0 +1,389 @@
+{
+ "id": "test_008",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Oppo Reno16c",
+  "Release Date": "2026-07-09",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 3, 4, 5, 8, 18, 19, 26, 28, 38, 40, 41, 42, 48, 66",
+   "5G bands": "1, 3, 5, 8, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, July 02",
+   "Status": "Available. Released 2026, July 09"
+  },
+  "Body": {
+   "Dimensions": "158.2 x 74.9 x 8.4 mm or 8.6 mm",
+   "Weight": "195 g or 197 g (6.88 oz)",
+   "Build": "Glass front, plastic frame, glass back or composite plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 120Hz, 600 nits (typ), 1400 nits (HBM)",
+   "Size": "6.57 inches, 105.0 cm 2 (~88.6% screen-to-body ratio)",
+   "Resolution": "1080 x 2372 pixels (~397 ppi density)",
+   "Protection": "Crystal Guard"
+  },
+  "Platform": {
+   "OS": "Android 16, ColorOS 16",
+   "Chipset": "Mediatek Dimensity 7300 Energy (4 nm)",
+   "CPU": "Octa-core (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC",
+   "Internal": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "50 MP, f/1.8, 26mm (wide), 1/2.0\", 0.8µm, PDAF, OIS 50 MP, f/2.8, 92mm (telephoto), 1/3.13\", 0.56µm, PDAF, OIS, 3.5x optical zoom 8 MP, f/2.2, 15mm, 116˚ (ultrawide), 1/4.0\", 1.12µm, AF",
+   "Features": "Color spectrum sensor, Multi-focus LED flash, HDR, panorama",
+   "Video": "4K@30fps, 1080p@30/60/120fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 18mm, 100˚ (ultrawide), 1/2.88\", 0.61µm, AF",
+   "Features": "Panorama",
+   "Video": "4K@30fps, 1080p@30fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 7000 mAh",
+   "Charging": "80W wired, 55W PPS, 13.5W PD/QC, 100% in 62 min Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Stellar Purple, Twilight Violet, Starry White",
+   "Models": "CPH2859",
+   "SAR": "0.92 W/kg (head) 0.68 W/kg (body)",
+   "Price": "₹ 52,999"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Oppo Reno16c",
+  "रिलीज़ तारीख": "2026-07-09",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 3, 4, 5, 8, 18, 19, 26, 28, 38, 40, 41, 42, 48, 66",
+   "5G बैंड": "1, 3, 5, 8, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, जुलाई 02",
+   "स्थिति": "उपलब्ध। 2026, जुलाई 09 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "158.2 x 74.9 x 8.4 mm या 8.6 mm",
+   "वजन": "195 g या 197 g (6.88 oz)",
+   "निर्माण": "ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछा या कंपोजिट प्लास्टिक पीछा",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B रंग, 120Hz, 600 nits (औसत), 1400 nits (HBM)",
+   "Size": "6.57 inches, 105.0 cm 2 (~88.6% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1080 x 2372 पिक्सेल (~397 ppi घनत्व)",
+   "Protection": "Crystal Guard"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, ColorOS 16",
+   "चिपसेट": "Mediatek Dimensity 7300 एनर्जी (4 nm)",
+   "CPU": "ऑक्टा-कोर (4x2.5 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G615 MC2"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "microSDXC",
+   "आंतरिक": "128GB 8GB RAM, 256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "त्रिक": "50 MP, f/1.8, 26mm (वाइड), 1/2.0\", 0.8µm, PDAF, OIS 50 MP, f/2.8, 92mm (टेलीफोटो), 1/3.13\", 0.56µm, PDAF, OIS, 3.5x ऑप्टिकल ज़ूम 8 MP, f/2.2, 15mm, 116˚ (अल्ट्रावाइड), 1/4.0\", 1.12µm, AF",
+   "विशेषताएं": "रंग स्पेक्ट्रम सेंसर, मल्टी-फोकस LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "4K@30fps, 1080p@30/60/120fps, ज़ाय्रो-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 18mm, 100˚ (ultrawide), 1/2.88\", 0.61µm, AF",
+   "Features": "Panorama",
+   "Video": "4K@30fps, 1080p@30fps, gyro-EIS"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ",
+   "3.5mm जैक": "नहीं"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, दो-बैंड",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS, QZSS",
+   "NFC": "नहीं",
+   "Radio": "अनिर्दिष्ट",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, ज्योस्कोप, निकटता, दिशा-दर्शी"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 7000 mAh",
+   "चार्जिंग": "80W तार द्वारा, 55W PPS, 13.5W PD/QC, 100% in 62 min रिवर्स तार द्वारा"
+  },
+  "Misc": {
+   "Colors": "स्टेलर पर्सल, ट्वीलाइट वायलेट, स्टैरी व्हाइट",
+   "Models": "CPH2859",
+   "SAR": "0.92 W/kg (head) 0.68 W/kg (body)",
+   "Price": "₹ 52,999"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 229,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.28
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 298,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.51
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"[[T12]], जुलाई [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। [[T14]], जुलाई [[T15]] को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 66,
+    "prompt_tokens": 254,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.68
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"[[T16]] या [[T17]]\",\n  \"वजन\": \"[[T18]] या [[T19]]\",\n  \"निर्माण\": \"ग्लास सामने, प्लास्टिक फ्रेम, ग्लास पीछा या कंपोजिट प्लास्टिक पीछा\",\n  \"[[T20]]\": \"[[T21]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 285,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.59
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T22]] रंग, [[T23]] (औसत), [[T24]]\",\n  \"Size\": \"[[T25]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"[[T26]] पिक्सेल ([[T27]] घनत्व)\",\n  \"Protection\": \"Crystal Guard\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 99,
+    "prompt_tokens": 285,
+    "total_tokens": 384,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.72
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"[[T28]]\": \"[[T29]]\",\n  \"चिपसेट\": \"Mediatek [[T30]] एनर्जी ([[T31]]\",\n  \"[[T32]]\": \"ऑक्टा-कोर ([[T33]]\",\n  \"[[T34]]\": \"[[T35]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 287,
+    "total_tokens": 385,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.38
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"[[T36]]\",\n  \"आंतरिक\": \"[[T37]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 239,
+    "total_tokens": 285,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.89
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"त्रिक\": \"[[T38]] (वाइड), [[T39]] (टेलीफोटो), [[T40]] ऑप्टिकल ज़ूम [[T41]] (अल्ट्रावाइड), [[T42]]\",\n  \"विशेषताएं\": \"रंग स्पेक्ट्रम सेंसर, मल्टी-फोकस [[T43]] फ्लैश, [[T44]], पैनोरामा\",\n  \"वीडियो\": \"[[T45]], ज़ाय्रो-EIS, [[T46]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 154,
+    "prompt_tokens": 309,
+    "total_tokens": 463,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 6.69
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T47]] (ultrawide), [[T48]]\",\n  \"Features\": \"Panorama\",\n  \"Video\": \"[[T49]], gyro-EIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 60,
+    "prompt_tokens": 263,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.4
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ\",\n  \"[[T50]] जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 237,
+    "total_tokens": 280,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.88
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T51]]\": \"[[T52]], दो-बैंड\",\n  \"[[T53]]\": \"[[T54]]\",\n  \"Positioning\": \"[[T55]]\",\n  \"[[T56]]\": \"नहीं\",\n  \"Radio\": \"अनिर्दिष्ट\",\n  \"[[T57]]\": \"[[T58]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 103,
+    "prompt_tokens": 299,
+    "total_tokens": 402,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.95
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"अंगूठे का निशान (स्क्रीन के नीचे, ऑप्टिकल), त्वरितमापी, ज्योस्कोप, निकटता, दिशा-दर्शी\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 72,
+    "prompt_tokens": 237,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.7
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion [[T59]]\",\n  \"चार्जिंग\": \"[[T60]] तार द्वारा, [[T61]] रिवर्स तार द्वारा\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 62,
+    "prompt_tokens": 253,
+    "total_tokens": 315,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.35
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"स्टेलर पर्सल, ट्वीलाइट वायलेट, स्टैरी व्हाइट\",\n  \"Models\": \"[[T62]]\",\n  \"[[T63]]\": \"[[T64]] W/kg (head) [[T65]] W/kg (body)\",\n  \"Price\": \"[[T66]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 96,
+    "prompt_tokens": 285,
+    "total_tokens": 381,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.2
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 67,
+  "restored": 67,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Xiaomi 18 Fold",
+  "Release Date": "2026-09-07",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 13, 18, 20, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78, 79 SA/NSA/Sub6",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 07",
+    "Status": "Available. Released 2026, September 07"
+  },
+  "Body": {
+    "Dimensions": "Unfolded: 163.8 x 117.8 x 5.0 mm Folded: 83.6 x 117.8 x 10.7 mm",
+    "Weight": "219 g (7.72 oz)",
+    "Build": "Glass front (Xiaomi Dragon Crystal Glass 3) (folded), plastic front (unfolded), glass back, aluminum frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 4000 nits (peak)",
+    "Size": "7.58 inches, 174.8 cm 2 (~90.6% screen-to-body ratio)",
+    "Resolution": "2364 x 1672 pixels (~382 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, HyperOS 4",
+    "Chipset": "XRing O3 (3 nm)",
+    "CPU": "10-core 4.35 GHz",
+    "GPU": "Arm G2-Ultra NX MC16"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom 50 MP, f/2.4, 17mm (ultrawide)",
+    "Features": "Laser AF, color spectrum sensor, Leica lenses, LED flash, HDR, panorama",
+    "Video": "8K@24fps, 4K@30/60fps (Dolby Vision), 1080p@30/60/120/960fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+    "Single": "16 MP, f/2.2, 21mm (wide) Cover camera: 16 MP, f/2.2, 21mm (wide)",
+    "Features": "HDR",
+    "Video": "1080p@30/60fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers, Dolby Atmos",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+    "Bluetooth": "6.0, A2DP, LE, LHDC 5",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1C+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2 Gen2, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 6000 mAh",
+    "Charging": "67W wired, PD3.0, 50W PPS 50W wireless Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Gray, Silver, Red, Rose gold",
+    "Models": "2608BPX34C",
+    "Price": "About 1400 EUR (price in China)"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 07 Status Available. Released 2026, September 07 Body Dimensions Unfolded: 163.8 x 117.8 x 5.0 mm Folded: 83.6 x 117.8 x 10.7 mm Weight 219 g (7.72 oz) Build Glass front (Xiaomi Dragon Crystal Glass 3) (folded), plastic front (unfolded), glass back, aluminum frame SI",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 12, 13, 18, 20, 25, 26, 28, 34, 38, 39, 40, 41,",
+        "below": "Body Dimensions Unfolded: 163.8 x 117.8 x 5.0 mm Folded: 83.6 x 117.8 x 10.7 mm Weight 219 g (7.72 oz) Build Glass front (Xiaomi Dragon Crystal Glass 3) (folded), plastic front (unfolded), glass back, aluminum frame SIM Nano-SIM + Nano-SIM IP58/IP59 dust protected and water resistant (high pressure ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 42, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 12, 13, 18, 20, 25, 26, 28, 34, 38, 39, 40, 41,",
+        "below": "Display Type LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 4000 nits (peak) Size 7.58 inches, 174.8 cm 2 (~90.6% screen-to-body ratio) Resolution 2364 x 1672 pixels (~382 ppi density) Cover display: LTPO AMOLED, 120Hz, Xiaomi Dragon Crystal Glass 3 5.38 inches, 1168 x 1712 pixels HDR10+, Dolb",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions Unfolded: 163.8 x 117.8 x 5.0 mm Folded: 83.6 x 117.8 x 10.7 mm Weight 219 g (7.72 oz) Build Glass front (Xiaomi Dragon Crystal Glass 3) (folded), plastic front (unfolded), glass back, aluminum frame SIM Nano-SIM + Nano-SIM IP58/IP59 dust protected and water resistant (high pressure ",
+        "below": "Platform OS Android 17, HyperOS 4 Chipset XRing O3 (3 nm) CPU 10-core 4.35 GHz GPU Arm G2-Ultra NX MC16 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (telep",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 4000 nits (peak) Size 7.58 inches, 174.8 cm 2 (~90.6% screen-to-body ratio) Resolution 2364 x 1672 pixels (~382 ppi density) Cover display: LTPO AMOLED, 120Hz, Xiaomi Dragon Crystal Glass 3 5.38 inches, 1168 x 1712 pixels HDR10+, Dolb",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom 50 MP, f/2.4, 17mm (ultrawide) Features Laser AF, color spectrum sen",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 4000 nits (peak) Size 7.58 inches, 174.8 cm 2 (~90.6% screen-to-body ratio) Resolution 2364 x 1672 pixels (~382 ppi density) Cover display: LTPO AMOLED, 120Hz, Xiaomi Dragon Crystal Glass 3 5.38 inches, 1168 x 1712 pixels HDR10+, Dolb",
+        "below": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom 50 MP, f/2.4, 17mm (ultrawide) Features Laser AF, color spectrum sensor, Leica lenses, LED flash, HDR, panorama Video 8K@24fps, 4K@30/60fps (Dolby Vision), 1080p@30/6",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO AMOLED, 120Hz, HDR10+, Dolby Vision, HDR Vivid, 4000 nits (peak) Size 7.58 inches, 174.8 cm 2 (~90.6% screen-to-body ratio) Resolution 2364 x 1672 pixels (~382 ppi density) Cover display: LTPO AMOLED, 120Hz, Xiaomi Dragon Crystal Glass 3 5.38 inches, 1168 x 1712 pixels HDR10+, Dolb",
+        "below": "Selfie camera Single 16 MP, f/2.2, 21mm (wide) Cover camera: 16 MP, f/2.2, 21mm (wide) Features HDR Video 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom 50 MP, f/2.4, 17mm (ultrawide) Features Laser AF, color spectrum sensor, Leica lenses, LED flash, HDR, panorama Video 8K@24fps, 4K@30/60fps (Dolby Vision), 1080p@30/6",
+        "below": "Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1C+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Inf",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom 50 MP, f/2.4, 17mm (ultrawide) Features Laser AF, color spectrum sensor, Leica lenses, LED flash, HDR, panorama Video 8K@24fps, 4K@30/60fps (Dolby Vision), 1080p@30/6",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1C+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 23mm (wide), 1/1.56\", 0.5µm, PDAF, OIS 50 MP, f/2.8, 80mm (telephoto), PDAF, OIS, 3.5x optical zoom 50 MP, f/2.4, 17mm (ultrawide) Features Laser AF, color spectrum sensor, Leica lenses, LED flash, HDR, panorama Video 8K@24fps, 4K@30/60fps (Dolby Vision), 1080p@30/6",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass, barometer Ultra Wideband (UWB) support Battery Type Si/C Li-Ion 6000 mAh Charging 67W wired, PD3.0, 50W PPS 50W wireless Reverse wired Misc Colors Gray, Silver, Red, Rose gold Models 2608BPX34C Price About 1400 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers, Dolby Atmos 3.5mm jack No 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1C+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Inf",
+        "below": "Battery Type Si/C Li-Ion 6000 mAh Charging 67W wired, PD3.0, 50W PPS 50W wireless Reverse wired Misc Colors Gray, Silver, Red, Rose gold Models 2608BPX34C Price About 1400 EUR (price in China) Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Comp",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1C+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyr",
+        "below": "Misc Colors Gray, Silver, Red, Rose gold Models 2608BPX34C Price About 1400 EUR (price in China) Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1C+B1a), GALILEO (E1+E5a), QZSS (L1+L5), GLONASS, NavIC NFC Yes Infrared port Yes Radio No USB USB Type-C 3.2 Gen2, OTG Features Sensors Fingerprint (side-mounted), accelerometer, gyr",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "e7ec4f7adebe",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_18_fold_5g-14931.php",
+      "retrieved_at": "2026-12-10T16:15:09+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 07"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi 18 fold",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

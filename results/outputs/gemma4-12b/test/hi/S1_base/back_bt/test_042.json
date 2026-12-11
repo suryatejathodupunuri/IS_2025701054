@@ -1,0 +1,87 @@
+{
+ "id": "test_042",
+ "back": {
+  "Mobile Name": "Lava Smart 4 Pro",
+  "Release Date": "2026-11-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Band": "GSM 900 / 1800",
+   "3G Band": "HSDPA 900 / 2100",
+   "4G Band": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announcement": "2026, November 20",
+   "Status": "Available. Released 2026, November 20"
+  },
+  "Body": {
+   "Dimensions": "-",
+   "Weight": "-",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 90Hz",
+   "Size": "6.75 inches, 110.0 cm 2",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16 (Go edition), up to 2 major OS updates",
+   "Chipset": "Unisoc T610 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)",
+   "GPU": "Mali-G52 MP2"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "LED flash",
+   "Video": "1080p@30fps"
+  },
+  "Selfie Camera": {
+   "Single": "5 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "Yes"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+   "Bluetooth": "4.2, A2DP",
+   "Positioning": "GPS, GLONASS",
+   "NFC": "No",
+   "Infrared Port": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "7000 mAh",
+   "Charging": "18W wired"
+  },
+  "Misc": {
+   "Colors": "Neelam Blue, Konark Gold",
+   "Price": "Approx 110 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Lava Smart 4 Pro\",\n \"Release Date\": \"2026-11-20\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Band\": \"GSM 900 / 1800\",\n  \"3G Band\": \"HSDPA 900 / 2100\",\n  \"4G Band\": \"LTE\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announcement\": \"2026, November 20\",\n  \"Status\": \"Available. Released 2026, November 20\"\n },\n \"Body\": {\n  \"Dimensions\": \"-\",\n  \"Weight\": \"-\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 90Hz\",\n  \"Size\": \"6.75 inches, 110.0 cm 2\",\n  \"Resolution\": \"720 x 1600 pixels, 20:9 ratio (~260 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16 (Go edition), up to 2 major OS updates\",\n  \"Chipset\": \"Unisoc T610 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.8 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G52 MP2\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"64GB 4GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"13 MP\",\n  \"Features\": \"LED flash\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"5 MP\",\n  \"Video\": \"Yes\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n/ac\",\n  \"Bluetooth\": \"4.2, A2DP\",\n  \"Positioning\": \"GPS, GLONASS\",\n  \"NFC\": \"No\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"FM radio\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted), accelerometer\"\n },\n \"Battery\": {\n  \"Type\": \"7000 mAh\",\n  \"Charging\": \"18W wired\"\n },\n \"Misc\": {\n  \"Colors\": \"Neelam Blue, Konark Gold\",\n  \"Price\": \"Approx 110 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 691,
+   "prompt_tokens": 817,
+   "total_tokens": 1508,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8082",
+  "latency_s": 33.56
+ }
+}

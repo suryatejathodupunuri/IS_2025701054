@@ -1,0 +1,235 @@
+{
+  "Mobile Name": "itel Zeno 300",
+  "Release Date": "2026-09-25",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "LTE",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, September 25",
+    "Status": "Available. Released 2026, September 25"
+  },
+  "Body": {
+    "Dimensions": "-",
+    "Weight": "-",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 90Hz",
+    "Size": "6.56 inches, 103.4 cm 2",
+    "Resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16 (Go edition)",
+    "Chipset": "Unisoc T7100",
+    "CPU": "Octa-core 1.8 GHz",
+    "GPU": "PowerVR GE8322"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Single": "8 MP",
+    "Features": "LED flash",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Yes",
+    "Bluetooth": "Yes",
+    "Positioning": "GPS",
+    "NFC": "No",
+    "Infrared port": "Yes",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+    "Type": "6000 mAh",
+    "Charging": "18W wired"
+  },
+  "Misc": {
+    "Colors": "Lavender Purple, Silver Mist, Classic Black",
+    "Price": "About 100 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 25 Status Available. Released 2026, September 25 Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE",
+        "below": "Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixels, 20:9 ratio (~269 ppi density) Platform OS Android 16 (Go edition) Chipset Unis",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, September 25 Status Available. Released 2026, September 25",
+        "below": "Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixels, 20:9 ratio (~269 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T7100 CPU Octa-core 1.8 GHz GPU PowerVR GE8322 Memory Card slot microSDXC Internal 64GB 4GB RAM Main Camera Single 8 MP Features LED ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, September 25 Status Available. Released 2026, September 25 Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM MIL-STD-810H compliant* * does no",
+        "below": "Platform OS Android 16 (Go edition) Chipset Unisoc T7100 CPU Octa-core 1.8 GHz GPU PowerVR GE8322 Memory Card slot microSDXC Internal 64GB 4GB RAM Main Camera Single 8 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, September 25 Status Available. Released 2026, September 25 Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixe",
+        "below": "Memory Card slot microSDXC Internal 64GB 4GB RAM Main Camera Single 8 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixels, 20:9 ratio (~269 ppi density) Platform OS Android 16 (Go edition) Chipset Unis",
+        "below": "Main Camera Single 8 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerome",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions - Weight - SIM Nano-SIM + Nano-SIM MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixels, 20:9 ratio (~269 ppi density) Platform OS Android 16 (Go edition) Chipset Unis",
+        "below": "Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 6000 mAh Charging 18W wired",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixels, 20:9 ratio (~269 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T7100 CPU Octa-core 1.8 GHz GPU PowerVR GE8322 Memory Card slot microSDXC Internal 64GB 4GB RAM Main Camera Single 8 MP Features LED ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 6000 mAh Charging 18W wired Misc Colors Lavender Purple, Silver Mist, Classic Black Pric",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.56 inches, 103.4 cm 2 Resolution 720 x 1612 pixels, 20:9 ratio (~269 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc T7100 CPU Octa-core 1.8 GHz GPU PowerVR GE8322 Memory Card slot microSDXC Internal 64GB 4GB RAM Main Camera Single 8 MP Features LED ",
+        "below": "Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 6000 mAh Charging 18W wired Misc Colors Lavender Purple, Silver Mist, Classic Black Price About 100 EUR Disclaimer. We can no",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 (Go edition) Chipset Unisoc T7100 CPU Octa-core 1.8 GHz GPU PowerVR GE8322 Memory Card slot microSDXC Internal 64GB 4GB RAM Main Camera Single 8 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 6000 mAh Charging 18W wired Misc Colors Lavender Purple, Silver Mist, Classic Black Price About 100 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 64GB 4GB RAM Main Camera Single 8 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C",
+        "below": "Battery Type 6000 mAh Charging 18W wired Misc Colors Lavender Purple, Silver Mist, Classic Black Price About 100 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 8 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerome",
+        "below": "Misc Colors Lavender Purple, Silver Mist, Classic Black Price About 100 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C Features Sensors Fingerprint (side-mounted), accelerometer Battery Type 6000 mAh Charging 18W wired",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "1fe0bcf66ffa",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/itel_zeno_300-14997.php",
+      "retrieved_at": "2026-12-10T16:12:01+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 25"
+    },
+    "release_year": 2026,
+    "family_group": "itel zeno 300",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

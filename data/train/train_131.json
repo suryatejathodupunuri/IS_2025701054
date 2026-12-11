@@ -1,0 +1,235 @@
+{
+  "Mobile Name": "Huawei MatePad Air Z",
+  "Release Date": "2026-09-30",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, September 30",
+    "Status": "Available. Released 2026, September 30"
+  },
+  "Body": {
+    "Dimensions": "183.6 x 270.5 x 5.9 mm (7.23 x 10.65 x 0.23 in)",
+    "Weight": "555 g (1.22 lb)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "IPS LCD, 144Hz, HDR Vivid, 900 nits",
+    "Size": "12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio)",
+    "Resolution": "2800 x 1840 pixels, 3:2 ratio (~279 ppi density)"
+  },
+  "Platform": {
+    "OS": "HarmonyOS 7.0",
+    "Chipset": "Kirin T93SD or Kirin T93S"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 8GB RAM, 256GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Single": "50 MP, f/1.8, (wide), PDAF",
+    "Features": "LED flash",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "8 MP, f/2.2",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (6 speakers)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+    "Bluetooth": "6.0, A2DP, LE, L2HC",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG, magnetic accessory connector"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, proximity (accessories only)"
+  },
+  "Battery": {
+    "Type": "Li-Po 10100 mAh",
+    "Charging": "66W wired, UFCS, 100% in 85 min 5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Orange, Blue, Gray",
+    "Models": "AST-W00, AST-W10",
+    "Price": "About 460 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Versions: Huawei MatePad Air Z Soft Light edition (AST-W10) equipped with a matte display",
+        "below": "Launch Announced 2026, September 30 Status Available. Released 2026, September 30 Body Dimensions 183.6 x 270.5 x 5.9 mm (7.23 x 10.65 x 0.23 in) Weight 555 g (1.22 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 i",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Versions: Huawei MatePad Air Z Soft Light edition (AST-W10) equipped with a matte display Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 183.6 x 270.5 x 5.9 mm (7.23 x 10.65 x 0.23 in) Weight 555 g (1.22 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio) Resolution 2800 x 1840 pixels, 3:2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Versions: Huawei MatePad Air Z Soft Light edition (AST-W10) equipped with a matte display Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, September 30 Status Available. Released 2026, September 30",
+        "below": "Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio) Resolution 2800 x 1840 pixels, 3:2 ratio (~279 ppi density) Matte display (optional) Platform OS HarmonyOS 7.0 Chipset Kirin T93SD or Kirin T93S Memory Card slot No Internal 256GB 8GB RAM, 256",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, September 30 Status Available. Released 2026, September 30 Body Dimensions 183.6 x 270.5 x 5.9 mm (7.23 x 10.65 x 0.23 in) Weight 555 g (1.22 lb) Build Glass front, aluminum fram",
+        "below": "Platform OS HarmonyOS 7.0 Chipset Kirin T93SD or Kirin T93S Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (6 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 183.6 x 270.5 x 5.9 mm (7.23 x 10.65 x 0.23 in) Weight 555 g (1.22 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio) Resolution 2800 x 1840 pixels, 3:2",
+        "below": "Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (6 speakers) 3.5mm jack No Audio Vivid Comms WLAN Wi-Fi 802.11 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 183.6 x 270.5 x 5.9 mm (7.23 x 10.65 x 0.23 in) Weight 555 g (1.22 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio) Resolution 2800 x 1840 pixels, 3:2",
+        "below": "Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (6 speakers) 3.5mm jack No Audio Vivid Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Pos",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio) Resolution 2800 x 1840 pixels, 3:2 ratio (~279 ppi density) Matte display (optional) Platform OS HarmonyOS 7.0 Chipset Kirin T93SD or Kirin T93S Memory Card slot No Internal 256GB 8GB RAM, 256",
+        "below": "Selfie camera Single 8 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (6 speakers) 3.5mm jack No Audio Vivid Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning No NFC No Radio No USB USB Type-C 2.0, OTG, magnetic accessory connector F",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio) Resolution 2800 x 1840 pixels, 3:2 ratio (~279 ppi density) Matte display (optional) Platform OS HarmonyOS 7.0 Chipset Kirin T93SD or Kirin T93S Memory Card slot No Internal 256GB 8GB RAM, 256",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (6 speakers) 3.5mm jack No Audio Vivid Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning No NFC No Radio No USB USB Type-C 2.0, OTG, magnetic accessory connector Features Sensors Accelerometer, gyro, proximity (acc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 144Hz, HDR Vivid, 900 nits Size 12.0 inches, 426.4 cm 2 (~85.9% screen-to-body ratio) Resolution 2800 x 1840 pixels, 3:2 ratio (~279 ppi density) Matte display (optional) Platform OS HarmonyOS 7.0 Chipset Kirin T93SD or Kirin T93S Memory Card slot No Internal 256GB 8GB RAM, 256",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning No NFC No Radio No USB USB Type-C 2.0, OTG, magnetic accessory connector Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Li-Po 10100 mAh Charging 66W wired, UFCS, 100% in 85 mi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS HarmonyOS 7.0 Chipset Kirin T93SD or Kirin T93S Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (6 ",
+        "below": "Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Li-Po 10100 mAh Charging 66W wired, UFCS, 100% in 85 min 5W reverse wired Misc Colors Orange, Blue, Gray Models AST-W00, AST-W10 Price About 460 EUR Disclaimer. We can not guarantee that the information on this page is 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 50 MP, f/1.8, (wide), PDAF Features LED flash Video 1080p@30fps Selfie camera Single 8 MP, f/2.2 Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (6 speakers) 3.5mm jack No Audio Vivid Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Pos",
+        "below": "Battery Type Li-Po 10100 mAh Charging 66W wired, UFCS, 100% in 85 min 5W reverse wired Misc Colors Orange, Blue, Gray Models AST-W00, AST-W10 Price About 460 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei MatePad Air",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (6 speakers) 3.5mm jack No Audio Vivid Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning No NFC No Radio No USB USB Type-C 2.0, OTG, magnetic accessory connector Features Sensors Accelerometer, gyro, proximity (acc",
+        "below": "Misc Colors Orange, Blue, Gray Models AST-W00, AST-W10 Price About 460 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei MatePad Air Z - user opinions and reviews A Amur 8ut 30 Sep 2026 Amazing device Reply Read all opi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE, L2HC Positioning No NFC No Radio No USB USB Type-C 2.0, OTG, magnetic accessory connector Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Li-Po 10100 mAh Charging 66W wired, UFCS, 100% in 85 mi",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei MatePad Air Z - user opinions and reviews A Amur 8ut 30 Sep 2026 Amazing device Reply Read all opinions Post your opinion Total user opinions: 1 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "e49b5535db4c",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_matepad_air_z-14979.php",
+      "retrieved_at": "2026-12-10T16:12:46+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 30"
+    },
+    "release_year": 2026,
+    "family_group": "huawei matepad air z",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

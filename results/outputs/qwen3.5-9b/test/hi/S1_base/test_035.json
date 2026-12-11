@@ -1,0 +1,175 @@
+{
+ "id": "test_035",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "OnePlus 16",
+  "Release Date": "2026-10-31",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 12",
+   "Status": "Available. Released 2026, October 31"
+  },
+  "Body": {
+   "Dimensions": "161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)",
+   "Weight": "217 g or 220 g (7.65 oz)",
+   "Build": "Glass front (Crystal Shield Glass), aluminum frame, glass back (Crystal Shield Glass) or glass-fiber reinforced plastic back",
+   "SIM": "· Nano-SIM + Nano-SIM + eSIM (max 2 at a time) · Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO AMOLED, 1B colors, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)",
+   "Size": "6.78 inches, 112.4 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1272 x 2772 pixels, 19.5:9 ratio (~450 ppi density)",
+   "Protection": "Crystal Shield Glass"
+  },
+  "Platform": {
+   "OS": "Android 17, ColorOS 17",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", 3x optical zoom, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (ultrawide), 1/2.88\", 0.61µm, PDAF",
+   "Features": "Laser focus, color spectrum sensor, LED flash, HDR, panorama, LUT preview",
+   "Video": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 18mm (ultrawide), AF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual or tri-band, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "Positioning": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro (UAV-grade), compass, barometer (exc. China)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9000 mAh",
+   "Charging": "100W wired, 44/100W UFCS, 55W PPS, 18W PD/QC 50W wireless Reverse wireless 5W reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Black, Silver, Orange",
+   "Models": "PYB110",
+   "Price": "About 800 EUR (price in China)"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "वनप्लस 16",
+  "रिलीज़ तारीख": "2026-10-31",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G बैंड": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लांच": {
+   "घोषित": "2026, 12 अक्टूबर",
+   "स्थिति": "उपलब्ध। 2026, 31 अक्टूबर को रिलीज़ हुआ"
+  },
+  "शरीर": {
+   "आकार": "161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)",
+   "वजन": "217 g या 220 g (7.65 oz)",
+   "निर्माण": "क्रिस्टल शील्ड ग्लास का सामने का हिस्सा, एल्युमीनियम फ्रेम, ग्लास बैक (क्रिस्टल शील्ड ग्लास) या ग्लास-फाइबर रीनफोर्स्ड प्लास्टिक बैक",
+   "SIM": "· नैनो-SIM + नैनो-SIM + eSIM (एक साथ अधिकतम 2) · नैनो-SIM + नैनो-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "LTPO AMOLED, 1B रंग, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)",
+   "आकार": "6.78 इंच, 112.4 cm 2 (~90.8% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1272 x 2772 पिक्सेल, 19.5:9 अनुपात (~450 ppi घनत्व)",
+   "रक्षा": "क्रिस्टल शील्ड ग्लास"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 17, ColorOS 17",
+   "चिपसेट": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "ऑक्टा-कोर (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ट्रिपल": "200 MP, f/1.6, 23mm (वाइड), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (टेलीफोटो), 1/1.95\", 3x ऑप्टिकल ज़ूम, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (अल्ट्रावाइड), 1/2.88\", 0.61µm, PDAF",
+   "विशेषताएं": "लेजर फोकस, रंग स्पेक्ट्रम सेंसर, LED फ्लैश, HDR, पैनोरामा, LUT प्रीव्यू",
+   "वीडियो": "8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT"
+  },
+  "स्वैफ़ी कैमरा": {
+   "सिंगल": "50 MP, f/2.0, 18mm (अल्ट्रावाइड), AF",
+   "विशेषताएं": "HDR, पैनोरामा",
+   "वीडियो": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "साउंड": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल या ट्रि-बैंड, Wi-Fi Direct",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5",
+   "पोजीशनिंग": "GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, प्रॉक्सिमिटी, ज़ाय्रो (UAV-ग्रेड), कंपास, बारोमीटर (चीन के अलावा)"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Ion 9000 mAh",
+   "चार्जिंग": "100W वायरल, 44/100W UFCS, 55W PPS, 18W PD/QC 50W वायरलेस रिवर्स वायरलेस 5W रिवर्स वायरल बायपास चार्जिंग"
+  },
+  "अन्य": {
+   "रंग": "काला, चांदी, नारंगी",
+   "मॉडल": "PYB110",
+   "मूल्य": "लगभग 800 EUR (चीन में मूल्य)"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"वनप्लस 16\",\n \"रिलीज़ तारीख\": \"2026-10-31\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड\": \"1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 32, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G बैंड\": \"1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 75, 77, 78, 79, 80, 81, 83, 84, 89, 91, 92, 93, 94, 95, 98 SA/NSA/Sub6\",\n  \"गति\": \"HSPA, LTE, 5G\"\n },\n \"लांच\": {\n  \"घोषित\": \"2026, 12 अक्टूबर\",\n  \"स्थिति\": \"उपलब्ध। 2026, 31 अक्टूबर को रिलीज़ हुआ\"\n },\n \"शरीर\": {\n  \"आकार\": \"161.4 x 76.7 x 8.5 mm (6.35 x 3.02 x 0.33 in)\",\n  \"वजन\": \"217 g या 220 g (7.65 oz)\",\n  \"निर्माण\": \"क्रिस्टल शील्ड ग्लास का सामने का हिस्सा, एल्युमीनियम फ्रेम, ग्लास बैक (क्रिस्टल शील्ड ग्लास) या ग्लास-फाइबर रीनफोर्स्ड प्लास्टिक बैक\",\n  \"SIM\": \"· नैनो-SIM + नैनो-SIM + eSIM (एक साथ अधिकतम 2) · नैनो-SIM + नैनो-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"LTPO AMOLED, 1B रंग, 185Hz, 3840Hz PWM, Dolby Vision, HDR10+, HDR Vivid, 1000 nits, 2000 nits (HBM)\",\n  \"आकार\": \"6.78 इंच, 112.4 cm 2 (~90.8% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"1272 x 2772 पिक्सेल, 19.5:9 अनुपात (~450 ppi घनत्व)\",\n  \"रक्षा\": \"क्रिस्टल शील्ड ग्लास\"\n },\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 17, ColorOS 17\",\n  \"चिपसेट\": \"Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)\",\n  \"CPU\": \"ऑक्टा-कोर (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)\",\n  \"GPU\": \"Adreno 850\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"256GB 12GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"ट्रिपल\": \"200 MP, f/1.6, 23mm (वाइड), 1/1.4\\\", PDAF, OIS 50 MP, f/2.6, 73mm (टेलीफोटो), 1/1.95\\\", 3x ऑप्टिकल ज़ूम, PDAF, OIS 50 MP, f/2.0, 16mm, 116˚ (अल्ट्रावाइड), 1/2.88\\\", 0.61µm, PDAF\",\n  \"विशेषताएं\": \"लेजर फोकस, रंग स्पेक्ट्रम सेंसर, LED फ्लैश, HDR, पैनोरामा, LUT प्रीव्यू\",\n  \"वीडियो\": \"8K@30fps, 4K@30/60/120fps, 1080p@30/60/120/240fps, HDR, gyro-EIS, Dolby Vision, LUT\"\n },\n \"स्वैफ़ी कैमरा\": {\n  \"सिंगल\": \"50 MP, f/2.0, 18mm (अल्ट्रावाइड), AF\",\n  \"विशेषताएं\": \"HDR, पैनोरामा\",\n  \"वीडियो\": \"4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR\"\n },\n \"साउंड\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"3.5mm जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल या ट्रि-बैंड, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD, aptX Adaptive, LHDC 5\",\n  \"पोजीशनिंग\": \"GPS (L1+L5), GLONASS (G1), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), NavIC (L5)\",\n  \"NFC\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 3.2, OTG\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"फिंगरप्रिंट (डिस्प्ले के नीचे, अल्ट्रासोनिक), एक्सेलेरोमीटर, प्रॉक्सिमिटी, ज़ाय्रो (UAV-ग्रेड), कंपास, बारोमीटर (चीन के अलावा)\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Ion 9000 mAh\",\n  \"चार्जिंग\": \"100W वायरल, 44/100W UFCS, 55W PPS, 18W PD/QC 50W वायरलेस रिवर्स वायरलेस 5W रिवर्स वायरल बायपास चार्जिंग\"\n },\n \"अन्य\": {\n  \"रंग\": \"काला, चांदी, नारंगी\",\n  \"मॉडल\": \"PYB110\",\n  \"मूल्य\": \"लगभग 800 EUR (चीन में मूल्य)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1914,
+    "prompt_tokens": 1718,
+    "total_tokens": 3632,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 54.97
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

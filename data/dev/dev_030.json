@@ -1,0 +1,238 @@
+{
+  "Mobile Name": "Huawei nova 16s Pro",
+  "Release Date": "2026-09-21",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+    "5G bands": "1, 2, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 71, 77, 78, 80, 81, 82, 83, 84 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 03",
+    "Status": "Available. Released 2026, September"
+  },
+  "Body": {
+    "Dimensions": "163 x 78 x 7.1 mm (6.42 x 3.07 x 0.28 in)",
+    "Weight": "218 g (7.69 oz)",
+    "Build": "Glass front, aluminum frame, glass back",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "LTPO OLED, 1B colors, HDR Vivid, 120Hz, 2160Hz PWM, 6000 nits (peak)",
+    "Size": "6.84 inches, 115.0 cm 2 (~90.4% screen-to-body ratio)",
+    "Resolution": "1320 x 2856 pixels, 19.5:9 ratio (~460 ppi density)",
+    "Protection": "Kunlun Glass"
+  },
+  "Platform": {
+    "OS": "EMUI 16, Android-based",
+    "Chipset": "Kirin 9010S"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "200 MP, f/1.8, 23mm (wide), 1/1.28\", PDAF, OIS 50 MP, f/2.6, 88mm (periscope telephoto), PDAF, OIS, 3.7x optical zoom 50 MP, f/2.2, 13mm, 118˚ (ultrawide), AF",
+    "Features": "Laser AF, color spectrum sensor, LED flash, panorama, HDR",
+    "Video": "4K, 1080p, gyro-EIS, HDR Vivid"
+  },
+  "Selfie camera": {
+    "Single": "50 MP, f/2.4, (ultrawide), 1/2.5\", Dual Pixel PDAF",
+    "Features": "HDR, panorama, color spectrum sensor",
+    "Video": "4K, 1080p, gyro-EIS, HDR Vivid"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, L2HC (320-960 kbps HD audio)",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, optical), accelerometer, gyro, compass"
+  },
+  "Battery": {
+    "Type": "7000 mAh",
+    "Charging": "100W wired, SCP, UFCS, PD, PPS, QC 5W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, Blue/Pink, Blue",
+    "Models": "CRS-LX9",
+    "Price": "About 750 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 03 Status Available. Released 2026, September Body Dimensions 163 x 78 x 7.1 mm (6.42 x 3.07 x 0.28 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Display ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66 5G bands 1, 2, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 71, 77, 78, 80, 81, 82, 83, 84 SA/NSA",
+        "below": "Body Dimensions 163 x 78 x 7.1 mm (6.42 x 3.07 x 0.28 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Display Type LTPO OLED, 1B colors, HDR Vivid, 120Hz, 2160Hz PWM, 6000 nits (peak) Size ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66 5G bands 1, 2, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 71, 77, 78, 80, 81, 82, 83, 84 SA/NSA",
+        "below": "Display Type LTPO OLED, 1B colors, HDR Vivid, 120Hz, 2160Hz PWM, 6000 nits (peak) Size 6.84 inches, 115.0 cm 2 (~90.4% screen-to-body ratio) Resolution 1320 x 2856 pixels, 19.5:9 ratio (~460 ppi density) Protection Kunlun Glass Platform OS EMUI 16, Android-based Chipset Kirin 9010S Memory Card slot ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66 5G bands 1, 2, 3, 5, 7, 8, 20, 28, 38, 40, 41, 66, 71, 77, 78, 80, 81, 82, 83, 84 SA/NSA",
+        "below": "Platform OS EMUI 16, Android-based Chipset Kirin 9010S Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 200 MP, f/1.8, 23mm (wide), 1/1.28\", PDAF, OIS 50 MP, f/2.6, 88mm (periscope telephoto), PDAF, OIS, 3.7x optical zoom 50 MP, f/2.2, 13mm, 118˚ (ultrawide), AF Feature",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163 x 78 x 7.1 mm (6.42 x 3.07 x 0.28 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Display Type LTPO OLED, 1B colors, HDR Vivid, 120Hz, 2160Hz PWM, 6000 nits (peak) Size ",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 200 MP, f/1.8, 23mm (wide), 1/1.28\", PDAF, OIS 50 MP, f/2.6, 88mm (periscope telephoto), PDAF, OIS, 3.7x optical zoom 50 MP, f/2.2, 13mm, 118˚ (ultrawide), AF Features Laser AF, color spectrum sensor, LED flash, panorama,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163 x 78 x 7.1 mm (6.42 x 3.07 x 0.28 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame, glass back SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) Display Type LTPO OLED, 1B colors, HDR Vivid, 120Hz, 2160Hz PWM, 6000 nits (peak) Size ",
+        "below": "Main Camera Triple 200 MP, f/1.8, 23mm (wide), 1/1.28\", PDAF, OIS 50 MP, f/2.6, 88mm (periscope telephoto), PDAF, OIS, 3.7x optical zoom 50 MP, f/2.2, 13mm, 118˚ (ultrawide), AF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, HDR Vivid Selfie camera Sing",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO OLED, 1B colors, HDR Vivid, 120Hz, 2160Hz PWM, 6000 nits (peak) Size 6.84 inches, 115.0 cm 2 (~90.4% screen-to-body ratio) Resolution 1320 x 2856 pixels, 19.5:9 ratio (~460 ppi density) Protection Kunlun Glass Platform OS EMUI 16, Android-based Chipset Kirin 9010S Memory Card slot ",
+        "below": "Selfie camera Single 50 MP, f/2.4, (ultrawide), 1/2.5\", Dual Pixel PDAF Features HDR, panorama, color spectrum sensor Video 4K, 1080p, gyro-EIS, HDR Vivid Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM Main Camera Triple 200 MP, f/1.8, 23mm (wide), 1/1.28\", PDAF, OIS 50 MP, f/2.6, 88mm (periscope telephoto), PDAF, OIS, 3.7x optical zoom 50 MP, f/2.2, 13mm, 118˚ (ultrawide), AF Features Laser AF, color spectrum sensor, LED flash, panorama,",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio N",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.8, 23mm (wide), 1/1.28\", PDAF, OIS 50 MP, f/2.6, 88mm (periscope telephoto), PDAF, OIS, 3.7x optical zoom 50 MP, f/2.2, 13mm, 118˚ (ultrawide), AF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, HDR Vivid Selfie camera Sing",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (un",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.8, 23mm (wide), 1/1.28\", PDAF, OIS 50 MP, f/2.6, 88mm (periscope telephoto), PDAF, OIS, 3.7x optical zoom 50 MP, f/2.2, 13mm, 118˚ (ultrawide), AF Features Laser AF, color spectrum sensor, LED flash, panorama, HDR Video 4K, 1080p, gyro-EIS, HDR Vivid Selfie camera Sing",
+        "below": "Features Sensors Fingerprint (under display, optical), accelerometer, gyro, compass Virtual proximity sensing Battery Type 7000 mAh Charging 100W wired, SCP, UFCS, PD, PPS, QC 5W reverse wired Misc Colors Black, Blue/Pink, Blue Models CRS-LX9 Price About 750 EUR Disclaimer. We can not guarantee that",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio N",
+        "below": "Battery Type 7000 mAh Charging 100W wired, SCP, UFCS, PD, PPS, QC 5W reverse wired Misc Colors Black, Blue/Pink, Blue Models CRS-LX9 Price About 750 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei nova 16s Pro - user ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (un",
+        "below": "Misc Colors Black, Blue/Pink, Blue Models CRS-LX9 Price About 750 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei nova 16s Pro - user opinions and reviews ? Anonymous DEP 03 Sep 2026 Reminds me of meatballs Reply G Gs",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, L2HC (320-960 kbps HD audio) Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (un",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Huawei nova 16s Pro - user opinions and reviews ? Anonymous DEP 03 Sep 2026 Reminds me of meatballs Reply G GsmArenaPK KIE 03 Sep 2026 Imagine looking at two completely different h",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "ab08d4b823fc",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/huawei_nova_16s_pro_5g-14922.php",
+      "retrieved_at": "2026-12-10T16:15:36+05:30",
+      "release_date_evidence": "Released 2026, September 21"
+    },
+    "release_year": 2026,
+    "family_group": "huawei nova 16s",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

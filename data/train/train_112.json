@@ -1,0 +1,254 @@
+{
+  "Mobile Name": "Samsung Galaxy A18 4G",
+  "Release Date": "2026-09-18",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "1, 3, 5, 7, 8, 20, 28, 38, 40, 41",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, September 15",
+    "Status": "Available. Released 2026, September 18"
+  },
+  "Body": {
+    "Dimensions": "164.4 x 77.9 x 7.7 mm (6.47 x 3.07 x 0.30 in)",
+    "Weight": "196 g (6.91 oz)",
+    "Build": "Glass front (Gorilla Glass 3), plastic back, plastic frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "Super AMOLED, 90Hz",
+    "Size": "6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio)",
+    "Resolution": "1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density)",
+    "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+    "OS": "Android 17, One UI 9, up to 6 major OS updates",
+    "Chipset": "Exynos 1610",
+    "CPU": "Octa-core (2x2.4 GHz Cortex-A7X & 6x2.0 GHz Cortex-A55)",
+    "GPU": "Mali-G68"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (uses shared SIM slot)",
+    "Internal": "64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF 5 MP, f/2.2, 17mm (ultrawide), 1/5.0\", 1.12µm 2 MP (macro)",
+    "Features": "LED flash, panorama, HDR",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "13 MP, f/2.0, 27mm (wide), 1/3.1\", 1.12µm",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+    "Bluetooth": "5.3, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+    "NFC": "Yes (market/region dependent)",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, compass"
+  },
+  "Battery": {
+    "Type": "5000 mAh",
+    "Charging": "25W wired, 50% in 30 min"
+  },
+  "Misc": {
+    "Colors": "Black, Gray, Light blue",
+    "Models": "SM-A185F, SM-A185F/DS, SM-A185M, SM-A185M/DS, SM-A185F/DSB",
+    "SAR EU": "0.54 W/kg (head) 1.37 W/kg (body)",
+    "Price": "$ 279.99 / £ 165.00 / € 199.00"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 483061 (v10), 609489 (v11) GeekBench: 2144 (v6) 3DMark: 384 (Wild Life Extreme)",
+    "Display": "775 nits max brightness (measured)",
+    "Loudspeaker": "-25.8 LUFS (Very good)",
+    "Battery": "Active use score 13:10h"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 15 Status Available. Released 2026, September 18 Body Dimensions 164.4 x 77.9 x 7.7 mm (6.47 x 3.07 x 0.30 in) Weight 196 g (6.91 oz) Build Glass front (Gorilla Glass 3), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water s",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41 Speed HSPA, LTE",
+        "below": "Body Dimensions 164.4 x 77.9 x 7.7 mm (6.47 x 3.07 x 0.30 in) Weight 196 g (6.91 oz) Build Glass front (Gorilla Glass 3), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% scree",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands 1, 3, 5, 7, 8, 20, 28, 38, 40, 41 Speed HSPA, LTE Launch Announced 2026, September 15 Status Available. Released 2026, September 18",
+        "below": "Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 17, One UI 9, up to 6 major OS updates Chipset Exynos 1610 CPU Octa-core (2x2.4 GHz Cortex-A",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, September 15 Status Available. Released 2026, September 18 Body Dimensions 164.4 x 77.9 x 7.7 mm (6.47 x 3.07 x 0.30 in) Weight 196 g (6.91 oz) Build Glass front (Gorilla Glass 3), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water s",
+        "below": "Platform OS Android 17, One UI 9, up to 6 major OS updates Chipset Exynos 1610 CPU Octa-core (2x2.4 GHz Cortex-A7X & 6x2.0 GHz Cortex-A55) GPU Mali-G68 Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 8GB RAM M",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 164.4 x 77.9 x 7.7 mm (6.47 x 3.07 x 0.30 in) Weight 196 g (6.91 oz) Build Glass front (Gorilla Glass 3), plastic back, plastic frame SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% scree",
+        "below": "Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF 5 MP, f/2.2, 17mm (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panora",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 17, One UI 9, up to 6 major OS updates Chipset Exynos 1610 CPU Octa-core (2x2.4 GHz Cortex-A",
+        "below": "Main Camera Triple 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF 5 MP, f/2.2, 17mm (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panorama, HDR Video 1080p@30fps Selfie camera Single 13 MP, f/2.0, 27mm (wide), 1/3.1\", 1.12µm Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comm",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type Super AMOLED, 90Hz Size 6.7 inches, 110.2 cm 2 (~86.0% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~385 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 17, One UI 9, up to 6 major OS updates Chipset Exynos 1610 CPU Octa-core (2x2.4 GHz Cortex-A",
+        "below": "Selfie camera Single 13 MP, f/2.0, 27mm (wide), 1/3.1\", 1.12µm Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes (market/region dependent) Radio Unspecified US",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF 5 MP, f/2.2, 17mm (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panora",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF 5 MP, f/2.2, 17mm (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panora",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (uses shared SIM slot) Internal 64GB 4GB RAM, 128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM, 256GB 4GB RAM, 256GB 8GB RAM Main Camera Triple 50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF 5 MP, f/2.2, 17mm (ultrawide), 1/5.0\", 1.12µm 2 MP (macro) Features LED flash, panora",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing Battery Type 5000 mAh Charging 25W wired, 50% in 30 min Misc Colors Black, Gray, Light blue Models SM-A185F, SM-A185F/DS, SM-A185M, SM-A185M/DS, SM-A185F/DSB SAR EU 0.54 W/kg (head) 1.37 W/kg (body) P",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 13 MP, f/2.0, 27mm (wide), 1/3.1\", 1.12µm Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes (market/region dependent) Radio Unspecified US",
+        "below": "Battery Type 5000 mAh Charging 25W wired, 50% in 30 min Misc Colors Black, Gray, Light blue Models SM-A185F, SM-A185F/DS, SM-A185M, SM-A185M/DS, SM-A185F/DSB SAR EU 0.54 W/kg (head) 1.37 W/kg (body) Price $ 279.99 / £ 165.00 / € 199.00 Our Tests Performance AnTuTu: 483061 (v10), 609489 (v11) GeekBen",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro",
+        "below": "Misc Colors Black, Gray, Light blue Models SM-A185F, SM-A185F/DS, SM-A185M, SM-A185M/DS, SM-A185F/DSB SAR EU 0.54 W/kg (head) 1.37 W/kg (body) Price $ 279.99 / £ 165.00 / € 199.00 Our Tests Performance AnTuTu: 483061 (v10), 609489 (v11) GeekBench: 2144 (v6) 3DMark: 384 (Wild Life Extreme) Display 77",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC Yes (market/region dependent) Radio Unspecified USB USB Type-C 2.0 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing ",
+        "below": "Our Tests Performance AnTuTu: 483061 (v10), 609489 (v11) GeekBench: 2144 (v6) 3DMark: 384 (Wild Life Extreme) Display 775 nits max brightness (measured) Loudspeaker -25.8 LUFS (Very good) Battery Active use score 13:10h Disclaimer. We can not guarantee that the information on this page is 100% corre",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, compass Virtual proximity sensing Battery Type 5000 mAh Charging 25W wired, 50% in 30 min Misc Colors Black, Gray, Light blue Models SM-A185F, SM-A185F/DS, SM-A185M, SM-A185M/DS, SM-A185F/DSB SAR EU 0.54 W/kg (head) 1.37 W/kg (body) P",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "c74b2e86f703",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/samsung_galaxy_a18-14941.php",
+      "retrieved_at": "2026-12-10T16:14:38+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 18"
+    },
+    "release_year": 2026,
+    "family_group": "samsung galaxy a18",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,149 @@
+{
+ "id": "test_028",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "Speed": "No",
+   "GPRS": "No",
+   "EDGE": "No"
+  },
+  "Launch": {
+   "Announced": "2026, September 02",
+   "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, aluminum frame, plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "Unspecified"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "Battery": {
+   "Charging": "5W wireless"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Models": "RIV-B10, RIV-B12"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Huawei Watch D3",
+  "విడుదల తేదీ": "2026-09-23",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "సెల్యులార్ కనెక్టివిటీ లేదు",
+   "2G బ్యాండ్‌లు": "N/A",
+   "3G బ్యాండ్‌లు": "N/A",
+   "4G బ్యాండ్‌లు": "N/A",
+   "వేగం": "లేదు",
+   "GPRS": "లేదు",
+   "EDGE": "లేదు"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, సెప్టెంబర్ 02",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, సెప్టెంబర్ 23"
+  },
+  "బాడీ": {
+   "కొలతలు": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "బరువు": "40 g (1.41 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్",
+   "SIM": "లేదు"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 3000 nits (peak)",
+   "పరిమాణం": "1.92 inches",
+   "రిజల్యూషన్": "480 x 408 పిక్సెల్స్ (~328 ppi డెన్సిటీ)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "HarmonyOS"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "ఇంటర్నల్": "నిర్దేశించబడలేదు"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "లేదు",
+   "Bluetooth": "6.0, A2DP, LE",
+   "పొజిషనింగ్": "GPS",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)",
+   "రేడియో": "లేదు",
+   "USB": "లేదు"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "బ్యాటరీ": {
+   "ఛార్జింగ్": "5W వైర్‌లెస్"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "Black, Gold",
+   "మోడల్స్": "RIV-B10, RIV-B12"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"సెల్యులార్ కనెక్టివిటీ లేదు\",\n  \"[[T2]] బ్యాండ్‌లు\": \"[[T3]]\",\n  \"[[T4]] బ్యాండ్‌లు\": \"[[T5]]\",\n  \"[[T6]] బ్యాండ్‌లు\": \"[[T7]]\",\n  \"వేగం\": \"లేదు\",\n  \"[[T8]]\": \"లేదు\",\n  \"[[T9]]\": \"లేదు\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"[[T10]], సెప్టెంబర్ [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T12]], సెప్టెంబర్ [[T13]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T14]]\",\n  \"బరువు\": \"[[T15]]\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్, ప్లాస్టిక్ బ్యాక్\",\n  \"[[T16]]\": \"లేదు\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T17]] (peak)\",\n  \"పరిమాణం\": \"[[T18]]\",\n  \"రిజల్యూషన్\": \"[[T19]] పిక్సెల్స్ ([[T20]] డెన్సిటీ)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T21]]\": \"[[T22]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"ఇంటర్నల్\": \"నిర్దేశించబడలేదు\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును\",\n  \"[[T23]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T24]]\": \"లేదు\",\n  \"[[T25]]\": \"[[T26]]\",\n  \"పొజిషనింగ్\": \"[[T27]]\",\n  \"[[T28]]\": \"అవును (మార్కెట్/ప్రాంతం పై ఆధారపడి ఉంటుంది)\",\n  \"రేడియో\": \"లేదు\",\n  \"[[T29]]\": \"లేదు\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Accelerometer, gyro, compass, heart rate, [[T30]], thermometer (skin temperature), differential pressure sensor, barometer\"\n },\n \"బ్యాటరీ\": {\n  \"ఛార్జింగ్\": \"[[T31]] వైర్‌లెస్\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"Black, Gold\",\n  \"మోడల్స్\": \"[[T32]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 686,
+    "prompt_tokens": 732,
+    "total_tokens": 1418,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 32.46
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 33,
+  "restored": 33,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

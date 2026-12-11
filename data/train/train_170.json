@@ -1,0 +1,218 @@
+{
+  "Mobile Name": "Nokia 2360 Flip",
+  "Release Date": "2026-11-02",
+  "Network": {
+    "Technology": "GSM",
+    "2G bands": "GSM 900 / 1800",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "Yes",
+    "EDGE": "Yes"
+  },
+  "Launch": {
+    "Announced": "2026, October 30",
+    "Status": "Available. Released 2026, November 02"
+  },
+  "Body": {
+    "Dimensions": "111.9 x 55.6 x 19 mm (4.41 x 2.19 x 0.75 in)",
+    "Weight": "121 g (4.27 oz)",
+    "SIM": "Mini-SIM + Mini-SIM"
+  },
+  "Display": {
+    "Type": "TFT",
+    "Size": "2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio)",
+    "Resolution": "240 x 320 pixels, 4:3 ratio (~143 ppi density)"
+  },
+  "Memory": {
+    "Card slot": "microSDHC",
+    "Phonebook": "Yes",
+    "Call records": "Yes",
+    "Internal": "4MB 4MB RAM"
+  },
+  "Main Camera": {
+    "Single": "QVGA",
+    "Features": "LED flash",
+    "Video": "Unspecified"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "Unspecified",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "FM radio",
+    "USB": "USB Type-C"
+  },
+  "Features": {
+    "Messaging": "SMS, MMS",
+    "Games": "Yes",
+    "Java": "No"
+  },
+  "Battery": {
+    "Type": "Li-Ion 1450 mAh, removable"
+  },
+  "Misc": {
+    "Colors": "Burgundy Red, Charcoal, Teal",
+    "Price": "About 50 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 30 Status Available. Released 2026, November 02 Body Dimensions 111.9 x 55.6 x 19 mm (4.41 x 2.19 x 0.75 in) Weight 121 g (4.27 oz) SIM Mini-SIM + Mini-SIM Dedicated SOS button Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 3",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM 2G bands GSM 900 / 1800 3G bands N/A 4G bands N/A GPRS Yes EDGE Yes",
+        "below": "Body Dimensions 111.9 x 55.6 x 19 mm (4.41 x 2.19 x 0.75 in) Weight 121 g (4.27 oz) SIM Mini-SIM + Mini-SIM Dedicated SOS button Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Secondary external 1.77\" display Memory",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM 2G bands GSM 900 / 1800 3G bands N/A 4G bands N/A GPRS Yes EDGE Yes Launch Announced 2026, October 30 Status Available. Released 2026, November 02",
+        "below": "Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Secondary external 1.77\" display Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4MB 4MB RAM Main Camera Single QVGA Features LED flash Video Unspeci",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM 2G bands GSM 900 / 1800 3G bands N/A 4G bands N/A GPRS Yes EDGE Yes Launch Announced 2026, October 30 Status Available. Released 2026, November 02 Body Dimensions 111.9 x 55.6 x 19 mm (4.41 x 2.19 x 0.75 in) Weight 121 g (4.27 oz) SIM Mini-SIM + Mini-SIM Dedicated SOS button",
+        "below": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4MB 4MB RAM Main Camera Single QVGA Features LED flash Video Unspecified Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, October 30 Status Available. Released 2026, November 02 Body Dimensions 111.9 x 55.6 x 19 mm (4.41 x 2.19 x 0.75 in) Weight 121 g (4.27 oz) SIM Mini-SIM + Mini-SIM Dedicated SOS button Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 3",
+        "below": "Main Camera Single QVGA Features LED flash Video Unspecified Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C Features Sensors Messaging SMS, MMS Games Yes Java No Family Assist: Remote device management by ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 111.9 x 55.6 x 19 mm (4.41 x 2.19 x 0.75 in) Weight 121 g (4.27 oz) SIM Mini-SIM + Mini-SIM Dedicated SOS button Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Secondary external 1.77\" display Memory",
+        "below": "Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C Features Sensors Messaging SMS, MMS Games Yes Java No Family Assist: Remote device management by family members Battery Type Li-Ion 1450 mAh, removable",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Secondary external 1.77\" display Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4MB 4MB RAM Main Camera Single QVGA Features LED flash Video Unspeci",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C Features Sensors Messaging SMS, MMS Games Yes Java No Family Assist: Remote device management by family members Battery Type Li-Ion 1450 mAh, removable Misc Colors Burgundy Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Secondary external 1.77\" display Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4MB 4MB RAM Main Camera Single QVGA Features LED flash Video Unspeci",
+        "below": "Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C Features Sensors Messaging SMS, MMS Games Yes Java No Family Assist: Remote device management by family members Battery Type Li-Ion 1450 mAh, removable Misc Colors Burgundy Red, Charcoal, Teal Price About 50 EUR ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT Size 2.8 inches, 24.3 cm 2 (~39.0% screen-to-body ratio) Resolution 240 x 320 pixels, 4:3 ratio (~143 ppi density) Secondary external 1.77\" display Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4MB 4MB RAM Main Camera Single QVGA Features LED flash Video Unspeci",
+        "below": "Features Sensors Messaging SMS, MMS Games Yes Java No Family Assist: Remote device management by family members Battery Type Li-Ion 1450 mAh, removable Misc Colors Burgundy Red, Charcoal, Teal Price About 50 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDHC Phonebook Yes Call records Yes Internal 4MB 4MB RAM Main Camera Single QVGA Features LED flash Video Unspecified Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C",
+        "below": "Battery Type Li-Ion 1450 mAh, removable Misc Colors Burgundy Red, Charcoal, Teal Price About 50 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 2360 Flip - user opinions and reviews ? Anonymous CbC 15 hours ago Why don",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single QVGA Features LED flash Video Unspecified Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C Features Sensors Messaging SMS, MMS Games Yes Java No Family Assist: Remote device management by ",
+        "below": "Misc Colors Burgundy Red, Charcoal, Teal Price About 50 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 2360 Flip - user opinions and reviews ? Anonymous CbC 15 hours ago Why don't you increase battery level always 145",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera No Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN No Bluetooth Unspecified Positioning No NFC No Radio FM radio USB USB Type-C Features Sensors Messaging SMS, MMS Games Yes Java No Family Assist: Remote device management by family members Battery Type Li-Ion 1450 mAh, removable",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Nokia 2360 Flip - user opinions and reviews ? Anonymous CbC 15 hours ago Why don't you increase battery level always 1450 MH are used Reply ? Anonymous nDA 09 Dec 2026 Even in Euro",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "7a3d94247c69",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/nokia_2360_flip-15048.php",
+      "retrieved_at": "2026-12-10T16:09:59+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 02"
+    },
+    "release_year": 2026,
+    "family_group": "nokia 2360 flip",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

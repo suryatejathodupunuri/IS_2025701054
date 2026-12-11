@@ -1,0 +1,183 @@
+{
+ "id": "test_005",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Pova 8",
+  "Release Date": "2026-07-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, June 11",
+   "Status": "Available. Released 2026, July 01"
+  },
+  "Body": {
+   "Dimensions": "165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)",
+   "Weight": "225 g (7.94 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 144Hz",
+   "Size": "6.76 inches, 112.6 cm 2 (~86.6% screen-to-body ratio)",
+   "Resolution": "1080 x 2344 pixels, 19.5:9 ratio (~381 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot) - India model only",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, 23mm (wide), 1/1.95\", 0.8µm, PDAF Auxiliary lens",
+   "Features": "Dual-LED flash",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.2, 24mm (wide), 1/3.06\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "FM radio, recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 35 min 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)",
+   "Models": "LK6",
+   "Price": "About 270 EUR"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)",
+   "Display": "991 nits max brightness (measured)",
+   "Loudspeaker": "-27.8 LUFS (Good)",
+   "Battery": "Active use score 17:17h"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Tecno Pova 8",
+  "रिलीज़ की तारीख": "2026-07-01",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, June 11",
+   "स्थिति": "उपलब्ध। रिलीज़ 2026, July 01"
+  },
+  "बॉडी": {
+   "आयाम": "165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)",
+   "वजन": "225 g (7.94 oz)",
+   "बनावट": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD, 144Hz",
+   "आकार": "6.76 inches, 112.6 cm 2 (~86.6% screen-to-body ratio)",
+   "रिज़ॉल्यूशन": "1080 x 2344 pixels, 19.5:9 ratio (~381 ppi density)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16, HIOS 16",
+   "चिपसेट": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (shared SIM slot का उपयोग करता है) - केवल India मॉडल",
+   "इंटरनल": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "Dual": "50 MP, f/1.8, 23mm (wide), 1/1.95\", 0.8µm, PDAF Auxiliary lens",
+   "विशेषताएं": "Dual-LED flash",
+   "वीडियो": "1440p@30fps, 1080p@30/60fps"
+  },
+  "सेल्फी कैमरा": {
+   "Single": "13 MP, f/2.2, 24mm (wide), 1/3.06\", 1.12µm",
+   "वीडियो": "1440p@30fps, 1080p@60fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, stereo speakers के साथ (Dolby Atmos के साथ)",
+   "3.5mm jack": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "पोजीशनिंग": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "हाँ",
+   "Infrared port": "हाँ",
+   "रेडियो": "FM radio, recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "बैटरी": {
+   "प्रकार": "8000 mAh",
+   "चार्जिंग": "45W wired, 35 min में 50% 10W reverse wired"
+  },
+  "विविध": {
+   "रंग": "Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)",
+   "मॉडल": "LK6",
+   "कीमत": "लगभग 270 EUR"
+  },
+  "हमारे परीक्षण": {
+   "प्रदर्शन": "AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)",
+   "डिस्प्ले": "991 nits अधिकतम चमक (मापा गया)",
+   "Loudspeaker": "-27.8 LUFS (अच्छा)",
+   "बैटरी": "सक्रिय उपयोग स्कोर 17:17h"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"Tecno Pova 8\",\n \"रिलीज़ की तारीख\": \"2026-07-01\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 2100\",\n  \"4G बैंड\": \"LTE\",\n  \"5G बैंड\": \"SA/NSA\",\n  \"गति\": \"HSPA, LTE, 5G\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, June 11\",\n  \"स्थिति\": \"उपलब्ध। रिलीज़ 2026, July 01\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)\",\n  \"वजन\": \"225 g (7.94 oz)\",\n  \"बनावट\": \"Glass front, plastic back, plastic frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"IPS LCD, 144Hz\",\n  \"आकार\": \"6.76 inches, 112.6 cm 2 (~86.6% screen-to-body ratio)\",\n  \"रिज़ॉल्यूशन\": \"1080 x 2344 pixels, 19.5:9 ratio (~381 ppi density)\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 16, HIOS 16\",\n  \"चिपसेट\": \"Mediatek Dimensity 7100 (6 nm)\",\n  \"CPU\": \"Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G610 MC2\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"microSDXC (shared SIM slot का उपयोग करता है) - केवल India मॉडल\",\n  \"इंटरनल\": \"128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"Dual\": \"50 MP, f/1.8, 23mm (wide), 1/1.95\\\", 0.8µm, PDAF Auxiliary lens\",\n  \"विशेषताएं\": \"Dual-LED flash\",\n  \"वीडियो\": \"1440p@30fps, 1080p@30/60fps\"\n },\n \"सेल्फी कैमरा\": {\n  \"Single\": \"13 MP, f/2.2, 24mm (wide), 1/3.06\\\", 1.12µm\",\n  \"वीडियो\": \"1440p@30fps, 1080p@60fps\"\n },\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, stereo speakers के साथ (Dolby Atmos के साथ)\",\n  \"3.5mm jack\": \"नहीं\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"पोजीशनिंग\": \"GPS, GLONASS, GALILEO, BDS\",\n  \"NFC\": \"हाँ\",\n  \"Infrared port\": \"हाँ\",\n  \"रेडियो\": \"FM radio, recording\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"Fingerprint (side-mounted), accelerometer, gyro, proximity, compass\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"8000 mAh\",\n  \"चार्जिंग\": \"45W wired, 35 min में 50% 10W reverse wired\"\n },\n \"विविध\": {\n  \"रंग\": \"Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)\",\n  \"मॉडल\": \"LK6\",\n  \"कीमत\": \"लगभग 270 EUR\"\n },\n \"हमारे परीक्षण\": {\n  \"प्रदर्शन\": \"AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)\",\n  \"डिस्प्ले\": \"991 nits अधिकतम चमक (मापा गया)\",\n  \"Loudspeaker\": \"-27.8 LUFS (अच्छा)\",\n  \"बैटरी\": \"सक्रिय उपयोग स्कोर 17:17h\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1176,
+    "prompt_tokens": 1289,
+    "total_tokens": 2465,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 58.36
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

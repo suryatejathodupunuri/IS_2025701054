@@ -1,0 +1,214 @@
+{
+  "Mobile Name": "ZEED Z-Watch Active",
+  "Release Date": "2026-11-03",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "Speed": "No",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, November 03",
+    "Status": "Available. Released 2026, November 03"
+  },
+  "Body": {
+    "Dimensions": "48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in)",
+    "Weight": "45 g (1.59 oz)",
+    "Build": "Plastic back, plastic frame",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "IPS LCD",
+    "Size": "2.01 inches",
+    "Resolution": "240 x 296 pixels (~190 ppi density)"
+  },
+  "Platform": {
+    "OS": "Zeed WatchOS"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "64MB"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "5.4, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, heart rate, SpO2"
+  },
+  "Battery": {
+    "Type": "Li-Po 600 mAh"
+  },
+  "Misc": {
+    "Colors": "Black, Gold, Silver",
+    "Price": "About 50 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, November 03 Status Available. Released 2026, November 03 Body Dimensions 48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in) Weight 45 g (1.59 oz) Build Plastic back, plastic frame SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) Display Type IPS LCD Size 2.",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No",
+        "below": "Body Dimensions 48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in) Weight 45 g (1.59 oz) Build Plastic back, plastic frame SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) Display Type IPS LCD Size 2.01 inches Resolution 240 x 296 pixels (~190 ppi density) Platform OS Zeed WatchO",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, November 03 Status Available. Released 2026, November 03",
+        "below": "Display Type IPS LCD Size 2.01 inches Resolution 240 x 296 pixels (~190 ppi density) Platform OS Zeed WatchOS Memory Card slot No Internal 64MB Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, November 03 Status Available. Released 2026, November 03 Body Dimensions 48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in) Weight 45 g (1.59 oz) Build Plastic back, plastic fram",
+        "below": "Platform OS Zeed WatchOS Memory Card slot No Internal 64MB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, November 03 Status Available. Released 2026, November 03 Body Dimensions 48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in) Weight 45 g (1.59 oz) Build Plastic back, plastic frame SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) Display Type IPS LCD Size 2.",
+        "below": "Memory Card slot No Internal 64MB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No Features Sensors Accelerometer, heart rate, SpO2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, November 03 Status Available. Released 2026, November 03 Body Dimensions 48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in) Weight 45 g (1.59 oz) Build Plastic back, plastic frame SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) Display Type IPS LCD Size 2.",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No Features Sensors Accelerometer, heart rate, SpO2 Battery Type Li-Po 600 mAh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in) Weight 45 g (1.59 oz) Build Plastic back, plastic frame SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) Display Type IPS LCD Size 2.01 inches Resolution 240 x 296 pixels (~190 ppi density) Platform OS Zeed WatchO",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No Features Sensors Accelerometer, heart rate, SpO2 Battery Type Li-Po 600 mAh Misc Colors Black, Gold, Silver Price About 50 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 48.3 x 39 x 12 mm (1.90 x 1.54 x 0.47 in) Weight 45 g (1.59 oz) Build Plastic back, plastic frame SIM No IP68 dust tight and water resistant (immersible up to 1.5m for 30 min) Display Type IPS LCD Size 2.01 inches Resolution 240 x 296 pixels (~190 ppi density) Platform OS Zeed WatchO",
+        "below": "Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No Features Sensors Accelerometer, heart rate, SpO2 Battery Type Li-Po 600 mAh Misc Colors Black, Gold, Silver Price About 50 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD Size 2.01 inches Resolution 240 x 296 pixels (~190 ppi density) Platform OS Zeed WatchOS Memory Card slot No Internal 64MB Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, heart rate, SpO2 Battery Type Li-Po 600 mAh Misc Colors Black, Gold, Silver Price About 50 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Zeed WatchOS Memory Card slot No Internal 64MB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No",
+        "below": "Battery Type Li-Po 600 mAh Misc Colors Black, Gold, Silver Price About 50 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 64MB Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No Features Sensors Accelerometer, heart rate, SpO2",
+        "below": "Misc Colors Black, Gold, Silver Price About 50 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.4, A2DP, LE Positioning No NFC No Radio No USB No Features Sensors Accelerometer, heart rate, SpO2 Battery Type Li-Po 600 mAh",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "2d4c893f7c90",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/zeed_z_watch_active-15060.php",
+      "retrieved_at": "2026-12-10T16:09:23+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 03"
+    },
+    "release_year": 2026,
+    "family_group": "zeed z watch active",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

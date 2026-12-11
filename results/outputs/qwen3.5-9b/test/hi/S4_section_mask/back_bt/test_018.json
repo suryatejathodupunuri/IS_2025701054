@@ -1,0 +1,90 @@
+{
+ "id": "test_018",
+ "back": {
+  "Mobile Name": "vivo iQOO Neo11 Ultra",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 800 / 850 / 900 / 2100",
+   "4G Band": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G Band": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 18",
+   "Status": "Available. Released on August 18, 2026"
+  },
+  "Body": {
+   "Dimensions": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "Weight": "225 g or 230 g (7.94 oz)",
+   "Build": "Glass front, Aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typical), 2000 nits (HBM), 4500 nits (peak)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1440 x 3200 pixels, 20:9 ratio (~514 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, based on OS 6.0",
+   "Chipset": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "Features": "Color spectrum sensor, LED flash, Panorama, HDR",
+   "Video": "8K, 4K, 1080p; Gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.5, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, Dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared Port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9100 mAh",
+   "Charging": "100W Wired, Reverse Wired"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "V2573A",
+   "Price": "Approx 430 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"vivo iQOO Neo11 Ultra\",\n \"Release Date\": \"2026-08-18\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 800 / 850 / 900 / 2100\",\n  \"4G Band\": \"1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G Band\": \"1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, August 18\",\n  \"Status\": \"Available. Released on August 18, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)\",\n  \"Weight\": \"225 g or 230 g (7.94 oz)\",\n  \"Build\": \"Glass front, Aluminum frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typical), 2000 nits (HBM), 4500 nits (peak)\",\n  \"Size\": \"6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio)\",\n  \"Resolution\": \"1440 x 3200 pixels, 20:9 ratio (~514 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16, based on OS 6.0\",\n  \"Chipset\": \"MediaTek Dimensity 9500M (3 nm)\",\n  \"CPU\": \"Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)\",\n  \"GPU\": \"ARM G1-Ultra\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM\"\n },\n \"Main Camera\": {\n  \"Dual\": \"50 MP, f/1.9, 23mm (wide), 1/1.56\\\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)\",\n  \"Features\": \"Color spectrum sensor, LED flash, Panorama, HDR\",\n  \"Video\": \"8K, 4K, 1080p; Gyro-EIS, OIS\"\n },\n \"Selfie camera\": {\n  \"Single\": \"16 MP, f/2.5, (wide)\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, Dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE, aptX HD, LHDC 5\",\n  \"Positioning\": \"GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)\",\n  \"NFC\": \"Yes\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"No\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass\"\n },\n \"Battery\": {\n  \"Type\": \"Si/C Li-Ion 9100 mAh\",\n  \"Charging\": \"100W Wired, Reverse Wired\"\n },\n \"Misc\": {\n  \"Colors\": \"Black, White, Blue\",\n  \"Models\": \"V2573A\",\n  \"Price\": \"Approx 430 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1214,
+   "prompt_tokens": 1367,
+   "total_tokens": 2581,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8082",
+  "latency_s": 57.72
+ }
+}

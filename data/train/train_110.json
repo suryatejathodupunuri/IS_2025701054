@@ -1,0 +1,271 @@
+{
+  "Mobile Name": "Apple iPhone 18 Pro",
+  "Release Date": "2026-09-18",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66, 106 - A3714",
+    "5G bands": "1, 2, 3, 5, 7, 8, 12, 20, 25, 26, 28, 30, 38, 40, 41, 48, 53, 66, 70, 75, 77, 78, 79 SA/NSA/Sub6 - A3714",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 09",
+    "Status": "Available. Released 2026, September 18"
+  },
+  "Body": {
+    "Dimensions": "150 x 71.9 x 8.8 mm (5.91 x 2.83 x 0.35 in)",
+    "Weight": "211 g (7.44 oz)",
+    "Build": "Glass front (Ceramic Shield 2), aluminum frame, aluminum back/ glass back (Ceramic Shield)",
+    "SIM": "· Nano-SIM + eSIM + eSIM (max 2 at a time; International) · eSIM + eSIM (8 or more, max 2 at a time; USA) · Nano-SIM + Nano-SIM + eSIM + eSIM (max 2 at a time; China)"
+  },
+  "Display": {
+    "Type": "LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (HBM), 3000 nits (peak)",
+    "Size": "6.3 inches, 96.4 cm 2 (~89.4% screen-to-body ratio)",
+    "Resolution": "1206 x 2622 pixels, 19.5:9 ratio (~460 ppi density)",
+    "Protection": "Ceramic Shield 2"
+  },
+  "Platform": {
+    "OS": "iOS 27, upgradable to iOS 27.2",
+    "Chipset": "Apple A20 Pro (2 nm)",
+    "CPU": "Hexa-core (2x4.93 GHz + 4x2.64 GHz)",
+    "GPU": "Apple GPU (7-core graphics)"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 2TB 12GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "48 MP, f/1.5-4.0, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS (gen2) 48 MP, f/2.8, 100mm (periscope telephoto), 1/2.55\", 0.7µm, PDAF, 3D sensor‑shift OIS, 4x optical zoom 48 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 0.7µm, PDAF TOF 3D LiDAR scanner (depth)",
+    "Features": "Dual-LED dual-tone flash, HDR (photo/panorama), Cinematic from regular video",
+    "Video": "4K@24/25/30/60/100/120fps, 1080p@25/30/60/120/240fps, 10-bit HDR, Dolby Vision HDR (up to 120fps), ProRes, ProRes RAW (up to 120fps), Apple Log 2, 3D (spatial) video/audio, stereo sound rec."
+  },
+  "Selfie camera": {
+    "Single": "18 MP multi-aspect, f/1.9, 20mm (ultrawide), PDAF SL 3D, (depth/biometrics sensor)",
+    "Features": "HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec., ProRes RAW, Apple Log 2",
+    "Video": "4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot",
+    "Bluetooth": "6.0, A2DP, LE",
+    "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2 Gen 2, DisplayPort"
+  },
+  "Features": {
+    "Sensors": "Face ID, accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+    "Type": "Market-dependent versions: · Li-Ion 4056 mAh - Nano SIM model · Li-Ion 4288 mAh - eSIM only model*",
+    "Charging": "Wired, PD3.2, AVS, 50% in 15 min 25W wireless MagSafe/Qi2, 50% in 30 min (15W - China) 4.5W reverse wired * eSIM only model battery capacity is officially unconfirmed"
+  },
+  "Misc": {
+    "Colors": "Black, Silver, Glacier, Burgundy",
+    "Models": "A3714, A3472, A3713, A3715, iPhone19,2",
+    "Price": "₹ 229,990 / $ 1,439.00 / £ 1,179.99 / € 1,405.00"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 3402829 (v11) GeekBench: 12641 (v6), 11411 (v7) 3DMark: 7942 (Wild Life Extreme)",
+    "Display": "971 nits max brightness (measured)",
+    "Loudspeaker": "-26.5 LUFS (Good)",
+    "Battery": "Active use score 16:44h"
+  },
+  "EU LABEL": {
+    "Energy": "Class A",
+    "Battery": "52:00h endurance, 1000 cycles",
+    "Free fall": "Class B (180 falls)",
+    "Repairability": "Class C"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Versions: A3714 (International); A3472 (USA); A3713 (Middle East, Canada, Mexico); A3715 (China)",
+        "below": "Launch Announced 2026, September 09 Status Available. Released 2026, September 18 Body Dimensions 150 x 71.9 x 8.8 mm (5.91 x 2.83 x 0.35 in) Weight 211 g (7.44 oz) Build Glass front (Ceramic Shield 2), aluminum frame, aluminum back/ glass back (Ceramic Shield) SIM · Nano-SIM + eSIM + eSIM (max 2 at",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66, 106 - A3714 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, ",
+        "below": "Body Dimensions 150 x 71.9 x 8.8 mm (5.91 x 2.83 x 0.35 in) Weight 211 g (7.44 oz) Build Glass front (Ceramic Shield 2), aluminum frame, aluminum back/ glass back (Ceramic Shield) SIM · Nano-SIM + eSIM + eSIM (max 2 at a time; International) · eSIM + eSIM (8 or more, max 2 at a time; USA) · Nano-SIM",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 12, 13, 17, 18, 19, 20, 25, 26, 28, 30, 32, 34, 38, 39, 40, 41, 42, 48, 53, 66, 106 - A3714 1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, ",
+        "below": "Display Type LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (HBM), 3000 nits (peak) Size 6.3 inches, 96.4 cm 2 (~89.4% screen-to-body ratio) Resolution 1206 x 2622 pixels, 19.5:9 ratio (~460 ppi density) Protection Ceramic Shield 2 Anti-reflective coating Platform",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 150 x 71.9 x 8.8 mm (5.91 x 2.83 x 0.35 in) Weight 211 g (7.44 oz) Build Glass front (Ceramic Shield 2), aluminum frame, aluminum back/ glass back (Ceramic Shield) SIM · Nano-SIM + eSIM + eSIM (max 2 at a time; International) · eSIM + eSIM (8 or more, max 2 at a time; USA) · Nano-SIM",
+        "below": "Platform OS iOS 27, upgradable to iOS 27.2 Chipset Apple A20 Pro (2 nm) CPU Hexa-core (2x4.93 GHz + 4x2.64 GHz) GPU Apple GPU (7-core graphics) Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 2TB 12GB RAM NVMe Main Camera Triple 48 MP, f/1.5-4.0, 24mm (wide), 1/1.28\", 1.22",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 150 x 71.9 x 8.8 mm (5.91 x 2.83 x 0.35 in) Weight 211 g (7.44 oz) Build Glass front (Ceramic Shield 2), aluminum frame, aluminum back/ glass back (Ceramic Shield) SIM · Nano-SIM + eSIM + eSIM (max 2 at a time; International) · eSIM + eSIM (8 or more, max 2 at a time; USA) · Nano-SIM",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM, 1TB 12GB RAM, 2TB 12GB RAM NVMe Main Camera Triple 48 MP, f/1.5-4.0, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS (gen2) 48 MP, f/2.8, 100mm (periscope telephoto), 1/2.55\", 0.7µm, PDAF, 3D sensor‑shift OIS, 4x optical zo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (HBM), 3000 nits (peak) Size 6.3 inches, 96.4 cm 2 (~89.4% screen-to-body ratio) Resolution 1206 x 2622 pixels, 19.5:9 ratio (~460 ppi density) Protection Ceramic Shield 2 Anti-reflective coating Platform",
+        "below": "Main Camera Triple 48 MP, f/1.5-4.0, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS (gen2) 48 MP, f/2.8, 100mm (periscope telephoto), 1/2.55\", 0.7µm, PDAF, 3D sensor‑shift OIS, 4x optical zoom 48 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 0.7µm, PDAF TOF 3D LiDAR scanner (depth) Fe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type LTPO Super Retina XDR OLED, 120Hz, HDR10, Dolby Vision, 1000 nits (typ), 1600 nits (HBM), 3000 nits (peak) Size 6.3 inches, 96.4 cm 2 (~89.4% screen-to-body ratio) Resolution 1206 x 2622 pixels, 19.5:9 ratio (~460 ppi density) Protection Ceramic Shield 2 Anti-reflective coating Platform",
+        "below": "Selfie camera Single 18 MP multi-aspect, f/1.9, 20mm (ultrawide), PDAF SL 3D, (depth/biometrics sensor) Features HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec., ProRes RAW, Apple Log 2 Video 4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS Sound Loudspeaker Yes, with stereo speakers ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 48 MP, f/1.5-4.0, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS (gen2) 48 MP, f/2.8, 100mm (periscope telephoto), 1/2.55\", 0.7µm, PDAF, 3D sensor‑shift OIS, 4x optical zoom 48 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 0.7µm, PDAF TOF 3D LiDAR scanner (depth) Fe",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC NFC Yes Radio No USB USB Type-C 3.2 Gen 2, DisplayPort Features Sensors Face ID, accelerometer, gyr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 48 MP, f/1.5-4.0, 24mm (wide), 1/1.28\", 1.22µm, dual pixel PDAF, sensor-shift OIS (gen2) 48 MP, f/2.8, 100mm (periscope telephoto), 1/2.55\", 0.7µm, PDAF, 3D sensor‑shift OIS, 4x optical zoom 48 MP, f/2.2, 13mm, 120˚ (ultrawide), 1/2.55\", 0.7µm, PDAF TOF 3D LiDAR scanner (depth) Fe",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC NFC Yes Radio No USB USB Type-C 3.2 Gen 2, DisplayPort Features Sensors Face ID, accelerometer, gyro, proximity, compass, barometer Ultra Wideband (UWB) supp",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 18 MP multi-aspect, f/1.9, 20mm (ultrawide), PDAF SL 3D, (depth/biometrics sensor) Features HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec., ProRes RAW, Apple Log 2 Video 4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS Sound Loudspeaker Yes, with stereo speakers ",
+        "below": "Features Sensors Face ID, accelerometer, gyro, proximity, compass, barometer Ultra Wideband (UWB) support (gen2 chip) Emergency SOS, Messages and Find My via satellite Battery Type Market-dependent versions: · Li-Ion 4056 mAh - Nano SIM model · Li-Ion 4288 mAh - eSIM only model* Charging Wired, PD3.",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 18 MP multi-aspect, f/1.9, 20mm (ultrawide), PDAF SL 3D, (depth/biometrics sensor) Features HDR, Dolby Vision HDR, 3D (spatial) audio, stereo sound rec., ProRes RAW, Apple Log 2 Video 4K@24/25/30/60fps, 1080p@25/30/60/120fps, gyro-EIS Sound Loudspeaker Yes, with stereo speakers ",
+        "below": "Battery Type Market-dependent versions: · Li-Ion 4056 mAh - Nano SIM model · Li-Ion 4288 mAh - eSIM only model* Charging Wired, PD3.2, AVS, 50% in 15 min 25W wireless MagSafe/Qi2, 50% in 30 min (15W - China) 4.5W reverse wired * eSIM only model battery capacity is officially unconfirmed Misc Colors ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band, hotspot Bluetooth 6.0, A2DP, LE Positioning GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC NFC Yes Radio No USB USB Type-C 3.2 Gen 2, DisplayPort Features Sensors Face ID, accelerometer, gyro, proximity, compass, barometer Ultra Wideband (UWB) supp",
+        "below": "Misc Colors Black, Silver, Glacier, Burgundy Models A3714, A3472, A3713, A3715, iPhone19,2 Price ₹ 229,990 / $ 1,439.00 / £ 1,179.99 / € 1,405.00 Our Tests Performance AnTuTu: 3402829 (v11) GeekBench: 12641 (v6), 11411 (v7) 3DMark: 7942 (Wild Life Extreme) Display 971 nits max brightness (measured) ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Features Sensors Face ID, accelerometer, gyro, proximity, compass, barometer Ultra Wideband (UWB) support (gen2 chip) Emergency SOS, Messages and Find My via satellite Battery Type Market-dependent versions: · Li-Ion 4056 mAh - Nano SIM model · Li-Ion 4288 mAh - eSIM only model* Charging Wired, PD3.",
+        "below": "Our Tests Performance AnTuTu: 3402829 (v11) GeekBench: 12641 (v6), 11411 (v7) 3DMark: 7942 (Wild Life Extreme) Display 971 nits max brightness (measured) Loudspeaker -26.5 LUFS (Good) Battery Active use score 16:44h EU LABEL Energy Class A Battery 52:00h endurance, 1000 cycles Free fall Class B (180",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Battery Type Market-dependent versions: · Li-Ion 4056 mAh - Nano SIM model · Li-Ion 4288 mAh - eSIM only model* Charging Wired, PD3.2, AVS, 50% in 15 min 25W wireless MagSafe/Qi2, 50% in 30 min (15W - China) 4.5W reverse wired * eSIM only model battery capacity is officially unconfirmed Misc Colors ",
+        "below": "EU LABEL Energy Class A Battery 52:00h endurance, 1000 cycles Free fall Class B (180 falls) Repairability Class C Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_15",
+      "caption": "",
+      "context": {
+        "above": "Misc Colors Black, Silver, Glacier, Burgundy Models A3714, A3472, A3713, A3715, iPhone19,2 Price ₹ 229,990 / $ 1,439.00 / £ 1,179.99 / € 1,405.00 Our Tests Performance AnTuTu: 3402829 (v11) GeekBench: 12641 (v6), 11411 (v7) 3DMark: 7942 (Wild Life Extreme) Display 971 nits max brightness (measured) ",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Prices Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "14be802537a6",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/apple_iphone_18_pro-14934.php",
+      "retrieved_at": "2026-12-10T16:15:00+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 18"
+    },
+    "release_year": 2026,
+    "family_group": "apple iphone 18",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

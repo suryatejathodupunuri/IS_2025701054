@@ -1,0 +1,86 @@
+{
+ "id": "test_003",
+ "back": {
+  "Mobile Name": "Philips S7210",
+  "Release Date": "2026-06-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Band": "1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66",
+   "5G Band": "1, 28, 41, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announcement": "2026, June",
+   "Status": "Available. Released in June 2026"
+  },
+  "Body": {
+   "Dimensions": "168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)",
+   "Weight": "203 g (7.16 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD",
+   "Size": "6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~262 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T765 (6 nm)",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie Camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Radio": "Not specified",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted)"
+  },
+  "Battery": {
+   "Type": "Li-Po 5700 mAh"
+  },
+  "Miscellaneous": {
+   "Colors": "Black, Titan",
+   "Price": "Approx 150 EUR"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Philips S7210\",\n \"Release Date\": \"2026-06-20\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Band\": \"1, 2, 3, 4, 5, 7, 8, 26, 28, 34, 38, 39, 40, 41, 66\",\n  \"5G Band\": \"1, 28, 41, 78 SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announcement\": \"2026, June\",\n  \"Status\": \"Available. Released in June 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"168 x 77.5 x 8.6 mm (6.61 x 3.05 x 0.34 in)\",\n  \"Weight\": \"203 g (7.16 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD\",\n  \"Size\": \"6.75 inches, 109.5 cm 2 (~84.1% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1612 pixels, 20:9 ratio (~262 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16\",\n  \"Chipset\": \"Unisoc T765 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A76 & 6x2.1 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC\",\n  \"Internal\": \"128GB 4GB RAM, 128GB 6GB RAM, 128GB 8GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"50 MP, AF\",\n  \"Features\": \"LED flash\",\n  \"Video\": \"Yes\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"8 MP\",\n  \"Video\": \"Yes\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm jack\": \"No\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"Yes\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"No\",\n  \"Radio\": \"Not specified\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted)\"\n },\n \"Battery\": {\n  \"Type\": \"Li-Po 5700 mAh\"\n },\n \"Miscellaneous\": {\n  \"Colors\": \"Black, Titan\",\n  \"Price\": \"Approx 150 EUR\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 820,
+   "prompt_tokens": 948,
+   "total_tokens": 1768,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8082",
+  "latency_s": 39.4
+ }
+}

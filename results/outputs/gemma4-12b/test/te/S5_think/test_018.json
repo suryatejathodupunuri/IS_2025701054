@@ -1,0 +1,171 @@
+{
+ "id": "test_018",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "vivo iQOO Neo11 Ultra",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 2100",
+   "4G bands": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G bands": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 18",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "Weight": "225 g or 230 g (7.94 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)",
+   "Size": "6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio)",
+   "Resolution": "1440 x 3200 pixels, 20:9 ratio (~514 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, Origin OS 6.0",
+   "Chipset": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "Features": "Color spectrum sensor, LED flash, panorama, HDR",
+   "Video": "8K, 4K, 1080p; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "16 MP, f/2.5, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 9100 mAh",
+   "Charging": "100W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue",
+   "Models": "V2573A",
+   "Price": "About 430 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "vivo iQOO Neo11 Ultra",
+  "విడుదల తేదీ": "2026-08-18",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 800 / 850 / 900 / 2100",
+   "4G బ్యాండ్స్": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+   "5G బ్యాండ్స్": "1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, ఆగస్టు 18",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)",
+   "బరువు": "225 g లేదా 230 g (7.94 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)",
+   "పరిమాణం": "6.83 ఇంచులు, 112.6 cm 2 (~90.8% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "1440 x 3200 పిక్సెల్స్, 20:9 రేషియో (~514 ppi డెన్సిటీ)"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "OS": "Android 16, Origin OS 6.0",
+   "చిప్‌సెట్": "MediaTek Dimensity 9500M (3 nm)",
+   "CPU": "Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)",
+   "GPU": "ARM G1-Ultra"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గత": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "50 MP, f/1.9, 23mm (wide), 1/1.56\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)",
+   "ఫీచర్లు": "కలర్ స్పెక్ట్రమ్ సెన్సార్, LED ఫ్లాష్, పనోరమా, HDR",
+   "వీడియో": "8K, 4K, 1080p; gyro-EIS, OIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "16 MP, f/2.5, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.4, A2DP, LE, aptX HD, LHDC 5",
+   "పొజిషనింగ్": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)",
+   "NFC": "అవును",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్ ప్రింట్ (అండర్ డిస్ప్లే, అల్ట్రాసోనిక్), యాక్సెలెరోమీటర్, ప్రాక్సిమిటీ, గైరో, కాంపస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 9100 mAh",
+   "ఛార్జింగ్": "100W వైర్డ్ రివర్స్ వైర్డ్"
+  },
+  "ఇతర వివరాలు": {
+   "రంగులు": "బ్లాక్, వైట్, బ్లూ",
+   "మోడల్స్": "V2573A",
+   "ధర": "సుమారు 430 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"vivo iQOO Neo11 Ultra\",\n \"విడుదల తేదీ\": \"2026-08-18\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 800 / 850 / 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66\",\n  \"5G బ్యాండ్స్\": \"1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"2026, ఆగస్టు 18\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in)\",\n  \"బరువు\": \"225 g లేదా 230 g (7.94 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak)\",\n  \"పరిమాణం\": \"6.83 ఇంచులు, 112.6 cm 2 (~90.8% స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"1440 x 3200 పిక్సెల్స్, 20:9 రేషియో (~514 ppi డెన్సిటీ)\"\n },\n \"ప్లాట్‌ఫామ్\": {\n  \"OS\": \"Android 16, Origin OS 6.0\",\n  \"చిప్‌సెట్\": \"MediaTek Dimensity 9500M (3 nm)\",\n  \"CPU\": \"Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz)\",\n  \"GPU\": \"ARM G1-Ultra\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గత\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"50 MP, f/1.9, 23mm (wide), 1/1.56\\\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide)\",\n  \"ఫీచర్లు\": \"కలర్ స్పెక్ట్రమ్ సెన్సార్, LED ఫ్లాష్, పనోరమా, HDR\",\n  \"వీడియో\": \"8K, 4K, 1080p; gyro-EIS, OIS\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"16 MP, f/2.5, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్\",\n  \"Bluetooth\": \"5.4, A2DP, LE, aptX HD, LHDC 5\",\n  \"పొజిషనింగ్\": \"GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5)\",\n  \"NFC\": \"అవును\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్ ప్రింట్ (అండర్ డిస్ప్లే, అల్ట్రాసోనిక్), యాక్సెలెరోమీటర్, ప్రాక్సిమిటీ, గైరో, కాంపస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion 9100 mAh\",\n  \"ఛార్జింగ్\": \"100W వైర్డ్ రివర్స్ వైర్డ్\"\n },\n \"ఇతర వివరాలు\": {\n  \"రంగులు\": \"బ్లాక్, వైట్, బ్లూ\",\n  \"మోడల్స్\": \"V2573A\",\n  \"ధర\": \"సుమారు 430 EUR\"\n }\n}",
+   "reasoning": "*   Source: A mobile phone specification table (English).\n    *   Target: Telugu.\n    *   Requirements:\n        *   JSON format only.\n        *   Maintain exact nesting, section count, and field count/order.\n        *   Natural Telugu translation for names and values.\n        *   Keep numbers, units, model numbers, chipsets, brands, and technical acronyms (GSM, LTE, USB, NFC, etc.) in Latin script with Western digits.\n        *   Transliterate technical words without good Telugu equivalents.\n        *   No explanations or markdown.\n\n    *   *Mobile Name*: మొబైల్ పేరు (Mobile Peru) or simply keep as is? Usually, \"Mobile Name\" is translated as \"మొబైల్ పేరు\".\n    *   *Release Date*: విడుదల తేదీ (Vidaluda Tedi).\n    *   *Network*: నెట్‌వర్క్ (Network).\n        *   *Technology*: టెక్నాలజీ (Technology - transliterated).\n        *   *2G bands*: 2G బ్యాండ్స్ (2G Bands).\n        *   *3G bands*: 3G బ్యాండ్స్ (3G Bands).\n        *   *4G bands*: 4G బ్యాండ్స్ (4G Bands).\n        *   *5G bands*: 5G బ్యాండ్స్ (5G Bands).\n        *   *Speed*: వేగం (Vegam).\n    *   *Launch*: లాంచ్ (Launch).\n        *   *Announced*: ప్రకటించిన తేదీ (Prakatinchina Tedi).\n        *   *Status*: స్థితి (Sthiti).\n    *   *Body*: బాడీ (Body) or నిర్మాణం (Nirmanam). \"Body\" is common.\n        *   *Dimensions*: కొలతలు (Kolatalu).\n        *   *Weight*: బరువు (Baruvu).\n        *   *Build*: నిర్మాణం (Nirmanam).\n        *   *SIM*: SIM.\n    *   *Display*: డిస్ప్లే (Display).\n        *   *Type*: రకం (Rakam).\n        *   *Size*: పరిమాణం (Parimanam).\n        *   *Resolution*: రిజల్యూషన్ (Resolution).\n    *   *Platform*: ప్లాట్‌ఫామ్ (Platform).\n        *   *OS*: OS.\n        *   *Chipset*: చిప్‌సెట్ (Chipset).\n        *   *CPU*: CPU.\n        *   *GPU*: GPU.\n    *   *Memory*: మెమరీ (Memory).\n        *   *Card slot*: కార్డ్ స్లాట్ (Card Slot).\n        *   *Internal*: అంతర్గత (Antargata).\n    *   *Main Camera*: ప్రధాన కెమెరా (Pradhana Camera).\n        *   *Dual*: డ్యూయల్ (Dual).\n        *   *Features*: ఫీచర్లు (Features).\n        *   *Video*: వీడియో (Video).\n    *   *Selfie camera*: సెల్ఫీ కెమెరా (Selfie Camera).\n        *   *Single*: సింగిల్ (Single).\n        *   *Video*: వీడియో (Video).\n    *   *Sound*: సౌండ్ (Sound).\n        *   *Loudspeaker*: లౌడ్ స్పీకర్ (Loudspeaker).\n        *   *3.5mm jack*: 3.5mm జాక్ (3.5mm Jack).\n    *   *Comms*: కమ్యూనికేషన్స్ (Communications).\n        *   *WLAN*: WLAN.\n        *   *Bluetooth*: Bluetooth.\n        *   *Positioning*: పొజిషనింగ్ (Positioning).\n        *   *NFC*: NFC.\n        *   *Infrared port*: ఇన్‌ఫ్రారెడ్ పోర్ట్ (Infrared Port).\n        *   *Radio*: రేడియో (Radio).\n        *   *USB*: USB.\n    *   *Features*: ఫీచర్లు (Features).\n        *   *Sensors*: సెన్సార్లు (Sensors).\n    *   *Battery*: బ్యాటరీ (Battery).\n        *   *Type*: రకం (Rakam).\n        *   *Charging*: ఛార్జింగ్ (Charging).\n    *   *Misc*: ఇతర వివరాలు (Other Details).\n        *   *Colors*: రంగులు (Rangulu).\n        *   *Models*: మోడల్స్ (Models).\n        *   *Price*: ధర (Dhara).\n\n    *   *Mobile Name*: vivo iQOO Neo11 Ultra (Keep Latin)\n    *   *Release Date*: 2026-08-18 (Keep digits)\n    *   *Network*:\n        *   Technology: GSM / HSPA / LTE / 5G (Keep Latin)\n        *   2G bands: GSM 850 / 900 / 1800 / 1900 (Keep Latin/Digits)\n        *   3G bands: HSDPA 800 / 850 / 900 / 2100 (Keep Latin/Digits)\n        *   4G bands: 1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66 (Keep Latin/Digits)\n        *   5G bands: 1, 3, 5, 7, 8, 18, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA (Keep Latin/Digits)\n        *   Speed: HSPA, LTE, 5G (Keep Latin)\n    *   *Launch*:\n        *   Announced: 2026, August 18 (Translate August to ఆగస్టు)\n        *   Status: Available. Released 2026, August 18 -> అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదల చేయబడింది.\n    *   *Body*:\n        *   Dimensions: 163.4 x 75.9 x 8.6 mm (6.43 x 2.99 x 0.34 in) (Keep units/digits)\n        *   Weight: 225 g or 230 g (7.94 oz) (Keep units/digits)\n        *   Build: Glass front, aluminum frame -> గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్ (Transliterate)\n        *   SIM: Nano-SIM + Nano-SIM (Keep Latin)\n    *   *Display*:\n        *   Type: AMOLED, 1B colors, 144Hz, 2160Hz PWM, 1100 nits (typ), 2000 nits (HBM), 4500 nits (peak) (Keep technical terms/units)\n        *   Size: 6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio) -> 6.83 ఇంచులు, 112.6 cm 2 (~90.8% స్క్రీన్-టు-బాడీ రేషియో)\n        *   Resolution: 1440 x 3200 pixels, 20:9 ratio (~514 ppi density) -> 1440 x 3200 పిక్సెల్స్, 20:9 రేషియో (~514 ppi డెన్సిటీ)\n    *   *Platform*:\n        *   OS: Android 16, Origin OS 6.0 (Keep Latin)\n        *   Chipset: MediaTek Dimensity 9500M (3 nm) (Keep Latin)\n        *   CPU: Octa-core (1x4.21 GHz & 3x3.5 GHz & 4x2.7 GHz) (Keep Latin)\n        *   GPU: ARM G1-Ultra (Keep Latin)\n    *   *Memory*:\n        *   Card slot: No -> కాదు / లేదు (లేదు is more natural for \"No\" in specs)\n        *   Internal: 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM (Keep Latin)\n    *   *Main Camera*:\n        *   Dual: 50 MP, f/1.9, 23mm (wide), 1/1.56\\\", 1.0µm, PDAF, OIS (CIPA 4.5) 8 MP, f/2.2, (ultrawide) (Keep Latin/Units)\n        *   Features: Color spectrum sensor, LED flash, panorama, HDR -> కలర్ స్పెక్ట్రమ్ సెన్సార్, LED ఫ్లాష్, పనోరమా, HDR\n        *   Video: 8K, 4K, 1080p; gyro-EIS, OIS (Keep Latin)\n    *   *Selfie camera*:\n        *   Single: 16 MP, f/2.5, (wide) (Keep Latin)\n        *   Video: 1080p@30fps (Keep Latin)\n    *   *Sound*:\n        *   Loudspeaker: Yes, with stereo speakers -> అవును, స్టీరియో స్పీకర్స్‌తో\n        *   3.5mm jack: No -> లేదు\n    *   *Comms*:\n        *   WLAN: Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band -> Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యూయల్-బ్యాండ్\n        *   Bluetooth: 5.4, A2DP, LE, aptX HD, LHDC 5 (Keep Latin)\n        *   Positioning: GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+ B2a+B2b), GLONASS, NavIC (L5) (Keep Latin)\n        *   NFC: Yes -> అవును\n        *   Infrared port: Yes -> అవును\n        *   Radio: No -> లేదు\n        *   USB: USB Type-C 2.0, OTG (Keep Latin)\n    *   *Features*:\n        *   Sensors: Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass -> ఫింగర్ ప్రింట్ (అండర్ డిస్ప్లే, అల్ట్రాసోనిక్), యాక్సెలెరోమీటర్, ప్రాక్సిమిటీ, గైరో, కాంపస్\n    *   *Battery*:\n        *   Type: Si/C Li-Ion 9100 mAh (Keep Latin)\n        *   Charging: 100W wired Reverse wired -> 100W వైర్డ్ రివర్స్ వైర్డ్ (Transliterate)\n    *   *Misc*:\n        *   Colors: Black, White, Blue -> బ్లాక్, వైట్, బ్లూ (Transliterate)\n        *   Models: V2573A (Keep Latin)\n        *   Price: About 430 EUR -> సుమారు 430 EUR\n\n    *   \"Available\" -> అందుబాటులో ఉంది\n    *   \"Released\" -> విడుదల చేయబడింది\n    *   \"No\" -> లేదు\n    *   \"Yes\" -> అవును\n    *   \"About\" -> సుమారు\n    *   \"Wide\" -> వైడ్ (or wide) -> usually transliterated in tech specs.\n    *   \"Ultrawide\" -> అల్ట్రావైడ్\n    *   \"Under display\" -> అండర్ డిస్ప్లే\n\n    *   Check JSON structure.\n    *   Check Latin script retention.\n    *   Check Telugu grammar/naturalness.\n\n    *Refining specific fields:*\n    - \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    - \"Release Date\" -> \"విడుదల తేదీ\"\n    - \"Network\" -> \"నెట్‌వర్క్\"\n    - \"Technology\" -> \"టెక్నాలజీ\"\n    - \"Speed\" -> \"వేగం\"\n    - \"Launch\" -> \"లాంచ్\"\n    - \"Announced\" -> \"ప్రకటించిన తేదీ\"\n    - \"Status\" -> \"స్థితి\"\n    - \"Body\" -> \"బాడీ\"\n    - \"Dimensions\" -> \"కొలతలు\"\n    - \"Weight\" -> \"బరువు\"\n    - \"Build\" -> \"నిర్మాణం\"\n    - \"SIM\" -> \"SIM\"\n    - \"Display\" -> \"డిస్ప్లే\"\n    - \"Type\" -> \"రకం\"\n    - \"Size\" -> \"పరిమాణం\"\n    - \"Resolution\" -> \"రిజల్యూషన్\"\n    - \"Platform\" -> \"ప్లాట్‌ఫామ్\"\n    - \"OS\" -> \"OS\"\n    - \"Chipset\" -> \"చిప్‌సెట్\"\n    - \"CPU\" -> \"CPU\"\n    - \"GPU\" -> \"GPU\"\n    - \"Memory\" -> \"మెమరీ\"\n    - \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    - \"Internal\" -> \"అంతర్గత\"\n    - \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    - \"Dual\" -> \"డ్యూయల్\"\n    - \"Features\" -> \"ఫీచర్లు\"\n    - \"Video\" -> \"వీడియో\"\n    - \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    - \"Single\" -> \"సింగిల్\"\n    - \"Sound\" -> \"సౌండ్\"\n    - \"Loudspeaker\" -> \"లౌడ్ స్పీకర్\"\n    - \"3.5mm jack\" -> \"3.5mm జాక్\"\n    - \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    - \"WLAN\" -> \"WLAN\"\n    - \"Bluetooth\" -> \"Bluetooth\"\n    - \"Positioning\" -> \"పొజిషనింగ్\"\n    - \"NFC\" -> \"NFC\"\n    - \"Infrared port\" -> \"ఇన్‌ఫ్రారెడ్ పోర్ట్\"\n    - \"Radio\" -> \"రేడియో\"\n    - \"USB\" -> \"USB\"\n    - \"Sensors\" -> \"సెన్సార్లు\"\n    - \"Battery\" -> \"బ్యాటరీ\"\n    - \"Charging\" -> \"ఛార్జింగ్\"\n    - \"Misc\" -> \"ఇతర వివరాలు\"\n    - \"Colors\" -> \"రంగులు\"\n    - \"Models\" -> \"మోడల్స్\"\n    - \"Price\" -> \"ధర\"\n\n    *Value Translation check:*\n    - \"Available. Released 2026, August 18\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదల చేయబడింది\"\n    - \"Glass front, aluminum frame\" -> \"గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్\"\n    - \"Color spectrum sensor, LED flash, panorama, HDR\" -> \"కలర్ స్పెక్ట్రమ్ సెన్సార్, LED ఫ్లాష్, పనోరమా, HDR\"\n    - \"Yes, with stereo speakers\" -> \"అవును, స్టీరియో స్పీకర్స్‌తో\"\n    - \"Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass\" -> \"ఫింగర్ ప్రింట్ (అండర్ డిస్ప్లే, అల్ట్రాసోనిక్), యాక్సెలెరోమీటర్, ప్రాక్సిమిటీ, గైరో, కాంపస్\"\n    - \"Black, White, Blue\" -> \"బ్లాక్, వైట్, బ్లూ\"\n\n    *Consistency check:*\n    - Keep \"Android\", \"MediaTek\", \"Dimensity\", \"ARM\" in Latin.\n    - Keep \"Wi-Fi\", \"GPS\", \"GLONASS\", \"NavIC\" in Latin.\n    - Keep \"mAh\", \"Hz\", \"nits\", \"mm\", \"in\", \"g\", \"oz\" in Latin.\n\n    *JSON Construction:*\n    Ensure all keys and values are correct.\n\n    One detail: \"6.83 inches, 112.6 cm 2 (~90.8% screen-to-body ratio)\"\n    In Telugu: \"6.83 ఇంచులు, 112.6 cm 2 (~90.8% స్క్రీన్-టు-బాడీ రేషియో)\"\n\n    One detail: \"1440 x 3200 pixels, 20:9 ratio (~514 ppi density)\"\n    In Telugu: \"1440 x 3200 పిక్సెల్స్, 20:9 రేషియో (~514 ppi డెన్సిటీ)\"\n\n    One detail: \"100W wired Reverse wired\"\n    In Telugu: \"100W వైర్డ్ రివర్స్ వైర్డ్\"\n\n    One detail: \"About 430 EUR\"\n    In Telugu: \"సుమారు 430 EUR\"\n\n    Double check section names:\n    \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Network\" -> \"నెట్‌వర్క్\"\n    \"Launch\" -> \"లాంచ్\"\n    \"Body\" -> \"బాడీ\"\n    \"Display\" -> \"డిస్ప్లే\"\n    \"Platform\" -> \"ప్లాట్‌ఫామ్\"\n    \"Memory\" -> \"మెమరీ\"\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    \"Sound\" -> \"సౌండ్\"\n    \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    \"Features\" -> \"ఫీచర్లు\"\n    \"Battery\" -> \"బ్యాటరీ\"\n    \"Misc\" -> \"ఇతర వివరాలు\"\n\n    Everything seems correct. Proceeding to generate JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 5561,
+    "prompt_tokens": 1380,
+    "total_tokens": 6941,
+    "prompt_tokens_details": {
+     "cached_tokens": 17
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 226.79
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

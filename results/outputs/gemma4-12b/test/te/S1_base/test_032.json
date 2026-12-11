@@ -1,0 +1,167 @@
+{
+ "id": "test_032",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark 50s",
+  "Release Date": "2026-10-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 16",
+   "Status": "Available. Released 2026, October 20"
+  },
+  "Body": {
+   "Dimensions": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 560 nits",
+   "Size": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)",
+   "Resolution": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted); unspecified sensors"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Burgundy Red, Breeze Blue",
+   "Models": "KN8s",
+   "Price": "About 190 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Spark 50s",
+  "విడుదల తేదీ": "2026-10-20",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్స్": "LTE",
+   "5G బ్యాండ్స్": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటన": "2026, October 16",
+   "స్థితి": "అందుబాటులో ఉంది. Released 2026, October 20"
+  },
+  "బాడీ": {
+   "డైమెన్షన్స్": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "బరువు": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 560 nits",
+   "పరిమాణం": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (dedicated slot)",
+   "ఇంటర్నల్": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "మెయిన్ కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, (wide), AF",
+   "ఫీచర్స్": "LED flash",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "వీడియో": "అవును"
+  },
+  "సౌండ్": {
+   "లౌడ్స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "లేదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్స్": {
+   "సెన్సార్లు": "Fingerprint (side-mounted); నిర్దేశించబడని సెన్సార్లు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "6500 mAh",
+   "ఛార్జింగ్": "45W wired Bypass charging"
+  },
+  "ఇతరాలు": {
+   "రంకులు": "Burgundy Red, Breeze Blue",
+   "మోడల్స్": "KN8s",
+   "ధర": "సుమారు 190 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Tecno Spark 50s\",\n \"విడుదల తేదీ\": \"2026-10-20\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"LTE\",\n  \"5G బ్యాండ్స్\": \"SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"లాంచ్\": {\n  \"ప్రకటన\": \"2026, October 16\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. Released 2026, October 20\"\n },\n \"బాడీ\": {\n  \"డైమెన్షన్స్\": \"167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)\",\n  \"బరువు\": \"210 g (7.41 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz, 560 nits\",\n  \"పరిమాణం\": \"6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"OS\": \"Android 16, HIOS 16\",\n  \"చిప్‌సెట్\": \"Mediatek Dimensity 6400 (6 nm)\",\n  \"CPU\": \"Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MC2\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (dedicated slot)\",\n  \"ఇంటర్నల్\": \"128GB 6GB RAM, 128GB 8GB RAM\"\n },\n \"మెయిన్ కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/1.8, (wide), AF\",\n  \"ఫీచర్స్\": \"LED flash\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide)\",\n  \"వీడియో\": \"అవును\"\n },\n \"సౌండ్\": {\n  \"లౌడ్స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.3, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GALILEO, GLONASS, BDS, QZSS\",\n  \"NFC\": \"లేదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"USB\": \"USB Type-C\"\n },\n \"ఫీచర్స్\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted); నిర్దేశించబడని సెన్సార్లు\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"6500 mAh\",\n  \"ఛార్జింగ్\": \"45W wired Bypass charging\"\n },\n \"ఇతరాలు\": {\n  \"రంకులు\": \"Burgundy Red, Breeze Blue\",\n  \"మోడల్స్\": \"KN8s\",\n  \"ధర\": \"సుమారు 190 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 961,
+    "prompt_tokens": 1003,
+    "total_tokens": 1964,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 48.75
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

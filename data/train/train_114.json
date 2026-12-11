@@ -1,0 +1,235 @@
+{
+  "Mobile Name": "itel Zeno 200",
+  "Release Date": "2026-09-18",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 2100",
+    "4G bands": "LTE",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, September",
+    "Status": "Available. Released 2026, September"
+  },
+  "Body": {
+    "Dimensions": "8.3 mm thickness",
+    "Weight": "185 g (6.53 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 120Hz",
+    "Size": "6.75 inches, 110.0 cm 2",
+    "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 15 (Go edition), itel OS 15.1",
+    "Chipset": "Unisoc T7250 (12 nm)",
+    "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+    "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP",
+    "Features": "LED flash",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Yes",
+    "Bluetooth": "Yes",
+    "Positioning": "GPS",
+    "NFC": "No",
+    "Infrared port": "Yes",
+    "Radio": "Unspecified",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Unspecified"
+  },
+  "Battery": {
+    "Type": "5000 mAh",
+    "Charging": "15W wired"
+  },
+  "Misc": {
+    "Colors": "Comet Orange, Nightly Blue, Meteor Titanium",
+    "Price": "About 90 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September Status Available. Released 2026, September Body Dimensions 8.3 mm thickness Weight 185 g (6.53 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditio",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE",
+        "below": "Body Dimensions 8.3 mm thickness Weight 185 g (6.53 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Drop resistant up to 1.8m Display Type IPS LCD, 120Hz Size 6.75 inches, 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 2100 4G bands LTE Speed HSPA, LTE Launch Announced 2026, September Status Available. Released 2026, September",
+        "below": "Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 15 (Go edition), itel OS 15.1 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, September Status Available. Released 2026, September Body Dimensions 8.3 mm thickness Weight 185 g (6.53 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditio",
+        "below": "Platform OS Android 15 (Go edition), itel OS 15.1 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB 4GB RAM eMMC 5.1 Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 8.3 mm thickness Weight 185 g (6.53 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Drop resistant up to 1.8m Display Type IPS LCD, 120Hz Size 6.75 inches, 1",
+        "below": "Memory Card slot microSDXC Internal 128GB 4GB RAM eMMC 5.1 Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Ty",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 8.3 mm thickness Weight 185 g (6.53 oz) SIM Nano-SIM + Nano-SIM IP65 dust tight and water resistant (low pressure water jets) MIL-STD-810H compliant* * does not guarantee ruggedness or use in extreme conditions Drop resistant up to 1.8m Display Type IPS LCD, 120Hz Size 6.75 inches, 1",
+        "below": "Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Unspecified",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 15 (Go edition), itel OS 15.1 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC ",
+        "below": "Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Unspecified Battery Type 5000 mAh Charging 15W wired",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 120Hz Size 6.75 inches, 110.0 cm 2 Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 15 (Go edition), itel OS 15.1 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC ",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Unspecified Battery Type 5000 mAh Charging 15W wired Misc Colors Comet Orange, Nightly Blue, Meteor Titanium Price About 90 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15 (Go edition), itel OS 15.1 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB 4GB RAM eMMC 5.1 Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 ",
+        "below": "Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Unspecified Battery Type 5000 mAh Charging 15W wired Misc Colors Comet Orange, Nightly Blue, Meteor Titanium Price About 90 EUR Disclaimer. We can not guarantee that the i",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15 (Go edition), itel OS 15.1 Chipset Unisoc T7250 (12 nm) CPU Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55) GPU Mali-G57 MP1 Memory Card slot microSDXC Internal 128GB 4GB RAM eMMC 5.1 Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 ",
+        "below": "Features Sensors Unspecified Battery Type 5000 mAh Charging 15W wired Misc Colors Comet Orange, Nightly Blue, Meteor Titanium Price About 90 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 128GB 4GB RAM eMMC 5.1 Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Ty",
+        "below": "Battery Type 5000 mAh Charging 15W wired Misc Colors Comet Orange, Nightly Blue, Meteor Titanium Price About 90 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Unspecified",
+        "below": "Misc Colors Comet Orange, Nightly Blue, Meteor Titanium Price About 90 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP Video 1080p@30fps Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Yes Bluetooth Yes Positioning GPS NFC No Infrared port Yes Radio Unspecified USB USB Type-C 2.0, OTG Features Sensors Unspecified Battery Type 5000 mAh Charging 15W wired",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Post your opinion Total user opinions: 0 ADVERTISEMENT",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "f8154a8803ff",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/itel_zeno_200-14998.php",
+      "retrieved_at": "2026-12-10T16:11:58+05:30",
+      "release_date_evidence": "Released 2026, September 18"
+    },
+    "release_year": 2026,
+    "family_group": "itel zeno 200",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

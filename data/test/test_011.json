@@ -1,0 +1,234 @@
+{
+  "Mobile Name": "Lava Smart 4",
+  "Release Date": "2026-08-10",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 900 / 1800",
+    "3G bands": "HSDPA 900 / 2100",
+    "4G bands": "1, 3, 5, 8, 40, 41",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, August 10",
+    "Status": "Available. Released 2026, August 10"
+  },
+  "Body": {
+    "Dimensions": "165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in)",
+    "Weight": "197 g (6.95 oz)",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "TFT",
+    "Size": "6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio)",
+    "Resolution": "540 x 1210 pixels, 20:9 ratio (~202 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16 (Go edition)",
+    "Chipset": "Unisoc SC9863A (28 nm)",
+    "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+    "GPU": "IMG8322"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "32GB 3GB RAM"
+  },
+  "Main Camera": {
+    "Single": "8 MP",
+    "Features": "LED flash, panorama",
+    "Video": "Yes"
+  },
+  "Selfie camera": {
+    "Single": "5 MP",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 b/g/n",
+    "Bluetooth": "4.2, A2DP",
+    "Positioning": "GPS",
+    "NFC": "No",
+    "Radio": "FM radio",
+    "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Li-Ion 5000 mAh",
+    "Charging": "10W wired"
+  },
+  "Misc": {
+    "Colors": "Ajanta Grey, Konark Gold",
+    "Price": "About 80 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Bold N4 Lite",
+        "below": "Launch Announced 2026, August 10 Status Available. Released 2026, August 10 Body Dimensions 165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in) Weight 197 g (6.95 oz) SIM Nano-SIM + Nano-SIM Display Type TFT Size 6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio) Resolution 540 x 1210 pixels, 20:9 ratio ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Bold N4 Lite Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands 1, 3, 5, 8, 40, 41 Speed HSPA, LTE",
+        "below": "Body Dimensions 165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in) Weight 197 g (6.95 oz) SIM Nano-SIM + Nano-SIM Display Type TFT Size 6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio) Resolution 540 x 1210 pixels, 20:9 ratio (~202 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc SC9863",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Lava Bold N4 Lite Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands 1, 3, 5, 8, 40, 41 Speed HSPA, LTE Launch Announced 2026, August 10 Status Available. Released 2026, August 10",
+        "below": "Display Type TFT Size 6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio) Resolution 540 x 1210 pixels, 20:9 ratio (~202 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDX",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands 1, 3, 5, 8, 40, 41 Speed HSPA, LTE Launch Announced 2026, August 10 Status Available. Released 2026, August 10 Body Dimensions 165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in) Weight 197 g (6.95 oz) SIM Nano-SI",
+        "below": "Platform OS Android 16 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDXC (dedicated slot) Internal 32GB 3GB RAM Main Camera Single 8 MP Features LED flash, panorama Video Yes Selfie camera Single 5 MP Video ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August 10 Status Available. Released 2026, August 10 Body Dimensions 165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in) Weight 197 g (6.95 oz) SIM Nano-SIM + Nano-SIM Display Type TFT Size 6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio) Resolution 540 x 1210 pixels, 20:9 ratio ",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 32GB 3GB RAM Main Camera Single 8 MP Features LED flash, panorama Video Yes Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Ty",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 165 x 76.5 x 8.8 mm (6.50 x 3.01 x 0.35 in) Weight 197 g (6.95 oz) SIM Nano-SIM + Nano-SIM Display Type TFT Size 6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio) Resolution 540 x 1210 pixels, 20:9 ratio (~202 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc SC9863",
+        "below": "Main Camera Single 8 MP Features LED flash, panorama Video Yes Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), acceleromet",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT Size 6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio) Resolution 540 x 1210 pixels, 20:9 ratio (~202 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDX",
+        "below": "Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Ion 5000 mAh Charging 10",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type TFT Size 6.56 inches, 103.3 cm 2 (~81.9% screen-to-body ratio) Resolution 540 x 1210 pixels, 20:9 ratio (~202 ppi density) Platform OS Android 16 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDX",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Ion 5000 mAh Charging 10W wired Misc Colors Ajanta Grey, Kon",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDXC (dedicated slot) Internal 32GB 3GB RAM Main Camera Single 8 MP Features LED flash, panorama Video Yes Selfie camera Single 5 MP Video ",
+        "below": "Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Ion 5000 mAh Charging 10W wired Misc Colors Ajanta Grey, Konark Gold Price About 80 EUR Disclaime",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDXC (dedicated slot) Internal 32GB 3GB RAM Main Camera Single 8 MP Features LED flash, panorama Video Yes Selfie camera Single 5 MP Video ",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Ion 5000 mAh Charging 10W wired Misc Colors Ajanta Grey, Konark Gold Price About 80 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinio",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 32GB 3GB RAM Main Camera Single 8 MP Features LED flash, panorama Video Yes Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Ty",
+        "below": "Battery Type Li-Ion 5000 mAh Charging 10W wired Misc Colors Ajanta Grey, Konark Gold Price About 80 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Smart 4 - user opinions and reviews D Daya xJN 31 Oct 2026 A smartphone",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 8 MP Features LED flash, panorama Video Yes Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), acceleromet",
+        "below": "Misc Colors Ajanta Grey, Konark Gold Price About 80 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Smart 4 - user opinions and reviews D Daya xJN 31 Oct 2026 A smartphone released in 2026 without 5ghz WiFi support is w",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n Bluetooth 4.2, A2DP Positioning GPS NFC No Radio FM radio USB USB Type-C, OTG Features Sensors Fingerprint (side-mounted), accelerometer, proximity, compass Battery Type Li-Ion 5000 mAh Charging 10",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Smart 4 - user opinions and reviews D Daya xJN 31 Oct 2026 A smartphone released in 2026 without 5ghz WiFi support is wild even 20$ phones support 5ghz WiFi nowadays Reply Rea",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "3689b44a5935",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/lava_smart_4-14902.php",
+      "retrieved_at": "2026-12-10T16:16:36+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 10"
+    },
+    "release_year": 2026,
+    "family_group": "lava smart 4",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

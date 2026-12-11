@@ -1,0 +1,235 @@
+{
+  "Mobile Name": "Lava Smart 4 Plus",
+  "Release Date": "2026-06-25",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE",
+    "2G bands": "GSM 900 / 1800",
+    "3G bands": "HSDPA 900 / 2100",
+    "4G bands": "1, 3, 5, 8, 28, 40, 41",
+    "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+    "Announced": "2026, June 25",
+    "Status": "Available. Released 2026, June 25"
+  },
+  "Body": {
+    "Dimensions": "165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in)",
+    "Weight": "-",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "IPS LCD, 90Hz",
+    "Size": "6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio)",
+    "Resolution": "720 x 1600 pixels, 20:9 ratio (~260 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 15 (Go edition)",
+    "Chipset": "Unisoc SC9863A (28 nm)",
+    "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+    "GPU": "IMG8322"
+  },
+  "Memory": {
+    "Card slot": "microSDXC (dedicated slot)",
+    "Internal": "64GB 4GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP",
+    "Features": "LED flash",
+    "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "5 MP",
+    "Video": "Yes"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "Yes"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 b/g/n/ac",
+    "Bluetooth": "4.2, A2DP",
+    "Positioning": "GPS, GLONASS",
+    "NFC": "No",
+    "Infrared port": "Yes",
+    "Radio": "FM radio",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+    "Type": "Li-Ion 5000 mAh",
+    "Charging": "10W wired"
+  },
+  "Misc": {
+    "Colors": "Nilgiri Blue, Himalayan Silver",
+    "Price": "About 90 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, June 25 Status Available. Released 2026, June 25 Body Dimensions 165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body rat",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands 1, 3, 5, 8, 28, 40, 41 Speed HSPA, LTE",
+        "below": "Body Dimensions 165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands 1, 3, 5, 8, 28, 40, 41 Speed HSPA, LTE Launch Announced 2026, June 25 Status Available. Released 2026, June 25",
+        "below": "Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 15 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE 2G bands GSM 900 / 1800 3G bands HSDPA 900 / 2100 4G bands 1, 3, 5, 8, 28, 40, 41 Speed HSPA, LTE Launch Announced 2026, June 25 Status Available. Released 2026, June 25 Body Dimensions 165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM I",
+        "below": "Platform OS Android 15 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Y",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, June 25 Status Available. Released 2026, June 25 Body Dimensions 165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body rat",
+        "below": "Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 165 x 76.1 x 8.5 mm (6.50 x 3.00 x 0.33 in) Weight - SIM Nano-SIM + Nano-SIM IP64 dust tight and water resistant (water splashes) Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform",
+        "below": "Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Finger",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 15 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slo",
+        "below": "Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Virtual proximity sensing ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 15 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slo",
+        "below": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Virtual proximity sensing Battery Type Li-Ion 5000 mAh Chargin",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 90Hz Size 6.75 inches, 110.0 cm 2 (~87.6% screen-to-body ratio) Resolution 720 x 1600 pixels, 20:9 ratio (~260 ppi density) Platform OS Android 15 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slo",
+        "below": "Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Virtual proximity sensing Battery Type Li-Ion 5000 mAh Charging 10W wired Misc Colors Nilgiri Blue,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 15 (Go edition) Chipset Unisoc SC9863A (28 nm) CPU Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55) GPU IMG8322 Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Y",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer Virtual proximity sensing Battery Type Li-Ion 5000 mAh Charging 10W wired Misc Colors Nilgiri Blue, Himalayan Silver Price About 90 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Co",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC (dedicated slot) Internal 64GB 4GB RAM Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port ",
+        "below": "Battery Type Li-Ion 5000 mAh Charging 10W wired Misc Colors Nilgiri Blue, Himalayan Silver Price About 90 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Smart 4 Plus - user opinions and reviews p prussia L1q 19 Nov 202",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Single 13 MP Features LED flash Video 1080p@30fps Selfie camera Single 5 MP Video Yes Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Finger",
+        "below": "Misc Colors Nilgiri Blue, Himalayan Silver Price About 90 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Smart 4 Plus - user opinions and reviews p prussia L1q 19 Nov 2026 nope i meant that the phone is light budget an",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes 3.5mm jack Yes Comms WLAN Wi-Fi 802.11 b/g/n/ac Bluetooth 4.2, A2DP Positioning GPS, GLONASS NFC No Infrared port Yes Radio FM radio USB USB Type-C 2.0, OTG Features Sensors Fingerprint (side-mounted), accelerometer Virtual proximity sensing Battery Type Li-Ion 5000 mAh Chargin",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Lava Smart 4 Plus - user opinions and reviews p prussia L1q 19 Nov 2026 nope i meant that the phone is light budget and not high budget and also did not say that 28nm chip is bette",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "31ea4a7b4daa",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/lava_smart_4_plus-14753.php",
+      "retrieved_at": "2026-12-10T16:23:34+05:30",
+      "release_date_evidence": "Status Available. Released 2026, June 25"
+    },
+    "release_year": 2026,
+    "family_group": "lava smart 4",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

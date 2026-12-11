@@ -1,0 +1,175 @@
+{
+ "id": "test_020",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Cubot A50",
+  "Release Date": "2026-08-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 39, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "167.5 x 76.8 x 9.6 mm (6.59 x 3.02 x 0.38 in)",
+   "Weight": "215 g (7.58 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD",
+   "Size": "6.58 inches, 104.3 cm 2 (~81.1% screen-to-body ratio)",
+   "Resolution": "1080 x 2408 pixels, 20:9 ratio (~401 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T620 (12 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A75 & 6xX.X GHz Cortex-A55)"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "48 MP, (wide), PDAF 2 MP, (macro) Auxiliary lens",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "16 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "5000 mAh"
+  },
+  "Misc": {
+   "Colors": "Black, Orange, Blue"
+  },
+  "EU LABEL": {
+   "Energy": "Class B",
+   "Battery": "48:34h endurance, 1000 cycles",
+   "Free fall": "Class B (180 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Cubot A50",
+  "रिलीज़ की तारीख": "2026-08-21",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 12, 17, 20, 26, 28, 38, 39, 40, 41, 66",
+   "गति": "HSPA, LTE"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, अगस्त",
+   "स्थिति": "उपलब्ध। 2026, अगस्त को रिलीज़ किया गया"
+  },
+  "बॉडी": {
+   "आयाम": "167.5 x 76.8 x 9.6 mm (6.59 x 3.02 x 0.38 in)",
+   "वजन": "215 g (7.58 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD",
+   "आकार": "6.58 inches, 104.3 cm 2 (~81.1% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1080 x 2408 पिक्सल, 20:9 अनुपात (~401 ppi घनत्व)"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 16",
+   "चिपसेट": "Unisoc T620 (12 nm)",
+   "CPU": "Octa-core (2x2.2 GHz Cortex-A75 & 6xX.X GHz Cortex-A55)"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (साझा SIM स्लॉट का उपयोग करता है)",
+   "इंटरनल": "128GB 4GB RAM, 128GB 6GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ट्रिपल": "48 MP, (wide), PDAF 2 MP, (macro) सहायक लेंस",
+   "विशेषताएं": "LED फ्लैश",
+   "वीडियो": "हाँ"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "16 MP",
+   "वीडियो": "हाँ"
+  },
+  "साउंड": {
+   "लउडस्पीकर": "हाँ",
+   "3.5mm जैक": "नहीं"
+  },
+  "कॉम्स": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.0, A2DP, LE",
+   "पोजीशनिंग": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "हाँ",
+   "रेडियो": "अनिर्दिष्ट",
+   "USB": "USB Type-C, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर": "फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सिमिटी, कंपास"
+  },
+  "बैटरी": {
+   "प्रकार": "5000 mAh"
+  },
+  "विविध": {
+   "रंग": "Black, Orange, Blue"
+  },
+  "EU LABEL": {
+   "ऊर्जा": "Class B",
+   "बैटरी": "48:34h सहनशक्ति, 1000 चक्र",
+   "फ्री फॉल": "Class B (180 गिरावट)",
+   "मरम्मत क्षमता": "Class B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ की तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीकी\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"गति\": \"[[T9]]\"\n },\n \"लॉन्च\": {\n  \"घोषणा\": \"[[T10]], अगस्त\",\n  \"स्थिति\": \"उपलब्ध। [[T11]], अगस्त को रिलीज़ किया गया\"\n },\n \"बॉडी\": {\n  \"आयाम\": \"[[T12]]\",\n  \"वजन\": \"[[T13]]\",\n  \"[[T14]]\": \"[[T15]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T16]]\",\n  \"आकार\": \"[[T17]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T18]] पिक्सल, [[T19]] अनुपात ([[T20]] घनत्व)\"\n },\n \"प्लेटफ़ॉर्म\": {\n  \"[[T21]]\": \"[[T22]]\",\n  \"चिपसेट\": \"[[T23]]\",\n  \"[[T24]]\": \"Octa-core ([[T25]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"[[T26]] (साझा [[T27]] स्लॉट का उपयोग करता है)\",\n  \"इंटरनल\": \"[[T28]]\"\n },\n \"मुख्य कैमरा\": {\n  \"ट्रिपल\": \"[[T29]], (wide), [[T30]], (macro) सहायक लेंस\",\n  \"विशेषताएं\": \"[[T31]] फ्लैश\",\n  \"वीडियो\": \"हाँ\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"[[T32]]\",\n  \"वीडियो\": \"हाँ\"\n },\n \"साउंड\": {\n  \"लउडस्पीकर\": \"हाँ\",\n  \"[[T33]] जैक\": \"नहीं\"\n },\n \"कॉम्स\": {\n  \"[[T34]]\": \"[[T35]] a/b/g/n/ac, dual-band\",\n  \"[[T36]]\": \"[[T37]]\",\n  \"पोजीशनिंग\": \"[[T38]]\",\n  \"[[T39]]\": \"हाँ\",\n  \"रेडियो\": \"अनिर्दिष्ट\",\n  \"[[T40]]\": \"[[T41]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर\": \"फिंगरप्रिंट (साइड-माउंटेड), एक्सेलेरोमीटर, प्रॉक्सिमिटी, कंपास\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"[[T42]]\"\n },\n \"विविध\": {\n  \"रंग\": \"Black, Orange, Blue\"\n },\n \"[[T43]]\": {\n  \"ऊर्जा\": \"Class [[T44]]\",\n  \"बैटरी\": \"[[T45]] सहनशक्ति, [[T46]] चक्र\",\n  \"फ्री फॉल\": \"Class [[T47]] गिरावट)\",\n  \"मरम्मत क्षमता\": \"Class [[T48]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 775,
+    "prompt_tokens": 903,
+    "total_tokens": 1678,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 45.24
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 49,
+  "restored": 49,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

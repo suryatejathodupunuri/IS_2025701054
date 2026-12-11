@@ -1,0 +1,437 @@
+{
+ "id": "test_019",
+ "model": "gemma4-12b",
+ "lang": "hi",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Google Pixel 11 Pro XL",
+  "Release Date": "2026-08-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International",
+   "5G bands": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 20"
+  },
+  "Body": {
+   "Dimensions": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+   "Weight": "226 g (7.97 oz)",
+   "Build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+   "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 or more, max 2 at a time; USA)"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+   "Size": "6.8 inches, 109.7 cm 2 (~88.1% screen-to-body ratio)",
+   "Resolution": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+   "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "Platform": {
+   "OS": "Android 17, up to 7 major OS updates",
+   "Chipset": "Google Tensor G6 (3 nm)",
+   "CPU": "7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+   "GPU": "IMG CXTP-48-1536"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+   "Features": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+   "Video": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+  },
+  "Selfie camera": {
+   "Single": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+   "Features": "HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD",
+   "Positioning": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "Battery": {
+   "Type": "Li-Ion 5115 mAh",
+   "Charging": "45W wired, PD3.0, PPS, 75% in 30 min 25W wireless (magnetic), Qi2.2 Reverse wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Canyon, Olive, Fog, Obsidian",
+   "Models": "G4HCD, GBC0H",
+   "Price": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+   "Display": "2333 nits max brightness (measured)",
+   "Loudspeaker": "-25.0 LUFS (Very good)",
+   "Battery": "Active use score 16:45h"
+  },
+  "EU LABEL": {
+   "Energy": "Class B",
+   "Battery": "50:10h endurance, 1000 cycles",
+   "Free fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Google Pixel 11 Pro XL",
+  "रिलीज़ की तारीख": "2026-08-20",
+  "नेटवर्क": {
+   "तकनीकी": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International",
+   "5G बैंड": "1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषणा": "2026, August 12",
+   "स्थिति": "उपलब्ध। Released 2026, August 20"
+  },
+  "बॉडी": {
+   "आयाम": "162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)",
+   "वजन": "226 g (7.97 oz)",
+   "बनावट": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+   "SIM": "· Nano-SIM + eSIM · eSIM + eSIM (8 या अधिक, एक समय में अधिकतम 2; USA)"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)",
+   "आकार": "6.8 inches, 109.7 cm 2 (~88.1% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1344 x 2992 pixels, 20:9 ratio (~486 ppi density)",
+   "सुरक्षा": "Corning Gorilla Glass Victus 2"
+  },
+  "प्लेटफ़ॉर्म": {
+   "OS": "Android 17, 7 तक प्रमुख OS अपडेट",
+   "चिपसेट": "Google Tensor G6 (3 nm)",
+   "CPU": "7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)",
+   "GPU": "IMG CXTP-48-1536"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "इंटरनल": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ट्रिपल": "50 MP, f/1.7, 24mm (wide), 1/1.3\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\", 0.7µm, multi-directional PDAF",
+   "विशेषताएं": "Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance",
+   "वीडियो": "8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF",
+   "विशेषताएं": "HDR, panorama",
+   "वीडियो": "4K@30/60fps, 1080p@30/60fps"
+  },
+  "ध्वनि": {
+   "Loudspeaker": "हाँ, stereo speakers के साथ",
+   "3.5mm jack": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD",
+   "पोजीशनिंग": "GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC",
+   "NFC": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2"
+  },
+  "विशेषताएँ": {
+   "सेंसर": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer"
+  },
+  "बैटरी": {
+   "प्रकार": "Li-Ion 5115 mAh",
+   "चार्जिंग": "45W वायर्ड, PD3.0, PPS, 30 मिनट में 75% 25W वायरलेस (मैग्नेटिक), Qi2.2 रिवर्स वायर्ड बाईपास चार्जिंग"
+  },
+  "विविध": {
+   "रंग": "Canyon, Olive, Fog, Obsidian",
+   "मॉडल": "G4HCD, GBC0H",
+   "कीमत": "₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63"
+  },
+  "हमारे परीक्षण": {
+   "परफॉरमेंस": "AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)",
+   "डिस्प्ले": "2333 nits अधिकतम ब्राइटनेस (मापा गया)",
+   "लाउडस्पीकर": "-25.0 LUFS (बहुत अच्छा)",
+   "बैटरी": "एक्टिव उपयोग स्कोर 16:45h"
+  },
+  "EU लेबल": {
+   "ऊर्जा": "Class B",
+   "बैटरी": "50:10h endurance, 1000 cycles",
+   "फ्री फॉल": "Class A (270 falls)",
+   "मरम्मत योग्यता": "Class B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"Google Pixel 11 Pro XL\",\n \"रिलीज़ की तारीख\": \"2026-08-20\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 206,
+    "total_tokens": 245,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.72
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीकी\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G बैंड\": \"1, 2, 3, 4, 5, 7, 8, 12, 13, 14, 17, 18, 19, 20, 21, 25, 26, 28, 29, 30, 32, 38, 39, 40, 41, 42, 48, 66, 71, 75 - International\",\n  \"5G बैंड\": \"1, 2, 3, 5, 7, 8, 12, 13, 14, 20, 25, 26, 28, 30, 38, 40, 41, 66, 71, 75, 77, 78, 79 SA/NSA/Sub6 - International\",\n  \"गति\": \"HSPA, LTE, 5G\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 347,
+    "prompt_tokens": 515,
+    "total_tokens": 862,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 17.7
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"लॉन्च\": {\n  \"घोषणा\": \"2026, August 12\",\n  \"स्थिति\": \"उपलब्ध। Released 2026, August 20\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 54,
+    "prompt_tokens": 219,
+    "total_tokens": 273,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 9.11
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"बॉडी\": {\n  \"आयाम\": \"162.7 x 76.5 x 8.5 mm (6.41 x 3.01 x 0.33 in)\",\n  \"वजन\": \"226 g (7.97 oz)\",\n  \"बनावट\": \"Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame\",\n  \"SIM\": \"· Nano-SIM + eSIM · eSIM + eSIM (8 या अधिक, एक समय में अधिकतम 2; USA)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 302,
+    "total_tokens": 437,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 6.51
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"डिस्प्ले\": {\n  \"प्रकार\": \"LTPO OLED, 120Hz, HDR10+, 2400 nits (HBM), 3600 nits (peak)\",\n  \"आकार\": \"6.8 inches, 109.7 cm 2 (~88.1% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"1344 x 2992 pixels, 20:9 ratio (~486 ppi density)\",\n  \"सुरक्षा\": \"Corning Gorilla Glass Victus 2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 303,
+    "total_tokens": 443,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 7.03
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफ़ॉर्म\": {\n  \"OS\": \"Android 17, 7 तक प्रमुख OS अपडेट\",\n  \"चिपसेट\": \"Google Tensor G6 (3 nm)\",\n  \"CPU\": \"7-core (1x4.1 GHz ARM C1-Ultra & 4x3.4 GHz ARM C1-Pro & 2x2.65 GHz ARM C1-Pro)\",\n  \"GPU\": \"IMG CXTP-48-1536\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 115,
+    "prompt_tokens": 283,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.83
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"इंटरनल\": \"256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 59,
+    "prompt_tokens": 227,
+    "total_tokens": 286,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.47
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"ट्रिपल\": \"50 MP, f/1.7, 24mm (wide), 1/1.3\\\", 1.2µm, dual pixel PDAF, OIS 48 MP, f/2.8, 105mm (periscope telephoto), 1/1.95\\\", 0.8µm, multi-directional PDAF, OIS, 5x optical zoom 48 MP, f/1.7, 12mm, 123˚ (ultrawide), 1/2.51\\\", 0.7µm, multi-directional PDAF\",\n  \"विशेषताएं\": \"Multi-zone Laser AF, LED flash, Pixel Shift, Ultra-HDR, panorama, Best Take, Zoom Enhance\",\n  \"वीडियो\": \"8K@24/30fps, 4K@24/30/60fps, 1080p@24/30/60/120/240fps; gyro-EIS, OIS, 10-bit HDR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 255,
+    "prompt_tokens": 424,
+    "total_tokens": 679,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 12.71
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"42 MP, f/2.2, 17mm, 103˚ (ultrawide), 0.7µm, dual pixel PDAF\",\n  \"विशेषताएं\": \"HDR, panorama\",\n  \"वीडियो\": \"4K@30/60fps, 1080p@30/60fps\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 98,
+    "prompt_tokens": 267,
+    "total_tokens": 365,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.85
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"Loudspeaker\": \"हाँ, stereo speakers के साथ\",\n  \"3.5mm jack\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 208,
+    "total_tokens": 247,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.02
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6e/7, tri-band\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD\",\n  \"पोजीशनिंग\": \"GPS (L1+L5), GLONASS, GALILEO, BDS, QZSS, NavIC\",\n  \"NFC\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 3.2\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 303,
+    "total_tokens": 436,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.75
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएँ\": {\n  \"सेंसर\": \"Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass, barometer\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 207,
+    "total_tokens": 246,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.99
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Li-Ion 5115 mAh\",\n  \"चार्जिंग\": \"45W वायर्ड, PD3.0, PPS, 30 मिनट में 75% 25W वायरलेस (मैग्नेटिक), Qi2.2 रिवर्स वायर्ड बाईपास चार्जिंग\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 81,
+    "prompt_tokens": 242,
+    "total_tokens": 323,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.02
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"विविध\": {\n  \"रंग\": \"Canyon, Olive, Fog, Obsidian\",\n  \"मॉडल\": \"G4HCD, GBC0H\",\n  \"कीमत\": \"₹ 124,999 / $ 849.00 / £ 1,049.00 / € 866.63\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 258,
+    "total_tokens": 349,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 6.96
+  },
+  {
+   "unit": "Our Tests",
+   "content": "{\n \"हमारे परीक्षण\": {\n  \"परफॉरमेंस\": \"AnTuTu: 1610941 (v10), 1994033 (v11) GeekBench: 7535 (v6), 6936 (v7) 3DMark: 3420 (Wild Life Extreme)\",\n  \"डिस्प्ले\": \"2333 nits अधिकतम ब्राइटनेस (मापा गया)\",\n  \"लाउडस्पीकर\": \"-25.0 LUFS (बहुत अच्छा)\",\n  \"बैटरी\": \"एक्टिव उपयोग स्कोर 16:45h\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 152,
+    "prompt_tokens": 307,
+    "total_tokens": 459,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.49
+  },
+  {
+   "unit": "EU LABEL",
+   "content": "{\n \"EU लेबल\": {\n  \"ऊर्जा\": \"Class B\",\n  \"बैटरी\": \"50:10h endurance, 1000 cycles\",\n  \"फ्री फॉल\": \"Class A (270 falls)\",\n  \"मरम्मत योग्यता\": \"Class B\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 73,
+    "prompt_tokens": 238,
+    "total_tokens": 311,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.58
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,236 @@
+{
+  "Mobile Name": "Motorola Moto Pad 70 Pro",
+  "Release Date": "2026-07-04",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, June 27",
+    "Status": "Available. Released 2026, July 04"
+  },
+  "Body": {
+    "Dimensions": "296.5 x 191.9 x 6.2 mm (11.67 x 7.56 x 0.24 in)",
+    "Weight": "598 g (1.32 lb)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "IPS LCD, 68B colors, 144Hz, HDR, Dolby Vision, 800 nits (peak)",
+    "Size": "13.0 inches, 490.0 cm 2 (~86.1% screen-to-body ratio)",
+    "Resolution": "3504 x 2190 pixels, 16:10 ratio (~318 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, up to 2 major OS updates",
+    "Chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+    "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+    "GPU": "Adreno 825"
+  },
+  "Memory": {
+    "Card slot": "microSDXC",
+    "Internal": "128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP",
+    "Features": "LED flash",
+    "Video": "Yes"
+  },
+  "Selfie camera": {
+    "Single": "8 MP",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (4 speakers, with Dolby Atmos)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2, DisplayPort, OTG, accessory connector pins"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, proximity (accessories only)"
+  },
+  "Battery": {
+    "Type": "Li-Po 10200 mAh",
+    "Charging": "68W wired Reverse wired"
+  },
+  "Misc": {
+    "Colors": "Titan",
+    "Price": "About 380 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as Motorola Moto Pad 70 Pro Wi-Fi",
+        "below": "Launch Announced 2026, June 27 Status Available. Released 2026, July 04 Body Dimensions 296.5 x 191.9 x 6.2 mm (11.67 x 7.56 x 0.24 in) Weight 598 g (1.32 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Splash resistant Display Type IPS LCD, 68B colors, 144Hz, HDR, Dolby V",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as Motorola Moto Pad 70 Pro Wi-Fi Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 296.5 x 191.9 x 6.2 mm (11.67 x 7.56 x 0.24 in) Weight 598 g (1.32 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Splash resistant Display Type IPS LCD, 68B colors, 144Hz, HDR, Dolby Vision, 800 nits (peak) Size 13.0 inches, 490.0 cm 2 (~86.1% screen-to-bo",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as Motorola Moto Pad 70 Pro Wi-Fi Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, June 27 Status Available. Released 2026, July 04",
+        "below": "Display Type IPS LCD, 68B colors, 144Hz, HDR, Dolby Vision, 800 nits (peak) Size 13.0 inches, 490.0 cm 2 (~86.1% screen-to-body ratio) Resolution 3504 x 2190 pixels, 16:10 ratio (~318 ppi density) Platform OS Android 16, up to 2 major OS updates Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, June 27 Status Available. Released 2026, July 04 Body Dimensions 296.5 x 191.9 x 6.2 mm (11.67 x 7.56 x 0.24 in) Weight 598 g (1.32 lb) Build Glass front, aluminum frame, aluminu",
+        "below": "Platform OS Android 16, up to 2 major OS updates Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM UFS 3.1 - 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 296.5 x 191.9 x 6.2 mm (11.67 x 7.56 x 0.24 in) Weight 598 g (1.32 lb) Build Glass front, aluminum frame, aluminum back SIM No Stylus support Splash resistant Display Type IPS LCD, 68B colors, 144Hz, HDR, Dolby Vision, 800 nits (peak) Size 13.0 inches, 490.0 cm 2 (~86.1% screen-to-bo",
+        "below": "Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM UFS 3.1 - 128GB UFS 4.0 - 256GB Main Camera Single 13 MP Features LED flash Video Yes Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers, with Dolby Atmos) 3.5mm jack No JBL sound 24-bit",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type IPS LCD, 68B colors, 144Hz, HDR, Dolby Vision, 800 nits (peak) Size 13.0 inches, 490.0 cm 2 (~86.1% screen-to-body ratio) Resolution 3504 x 2190 pixels, 16:10 ratio (~318 ppi density) Platform OS Android 16, up to 2 major OS updates Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU",
+        "below": "Main Camera Single 13 MP Features LED flash Video Yes Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers, with Dolby Atmos) 3.5mm jack No JBL sound 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, up to 2 major OS updates Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM UFS 3.1 - 1",
+        "below": "Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers, with Dolby Atmos) 3.5mm jack No JBL sound 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB USB Ty",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, up to 2 major OS updates Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM UFS 3.1 - 1",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (4 speakers, with Dolby Atmos) 3.5mm jack No JBL sound 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2, DisplayPort, OTG, accessory connec",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, up to 2 major OS updates Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM UFS 3.1 - 1",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2, DisplayPort, OTG, accessory connector pins Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Li-Po 10200 mAh Charging 68W wired Re",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot microSDXC Internal 128GB 8GB RAM, 256GB 8GB RAM UFS 3.1 - 128GB UFS 4.0 - 256GB Main Camera Single 13 MP Features LED flash Video Yes Selfie camera Single 8 MP Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers (4 speakers, with Dolby Atmos) 3.5mm jack No JBL sound 24-bit",
+        "below": "Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Li-Po 10200 mAh Charging 68W wired Reverse wired Misc Colors Titan Price About 380 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (4 speakers, with Dolby Atmos) 3.5mm jack No JBL sound 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2, DisplayPort, OTG, accessory connec",
+        "below": "Battery Type Li-Po 10200 mAh Charging 68W wired Reverse wired Misc Colors Titan Price About 380 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Motorola Moto Pad 70 Pro - user opinions and reviews ? Anonymous 2T1 23 Nov 2026",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (4 speakers, with Dolby Atmos) 3.5mm jack No JBL sound 24-bit/192kHz Hi-Res audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2, DisplayPort, OTG, accessory connec",
+        "below": "Misc Colors Titan Price About 380 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Motorola Moto Pad 70 Pro - user opinions and reviews ? Anonymous 2T1 23 Nov 2026 I just noticed Moto pad 70 Pro / Lenovo Idea Tab Pro Gen 2 di",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6e/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB USB Type-C 3.2, DisplayPort, OTG, accessory connector pins Features Sensors Accelerometer, gyro, proximity (accessories only) Battery Type Li-Po 10200 mAh Charging 68W wired Re",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Motorola Moto Pad 70 Pro - user opinions and reviews ? Anonymous 2T1 23 Nov 2026 I just noticed Moto pad 70 Pro / Lenovo Idea Tab Pro Gen 2 display panel uses native 10 bit + 2 bit",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "d1772774a954",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/motorola_moto_pad_70_pro-14756.php",
+      "retrieved_at": "2026-12-10T16:23:24+05:30",
+      "release_date_evidence": "Status Available. Released 2026, July 04"
+    },
+    "release_year": 2026,
+    "family_group": "motorola moto pad 70",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

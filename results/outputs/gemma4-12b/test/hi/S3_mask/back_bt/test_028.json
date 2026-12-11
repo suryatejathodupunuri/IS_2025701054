@@ -1,0 +1,76 @@
+{
+ "id": "test_028",
+ "back": {
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G Band": "N/A",
+   "3G Band": "N/A",
+   "4G Band": "N/A",
+   "Speed": "No",
+   "GPRS": "No",
+   "EDGE": "No"
+  },
+  "Launch": {
+   "Announced": "2026, September 02",
+   "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, Aluminum frame, Plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (Peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "Unspecified"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "No"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes (Market/Region dependent)",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, Gyro, Compass, Heart Rate, SpO2, Thermometer (Skin Temperature), Differential Pressure Sensor, Barometer"
+  },
+  "Battery": {
+   "Charging": "5W Wireless"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Model": "RIV-B10, RIV-B12"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Huawei Watch D3\",\n \"Release Date\": \"2026-09-23\",\n \"Network\": {\n  \"Technology\": \"No cellular connectivity\",\n  \"2G Band\": \"N/A\",\n  \"3G Band\": \"N/A\",\n  \"4G Band\": \"N/A\",\n  \"Speed\": \"No\",\n  \"GPRS\": \"No\",\n  \"EDGE\": \"No\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, September 02\",\n  \"Status\": \"Available. Released 2026, September 23\"\n },\n \"Body\": {\n  \"Dimensions\": \"46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)\",\n  \"Weight\": \"40 g (1.41 oz)\",\n  \"Build\": \"Glass front, Aluminum frame, Plastic back\",\n  \"SIM\": \"No\"\n },\n \"Display\": {\n  \"Type\": \"AMOLED, 3000 nits (Peak)\",\n  \"Size\": \"1.92 inches\",\n  \"Resolution\": \"480 x 408 pixels (~328 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"HarmonyOS\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"Unspecified\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Comms\": {\n  \"WLAN\": \"No\",\n  \"Bluetooth\": \"6.0, A2DP, LE\",\n  \"Positioning\": \"GPS\",\n  \"NFC\": \"Yes (Market/Region dependent)\",\n  \"Radio\": \"No\",\n  \"USB\": \"No\"\n },\n \"Features\": {\n  \"Sensors\": \"Accelerometer, Gyro, Compass, Heart Rate, SpO2, Thermometer (Skin Temperature), Differential Pressure Sensor, Barometer\"\n },\n \"Battery\": {\n  \"Charging\": \"5W Wireless\"\n },\n \"Misc\": {\n  \"Colors\": \"Black, Gold\",\n  \"Model\": \"RIV-B10, RIV-B12\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 538,
+   "prompt_tokens": 679,
+   "total_tokens": 1217,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 32.5
+ }
+}

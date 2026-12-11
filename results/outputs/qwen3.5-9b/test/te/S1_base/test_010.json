@@ -1,0 +1,171 @@
+{
+ "id": "test_010",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Xiaomi Poco M8 Power",
+  "Release Date": "2026-08-07",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released 2026, August 07"
+  },
+  "Body": {
+   "Dimensions": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
+   "Weight": "225 g (7.94 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 120Hz, 1800 nits (peak)",
+   "Size": "6.99 inches, 118.7 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1080 x 2396 pixels (~375 ppi density)",
+   "Protection": "Corning Gorilla Glass 7i"
+  },
+  "Platform": {
+   "OS": "Android 16, HyperOS 3, up to 4 major OS updates",
+   "Chipset": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, dual-band",
+   "Bluetooth": "5.1, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes (market/region dependent)",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, optical), accelerometer, compass"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Ion 8000 mAh",
+   "Charging": "45W wired, PD3.0 22.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Black, Green, Blaze Orange",
+   "Models": "26021PC18I",
+   "Price": "₹ 22,447"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Xiaomi Poco M8 Power",
+  "మోతాదు తేదీ": "2026-08-07",
+  "సాంకేతికత": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్స్": "LTE",
+   "5G బ్యాండ్స్": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "విడుదల": {
+   "ప్రకటన": "2026, ఆగస్టు 04",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టు 07 విడుదలైంది"
+  },
+  "శరీరం": {
+   "మాపాలు": "169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)",
+   "భారం": "225 g (7.94 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "దృశ్యం": {
+   "రకం": "AMOLED, 120Hz, 1800 nits (peak)",
+   "సైజు": "6.99 అంగుళాలు, 118.7 cm 2 (~88.4% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "విభజన": "1080 x 2396 పిక్సెల్స్ (~375 ppi సాంద్రత)",
+   "రక్షణ": "Corning Gorilla Glass 7i"
+  },
+  "ప్లాట్‌ఫారం": {
+   "OS": "Android 16, HyperOS 3, గరిష్టంగా 4 మెజర్ OS అప్డేట్లు",
+   "చిప్‌సెట్": "Qualcomm SM4450-AF Snapdragon 4 Gen 4",
+   "CPU": "Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)",
+   "GPU": "Adreno 613"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (విడిగా ఉన్న స్లాట్)",
+   "అంతర్గతం": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, 26mm (wide), 1/2.76\", 0.64µm, PDAF",
+   "విశేషాలు": "LED ఫ్లాష్, HDR, పానోరామా",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "శబ్దం": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టీరియో స్పీకర్లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంప్రదాయాలు": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6, డ్యూయల్-బ్యాండ్",
+   "బ్లూటూత్": "5.1, A2DP, LE",
+   "స్థానీయీకరణ": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును (మార్కెట్/రిజియన్ ఆధారపడి ఉంటుంది)",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (స్క్రీన్ కింద, ఆప్టికల్), అక్సలెరోమీటర్, కాంప్యాస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Ion 8000 mAh",
+   "చార్జింగ్": "45W వైర్డ్, PD3.0 22.5W రివర్స్ వైర్డ్"
+  },
+  "వివిధ విషయాలు": {
+   "రంగులు": "Black, Green, Blaze Orange",
+   "మోడల్స్": "26021PC18I",
+   "ద్రవ్యరాశి": "₹ 22,447"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Xiaomi Poco M8 Power\",\n \"మోతాదు తేదీ\": \"2026-08-07\",\n \"సాంకేతికత\": {\n  \"సాంకేతికత\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"LTE\",\n  \"5G బ్యాండ్స్\": \"SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"విడుదల\": {\n  \"ప్రకటన\": \"2026, ఆగస్టు 04\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టు 07 విడుదలైంది\"\n },\n \"శరీరం\": {\n  \"మాపాలు\": \"169.7 x 79.1 x 8.5 mm (6.68 x 3.11 x 0.33 in)\",\n  \"భారం\": \"225 g (7.94 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"దృశ్యం\": {\n  \"రకం\": \"AMOLED, 120Hz, 1800 nits (peak)\",\n  \"సైజు\": \"6.99 అంగుళాలు, 118.7 cm 2 (~88.4% స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"విభజన\": \"1080 x 2396 పిక్సెల్స్ (~375 ppi సాంద్రత)\",\n  \"రక్షణ\": \"Corning Gorilla Glass 7i\"\n },\n \"ప్లాట్‌ఫారం\": {\n  \"OS\": \"Android 16, HyperOS 3, గరిష్టంగా 4 మెజర్ OS అప్డేట్లు\",\n  \"చిప్‌సెట్\": \"Qualcomm SM4450-AF Snapdragon 4 Gen 4\",\n  \"CPU\": \"Octa-core (2x2.3 GHz Cortex-A78 & 6x1.95 GHz Cortex-A55)\",\n  \"GPU\": \"Adreno 613\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (విడిగా ఉన్న స్లాట్)\",\n  \"అంతర్గతం\": \"128GB 6GB RAM, 128GB 8GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/1.8, 26mm (wide), 1/2.76\\\", 0.64µm, PDAF\",\n  \"విశేషాలు\": \"LED ఫ్లాష్, HDR, పానోరామా\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"శబ్దం\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్లతో\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"సంప్రదాయాలు\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6, డ్యూయల్-బ్యాండ్\",\n  \"బ్లూటూత్\": \"5.1, A2DP, LE\",\n  \"స్థానీయీకరణ\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"అవును (మార్కెట్/రిజియన్ ఆధారపడి ఉంటుంది)\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (స్క్రీన్ కింద, ఆప్టికల్), అక్సలెరోమీటర్, కాంప్యాస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Ion 8000 mAh\",\n  \"చార్జింగ్\": \"45W వైర్డ్, PD3.0 22.5W రివర్స్ వైర్డ్\"\n },\n \"వివిధ విషయాలు\": {\n  \"రంగులు\": \"Black, Green, Blaze Orange\",\n  \"మోడల్స్\": \"26021PC18I\",\n  \"ద్రవ్యరాశి\": \"₹ 22,447\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1304,
+    "prompt_tokens": 1109,
+    "total_tokens": 2413,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 40.49
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

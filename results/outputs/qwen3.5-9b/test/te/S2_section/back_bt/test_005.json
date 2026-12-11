@@ -1,0 +1,96 @@
+{
+ "id": "test_005",
+ "back": {
+  "Mobile Name": "Tecno Pova 8",
+  "Release Date": "2026-07-01",
+  "Technical Specifications": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 2100",
+   "4G Bands": "LTE",
+   "5G Bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced Date": "June 11, 2026",
+   "Status": "Available. Released on July 01, 2026"
+  },
+  "Body": {
+   "Dimensions": "165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)",
+   "Weight": "225 g (7.94 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 144Hz",
+   "Size": "6.76 inches, 112.6 cm 2 (~86.6% screen-to-body ratio)",
+   "Resolution": "1080 x 2344 pixels, 19.5:9 ratio (~381 ppi density)"
+  },
+  "Platform": {
+   "Operating System": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (uses shared SIM slot) - India model only",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, 23mm (wide), 1/1.95\", 0.8µm, PDAF auxiliary lens",
+   "Features": "Dual-LED flash",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.2, 24mm (wide), 1/3.06\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm Jack": "No"
+  },
+  "Connectivity": {
+   "Wi-Fi": "Wi-Fi 802.11 a/b/g/n/ac, Dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared Port": "Yes",
+   "Radio": "FM Radio, Recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 35 minutes, 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)",
+   "Models": "LK6",
+   "Price": "Approx 270 Euro"
+  },
+  "My Tests": {
+   "Performance": "AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)",
+   "Display": "991 nits max brightness (measured)",
+   "Loudspeaker": "-27.8 LUFS (Good)",
+   "Battery": "Active use score 17:17 hours"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Tecno Pova 8\",\n \"Release Date\": \"2026-07-01\",\n \"Technical Specifications\": {\n  \"Technology\": \"GSM / HSPA / LTE / 5G\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 2100\",\n  \"4G Bands\": \"LTE\",\n  \"5G Bands\": \"SA/NSA\",\n  \"Speed\": \"HSPA, LTE, 5G\"\n },\n \"Launch\": {\n  \"Announced Date\": \"June 11, 2026\",\n  \"Status\": \"Available. Released on July 01, 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)\",\n  \"Weight\": \"225 g (7.94 oz)\",\n  \"Build\": \"Glass front, plastic back, plastic frame\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 144Hz\",\n  \"Size\": \"6.76 inches, 112.6 cm 2 (~86.6% screen-to-body ratio)\",\n  \"Resolution\": \"1080 x 2344 pixels, 19.5:9 ratio (~381 ppi density)\"\n },\n \"Platform\": {\n  \"Operating System\": \"Android 16, HIOS 16\",\n  \"Chipset\": \"Mediatek Dimensity 7100 (6 nm)\",\n  \"CPU\": \"Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G610 MC2\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (uses shared SIM slot) - India model only\",\n  \"Internal\": \"128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM\"\n },\n \"Main Camera\": {\n  \"Dual\": \"50 MP, f/1.8, 23mm (wide), 1/1.95\\\", 0.8µm, PDAF auxiliary lens\",\n  \"Features\": \"Dual-LED flash\",\n  \"Video\": \"1440p@30fps, 1080p@30/60fps\"\n },\n \"Selfie camera\": {\n  \"Single\": \"13 MP, f/2.2, 24mm (wide), 1/3.06\\\", 1.12µm\",\n  \"Video\": \"1440p@30fps, 1080p@60fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers (with Dolby Atmos)\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Connectivity\": {\n  \"Wi-Fi\": \"Wi-Fi 802.11 a/b/g/n/ac, Dual-band\",\n  \"Bluetooth\": \"5.4, A2DP, LE\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, BDS\",\n  \"NFC\": \"Yes\",\n  \"Infrared Port\": \"Yes\",\n  \"Radio\": \"FM Radio, Recording\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted), accelerometer, gyro, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"8000 mAh\",\n  \"Charging\": \"45W wired, 50% in 35 minutes, 10W reverse wired\"\n },\n \"Misc\": {\n  \"Colors\": \"Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)\",\n  \"Models\": \"LK6\",\n  \"Price\": \"Approx 270 Euro\"\n },\n \"My Tests\": {\n  \"Performance\": \"AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)\",\n  \"Display\": \"991 nits max brightness (measured)\",\n  \"Loudspeaker\": \"-27.8 LUFS (Good)\",\n  \"Battery\": \"Active use score 17:17 hours\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 1124,
+   "prompt_tokens": 1476,
+   "total_tokens": 2600,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8081",
+  "latency_s": 55.55
+ }
+}

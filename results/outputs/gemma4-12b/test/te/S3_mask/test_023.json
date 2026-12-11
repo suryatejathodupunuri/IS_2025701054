@@ -1,0 +1,173 @@
+{
+ "id": "test_023",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark Go 3 Pro",
+  "Release Date": "2026-09-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 28",
+   "Status": "Available. Released 2026, September 04"
+  },
+  "Body": {
+   "Dimensions": "-",
+   "Weight": "-",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "Dual-LED",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Infrared port": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Po 5200 mAh",
+   "Charging": "15W wired"
+  },
+  "Misc": {
+   "Colors": "Black, Gray, Orange, Burgundy Red",
+   "Price": "About 140 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Spark Go 3 Pro",
+  "విడుదల తేదీ": "2026-09-04",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, ఆగస్టు 28",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, సెప్టెంబర్ 04"
+  },
+  "బాడీ": {
+   "కొలతలు": "-",
+   "బరువు": "-",
+   "నిర్మాణం": "Glass ఫ్రంట్, plastic బ్యాక్, plastic ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz",
+   "పరిమాణం": "6.78 inches, 111.0 cm 2 (~85.1% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "720 x 1600 పిక్సెల్స్, 20:9 రేషియో (~259 ppi డెన్సిటీ)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (Dedicated స్లాట్)",
+   "ఇంటర్నల్": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "మెయిన్ కెమెరా": {
+   "సింగిల్": "13 MP",
+   "ఫీచర్లు": "Dual-LED",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP",
+   "వీడియో": "అవును"
+  },
+  "సౌండ్": {
+   "లౌడ్‌స్పీకర్": "అవును, stereo స్పీకర్స్‌తో",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "అవును",
+   "పొజిషనింగ్": "GPS",
+   "NFC": "కాదు",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "FM రేడియో",
+   "USB": "USB Type-C, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (సైడ్-మౌంటెడ్), accelerometer"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5200 mAh",
+   "ఛార్జింగ్": "15W వైర్డ్"
+  },
+  "ఇతర": {
+   "రంగులు": "Black, Gray, Orange, Burgundy Red",
+   "ధర": "సుమారుగా 140 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"వేగం\": \"[[T9]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"[[T10]], ఆగస్టు [[T11]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T12]], సెప్టెంబర్ [[T13]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"-\",\n  \"బరువు\": \"-\",\n  \"నిర్మాణం\": \"Glass ఫ్రంట్, plastic బ్యాక్, plastic ఫ్రేమ్\",\n  \"[[T14]]\": \"[[T15]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T16]]\",\n  \"పరిమాణం\": \"[[T17]] స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"[[T18]] పిక్సెల్స్, [[T19]] రేషియో ([[T20]] డెన్సిటీ)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T21]]\": \"[[T22]]\",\n  \"చిప్‌సెట్\": \"[[T23]]\",\n  \"[[T24]]\": \"Octa-core ([[T25]]\",\n  \"[[T26]]\": \"[[T27]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T28]] (Dedicated స్లాట్)\",\n  \"ఇంటర్నల్\": \"[[T29]]\"\n },\n \"మెయిన్ కెమెరా\": {\n  \"సింగిల్\": \"[[T30]]\",\n  \"ఫీచర్లు\": \"Dual-LED\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T31]]\",\n  \"వీడియో\": \"అవును\"\n },\n \"సౌండ్\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, stereo స్పీకర్స్‌తో\",\n  \"[[T32]] జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T33]]\": \"[[T34]] a/b/g/n/ac, dual-band\",\n  \"[[T35]]\": \"అవును\",\n  \"పొజిషనింగ్\": \"[[T36]]\",\n  \"[[T37]]\": \"కాదు\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"[[T38]] రేడియో\",\n  \"[[T39]]\": \"[[T40]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (సైడ్-మౌంటెడ్), accelerometer\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po [[T41]]\",\n  \"ఛార్జింగ్\": \"[[T42]] వైర్డ్\"\n },\n \"ఇతర\": {\n  \"రంగులు\": \"Black, Gray, Orange, Burgundy Red\",\n  \"ధర\": \"సుమారుగా [[T43]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 846,
+    "prompt_tokens": 879,
+    "total_tokens": 1725,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 50.94
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 44,
+  "restored": 44,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

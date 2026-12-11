@@ -1,0 +1,238 @@
+{
+  "Mobile Name": "Xiaomi Redmi K100 Pro",
+  "Release Date": "2026-08-11",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+    "5G bands": "1, 3, 5, 7, 8, 18, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, August 11",
+    "Status": "Available. Released 2026, August 11"
+  },
+  "Body": {
+    "Dimensions": "157.5 x 75.3 x 8.6 mm (6.20 x 2.96 x 0.34 in)",
+    "Weight": "218 g (7.69 oz)",
+    "Build": "Glass front, aluminum frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 68B colors, 185Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4500 nits (peak)",
+    "Size": "6.59 inches, 106.5 cm 2 (~89.8% screen-to-body ratio)",
+    "Resolution": "1156 x 2510 pixels, 19.5:9 ratio (~419 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 16, HyperOS 3",
+    "Chipset": "Qualcomm SM8850-1-AB Snapdragon 8 Elite Gen 5 V Series (3 nm)",
+    "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+    "GPU": "Adreno 840"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "200 MP, f/1.7, 24mm (wide), 0.5µm, PDAF, OIS 50 MP, f/2.0, 60mm (telephoto), 1/2.75\", 0.64µm, PDAF (10cm - ∞), OIS, 2.5x optical zoom 8 MP, 112˚ (ultrawide)",
+    "Features": "Color spectrum sensor, LED flash, HDR, panorama",
+    "Video": "4K@30/60fps, 1080p@30/60/120/240/960/1920fps, gyro-EIS, HDR10+"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, f/2.2, 21mm (wide), 1/3.44\", 0.64µm",
+    "Video": "4K@30fps, 1080p@30/60fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, LHDC 5.0, ASHA, MIHC, Auracast",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 8580 mAh",
+    "Charging": "100W wired, PD3.0, QC3+, 100W PPS 50W wireless 27W reverse wired 22.5W reverse wireless"
+  },
+  "Misc": {
+    "Colors": "Black, White, Light Green, Red (Burgundy)",
+    "Models": "M511CD",
+    "Price": "About 480 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August 11 Status Available. Released 2026, August 11 Body Dimensions 157.5 x 75.3 x 8.6 mm (6.20 x 2.96 x 0.34 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66 5G bands 1, 3, 5, 7, 8, 18, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA Speed HSPA, LTE, ",
+        "below": "Body Dimensions 157.5 x 75.3 x 8.6 mm (6.20 x 2.96 x 0.34 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 68B colors, 185Hz, Dolby Vision, H",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 3, 4, 5, 7, 8, 18, 19, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66 5G bands 1, 3, 5, 7, 8, 18, 26, 28, 38, 40, 41, 48, 66, 77, 78 SA/NSA Speed HSPA, LTE, ",
+        "below": "Display Type AMOLED, 68B colors, 185Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4500 nits (peak) Size 6.59 inches, 106.5 cm 2 (~89.8% screen-to-body ratio) Resolution 1156 x 2510 pixels, 19.5:9 ratio (~419 ppi density) Platform OS Android 16, HyperOS 3 Chipset Qualcomm SM8850-1-AB Snapdragon 8 Eli",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August 11 Status Available. Released 2026, August 11 Body Dimensions 157.5 x 75.3 x 8.6 mm (6.20 x 2.96 x 0.34 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up",
+        "below": "Platform OS Android 16, HyperOS 3 Chipset Qualcomm SM8850-1-AB Snapdragon 8 Elite Gen 5 V Series (3 nm) CPU Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM UFS 4.1 Main",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 157.5 x 75.3 x 8.6 mm (6.20 x 2.96 x 0.34 in) Weight 218 g (7.69 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 68B colors, 185Hz, Dolby Vision, H",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM UFS 4.1 Main Camera Triple 200 MP, f/1.7, 24mm (wide), 0.5µm, PDAF, OIS 50 MP, f/2.0, 60mm (telephoto), 1/2.75\", 0.64µm, PDAF (10cm - ∞), OIS, 2.5x optical zoom 8 MP, 112˚ (ultrawide) Features Color spectrum ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 68B colors, 185Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4500 nits (peak) Size 6.59 inches, 106.5 cm 2 (~89.8% screen-to-body ratio) Resolution 1156 x 2510 pixels, 19.5:9 ratio (~419 ppi density) Platform OS Android 16, HyperOS 3 Chipset Qualcomm SM8850-1-AB Snapdragon 8 Eli",
+        "below": "Main Camera Triple 200 MP, f/1.7, 24mm (wide), 0.5µm, PDAF, OIS 50 MP, f/2.0, 60mm (telephoto), 1/2.75\", 0.64µm, PDAF (10cm - ∞), OIS, 2.5x optical zoom 8 MP, 112˚ (ultrawide) Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240/960/1920fps, gyro-EIS, HDR10",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 68B colors, 185Hz, Dolby Vision, HDR Vivid, HDR10+, BT.2020, 4500 nits (peak) Size 6.59 inches, 106.5 cm 2 (~89.8% screen-to-body ratio) Resolution 1156 x 2510 pixels, 19.5:9 ratio (~419 ppi density) Platform OS Android 16, HyperOS 3 Chipset Qualcomm SM8850-1-AB Snapdragon 8 Eli",
+        "below": "Selfie camera Single 32 MP, f/2.2, 21mm (wide), 1/3.44\", 0.64µm Video 4K@30fps, 1080p@30/60fps Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Tuned by Bose 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluet",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 24mm (wide), 0.5µm, PDAF, OIS 50 MP, f/2.0, 60mm (telephoto), 1/2.75\", 0.64µm, PDAF (10cm - ∞), OIS, 2.5x optical zoom 8 MP, 112˚ (ultrawide) Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240/960/1920fps, gyro-EIS, HDR10",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Tuned by Bose 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5.0, ASHA, MIHC, Auracast Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 24mm (wide), 0.5µm, PDAF, OIS 50 MP, f/2.0, 60mm (telephoto), 1/2.75\", 0.64µm, PDAF (10cm - ∞), OIS, 2.5x optical zoom 8 MP, 112˚ (ultrawide) Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240/960/1920fps, gyro-EIS, HDR10",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5.0, ASHA, MIHC, Auracast Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (unde",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 200 MP, f/1.7, 24mm (wide), 0.5µm, PDAF, OIS 50 MP, f/2.0, 60mm (telephoto), 1/2.75\", 0.64µm, PDAF (10cm - ∞), OIS, 2.5x optical zoom 8 MP, 112˚ (ultrawide) Features Color spectrum sensor, LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240/960/1920fps, gyro-EIS, HDR10",
+        "below": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, proximity, gyro, compass Battery Type Si/C Li-Ion 8580 mAh Charging 100W wired, PD3.0, QC3+, 100W PPS 50W wireless 27W reverse wired 22.5W reverse wireless Misc Colors Black, White, Light Green, Red (Burgundy) Models M511CD Pri",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Tuned by Bose 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5.0, ASHA, MIHC, Auracast Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), ",
+        "below": "Battery Type Si/C Li-Ion 8580 mAh Charging 100W wired, PD3.0, QC3+, 100W PPS 50W wireless 27W reverse wired 22.5W reverse wireless Misc Colors Black, White, Light Green, Red (Burgundy) Models M511CD Price About 480 EUR Disclaimer. We can not guarantee that the information on this page is 100% correc",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5.0, ASHA, MIHC, Auracast Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (unde",
+        "below": "Misc Colors Black, White, Light Green, Red (Burgundy) Models M511CD Price About 480 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, LHDC 5.0, ASHA, MIHC, Auracast Positioning GPS (L1+L5), BDS (B1I+B1c+B2a), GALILEO (E1+E5a), QZSS (L1+L5), NavIC, GLONASS NFC Yes Infrared port Yes Radio No USB USB Type-C, OTG Features Sensors Fingerprint (unde",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "150f07795750",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_redmi_k100_pro_5g-14715.php",
+      "retrieved_at": "2026-12-10T16:25:25+05:30",
+      "release_date_evidence": "Status Available. Released 2026, August 11"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi redmi k100",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

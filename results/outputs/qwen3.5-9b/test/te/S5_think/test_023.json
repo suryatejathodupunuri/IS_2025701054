@@ -1,0 +1,167 @@
+{
+ "id": "test_023",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark Go 3 Pro",
+  "Release Date": "2026-09-04",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 28",
+   "Status": "Available. Released 2026, September 04"
+  },
+  "Body": {
+   "Dimensions": "-",
+   "Weight": "-",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)",
+   "Resolution": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "13 MP",
+   "Features": "Dual-LED",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "Yes",
+   "Positioning": "GPS",
+   "NFC": "No",
+   "Infrared port": "Yes",
+   "Radio": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer"
+  },
+  "Battery": {
+   "Type": "Li-Po 5200 mAh",
+   "Charging": "15W wired"
+  },
+  "Misc": {
+   "Colors": "Black, Gray, Orange, Burgundy Red",
+   "Price": "About 140 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Spark Go 3 Pro",
+  "విడుదల తేదీ": "2026-09-04",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 900 / 2100",
+   "4G బ్యాండ్స్": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడిన": "2026, ఆగస్టు 28",
+   "స్థితి": "లభ్యం. 2026, సెప్టెంబర్ 04 విడుదలైంది"
+  },
+  "బాడీ": {
+   "మాపకాలు": "-",
+   "భారం": "-",
+   "నిర్మాణం": "గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "ప్రదర్శనం": {
+   "రకం": "IPS LCD, 120Hz",
+   "సైజ్": "6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)",
+   "రెజల్యూషన్": "720 x 1600 pixels, 20:9 ratio (~259 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "ఆపరేటింగ్ సిస్టమ్": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "Unisoc T7250 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "క్యార్డ్ స్లాట్": "microSDXC (dedicated slot)",
+   "అంతర్గత": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ఒకటి": "13 MP",
+   "విశేషాలు": "Dual-LED",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "ఒకటి": "8 MP",
+   "వీడియో": "అవును"
+  },
+  "సౌండ్": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టెరియో స్పీకర్లతో",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "బ్లూటూత్": "అవును",
+   "లొకేషన్": "GPS",
+   "NFC": "లేదు",
+   "ఇన్‌రెడ్ పోర్ట్": "అవును",
+   "రేడియో": "FM radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అసిలరోమీటర్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5200 mAh",
+   "చార్జింగ్": "15W wired"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర",
+   "మూల్యం": "సుమారు 140 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Tecno Spark Go 3 Pro\",\n \"విడుదల తేదీ\": \"2026-09-04\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 900 / 2100\",\n  \"4G బ్యాండ్స్\": \"LTE\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడిన\": \"2026, ఆగస్టు 28\",\n  \"స్థితి\": \"లభ్యం. 2026, సెప్టెంబర్ 04 విడుదలైంది\"\n },\n \"బాడీ\": {\n  \"మాపకాలు\": \"-\",\n  \"భారం\": \"-\",\n  \"నిర్మాణం\": \"గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"ప్రదర్శనం\": {\n  \"రకం\": \"IPS LCD, 120Hz\",\n  \"సైజ్\": \"6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)\",\n  \"రెజల్యూషన్\": \"720 x 1600 pixels, 20:9 ratio (~259 ppi density)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"ఆపరేటింగ్ సిస్టమ్\": \"Android 16, HIOS 16\",\n  \"చిప్‌సెట్\": \"Unisoc T7250 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"మెమరీ\": {\n  \"క్యార్డ్ స్లాట్\": \"microSDXC (dedicated slot)\",\n  \"అంతర్గత\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ఒకటి\": \"13 MP\",\n  \"విశేషాలు\": \"Dual-LED\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"ఒకటి\": \"8 MP\",\n  \"వీడియో\": \"అవును\"\n },\n \"సౌండ్\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టెరియో స్పీకర్లతో\",\n  \"3.5mm జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"బ్లూటూత్\": \"అవును\",\n  \"లొకేషన్\": \"GPS\",\n  \"NFC\": \"లేదు\",\n  \"ఇన్‌రెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"FM radio\",\n  \"USB\": \"USB Type-C, OTG\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అసిలరోమీటర్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 5200 mAh\",\n  \"చార్జింగ్\": \"15W wired\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర\",\n  \"మూల్యం\": \"సుమారు 140 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Exact same nesting, sections, fields, and order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words without good Telugu equivalents.\n        *   Output ONLY the JSON object (no markdown, no explanations).\n\n2.  **Analyze the Source JSON:**\n    *   Root keys: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Selfie camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Nested keys vary (e.g., \"Technology\", \"2G bands\", \"OS\", \"CPU\", etc.).\n    *   Values contain mixed content (text, numbers, acronyms, units).\n\n3.  **Translation Strategy:**\n    *   **Keys (Section/Field Names):** Translate to Telugu.\n        *   \"Mobile Name\" -> \"మొబైల్ పేరు\" or \"ఫోన్ నామం\" (మొబైల్ పేరు is common). Let's use \"మొబైల్ పేరు\".\n        *   \"Release Date\" -> \"మోతాదు తేదీ\" or \"విడుదల తేదీ\" (విడుదల తేదీ is better for release).\n        *   \"Network\" -> \"నిట్‌వర్క్\" or \"నెట్వర్క్\" (నెట్వర్క్ is common).\n        *   \"Technology\" -> \"టెక్నాలజీ\" or \"సాంకేతికత\" (సాంకేతికత).\n        *   \"2G/3G/4G bands\" -> \"2G బ్యాండ్స్\", \"3G బ్యాండ్స్\", \"4G బ్యాండ్స్\".\n        *   \"Speed\" -> \"వేగం\".\n        *   \"Launch\" -> \"లాంచ్\" or \"విడుదల\".\n        *   \"Announced\" -> \"గానం చేయబడినది\" or \"ప్రకటించబడినది\".\n        *   \"Status\" -> \"స్థితి\".\n        *   \"Body\" -> \"శరీరం\" (Body) -> \"కలయిక\" or \"డీజైన్\". Usually \"డీజైన్\" or \"బాడీ\". Let's use \"బాడీ\".\n        *   \"Dimensions\" -> \"మాపకాలు\" or \"సైజ్\".\n        *   \"Weight\" -> \"భారం\".\n        *   \"Build\" -> \"నిర్మాణం\".\n        *   \"SIM\" -> \"SIM\".\n        *   \"Display\" -> \"ప్రదర్శనం\" or \"స్క్రీన్\".\n        *   \"Type\" -> \"రకం\".\n        *   \"Size\" -> \"సైజ్\".\n        *   \"Resolution\" -> \"రెజల్యూషన్\".\n        *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\".\n        *   \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\".\n        *   \"Chipset\" -> \"చిప్‌సెట్\".\n        *   \"CPU\" -> \"CPU\".\n        *   \"GPU\" -> \"GPU\".\n        *   \"Memory\" -> \"మెమరీ\".\n        *   \"Card slot\" -> \"క్యార్డ్ స్లాట్\".\n        *   \"Internal\" -> \"అంతర్గత\".\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n        *   \"Sound\" -> \"సౌండ్\".\n        *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n        *   \"3.5mm jack\" -> \"3.5mm జాక్\".\n        *   \"Comms\" -> \"సంపర్కాలు\" or \"కమ్యూనికేషన్స్\".\n        *   \"WLAN\" -> \"WLAN\".\n        *   \"Bluetooth\" -> \"బ్లూటూత్\".\n        *   \"Positioning\" -> \"అవస్థాపన\" or \"లొకేషన్\".\n        *   \"NFC\" -> \"NFC\".\n        *   \"Infrared port\" -> \"ఇన్‌రెడ్ పోర్ట్\".\n        *   \"Radio\" -> \"రేడియో\".\n        *   \"USB\" -> \"USB\".\n        *   \"Features\" -> \"విశేషాలు\".\n        *   \"Sensors\" -> \"సెన్సార్లు\".\n        *   \"Battery\" -> \"బ్యాటరీ\".\n        *   \"Type\" -> \"రకం\".\n        *   \"Charging\" -> \"చార్జింగ్\".\n        *   \"Misc\" -> \"వేరీ\" or \"ఇతరాలు\".\n        *   \"Colors\" -> \"రంగులు\".\n        *   \"Price\" -> \"దేని\".\n    *   **Values:**\n        *   Translate descriptive text (e.g., \"Glass front, plastic back...\" -> \"కాంతి ముందు, ప్లాస్టిక్ వెనుక...\").\n        *   Keep technical specs (e.g., \"13 MP\", \"6.78 inches\", \"GSM\") as is.\n        *   Keep Model names (\"Tecno Spark Go 3 Pro\") as is.\n        *   Keep Dates (\"2026-09-04\", \"2026, August 28\") as is (though the prompt says translate field values, dates usually stay in original format for accuracy, but the instruction says \"Translate section names, field names and field values\". However, constraint says \"Keep numbers, units... exactly as in the source\". Dates contain numbers. I will translate the text parts of dates if applicable, but standard practice for specs is to keep dates. Wait, instruction: \"Translate... field values into natural Telugu.\" BUT \"Keep numbers... exactly as in the source\". So \"2026-09-04\" stays. \"Available. Released 2026, September 04\" -> \"ఎక్కినది. 2026, సెప్టెంబర్ 04 విడుదలైంది\". Actually, better to keep the date format structure but translate the status text.\n        *   Let's refine: \"Available. Released 2026, September 04\" -> \"ఎక్కినది. 2026, సెప్టెంబర్ 04 విడుదలైంది\".\n        *   \"Black, Gray, Orange, Burgundy Red\" -> \"черный, серый, оранжевый, бордовый красный\" (Wait, Telugu). \"черный\" -> \"కాంతి\". No, color names are often kept or transliterated. \"Black\" -> \"స్వర్ణం\" (No, Black is \"కాంతి\" or \"నిల్లు\"? No, Black is \"కాలం\" or \"బ్లాక్\". Usually \"బ్లాక్\" is kept or \"కాంతి\" is wrong. Black = \"కాంతి\" (Light). Black = \"కాలం\" (Time). Black = \"తేజస్వీ\" (Bright). Actually, Black = \"కల్లా\". Wait. Black = \"కాలం\" (Time). No. Black = \"కృష్ణ\" (Krishna). Or \"బ్లాక్\". Let's use \"కాంతి\" (No). Black = \"కృష్ణ\". Gray = \"గ్రే\". Orange = \"ఆరంజ్\". Burgundy Red = \"బర్గండీ ఎర్ర\". Better to keep English color names for clarity in tech specs or transliterate. Let's transliterate common ones: \"బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర\".\n        *   \"About 140 EUR\" -> \"సుమారు 140 యూరోలు\".\n\n4.  **Drafting the Translation (Mental or Scratchpad):**\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   \"Release Date\" -> \"విడుదల తేదీ\"\n    *   \"Network\" -> \"నెట్‌వర్క్\"\n    *   \"Technology\" -> \"టెక్నాలజీ\"\n    *   \"2G bands\" -> \"2G బ్యాండ్స్\"\n    *   \"3G bands\" -> \"3G బ్యాండ్స్\"\n    *   \"4G bands\" -> \"4G బ్యాండ్స్\"\n    *   \"Speed\" -> \"వేగం\"\n    *   \"Launch\" -> \"లాంచ్\"\n    *   \"Announced\" -> \"ప్రకటించబడిన\"\n    *   \"Status\" -> \"స్థితి\"\n    *   \"Body\" -> \"బాడీ\"\n    *   \"Dimensions\" -> \"మాపకాలు\"\n    *   \"Weight\" -> \"భారం\"\n    *   \"Build\" -> \"నిర్మాణం\"\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"ప్రదర్శనం\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Size\" -> \"సైజ్\"\n    *   \"Resolution\" -> \"రెజల్యూషన్\"\n    *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    *   \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\"\n    *   \"CPU\" -> \"CPU\"\n    *   \"GPU\" -> \"GPU\"\n    *   \"Memory\" -> \"మెమరీ\"\n    *   \"Card slot\" -> \"క్యార్డ్ స్లాట్\"\n    *   \"Internal\" -> \"అంతర్గత\"\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    *   \"Sound\" -> \"సౌండ్\"\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\"\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"బ్లూటూత్\"\n    *   \"Positioning\" -> \"లొకేషన్\"\n    *   \"NFC\" -> \"NFC\"\n    *   \"Infrared port\" -> \"ఇన్‌రెడ్ పోర్ట్\"\n    *   \"Radio\" -> \"రేడియో\"\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" -> \"విశేషాలు\"\n    *   \"Sensors\" -> \"సెన్సార్లు\"\n    *   \"Battery\" -> \"బ్యాటరీ\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Charging\" -> \"చార్జింగ్\"\n    *   \"Misc\" -> \"ఇతరాలు\"\n    *   \"Colors\" -> \"రంగులు\"\n    *   \"Price\" -> \"మూల్యం\"\n\n    *   Values translation:\n        *   \"Tecno Spark Go 3 Pro\" -> Keep.\n        *   \"2026-09-04\" -> Keep.\n        *   \"GSM / HSPA / LTE\" -> Keep acronyms.\n        *   \"GSM 850 / 900 / 1800 / 1900\" -> Keep.\n        *   \"HSDPA 900 / 2100\" -> Keep.\n        *   \"LTE\" -> Keep.\n        *   \"HSPA, LTE\" -> Keep.\n        *   \"2026, August 28\" -> Keep numbers, translate month? \"2026, ఆగస్టు 28\".\n        *   \"Available. Released 2026, September 04\" -> \"ఎక్కినది. 2026, సెప్టెంబర్ 04 విడుదలైంది\".\n        *   \"-\" -> Keep.\n        *   \"Glass front, plastic back, plastic frame\" -> \"గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్\".\n        *   \"Nano-SIM + Nano-SIM\" -> Keep.\n        *   \"IPS LCD, 120Hz\" -> Keep.\n        *   \"6.78 inches, 111.0 cm 2 (~85.1% screen-to-body ratio)\" -> Keep units/numbers.\n        *   \"720 x 1600 pixels, 20:9 ratio (~259 ppi density)\" -> Keep.\n        *   \"Android 16, HIOS 16\" -> Keep.\n        *   \"Unisoc T7250 (12 nm)\" -> Keep.\n        *   \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\" -> Keep.\n        *   \"Mali-G57 MP1\" -> Keep.\n        *   \"microSDXC (dedicated slot)\" -> Keep.\n        *   \"64GB 4GB RAM, 128GB 4GB RAM\" -> Keep.\n        *   \"13 MP\" -> Keep.\n        *   \"Dual-LED\" -> Keep.\n        *   \"Yes\" -> \"అవును\".\n        *   \"8 MP\" -> Keep.\n        *   \"Yes\" -> \"అవును\".\n        *   \"Yes, with stereo speakers\" -> \"అవును, స్టెరియో స్పీకర్లతో\".\n        *   \"Yes\" -> \"అవును\".\n        *   \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\" -> Keep.\n        *   \"Yes\" -> \"అవును\".\n        *   \"GPS\" -> Keep.\n        *   \"No\" -> \"లేదు\".\n        *   \"Yes\" -> \"అవును\".\n        *   \"FM radio\" -> Keep.\n        *   \"USB Type-C, OTG\" -> Keep.\n        *   \"Fingerprint (side-mounted), accelerometer\" -> Keep technical terms, translate context? \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అసిలరోమీటర్\".\n        *   \"Li-Po 5200 mAh\" -> Keep.\n        *   \"15W wired\" -> Keep.\n        *   \"Black, Gray, Orange, Burgundy Red\" -> \"బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర\".\n        *   \"About 140 EUR\" -> \"సుమారు 140 యూరోలు\".\n\n5.  **Refining Constraints:**\n    *   \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   \"Translate section names, field names and field values into natural Telugu.\"\n    *   \"For common technical words that have no good Telugu equivalent, transliterate them into Telugu script.\" (e.g., \"Fingerprint\", \"Accelerometer\").\n    *   \"Output ONLY a JSON object\".\n\n    *   *Self-Correction on Dates:* \"2026, August 28\" -> The number \"2026\" and \"28\" must stay in Latin/Western. \"August\" can be transliterated (\"ఆగస్టు\") or translated (\"ఆగస్టు\" is common transliteration). Let's transliterate \"August\" to \"ఆగస్టు\" and \"September\" to \"సెప్టెంబర్\".\n    *   *Self-Correction on \"Yes/No\":* Translate to \"అవును\" / \"లేదు\".\n    *   *Self-Correction on \"Available\":* Translate to \"ఎక్కినది\" or \"ఇందులో లభ్యం\". \"Available\" in status context usually means \"విడుదలైంది\" or \"ఇందులో లభ్యం\". Let's use \"ఎక్కినది\" (Released) or \"లభ్యం\". \"Available\" -> \"లభ్యం\".\n    *   *Self-Correction on \"About\":* \"సుమారు\".\n    *   *Self-Correction on \"Misc\":* \"ఇతరాలు\".\n    *   *Self-Correction on \"Body\":* \"బాడీ\" is often used, but \"శరీరం\" is literal. In tech specs, \"బాడీ\" or \"డీజైన్\". Let's use \"బాడీ\".\n    *   *Self-Correction on \"Memory\":* \"మెమరీ\".\n    *   *Self-Correction on \"Colors\":* \"రంగులు\".\n\n    *   *Specific Instruction Check:* \"Keep numbers... exactly as in the source\". \"2026-09-04\" -> Keep exact string. \"2026, August 28\" -> \"2026, ఆగస్టు 28\" (Numbers kept). \"111.0 cm 2\" -> Keep.\n\n    *   *Field Names:* \"Mobile Name\" -> \"మొబైల్ పేరు\". \"Release Date\" -> \"విడుదల తేదీ\". \"Network\" -> \"నెట్‌వర్క్\". \"Technology\" -> \"టెక్నాలజీ\". \"2G bands\" -> \"2G బ్యాండ్స్\". \"3G bands\" -> \"3G బ్యాండ్స్\". \"4G bands\" -> \"4G బ్యాండ్స్\". \"Speed\" -> \"వేగం\". \"Launch\" -> \"లాంచ్\". \"Announced\" -> \"ప్రకటించబడిన\". \"Status\" -> \"స్థితి\". \"Body\" -> \"బాడీ\". \"Dimensions\" -> \"మాపకాలు\". \"Weight\" -> \"భారం\". \"Build\" -> \"నిర్మాణం\". \"SIM\" -> \"SIM\". \"Display\" -> \"ప్రదర్శనం\". \"Type\" -> \"రకం\". \"Size\" -> \"సైజ్\". \"Resolution\" -> \"రెజల్యూషన్\". \"Platform\" -> \"ప్లాట్‌ఫారమ్\". \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\". \"Chipset\" -> \"చిప్‌సెట్\". \"CPU\" -> \"CPU\". \"GPU\" -> \"GPU\". \"Memory\" -> \"మెమరీ\". \"Card slot\" -> \"క్యార్డ్ స్లాట్\". \"Internal\" -> \"అంతర్గత\". \"Main Camera\" -> \"ప్రధాన కెమెరా\". \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\". \"Sound\" -> \"సౌండ్\". \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\". \"3.5mm jack\" -> \"3.5mm జాక్\". \"Comms\" -> \"సంపర్కాలు\". \"WLAN\" -> \"WLAN\". \"Bluetooth\" -> \"బ్లూటూత్\". \"Positioning\" -> \"లొకేషన్\". \"NFC\" -> \"NFC\". \"Infrared port\" -> \"ఇన్‌రెడ్ పోర్ట్\". \"Radio\" -> \"రేడియో\". \"USB\" -> \"USB\". \"Features\" -> \"విశేషాలు\". \"Sensors\" -> \"సెన్సార్లు\". \"Battery\" -> \"బ్యాటరీ\". \"Type\" -> \"రకం\". \"Charging\" -> \"చార్జింగ్\". \"Misc\" -> \"ఇతరాలు\". \"Colors\" -> \"రంగులు\". \"Price\" -> \"మూల్యం\".\n\n    *   *Refining \"Comms\":* \"Communication\" -> \"సంపర్కాలు\".\n    *   *Refining \"Positioning\":* \"GPS\" is in value. Key \"Positioning\" -> \"అవస్థాపన\" or \"లొకేషన్\". \"లొకేషన్\" is more common.\n    *   *Refining \"Features\":* \"విశేషాలు\".\n    *   *Refining \"Sensors\":* \"సెన్సార్లు\".\n    *   *Refining \"Battery\":* \"బ్యాటరీ\".\n    *   *Refining \"Charging\":* \"చార్జింగ్\".\n    *   *Refining \"Misc\":* \"ఇతరాలు\".\n    *   *Refining \"Price\":* \"దేని\" or \"మూల్యం\". \"మూల్యం\" is better.\n    *   *Refining \"Available\":* \"లభ్యం\".\n\n    *   *Wait, one constraint:* \"Keep numbers... exactly as in the source, in Latin script, with Western digits.\"\n    *   So \"2026, August 28\" -> \"2026, ఆగస్టు 28\". (Numbers 2026, 28 kept).\n    *   \"2026-09-04\" -> \"2026-09-04\".\n    *   \"6.78 inches\" -> \"6.78 inches\".\n    *   \"720 x 1600\" -> \"720 x 1600\".\n    *   \"13 MP\" -> \"13 MP\".\n    *   \"8 MP\" -> \"8 MP\".\n    *   \"5200 mAh\" -> \"5200 mAh\".\n    *   \"15W\" -> \"15W\".\n    *   \"140 EUR\" -> \"140 EUR\".\n\n    *   *Values Translation:*\n        *   \"Available. Released 2026, September 04\" -> \"లభ్యం. 2026, సెప్టెంబర్ 04 విడుదలైంది\". (Keeping numbers).\n        *   \"Glass front, plastic back, plastic frame\" -> \"గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్\".\n        *   \"Yes\" -> \"అవును\".\n        *   \"No\" -> \"లేదు\".\n        *   \"About 140 EUR\" -> \"సుమారు 140 EUR\". (Keeping EUR).\n        *   \"Black, Gray, Orange, Burgundy Red\" -> \"బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర\". (Transliteration for colors is safer for specs). Or translate \"Black\" to \"కృష్ణ\". But \"Black\" is often kept. Let's transliterate for consistency with \"Gray\", \"Orange\". \"బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర\". Actually \"Burgundy Red\" -> \"బర్గండీ ఎర్ర\".\n        *   \"Fingerprint (side-mounted), accelerometer\" -> \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అసిలరోమీటర్\".\n\n6.  **Final Review of JSON Structure:**\n    Must match the input JSON structure exactly (keys order, nesting).\n    Input:\n    \"Mobile Name\"\n    \"Release Date\"\n    \"Network\" -> \"Technology\", \"2G bands\", \"3G bands\", \"4G bands\", \"Speed\"\n    \"Launch\" -> \"Announced\", \"Status\"\n    \"Body\" -> \"Dimensions\", \"Weight\", \"Build\", \"SIM\"\n    \"Display\" -> \"Type\", \"Size\", \"Resolution\"\n    \"Platform\" -> \"OS\", \"Chipset\", \"CPU\", \"GPU\"\n    \"Memory\" -> \"Card slot\", \"Internal\"\n    \"Main Camera\" -> \"Single\", \"Features\", \"Video\"\n    \"Selfie camera\" -> \"Single\", \"Video\"\n    \"Sound\" -> \"Loudspeaker\", \"3.5mm jack\"\n    \"Comms\" -> \"WLAN\", \"Bluetooth\", \"Positioning\", \"NFC\", \"Infrared port\", \"Radio\", \"USB\"\n    \"Features\" -> \"Sensors\"\n    \"Battery\" -> \"Type\", \"Charging\"\n    \"Misc\" -> \"Colors\", \"Price\"\n\n    I need to ensure the keys are exactly translated but the structure is identical.\n\n    Let's assemble the Telugu keys carefully.\n    \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Network\" -> \"నెట్‌వర్క్\"\n    \"Technology\" -> \"టెక్నాలజీ\"\n    \"2G bands\" -> \"2G బ్యాండ్స్\"\n    \"3G bands\" -> \"3G బ్యాండ్స్\"\n    \"4G bands\" -> \"4G బ్యాండ్స్\"\n    \"Speed\" -> \"వేగం\"\n    \"Launch\" -> \"లాంచ్\"\n    \"Announced\" -> \"ప్రకటించబడిన\"\n    \"Status\" -> \"స్థితి\"\n    \"Body\" -> \"బాడీ\"\n    \"Dimensions\" -> \"మాపకాలు\"\n    \"Weight\" -> \"భారం\"\n    \"Build\" -> \"నిర్మాణం\"\n    \"SIM\" -> \"SIM\"\n    \"Display\" -> \"ప్రదర్శనం\"\n    \"Type\" -> \"రకం\"\n    \"Size\" -> \"సైజ్\"\n    \"Resolution\" -> \"రెజల్యూషన్\"\n    \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\"\n    \"Chipset\" -> \"చిప్‌సెట్\"\n    \"CPU\" -> \"CPU\"\n    \"GPU\" -> \"GPU\"\n    \"Memory\" -> \"మెమరీ\"\n    \"Card slot\" -> \"క్యార్డ్ స్లాట్\"\n    \"Internal\" -> \"అంతర్గత\"\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    \"Sound\" -> \"సౌండ్\"\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    \"3.5mm jack\" -> \"3.5mm జాక్\"\n    \"Comms\" -> \"సంపర్కాలు\"\n    \"WLAN\" -> \"WLAN\"\n    \"Bluetooth\" -> \"బ్లూటూత్\"\n    \"Positioning\" -> \"లొకేషన్\"\n    \"NFC\" -> \"NFC\"\n    \"Infrared port\" -> \"ఇన్‌రెడ్ పోర్ట్\"\n    \"Radio\" -> \"రేడియో\"\n    \"USB\" -> \"USB\"\n    \"Features\" -> \"విశేషాలు\"\n    \"Sensors\" -> \"సెన్సార్లు\"\n    \"Battery\" -> \"బ్యాటరీ\"\n    \"Type\" -> \"రకం\"\n    \"Charging\" -> \"చార్జింగ్\"\n    \"Misc\" -> \"ఇతరాలు\"\n    \"Colors\" -> \"రంగులు\"\n    \"Price\" -> \"మూల్యం\"\n\n    One check on \"Selfie camera\": Input has \"Selfie camera\". Telugu \"సెల్ఫీ కెమెరా\".\n    One check on \"Comms\": Input \"Comms\". Telugu \"సంపర్కాలు\" or \"కమ్యూనికేషన్స్\". \"కమ్యూనికేషన్స్\" is more specific to tech. Let's use \"కమ్యూనికేషన్స్\".\n    One check on \"Features\": Input \"Features\". Telugu \"విశేషాలు\".\n    One check on \"Misc\": Input \"Misc\". Telugu \"ఇతరాలు\".\n\n    Wait, constraint: \"Translate section names, field names and field values into natural Telugu.\"\n    \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n\n    Let's check values again.\n    \"Available. Released 2026, September 04\" -> \"లభ్యం. 2026, సెప్టెంబర్ 04 విడుదలైంది\".\n    \"About 140 EUR\" -> \"సుమారు 140 EUR\".\n    \"Yes\" -> \"అవును\".\n    \"No\" -> \"లేదు\".\n    \"Black, Gray, Orange, Burgundy Red\" -> \"బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర\".\n\n    Final check on JSON syntax. No markdown.\n\n    Wait, \"Release Date\" value is \"2026-09-04\". It contains numbers. Keep as is.\n    \"Launch\" -> \"Announced\": \"2026, August 28\". Keep numbers. Translate \"August\" to \"ఆగస్టు\".\n    \"Launch\" -> \"Status\": \"Available. Released 2026, September 04\". Keep numbers. Translate text.\n\n    Let's finalize the JSON content.\n\n    Wait, \"Release Date\" value is just \"2026-09-04\".\n    \"Launch\" -> \"Announced\" value is \"2026, August 28\".\n    \"Launch\" -> \"Status\" value is \"Available. Released 2026, September 04\".\n\n    Okay, ready to generate.\n\n    Wait, one detail: \"Keep numbers... exactly as in the source\".\n    \"2026-09-04\" -> \"2026-09-04\".\n    \"2026, August 28\" -> \"2026, ఆగస్టు 28\".\n    \"2026, September 04\" -> \"2026, సెప్టెంబర్ 04\".\n    \"About 140 EUR\" -> \"సుమారు 140 EUR\".\n\n    One more check: \"For common technical words that have no good Telugu equivalent, transliterate them into Telugu script.\"\n    Examples: \"Fingerprint\", \"Accelerometer\", \"Card slot\", \"Chipset\".\n    So \"Card slot\" -> \"క్యార్డ్ స్లాట్\".\n    \"Chipset\" -> \"చిప్‌సెట్\".\n    \"Accelerometer\" -> \"అసిలరోమీటర్\" (Wait, is there a Telugu word? No. Transliterate).\n    \"Fingerprint\" -> \"ఫింగర్‌ప్రింట్\".\n\n    Okay, proceeding.\n\n    Wait, \"Selfie camera\" key.\n    Input: \"Selfie camera\".\n    Translation: \"సెల్ఫీ కెమెరా\".\n\n    Input: \"Main Camera\".\n    Translation: \"ప్రధాన కెమెరా\".\n\n    Input: \"Network\".\n    Translation: \"నెట్‌వర్క్\".\n\n    Input: \"Launch\".\n    Translation: \"లాంచ్\".\n\n    Input: \"Body\".\n    Translation: \"బాడీ\".\n\n    Input: \"Display\".\n    Translation: \"ప్రదర్శనం\".\n\n    Input: \"Platform\".\n    Translation: \"ప్లాట్‌ఫారమ్\".\n\n    Input: \"Memory\".\n    Translation: \"మెమరీ\".\n\n    Input: \"Sound\".\n    Translation: \"సౌండ్\".\n\n    Input: \"Comms\".\n    Translation: \"కమ్యూనికేషన్స్\".\n\n    Input: \"Features\".\n    Translation: \"విశేషాలు\".\n\n    Input: \"Battery\".\n    Translation: \"బ్యాటరీ\".\n\n    Input: \"Misc\".\n    Translation: \"ఇతరాలు\".\n\n    Input: \"Mobile Name\".\n    Translation: \"మొబైల్ పేరు\".\n\n    Input: \"Release Date\".\n    Translation: \"విడుదల తేదీ\".\n\n    Input: \"Technology\".\n    Translation: \"టెక్నాలజీ\".\n\n    Input: \"2G bands\".\n    Translation: \"2G బ్యాండ్స్\".\n\n    Input: \"3G bands\".\n    Translation: \"3G బ్యాండ్స్\".\n\n    Input: \"4G bands\".\n    Translation: \"4G బ్యాండ్స్\".\n\n    Input: \"Speed\".\n    Translation: \"వేగం\".\n\n    Input: \"Announced\".\n    Translation: \"ప్రకటించబడిన\".\n\n    Input: \"Status\".\n    Translation: \"స్థితి\".\n\n    Input: \"Dimensions\".\n    Translation: \"మాపకాలు\".\n\n    Input: \"Weight\".\n    Translation: \"భారం\".\n\n    Input: \"Build\".\n    Translation: \"నిర్మాణం\".\n\n    Input: \"SIM\".\n    Translation: \"SIM\".\n\n    Input: \"Type\".\n    Translation: \"రకం\".\n\n    Input: \"Size\".\n    Translation: \"సైజ్\".\n\n    Input: \"Resolution\".\n    Translation: \"రెజల్యూషన్\".\n\n    Input: \"OS\".\n    Translation: \"ఆపరేటింగ్ సిస్టమ్\".\n\n    Input: \"CPU\".\n    Translation: \"CPU\".\n\n    Input: \"GPU\".\n    Translation: \"GPU\".\n\n    Input: \"Card slot\".\n    Translation: \"క్యార్డ్ స్లాట్\".\n\n    Input: \"Internal\".\n    Translation: \"అంతర్గత\".\n\n    Input: \"Single\".\n    Translation: \"ఒకటి\".\n\n    Input: \"Features\" (under Camera).\n    Translation: \"విశేషాలు\".\n\n    Input: \"Video\".\n    Translation: \"వీడియో\".\n\n    Input: \"Loudspeaker\".\n    Translation: \"లౌడ్‌స్పీకర్\".\n\n    Input: \"3.5mm jack\".\n    Translation: \"3.5mm జాక్\".\n\n    Input: \"WLAN\".\n    Translation: \"WLAN\".\n\n    Input: \"Bluetooth\".\n    Translation: \"బ్లూటూత్\".\n\n    Input: \"Positioning\".\n    Translation: \"లొకేషన్\".\n\n    Input: \"NFC\".\n    Translation: \"NFC\".\n\n    Input: \"Infrared port\".\n    Translation: \"ఇన్‌రెడ్ పోర్ట్\".\n\n    Input: \"Radio\".\n    Translation: \"రేడియో\".\n\n    Input: \"USB\".\n    Translation: \"USB\".\n\n    Input: \"Sensors\".\n    Translation: \"సెన్సార్లు\".\n\n    Input: \"Type\" (under Battery).\n    Translation: \"రకం\".\n\n    Input: \"Charging\".\n    Translation: \"చార్జింగ్\".\n\n    Input: \"Colors\".\n    Translation: \"రంగులు\".\n\n    Input: \"Price\".\n    Translation: \"మూల్యం\".\n\n    Wait, \"Single\" under Camera.\n    Input: \"Single\".\n    Translation: \"సింగుల్\" or \"ఒకటి\". \"Single\" usually implies the count. \"ఒకటి\" is better.\n    Wait, \"Features\" under Main Camera. Input: \"Dual-LED\". Translation: \"డ్యూల్-LED\".\n    \"Video\" under Main Camera. Input: \"Yes\". Translation: \"అవును\".\n    \"Video\" under Selfie Camera. Input: \"Yes\". Translation: \"అవును\".\n\n    Okay, looks good.\n\n    One final check on \"Release Date\" value: \"2026-09-04\".\n    \"Launch\" -> \"Announced\": \"2026, August 28\".\n    \"Launch\" -> \"Status\": \"Available. Released 2026, September 04\".\n    \"Misc\" -> \"Price\": \"About 140 EUR\".\n\n    Wait, \"Available. Released 2026, September 04\".\n    Translation: \"లభ్యం. 2026, సెప్టెంబర్ 04 విడుదలైంది\".\n\n    Wait, \"About 140 EUR\".\n    Translation: \"సుమారు 140 EUR\".\n\n    Wait, \"Black, Gray, Orange, Burgundy Red\".\n    Translation: \"బ్లాక్, గ్రే, ఆరంజ్, బర్గండీ ఎర్ర\".\n\n    Wait, \"Fingerprint (side-mounted), accelerometer\".\n    Translation: \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అసిలరోమీటర్\".\n\n    Wait, \"Glass front, plastic back, plastic frame\".\n    Translation: \"గ్లాస్ ముందు, ప్లాస్టిక్ వెనుక, ప్లాస్టిక్ ఫ్రేమ్\".\n\n    Wait, \"Nano-SIM + Nano-SIM\".\n    Translation: \"Nano-SIM + Nano-SIM\". (Keep as is).\n\n    Wait, \"IPS LCD, 120Hz\".\n    Translation: \"IPS LCD, 120Hz\". (Keep as is).\n\n    Wait, \"720 x 1600 pixels, 20:9 ratio (~259 ppi density)\".\n    Translation: \"720 x 1600 pixels, 20:9 ratio (~259 ppi density)\". (Keep as is).\n\n    Wait, \"64GB 4GB RAM, 128GB 4GB RAM\".\n    Translation: \"64GB 4GB RAM, 128GB 4GB RAM\". (Keep as is).\n\n    Wait, \"Unisoc T7250 (12 nm)\".\n    Translation: \"Unisoc T7250 (12 nm)\". (Keep as is).\n\n    Wait, \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\".\n    Translation: \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\". (Keep as is).\n\n    Wait, \"Mali-G57 MP1\".\n    Translation: \"Mali-G57 MP1\". (Keep as is).\n\n    Wait, \"microSDXC (dedicated slot)\".\n    Translation: \"microSDXC (dedicated slot)\". (Keep as is).\n\n    Wait, \"Li-Po 5200 mAh\".\n    Translation: \"Li-Po 5200 mAh\". (Keep as is).\n\n    Wait, \"15W wired\".\n    Translation: \"15W wired\". (Keep as is).\n\n    Wait, \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\".\n    Translation: \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\". (Keep as is).\n\n    Wait, \"USB Type-C, OTG\".\n    Translation: \"USB Type-C, OTG\". (Keep as is).\n\n    Wait, \"GSM / HSPA / LTE\".\n    Translation: \"GSM / HSPA / LTE\". (Keep as is).\n\n    Wait, \"GSM 850 / 900 / 1800 / 1900\".\n    Translation: \"GSM 850 / 900 / 1800 / 1900\". (Keep as is).\n\n    Wait, \"HSDPA 900 / 2100\".\n    Translation: \"HSDPA 900 / 2100\". (Keep as is).\n\n    Wait, \"LTE\".\n    Translation: \"LTE\". (Keep as is).\n\n    Wait, \"HSPA, LTE\".\n    Translation: \"HSPA, LTE\". (Keep as is).\n\n    Okay, I think I have everything covered.\n    I will ensure the JSON keys are in the exact same order as the source.\n    The prompt says \"Return ONLY a JSON object... same number of sections and the same number of fields in the same order.\"\n\n    Let's double check the \"Selfie camera\" key. In the source it is \"Selfie camera\". In Telugu \"సెల్ఫీ కెమెరా\".\n    In the source \"Main Camera\". In Telugu \"ప్రధాన కెమెరా\".\n\n    One detail: \"Announced\" -> \"ప్రకటించబడిన\".\n    \"Status\" -> \"స్థితి\".\n\n    Okay, generating JSON.\n\n    Wait, \"About 140 EUR\". \"EUR\" is a currency code, keep as is. \"About\" -> \"సుమారు\".\n\n    Wait, \"2026, August 28\". \"August\" -> \"ఆగస్టు\". \"28\" -> \"28\".\n\n    Wait, \"Available. Released 2026, September 04\". \"Available\" -> \"లభ్యం\". \"Released\" -> \"విడుదలైంది\". \"2026, September 04\" -> \"2026, సెప్టెంబర్ 04\".\n\n    Wait, \"Black, Gray, Orange, Burgundy Red\". \"Black\" -> \"బ్లాక్\". \"Gray\" -> \"గ్రే\". \"Orange\" -> \"ఆరంజ్\". \"Burgundy Red\" -> \"బర్గండీ ఎర్ర\".\n\n    Wait, \"Fingerprint (side-mounted), accelerometer\". \"Fingerprint\" -> \"ఫింగర్‌ప్రింట్\". \"side-mounted\" -> \"సైడ్-మౌంట్డ్\". \"accelerometer\" -> \"అసిలరోమీటర్\".\n\n    Wait, \"Yes\" -> \"అవును\".\n    Wait, \"No\" -> \"లేదు\".\n\n    Wait, \"Dimensions\": \"-\". Keep \"-\".\n    Wait, \"Weight\": \"-\". Keep \"-\".\n\n    Okay.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 10984,
+    "prompt_tokens": 894,
+    "total_tokens": 11878,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 308.74
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,86 @@
+{
+ "id": "test_021",
+ "back": {
+  "Mobile Name": "Honor X7e Plus 4G",
+  "Release Date": "2026-08-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G Bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announcement": "2026, August",
+   "Status": "Available. Released in August 2026"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "218.5 g (7.72 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "Memory": {
+   "Card Slot": "No",
+   "Internal": "256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.8, (wide), AF auxiliary lens",
+   "Features": "LED flash, Panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie Camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm Jack": "No"
+  },
+  "Connectivity": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, Dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "None",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired, 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Honor X7e Plus 4G\",\n \"Release Date\": \"2026-08-21\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G Bands\": \"LTE\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announcement\": \"2026, August\",\n  \"Status\": \"Available. Released in August 2026\"\n },\n \"Body\": {\n  \"Dimensions\": \"168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)\",\n  \"Weight\": \"218.5 g (7.72 oz)\",\n  \"Build\": \"Glass front, plastic frame, plastic back\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"TFT LCD, 120Hz, 1020 nits (HBM)\",\n  \"Size\": \"6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1592 pixels (~254 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16, MagicOS 10\",\n  \"Chipset\": \"Qualcomm SM6225 Snapdragon 685 (6 nm)\",\n  \"CPU\": \"Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)\",\n  \"GPU\": \"Adreno 610\"\n },\n \"Memory\": {\n  \"Card Slot\": \"No\",\n  \"Internal\": \"256GB 6GB RAM\"\n },\n \"Main Camera\": {\n  \"Dual\": \"108 MP, f/1.8, (wide), AF auxiliary lens\",\n  \"Features\": \"LED flash, Panorama, HDR\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"5 MP, f/2.2, (wide)\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes, with stereo speakers\",\n  \"3.5mm Jack\": \"No\"\n },\n \"Connectivity\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, Dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"4.2, A2DP, LE, aptX HD, LHDC 5.0\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\",\n  \"NFC\": \"Yes (market/region dependent)\",\n  \"Radio\": \"None\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n },\n \"Battery\": {\n  \"Type\": \"Li-Po 8100 mAh\",\n  \"Charging\": \"45W wired, 7.5W reverse wired\"\n },\n \"Misc\": {\n  \"Colors\": \"Sunrise Orange, Desert Gold, Velvet Black\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 859,
+   "prompt_tokens": 1148,
+   "total_tokens": 2007,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8082",
+  "latency_s": 42.26
+ }
+}

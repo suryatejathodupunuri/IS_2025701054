@@ -1,0 +1,237 @@
+{
+  "Mobile Name": "Sharp Aquos R11",
+  "Release Date": "2026-07-09",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, June 16",
+    "Status": "Available. Released 2026, July 09"
+  },
+  "Body": {
+    "Dimensions": "156 x 74 x 8.9 mm (6.14 x 2.91 x 0.35 in)",
+    "Weight": "195 g (6.88 oz)",
+    "Build": "Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame",
+    "SIM": "Nano-SIM + eSIM"
+  },
+  "Display": {
+    "Type": "PRO IGZO LTPO OLED, 240Hz, Dolby Vision, HDR, 1800 nits (HBM), 3600 nits (peak)",
+    "Size": "6.5 inches, 103.7 cm 2 (~89.8% screen-to-body ratio)",
+    "Resolution": "1080 x 2340 pixels, 19.5:9 ratio (~396 ppi density)",
+    "Protection": "Corning Gorilla Glass Victus 2"
+  },
+  "Platform": {
+    "OS": "Android 16, up to 3 major OS updates",
+    "Chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+    "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+    "GPU": "Adreno 825"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 12GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS 38.5 MP, f/2.4, 68mm (telephoto), 1/2.88\", PDAF, OIS, 3x optical zoom 50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF",
+    "Features": "Color spectrum sensor, Leica lens, LED flash, HDR, panorama",
+    "Video": "4K@30fps, 1080p@30/60fps, gyro-EIS, Dolby Vision HDR"
+  },
+  "Selfie camera": {
+    "Single": "50.3 MP, f/2.2, 23mm (wide), 1/2.88\", PDAF",
+    "Video": "1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7",
+    "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, Auracast",
+    "Positioning": "GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS",
+    "NFC": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 3.2, Display Port 1.4"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "5100 mAh",
+    "Charging": "36W wired, PD3.0"
+  },
+  "Misc": {
+    "Colors": "Navy, Ivory, Terracotta",
+    "Models": "SH-51G, SH-M35"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, June 16 Status Available. Released 2026, July 09 Body Dimensions 156 x 74 x 8.9 mm (6.14 x 2.91 x 0.35 in) Weight 195 g (6.88 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM Nano-SIM + eSIM IP68/IP69 dust tight and water ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 156 x 74 x 8.9 mm (6.14 x 2.91 x 0.35 in) Weight 195 g (6.88 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM Nano-SIM + eSIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) M",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, June 16 Status Available. Released 2026, July 09",
+        "below": "Display Type PRO IGZO LTPO OLED, 240Hz, Dolby Vision, HDR, 1800 nits (HBM), 3600 nits (peak) Size 6.5 inches, 103.7 cm 2 (~89.8% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~396 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 16, up to 3 major OS upd",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 156 x 74 x 8.9 mm (6.14 x 2.91 x 0.35 in) Weight 195 g (6.88 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM Nano-SIM + eSIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) M",
+        "below": "Platform OS Android 16, up to 3 major OS updates Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM UFS 4.1 Main Cam",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 156 x 74 x 8.9 mm (6.14 x 2.91 x 0.35 in) Weight 195 g (6.88 oz) Build Glass front (Gorilla Glass Victus 2), glass back (Gorilla Glass Victus 2), aluminum frame SIM Nano-SIM + eSIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) M",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 12GB RAM UFS 4.1 Main Camera Dual 50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS 38.5 MP, f/2.4, 68mm (telephoto), 1/2.88\", PDAF, OIS, 3x optical zoom 50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF Features Color spectrum sensor, ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type PRO IGZO LTPO OLED, 240Hz, Dolby Vision, HDR, 1800 nits (HBM), 3600 nits (peak) Size 6.5 inches, 103.7 cm 2 (~89.8% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~396 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 16, up to 3 major OS upd",
+        "below": "Main Camera Dual 50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS 38.5 MP, f/2.4, 68mm (telephoto), 1/2.88\", PDAF, OIS, 3x optical zoom 50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF Features Color spectrum sensor, Leica lens, LED flash, HDR, panorama Video 4K@30fps, 1080p@30/60fps,",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type PRO IGZO LTPO OLED, 240Hz, Dolby Vision, HDR, 1800 nits (HBM), 3600 nits (peak) Size 6.5 inches, 103.7 cm 2 (~89.8% screen-to-body ratio) Resolution 1080 x 2340 pixels, 19.5:9 ratio (~396 ppi density) Protection Corning Gorilla Glass Victus 2 Platform OS Android 16, up to 3 major OS upd",
+        "below": "Selfie camera Single 50.3 MP, f/2.2, 23mm (wide), 1/2.88\", PDAF Video 1080p@30/60fps, gyro-EIS Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Snapdragon Sound 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 Bluetooth 6.0, A2DP, LE, ap",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS 38.5 MP, f/2.4, 68mm (telephoto), 1/2.88\", PDAF, OIS, 3x optical zoom 50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF Features Color spectrum sensor, Leica lens, LED flash, HDR, panorama Video 4K@30fps, 1080p@30/60fps,",
+        "below": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Snapdragon Sound 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, Auracast Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Rad",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS 38.5 MP, f/2.4, 68mm (telephoto), 1/2.88\", PDAF, OIS, 3x optical zoom 50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF Features Color spectrum sensor, Leica lens, LED flash, HDR, panorama Video 4K@30fps, 1080p@30/60fps,",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, Auracast Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB USB Type-C 3.2, Display Port 1.4 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Typ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50.3 MP, f/1.9, 23mm (wide), 1/1.55\", dual pixel PDAF, OIS 38.5 MP, f/2.4, 68mm (telephoto), 1/2.88\", PDAF, OIS, 3x optical zoom 50.3 MP, f/2.2, 13mm, 122˚ (ultrawide), 1/2.55\", PDAF Features Color spectrum sensor, Leica lens, LED flash, HDR, panorama Video 4K@30fps, 1080p@30/60fps,",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 5100 mAh Charging 36W wired, PD3.0 Misc Colors Navy, Ivory, Terracotta Models SH-51G, SH-M35 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compar",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Snapdragon Sound 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, Auracast Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Rad",
+        "below": "Battery Type 5100 mAh Charging 36W wired, PD3.0 Misc Colors Navy, Ivory, Terracotta Models SH-51G, SH-M35 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Sharp Aquos R11 - user opinions and reviews s santengomiri Kxd 25 Nov 2026",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers (with Dolby Atmos) 3.5mm jack No Snapdragon Sound 24-bit/192kHz Hi-Res & Hi-Res wireless audio Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, Auracast Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Rad",
+        "below": "Misc Colors Navy, Ivory, Terracotta Models SH-51G, SH-M35 Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Sharp Aquos R11 - user opinions and reviews s santengomiri Kxd 25 Nov 2026 It's baffling how with each new release of the ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7 Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, Auracast Positioning GPS (L1+L5), BDS, GALILEO, QZSS, GLONASS NFC Yes Radio No USB USB Type-C 3.2, Display Port 1.4 Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Typ",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Sharp Aquos R11 - user opinions and reviews s santengomiri Kxd 25 Nov 2026 It's baffling how with each new release of the R series, the phones gets worse and worse. Sharp phones tr",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "777cdb073da1",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/sharp_aquos_r11_5g-14740.php",
+      "retrieved_at": "2026-12-10T16:24:10+05:30",
+      "release_date_evidence": "Status Available. Released 2026, July 09"
+    },
+    "release_year": 2026,
+    "family_group": "sharp aquos r11",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

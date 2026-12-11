@@ -1,0 +1,189 @@
+{
+ "id": "test_005",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Pova 8",
+  "Release Date": "2026-07-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, June 11",
+   "Status": "Available. Released 2026, July 01"
+  },
+  "Body": {
+   "Dimensions": "165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)",
+   "Weight": "225 g (7.94 oz)",
+   "Build": "Glass front, plastic back, plastic frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 144Hz",
+   "Size": "6.76 inches, 112.6 cm 2 (~86.6% screen-to-body ratio)",
+   "Resolution": "1080 x 2344 pixels, 19.5:9 ratio (~381 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot) - India model only",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "50 MP, f/1.8, 23mm (wide), 1/1.95\", 0.8µm, PDAF Auxiliary lens",
+   "Features": "Dual-LED flash",
+   "Video": "1440p@30fps, 1080p@30/60fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP, f/2.2, 24mm (wide), 1/3.06\", 1.12µm",
+   "Video": "1440p@30fps, 1080p@60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers (with Dolby Atmos)",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.4, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "FM radio, recording",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+   "Type": "8000 mAh",
+   "Charging": "45W wired, 50% in 35 min 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)",
+   "Models": "LK6",
+   "Price": "About 270 EUR"
+  },
+  "Our Tests": {
+   "Performance": "AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)",
+   "Display": "991 nits max brightness (measured)",
+   "Loudspeaker": "-27.8 LUFS (Good)",
+   "Battery": "Active use score 17:17h"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Pova 8",
+  "విడుదల తేదీ": "2026-07-01",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, జూన్ 11",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల 2026, జూలై 01"
+  },
+  "బాడీ": {
+   "కొలతలు": "165.7 x 78.5 x 8.8 mm (6.52 x 3.09 x 0.35 in)",
+   "బరువు": "225 g (7.94 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ బ్యాక్, ప్లాస్టిక్ ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 144Hz",
+   "పరిమాణం": "6.76 inches, 112.6 cm 2 (~86.6% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "1080 x 2344 పిక్సెల్స్, 19.5:9 రేషియో (~381 ppi డెన్సిటీ)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 7100 (6 nm)",
+   "CPU": "Octa-core (4x2.4 GHz Cortex-A78 & 4x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G610 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (షేర్డ్ SIM స్లాట్‌ను ఉపయోగిస్తుంది) - ఇండియా మోడల్ మాత్రమే",
+   "ఇంటర్నల్": "128GB 6GB RAM, 128GB 8GB RAM, 256GB 8GB RAM"
+  },
+  "మెయిన్ కెమెరా": {
+   "డ్యూయల్": "50 MP, f/1.8, 23mm (wide), 1/1.95\", 0.8µm, PDAF ఆక్సిలరీ లెన్స్",
+   "ఫీచర్లు": "Dual-LED ఫ్లాష్",
+   "వీడియో": "1440p@30fps, 1080p@30/60fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "13 MP, f/2.2, 24mm (wide), 1/3.06\", 1.12µm",
+   "వీడియో": "1440p@30fps, 1080p@60fps"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును, స్టీరియో స్పీకర్స్‌తో (Dolby Atmos) తో)",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.4, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GLONASS, GALILEO, BDS",
+   "NFC": "అవును",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "FM రేడియో, రికార్డింగ్",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సెలెరోమీటర్, గైరో, ప్రాక్సిమిటీ, కాంపస్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "8000 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్, 50% in 35 min 10W రివర్స్ వైర్డ్"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)",
+   "మోడల్స్": "LK6",
+   "ధర": "సుమారుగా 270 EUR"
+  },
+  "మా పరీక్షలు": {
+   "పెర్ఫార్మెన్స్": "AnTuTu: 666199 (v10), 811323 (v11) GeekBench: 2914 (v6) 3DMark: 695 (Wild Life Extreme)",
+   "డిస్ప్లే": "991 nits గరిష్ట ప్రకాశం (కొలవబడింది)",
+   "లౌడ్ స్పీకర్": "-27.8 LUFS (మంచిది)",
+   "బ్యాటరీ": "యాక్టివ్ యూజ్ స్కోర్ 17:17h"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"[[T12]], జూన్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల [[T14]], జూలై [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, ప్లాస్టిక్ బ్యాక్, ప్లాస్టిక్ ఫ్రేమ్\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T20]]\",\n  \"పరిమాణం\": \"[[T21]] స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"[[T22]] పిక్సెల్స్, [[T23]] రేషియో ([[T24]] డెన్సిటీ)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T25]]\": \"[[T26]]\",\n  \"చిప్‌సెట్\": \"Mediatek [[T27]]\",\n  \"[[T28]]\": \"Octa-core ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T32]] (షేర్డ్ [[T33]] స్లాట్‌ను ఉపయోగిస్తుంది) - ఇండియా మోడల్ మాత్రమే\",\n  \"ఇంటర్నల్\": \"[[T34]]\"\n },\n \"మెయిన్ కెమెరా\": {\n  \"డ్యూయల్\": \"[[T35]] (wide), [[T36]] ఆక్సిలరీ లెన్స్\",\n  \"ఫీచర్లు\": \"Dual-LED ఫ్లాష్\",\n  \"వీడియో\": \"[[T37]]\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T38]] (wide), [[T39]]\",\n  \"వీడియో\": \"[[T40]]\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును, స్టీరియో స్పీకర్స్‌తో ([[T41]] తో)\",\n  \"[[T42]] జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T43]]\": \"[[T44]] a/b/g/n/ac, డ్యూయల్-బ్యాండ్\",\n  \"[[T45]]\": \"[[T46]]\",\n  \"పొజిషనింగ్\": \"[[T47]]\",\n  \"[[T48]]\": \"అవును\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"[[T49]] రేడియో, రికార్డింగ్\",\n  \"[[T50]]\": \"[[T51]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్), యాక్సెలెరోమీటర్, గైరో, ప్రాక్సిమిటీ, కాంపస్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T52]]\",\n  \"ఛార్జింగ్\": \"[[T53]] వైర్డ్, [[T54]] రివర్స్ వైర్డ్\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"Arc White, Graphite Black, Helios Orange, Echo Green, Bit White (India), Terminal Green (India)\",\n  \"మోడల్స్\": \"[[T55]]\",\n  \"ధర\": \"సుమారుగా [[T56]]\"\n },\n \"మా పరీక్షలు\": {\n  \"పెర్ఫార్మెన్స్\": \"AnTuTu: [[T57]] GeekBench: [[T58]] (Wild Life Extreme)\",\n  \"డిస్ప్లే\": \"[[T59]] గరిష్ట ప్రకాశం (కొలవబడింది)\",\n  \"లౌడ్ స్పీకర్\": \"[[T60]] (మంచిది)\",\n  \"బ్యాటరీ\": \"యాక్టివ్ యూజ్ స్కోర్ [[T61]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1131,
+    "prompt_tokens": 1081,
+    "total_tokens": 2212,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 53.14
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 62,
+  "restored": 62,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

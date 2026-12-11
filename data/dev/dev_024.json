@@ -1,0 +1,213 @@
+{
+  "Mobile Name": "Xiaomi Redmi Watch 6 Lite",
+  "Release Date": "2026-08-29",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "Speed": "No",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, August",
+    "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+    "Dimensions": "49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in)",
+    "Weight": "29 g (1.02 oz)",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "AMOLED",
+    "Size": "1.96 inches",
+    "Resolution": "410 x 502 pixels (~331 ppi density)"
+  },
+  "Platform": {
+    "OS": "HyperOS"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "Unspecified"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "No",
+    "Bluetooth": "5.3, A2DP, LE",
+    "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "No"
+  },
+  "Features": {
+    "Sensors": "Accelerometer, gyro, heart rate, SpO2"
+  },
+  "Battery": {
+    "Type": "Li-Po 470 mAh"
+  },
+  "Misc": {
+    "Colors": "Black, Silver",
+    "Price": "About 70 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, August Status Available. Released 2026, August Body Dimensions 49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in) Weight 29 g (1.02 oz) SIM No IPX8/5ATM water resistant (immersible up to 1.5m for 30 min) Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi den",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No",
+        "below": "Body Dimensions 49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in) Weight 29 g (1.02 oz) SIM No IPX8/5ATM water resistant (immersible up to 1.5m for 30 min) Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi density) Platform OS HyperOS Memory Card slot No Internal Unspecified Cam",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, August Status Available. Released 2026, August",
+        "below": "Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi density) Platform OS HyperOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A Speed No GPRS No EDGE No Launch Announced 2026, August Status Available. Released 2026, August Body Dimensions 49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in) Weight 29 g (1.02 oz) SIM No IPX8/5ATM water resistant (imme",
+        "below": "Platform OS HyperOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August Status Available. Released 2026, August Body Dimensions 49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in) Weight 29 g (1.02 oz) SIM No IPX8/5ATM water resistant (immersible up to 1.5m for 30 min) Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi den",
+        "below": "Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August Status Available. Released 2026, August Body Dimensions 49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in) Weight 29 g (1.02 oz) SIM No IPX8/5ATM water resistant (immersible up to 1.5m for 30 min) Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi den",
+        "below": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2 Battery Type Li-Po 470 mAh",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, August Status Available. Released 2026, August Body Dimensions 49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in) Weight 29 g (1.02 oz) SIM No IPX8/5ATM water resistant (immersible up to 1.5m for 30 min) Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi den",
+        "below": "Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2 Battery Type Li-Po 470 mAh Misc Colors Black, Silver Price About 70 EUR",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 49.1 x 40.1 x 11.4 mm (1.93 x 1.58 x 0.45 in) Weight 29 g (1.02 oz) SIM No IPX8/5ATM water resistant (immersible up to 1.5m for 30 min) Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi density) Platform OS HyperOS Memory Card slot No Internal Unspecified Cam",
+        "below": "Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2 Battery Type Li-Po 470 mAh Misc Colors Black, Silver Price About 70 EUR Disclaimer. We can not guarantee that the information on this page ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED Size 1.96 inches Resolution 410 x 502 pixels (~331 ppi density) Platform OS HyperOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No",
+        "below": "Features Sensors Accelerometer, gyro, heart rate, SpO2 Battery Type Li-Po 470 mAh Misc Colors Black, Silver Price About 70 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Platform OS HyperOS Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No",
+        "below": "Battery Type Li-Po 470 mAh Misc Colors Black, Silver Price About 70 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Redmi Watch 6 Lite - user opinions and reviews s seeking 0@p 29 Nov 2026 Absolutely not... we need an",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal Unspecified Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2",
+        "below": "Misc Colors Black, Silver Price About 70 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Redmi Watch 6 Lite - user opinions and reviews s seeking 0@p 29 Nov 2026 Absolutely not... we need an 800 mAh battery. + More fe",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Camera No Sound Loudspeaker Yes 3.5mm jack No Comms WLAN No Bluetooth 5.3, A2DP, LE Positioning GPS, GALILEO, GLONASS, BDS, QZSS NFC No Radio No USB No Features Sensors Accelerometer, gyro, heart rate, SpO2 Battery Type Li-Po 470 mAh",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Xiaomi Redmi Watch 6 Lite - user opinions and reviews s seeking 0@p 29 Nov 2026 Absolutely not... we need an 800 mAh battery. + More features Reply Read all opinions Post your opin",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "65785d2e15b6",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/xiaomi_redmi_watch_6_lite-14821.php",
+      "retrieved_at": "2026-12-10T16:20:24+05:30",
+      "release_date_evidence": "Released 2026, August 29"
+    },
+    "release_year": 2026,
+    "family_group": "xiaomi redmi watch 6",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

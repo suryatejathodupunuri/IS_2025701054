@@ -1,0 +1,387 @@
+{
+ "id": "test_014",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Robot Phone",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm",
+   "Weight": "248 g (8.75 oz)",
+   "Build": "Glass front, aluminum frame, titanium gimbal",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "Size": "6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)",
+   "Protection": "Giant Rhinoceros Glass"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "Features": "Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading",
+   "Video": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display), accelerometer, compass, gyro, proximity"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 7060 mAh",
+   "Charging": "120W wired 50W wireless"
+  },
+  "Misc": {
+   "Colors": "Silver, Gray",
+   "Models": "APH-AN00",
+   "Price": "About 1280 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor Robot Phone",
+  "रिलीज़ तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "गति": "HSPA, LTE, 5G"
+  },
+  "प्रारंभ": {
+   "घोषित": "2026, अगस्त 12",
+   "स्थिति": "उपलब्ध। 2026, अगस्त 18 को जारी किया गया"
+  },
+  "शरीर": {
+   "आयाम": "खुला: 190.5 x 72.9 x 9.6 mm कैमरा फोल्ड: 151.4 x 72.9 x 9.6 mm",
+   "वजन": "248 g (8.75 oz)",
+   "निर्माण": "ग्लास फ्रंट, एल्यूमीनियम फ्रेम, टाइटेनियम जिम्बल",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B रंग, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (शिखर)",
+   "Size": "6.31 inches, 97.6 cm 2 (~88.4% स्क्रीन-टू-बॉडी अनुपात)",
+   "Resolution": "1216 x 2640 पिक्सेल, 19.5:9 अनुपात (~461 ppi घनत्व)",
+   "Protection": "जियंट राइनोसरोस ग्लास"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, MagicOS 10",
+   "चिपसेट": "Qualcomm SM8850-AC Snapdragon 8 एलिजेंट जन 5 (3 nm)",
+   "CPU": "ऑक्टा-कोर (2x4.6 GHz ओरियन V3 फ़ॉनिक्स L + 6x3.62 GHz ओरियन V3 फ़ॉनिक्स M)",
+   "GPU": "Adreno 840"
+  },
+  "याददाश्त": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "त्रिक": "200 MP, f/1.6, 23mm (वाइड), 1/1.28\", PDAF, OIS, वापस लेने योग्य मोटराइज्ड 4DoF जिम्बल सिस्टम 200 MP, f/2.6, 62mm (परिस्कोप टेलीफोटो), 1/1.4\", PDAF, OIS, 2.7x ऑप्टिकल ज़ूम 50 MP, f/2.0, 122˚ (अल्ट्रावाइड), ड्यूल पिक्सेल PDAF",
+   "विशेषताएं": "लेज़र AF, LED फ्लैश, रंग स्पेक्ट्रम सेंसर, 3D स्वचालित विषय ट्रैकिंग, 10-bit Log-C3 वीडियो एन्कोडिंग, LUT रंग ग्रेडिंग",
+   "वीडियो": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, ज़ाय्रो-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "ध्वनि": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, ड्यूल-बैंड",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX एडाप्टिव, aptX लॉसलेस, LHDC 5, ऑरैकास्ट, ASHA",
+   "स्थिति निर्धारण": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2, डिस्प्ले पोर्ट 1.2, OTG"
+  },
+  "विशेषताएं": {
+   "संवेदक": "अंगूठे का निशान (स्क्रीन के नीचे), त्वरित त्वरक, दिशा-संकेतक, गिरस्को, निकटता"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Po 7060 mAh",
+   "चार्जिंग": "120W तार द्वारा 50W तारही"
+  },
+  "Misc": {
+   "Colors": "चांदी, ग्रे",
+   "Models": "APH-AN00",
+   "Price": "लगभग 1280 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज़ तारीख\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 36,
+    "prompt_tokens": 229,
+    "total_tokens": 265,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.67
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"[[T9]] बैंड\": \"[[T10]]\",\n  \"गति\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 298,
+    "total_tokens": 405,
+    "prompt_tokens_details": {
+     "cached_tokens": 294
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.69
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"प्रारंभ\": {\n  \"घोषित\": \"[[T12]], अगस्त [[T13]]\",\n  \"स्थिति\": \"उपलब्ध। [[T14]], अगस्त [[T15]] को जारी किया गया\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 68,
+    "prompt_tokens": 254,
+    "total_tokens": 322,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.72
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"शरीर\": {\n  \"आयाम\": \"खुला: [[T16]] कैमरा फोल्ड: [[T17]]\",\n  \"वजन\": \"[[T18]]\",\n  \"निर्माण\": \"ग्लास फ्रंट, एल्यूमीनियम फ्रेम, टाइटेनियम जिम्बल\",\n  \"[[T19]]\": \"[[T20]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 110,
+    "prompt_tokens": 283,
+    "total_tokens": 393,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.7
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T21]] रंग, [[T22]] (शिखर)\",\n  \"Size\": \"[[T23]] स्क्रीन-टू-बॉडी अनुपात)\",\n  \"Resolution\": \"[[T24]] पिक्सेल, [[T25]] अनुपात ([[T26]] घनत्व)\",\n  \"Protection\": \"जियंट राइनोसरोस ग्लास\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 112,
+    "prompt_tokens": 291,
+    "total_tokens": 403,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.78
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"प्लेटफॉर्म\": {\n  \"[[T27]]\": \"[[T28]]\",\n  \"चिपसेट\": \"[[T29]] एलिजेंट जन [[T30]]\",\n  \"[[T31]]\": \"ऑक्टा-कोर ([[T32]] ओरियन [[T33]] फ़ॉनिक्स [[T34]] ओरियन [[T35]] फ़ॉनिक्स [[T36]]\",\n  \"[[T37]]\": \"[[T38]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 134,
+    "prompt_tokens": 313,
+    "total_tokens": 447,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 4.65
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"याददाश्त\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"[[T39]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 43,
+    "prompt_tokens": 235,
+    "total_tokens": 278,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.75
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"मुख्य कैमरा\": {\n  \"त्रिक\": \"[[T40]] (वाइड), [[T41]], वापस लेने योग्य मोटराइज्ड [[T42]] जिम्बल सिस्टम [[T43]] (परिस्कोप टेलीफोटो), [[T44]] ऑप्टिकल ज़ूम [[T45]] (अल्ट्रावाइड), ड्यूल पिक्सेल [[T46]]\",\n  \"विशेषताएं\": \"लेज़र [[T47]] फ्लैश, रंग स्पेक्ट्रम सेंसर, [[T48]] स्वचालित विषय ट्रैकिंग, [[T49]] वीडियो एन्कोडिंग, [[T50]] रंग ग्रेडिंग\",\n  \"वीडियो\": \"[[T51]], ज़ाय्रो-EIS, [[T52]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 222,
+    "prompt_tokens": 349,
+    "total_tokens": 571,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 7.54
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T53]] (wide)\",\n  \"Video\": \"[[T54]], gyro-EIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 245,
+    "total_tokens": 287,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.75
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ध्वनि\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"[[T55]] जैक\": \"नहीं\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 53,
+    "prompt_tokens": 241,
+    "total_tokens": 294,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.21
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"संचार\": {\n  \"[[T56]]\": \"[[T57]], ड्यूल-बैंड\",\n  \"[[T58]]\": \"[[T59]] एडाप्टिव, [[T60]] लॉसलेस, [[T61]], ऑरैकास्ट, [[T62]]\",\n  \"स्थिति निर्धारण\": \"[[T63]]\",\n  \"[[T64]]\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T65]]\": \"[[T66]], डिस्प्ले पोर्ट [[T67]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 166,
+    "prompt_tokens": 339,
+    "total_tokens": 505,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 5.44
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"विशेषताएं\": {\n  \"संवेदक\": \"अंगूठे का निशान (स्क्रीन के नीचे), त्वरित त्वरक, दिशा-संकेतक, गिरस्को, निकटता\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 69,
+    "prompt_tokens": 235,
+    "total_tokens": 304,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.24
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Po [[T68]]\",\n  \"चार्जिंग\": \"[[T69]] तार द्वारा [[T70]] तारही\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 58,
+    "prompt_tokens": 251,
+    "total_tokens": 309,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.77
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"चांदी, ग्रे\",\n  \"Models\": \"[[T71]]\",\n  \"Price\": \"लगभग [[T72]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 51,
+    "prompt_tokens": 249,
+    "total_tokens": 300,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.71
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 73,
+  "restored": 73,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

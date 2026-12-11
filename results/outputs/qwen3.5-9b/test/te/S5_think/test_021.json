@@ -1,0 +1,163 @@
+{
+ "id": "test_021",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Honor X7e Plus 4G",
+  "Release Date": "2026-08-21",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "Weight": "218.5 g (7.72 oz)",
+   "Build": "Glass front, plastic frame, plastic back",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "Size": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "Resolution": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "108 MP, f/1.8, (wide), AF Auxiliary Lens",
+   "Features": "LED flash, panorama, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "5 MP, f/2.2, (wide)",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "Positioning": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 8100 mAh",
+   "Charging": "45W wired 7.5W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Sunrise Orange, Desert Gold, Velvet Black"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor X7e Plus 4G",
+  "విడుదల తేదీ": "2026-08-21",
+  "నిట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్స్": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్స్": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్స్": "LTE",
+   "వేగం": "HSPA, LTE"
+  },
+  "లంచ్": {
+   "ప్రకటించబడింది": "2026, ఆగస్టు",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల"
+  },
+  "బాడీ": {
+   "పరిమాణాలు": "168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)",
+   "భారం": "218.5 g (7.72 oz)",
+   "నిర్మాణం": "కటాకం ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "TFT LCD, 120Hz, 1020 nits (HBM)",
+   "పరిమాణం": "6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1592 pixels (~254 ppi density)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "ఆపరేటింగ్ సిస్టమ్": "Android 16, MagicOS 10",
+   "చిప్‌సెట్": "Qualcomm SM6225 Snapdragon 685 (6 nm)",
+   "CPU": "ఆక్టా-కోర్ (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)",
+   "GPU": "Adreno 610"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గత": "256GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "108 MP, f/1.8, (wide), AF సహాయ లెన్స్",
+   "విశేషాలు": "LED flash, panorama, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "5 MP, f/2.2, (wide)",
+   "వీడియో": "1080p@30fps"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును, with stereo speakers",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct",
+   "Bluetooth": "4.2, A2DP, LE, aptX HD, LHDC 5.0",
+   "స్థానీకరణ": "GPS, GLONASS, GALILEO, BDS (B1I + B1C)",
+   "NFC": "అవును (మార్కెట్/ప్రాంతం ఆధారపడి)",
+   "రేడియో": "నిర్దిష్టం లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలరోమీటర్, ప్రొక్సిమిటీ, కాంప్స్"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 8100 mAh",
+   "చార్జింగ్": "45W వైర్డ్ 7.5W రివర్స్ వైర్డ్"
+  },
+  "ఇతరాలు": {
+   "రంగులు": "సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Honor X7e Plus 4G\",\n \"విడుదల తేదీ\": \"2026-08-21\",\n \"నిట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్స్\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్స్\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G బ్యాండ్స్\": \"LTE\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లంచ్\": {\n  \"ప్రకటించబడింది\": \"2026, ఆగస్టు\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల\"\n },\n \"బాడీ\": {\n  \"పరిమాణాలు\": \"168.3 x 78.5 x 8.3 mm (6.63 x 3.09 x 0.33 in)\",\n  \"భారం\": \"218.5 g (7.72 oz)\",\n  \"నిర్మాణం\": \"కటాకం ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"TFT LCD, 120Hz, 1020 nits (HBM)\",\n  \"పరిమాణం\": \"6.87 inches, 114.3 cm 2 (~86.5% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1592 pixels (~254 ppi density)\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"ఆపరేటింగ్ సిస్టమ్\": \"Android 16, MagicOS 10\",\n  \"చిప్‌సెట్\": \"Qualcomm SM6225 Snapdragon 685 (6 nm)\",\n  \"CPU\": \"ఆక్టా-కోర్ (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)\",\n  \"GPU\": \"Adreno 610\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గత\": \"256GB 6GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"108 MP, f/1.8, (wide), AF సహాయ లెన్స్\",\n  \"విశేషాలు\": \"LED flash, panorama, HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"5 MP, f/2.2, (wide)\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, with stereo speakers\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"4.2, A2DP, LE, aptX HD, LHDC 5.0\",\n  \"స్థానీకరణ\": \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\",\n  \"NFC\": \"అవును (మార్కెట్/ప్రాంతం ఆధారపడి)\",\n  \"రేడియో\": \"నిర్దిష్టం లేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంట్డ్), అక్సలరోమీటర్, ప్రొక్సిమిటీ, కాంప్స్\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 8100 mAh\",\n  \"చార్జింగ్\": \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\"\n },\n \"ఇతరాలు\": {\n  \"రంగులు\": \"సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object only.\n    *   **Constraints:**\n        *   Exact same nesting, number of sections, fields, and order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words that have no good Telugu equivalent into Telugu script.\n        *   No explanations or markdown, output only the JSON.\n\n2.  **Analyze the Source JSON:**\n    *   Root level keys: Mobile Name, Release Date, Network, Launch, Body, Display, Platform, Memory, Main Camera, Selfie camera, Sound, Comms, Features, Battery, Misc.\n    *   Nested keys: Technology, 2G bands, etc.\n    *   Values: Mix of text, numbers, units, technical specs.\n\n3.  **Translation Strategy:**\n    *   **Keys (Section/Field Names):** Translate to Telugu.\n        *   \"Mobile Name\" -> \"మొబైల్ పేరు\" (Mobile Name) or \"ఫోన్ నామం\" (Phone Name). \"మొబైల్ పేరు\" is common.\n        *   \"Release Date\" -> \"విడుదల తేదీ\" (Release Date) or \"రిలీజ్ తేదీ\". \"విడుదల తేదీ\" is natural.\n        *   \"Network\" -> \"నిట్‌వర్క్\" (Network) or \"సంవర్గం\" (Network - less common). \"నిట్‌వర్క్\" or just \"నిట్‌వర్క్ సమాచారం\". Let's use \"నిట్‌వర్క్\" for brevity or \"సంకేతాల నెట్‌వర్క్\". Standard translation often keeps \"Network\" or translates as \"నిట్‌వర్క్\". Let's go with \"నిట్‌వర్క్\".\n        *   \"Launch\" -> \"మార్కెట్ పరిచయం\" or \"ప్రకటన\". \"ప్రకటన\" (Announcement) or \"లంచ్\" (Launch). Let's use \"లంచ్\" or \"ప్రకటన\". \"మార్కెట్ లంచ్\". Let's stick to \"ప్రకటన\" (Announcement) or \"లంచ్\". Given the context of specs, \"లంచ్\" is often used. Let's use \"లంచ్\".\n        *   \"Body\" -> \"శరీరం\" (Body) -> \"కేసు\" (Case/Body). \"కేసు\" or \"బాడీ\". Let's use \"బాడీ\".\n        *   \"Display\" -> \"ఆన్పై\" or \"డిస్ప్లే\". \"డిస్ప్లే\" is common.\n        *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\" or \"ప్రణాళిక\". \"ప్లాట్‌ఫారమ్\" is common for OS/Chipset.\n        *   \"Memory\" -> \"మెమరీ\" or \"స్మార్ట్‌మెమరీ\". \"మెమరీ\".\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n        *   \"Sound\" -> \"ధ్వని\" or \"సౌండ్\". \"ధ్వని\" is natural.\n        *   \"Comms\" -> \"సంభాషణ\" or \"కమ్యూనికేషన్\". \"కమ్యూనికేషన్\" or \"సంప్రదింపు\". \"కమ్యూనికేషన్\" is safer for tech.\n        *   \"Features\" -> \"పరికరాలు\" or \"విశేషాలు\". \"విశేషాలు\".\n        *   \"Battery\" -> \"బ్యాటరీ\".\n        *   \"Misc\" -> \"ఇతరాలు\".\n    *   **Values:** Translate descriptive text, keep technical specs.\n        *   \"GSM / HSPA / LTE\" -> Keep.\n        *   \"Available. Released 2026, August\" -> \"పొందుపరుచు. 2026, ఆగస్టు విడుదల.\"\n        *   \"168.3 x 78.5 x 8.3 mm\" -> Keep numbers/units.\n        *   \"Glass front, plastic frame...\" -> \"కటాకం ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\" (Glass front, plastic frame, plastic back).\n        *   \"Nano-SIM\" -> Keep.\n        *   \"TFT LCD\" -> Keep.\n        *   \"Android 16\" -> Keep.\n        *   \"Qualcomm SM6225 Snapdragon 685\" -> Keep.\n        *   \"Octa-core\" -> Keep.\n        *   \"No\" -> \"లేదు\".\n        *   \"Yes\" -> \"అవును\" or \"అవును\" (Yes).\n        *   \"Li-Po\" -> Keep.\n        *   \"Colors\" -> \"రంగులు\".\n\n    *   **Specific Constraints:**\n        *   Latin script for numbers/units/acronyms.\n        *   Telugu script for translation.\n        *   Same JSON structure.\n\n4.  **Drafting the Translation:**\n\n    *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   \"Release Date\" -> \"విడుదల తేదీ\"\n    *   \"Network\" -> \"నిట్‌వర్క్\"\n    *   \"Technology\" -> \"టెక్నాలజీ\"\n    *   \"2G bands\" -> \"2G బ్యాండ్స్\"\n    *   \"3G bands\" -> \"3G బ్యాండ్స్\"\n    *   \"4G bands\" -> \"4G బ్యాండ్స్\"\n    *   \"Speed\" -> \"వేగం\" (Speed) -> Keep as \"వేగం\".\n    *   \"Launch\" -> \"లంచ్\"\n    *   \"Announced\" -> \"ప్రకటించబడింది\"\n    *   \"Status\" -> \"స్థితి\"\n    *   \"Body\" -> \"బాడీ\"\n    *   \"Dimensions\" -> \"పరిమాణాలు\"\n    *   \"Weight\" -> \"వెయిట్\" or \"భారం\". \"భారం\" is better.\n    *   \"Build\" -> \"నిర్మాణం\"\n    *   \"SIM\" -> \"SIM\"\n    *   \"Display\" -> \"డిస్ప్లే\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Size\" -> \"పరిమాణం\"\n    *   \"Resolution\" -> \"రిజల్యూషన్\"\n    *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    *   \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\"\n    *   \"Chipset\" -> \"చిప్‌సెట్\"\n    *   \"CPU\" -> \"CPU\" (Keep acronym)\n    *   \"GPU\" -> \"GPU\" (Keep acronym)\n    *   \"Memory\" -> \"మెమరీ\"\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    *   \"Internal\" -> \"అంతర్గత\"\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    *   \"Dual\" -> \"డ్యూయల్\"\n    *   \"Features\" (Camera) -> \"విశేషాలు\"\n    *   \"Video\" -> \"వీడియో\"\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    *   \"Single\" -> \"సింగిల్\"\n    *   \"Sound\" -> \"ధ్వని\"\n    *   \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    *   \"3.5mm jack\" -> \"3.5mm జాక్\"\n    *   \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    *   \"WLAN\" -> \"WLAN\"\n    *   \"Bluetooth\" -> \"Bluetooth\"\n    *   \"Positioning\" -> \"స్థానీకరణ\" or \"లోకేషన్\". \"స్థానీకరణ\".\n    *   \"NFC\" -> \"NFC\"\n    *   \"Radio\" -> \"రేడియో\"\n    *   \"USB\" -> \"USB\"\n    *   \"Features\" -> \"విశేషాలు\"\n    *   \"Sensors\" -> \"సెన్సార్లు\"\n    *   \"Battery\" -> \"బ్యాటరీ\"\n    *   \"Type\" -> \"రకం\"\n    *   \"Charging\" -> \"చార్జింగ్\"\n    *   \"Misc\" -> \"ఇతరాలు\"\n    *   \"Colors\" -> \"రంగులు\"\n\n    *   *Refining Values:*\n        *   \"Available. Released 2026, August\" -> \"పొందుపరుచు. 2026, ఆగస్టు విడుదల\" (Available. Released 2026, August). Or \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల\". Let's use \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల\".\n        *   \"Glass front, plastic frame, plastic back\" -> \"కటాకం ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\".\n        *   \"Nano-SIM + Nano-SIM\" -> Keep.\n        *   \"No\" -> \"లేదు\".\n        *   \"Yes\" -> \"అవును\".\n        *   \"Unspecified\" -> \"నిర్దిష్టం లేదు\".\n        *   \"Yes (market/region dependent)\" -> \"అవును (మార్కెట్/ప్రాంతం ఆధారపడి)\".\n\n    *   *Refining Keys:*\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n        *   \"Comms\" -> \"కమ్యూనికేషన్\"\n        *   \"Misc\" -> \"ఇతరాలు\"\n\n    *   *Refining Technical Acronyms:*\n        *   GSM, HSPA, LTE, 2G, 3G, 4G, mm, in, Hz, MP, f/, AF, LED, panorama, HDR, ppi, Android, Qualcomm, Snapdragon, Cortex, Adreno, SIM, RAM, Wi-Fi, Direct, Bluetooth, A2DP, LE, aptX, LHDC, GPS, GLONASS, GALILEO, BDS, NFC, USB, OTG, Li-Po, mAh, 45W, 7.5W. All these must remain in Latin script.\n\n5.  **Constructing JSON:**\n    Ensure valid JSON syntax (quotes, commas, brackets).\n\n    *   Check nesting depth.\n    *   Check field order (must match source).\n\n    *   Source: \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    *   Source: \"Release Date\" -> \"విడుదల తేదీ\"\n    *   Source: \"Network\" -> \"నిట్‌వర్క్\"\n    *   Source: \"Launch\" -> \"లంచ్\"\n    *   Source: \"Body\" -> \"బాడీ\"\n    *   Source: \"Display\" -> \"డిస్ప్లే\"\n    *   Source: \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    *   Source: \"Memory\" -> \"మెమరీ\"\n    *   Source: \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    *   Source: \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    *   Source: \"Sound\" -> \"ధ్వని\"\n    *   Source: \"Comms\" -> \"కమ్యూనికేషన్\"\n    *   Source: \"Features\" -> \"విశేషాలు\"\n    *   Source: \"Battery\" -> \"బ్యాటరీ\"\n    *   Source: \"Misc\" -> \"ఇతరాలు\"\n\n    *   Values translation details:\n        *   \"Available. Released 2026, August\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల\" (Keep 2026, August in Latin as per numbers/dates rule? \"2026\" is number, \"August\" is month name. Source says \"Keep numbers... exactly as in the source\". \"August\" is not a number. But \"2026\" is. \"August\" is a word. Usually, month names are translated. Let's translate \"August\" to \"ఆగస్టు\". Wait, constraint: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms ... exactly as in the source\". Month names are not technical acronyms. I should translate \"August\" to \"ఆగస్టు\".\n        *   \"2026-08-21\" -> Keep as is (Date format with numbers).\n        *   \"168.3 x 78.5 x 8.3 mm\" -> Keep numbers/units.\n        *   \"6.63 x 3.09 x 0.33 in\" -> Keep numbers/units.\n        *   \"218.5 g (7.72 oz)\" -> Keep numbers/units.\n        *   \"108 MP, f/1.8, (wide), AF Auxiliary Lens\" -> Keep acronyms. Translate \"Auxiliary Lens\" -> \"సహాయ లెన్స్\".\n        *   \"1080p@30fps\" -> Keep.\n        *   \"4x2.8 GHz\" -> Keep numbers/acronyms. Translate \"Cortex-A73\" -> Keep.\n        *   \"Wi-Fi 802.11 a/b/g/n/ac\" -> Keep.\n        *   \"dual-band\" -> \"డ్యూయల్-బ్యాండ్\" (Keep technical term transliteration/translation).\n        *   \"Yes\" -> \"అవును\". \"No\" -> \"లేదు\".\n        *   \"Sunrise Orange, Desert Gold, Velvet Black\" -> \"సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్\". (Keep color names transliterated as they are brand/product names usually, but they are descriptive colors. \"Sunrise Orange\" is a product color name. Better to transliterate to preserve branding).\n\n    *   Wait, constraint: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script, with Western digits.\"\n    *   Constraint: \"Translate section names, field names and field values into natural Telugu.\"\n    *   Conflict: \"Sunrise Orange\" is a product color name (Product name category). Should I keep it Latin or translate \"Sunrise Orange\" to \"దోమల నారింగ్\"? No, product colors are usually kept as is or transliterated. The constraint says \"product names\". Color names associated with models are often treated as product identifiers. I will transliterate them to Telugu script to fit the \"natural Telugu\" requirement for field values, or keep Latin if considered product names. The instruction says \"Keep... product names... exactly as in the source\". \"Sunrise Orange\" is a color name, not exactly a product name like \"Honor X7e Plus 4G\". However, it's specific to the model. I will transliterate it to Telugu script for consistency with the \"Translate field values\" rule, unless it's a strict brand name. Let's look at \"Honor X7e Plus 4G\". That is the product name. That must stay Latin. \"Sunrise Orange\" is a color variant. I will transliterate it to Telugu script (సన్‌రైజ్ ఆరంజ్) to make it natural Telugu text, as requested (\"Translate... field values into natural Telugu\").\n    *   Actually, looking at \"Qualcomm SM6225 Snapdragon 685\". This is a chipset/brand. Must stay Latin.\n    *   \"Li-Po 8100 mAh\". \"Li-Po\" and \"mAh\" are technical acronyms/units. Must stay Latin.\n    *   \"256GB 6GB RAM\". Units/Numbers. Must stay Latin.\n    *   \"2026-08-21\". Numbers. Must stay Latin.\n    *   \"August\". Month. I will translate to \"ఆగస్టు\".\n    *   \"Yes/No\". Translate to \"అవును/లేదు\".\n    *   \"Glass front...\". Translate to Telugu.\n    *   \"Wi-Fi 802.11...\". Keep Latin.\n\n    *   Re-evaluating \"Sunrise Orange...\". It is a color name. If I translate it to \"సూర్యోదయ నారింజ\", it might look weird if it's a specific branding. But the instruction says \"Translate... field values into natural Telugu\". I'll transliterate to Telugu script to make it look like Telugu text (సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్). This balances the \"Translate values\" and \"Keep product names\" (treating color names as specific identifiers). Actually, to be safe on \"product names\" rule, I will keep the color names in Latin script if they are considered part of the product specification list. However, standard practice in translation is to translate descriptive values. Let's look at the instruction: \"Keep numbers, units, model numbers, chipset / brand / product names\". \"Sunrise Orange\" is a model color. I will transliterate it to Telugu script (సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్) to ensure it reads as Telugu text, as per \"Translate... field values\".\n\n    *   Wait, one more check: \"Keep... in Latin script\". If I transliterate \"Sunrise Orange\" to \"సన్‌రైజ్ ఆరంజ్\", it is Telugu script. Is that allowed? Yes, \"For common technical words that have no good Telugu equivalent, transliterate them into Telugu script.\" Color names are not technical words. But they are specific identifiers. I will keep them in Latin script to be safe on \"product names\" rule, or transliterate to make it \"natural Telugu\". Let's check the \"Mobile Name\". It is \"Honor X7e Plus 4G\". This is a product name. It stays Latin. \"Sunrise Orange\" is a color option. I will keep it in Latin script to be precise with \"product names\" rule, as color names are part of the product identity.\n    *   Actually, \"Translate... field values into natural Telugu\". If I write \"Sunrise Orange\" in Latin, it's not natural Telugu text. I will transliterate it.\n    *   Wait, \"Keep... product names... exactly as in the source, in Latin script\". \"Sunrise Orange\" is not the product name, the product name is \"Honor X7e Plus 4G\". So I can translate transliterate \"Sunrise Orange\".\n    *   Decision: Transliterate color names to Telugu script for consistency.\n    *   Decision: Keep technical acronyms (GSM, LTE, USB, etc.) in Latin script.\n    *   Decision: Keep numbers/units in Latin script.\n\n    *   Wait, \"August\". Is it a product name? No. Translate to \"ఆగస్టు\".\n    *   \"2026\". Number. Keep Latin.\n\n    *   Refining Keys again:\n        *   \"Mobile Name\" -> \"మొబైల్ పేరు\"\n        *   \"Release Date\" -> \"విడుదల తేదీ\"\n        *   \"Network\" -> \"నిట్‌వర్క్\"\n        *   \"Launch\" -> \"లంచ్\"\n        *   \"Body\" -> \"బాడీ\"\n        *   \"Display\" -> \"డిస్ప్లే\"\n        *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n        *   \"Memory\" -> \"మెమరీ\"\n        *   \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n        *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n        *   \"Sound\" -> \"ధ్వని\"\n        *   \"Comms\" -> \"కమ్యూనికేషన్\"\n        *   \"Features\" -> \"విశేషాలు\"\n        *   \"Battery\" -> \"బ్యాటరీ\"\n        *   \"Misc\" -> \"ఇతరాలు\"\n\n    *   Refining Values (Specifics):\n        *   \"Available. Released 2026, August\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల\" (Available. Released 2026, August).\n        *   \"Glass front, plastic frame, plastic back\" -> \"కటాకం ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\".\n        *   \"Nano-SIM + Nano-SIM\" -> Keep.\n        *   \"No\" -> \"లేదు\".\n        *   \"Yes\" -> \"అవును\".\n        *   \"Unspecified\" -> \"నిర్దిష్టం లేదు\".\n        *   \"Yes (market/region dependent)\" -> \"అవును (మార్కెట్/ప్రాంతం ఆధారపడి)\".\n        *   \"Fingerprint (side-mounted)\" -> \"ఫింగర్‌ప్రింటింగ్ (సైడ్‌-మౌంట్డ్)\".\n        *   \"Li-Po 8100 mAh\" -> Keep Li-Po, mAh. Translate \"Type\" -> \"రకం\".\n        *   \"45W wired 7.5W reverse wired\" -> Keep W, wired. Translate \"Charging\" -> \"చార్జింగ్\". \"వైర్డ్\" can be kept or translated \"కేబుల్\". \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\". \"వైర్డ్\" is technical. Keep \"వైర్డ్\" (transliteration) or \"కేబుల్\". \"వైర్డ్\" is better for specs.\n        *   \"Sunrise Orange, Desert Gold, Velvet Black\" -> \"సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్\". (Transliterated).\n\n    *   Wait, \"Selfie camera\" key. In Telugu, \"సెల్ఫీ కెమెరా\".\n    *   \"Comms\" -> \"కమ్యూనికేషన్\".\n\n    *   One detail: \"2026-08-21\". This is a date. Keep Latin.\n    *   \"2026, August\". Date part. \"2026\" Keep Latin. \"August\" Translate to \"ఆగస్టు\".\n    *   \"108 MP, f/1.8, (wide), AF Auxiliary Lens\". \"Auxiliary Lens\" -> \"సహాయ లెన్స్\".\n    *   \"Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)\". Keep numbers/acronyms. Translate \"Octa-core\" -> \"ఆక్టా-కోర్\" or keep \"Octa-core\"? It's a technical term. \"Octa-core\" is better transliterated or kept. I will keep \"Octa-core\" as it's a standard technical term/acronym-like. \"Cortex-A73\" Keep.\n\n    *   Double Check JSON structure.\n    *   Ensure no markdown.\n\n    *   Let's check the constraint \"Keep numbers... exactly as in the source, in Latin script, with Western digits.\"\n    *   So \"2026-08-21\" must remain \"2026-08-21\".\n    *   \"168.3 x 78.5 x 8.3 mm\" must remain \"168.3 x 78.5 x 8.3 mm\".\n    *   \"720 x 1592 pixels\" -> Keep \"720 x 1592 pixels\".\n    *   \"2026, August\" -> \"2026, ఆగస్టు\". (Number Latin, Month Telugu).\n    *   \"256GB 6GB RAM\" -> Keep \"256GB 6GB RAM\".\n    *   \"108 MP, f/1.8...\" -> Keep \"108 MP, f/1.8...\".\n    *   \"1080p@30fps\" -> Keep.\n    *   \"Wi-Fi 802.11...\" -> Keep.\n    *   \"4.2, A2DP...\" -> Keep.\n    *   \"GPS, GLONASS...\" -> Keep.\n    *   \"Li-Po 8100 mAh\" -> Keep \"Li-Po 8100 mAh\".\n    *   \"45W wired 7.5W reverse wired\" -> Keep \"45W\", \"7.5W\". Translate \"wired\" -> \"వైర్డ్\".\n\n    *   Wait, \"Release Date\": \"2026-08-21\".\n    *   \"Launch\": \"Announced\": \"2026, August\".\n    *   \"Status\": \"Available. Released 2026, August\".\n    *   \"Misc\": \"Colors\": \"Sunrise Orange, Desert Gold, Velvet Black\".\n\n    *   Okay, ready to generate JSON.\n\n    *   One nuance: \"Selfie camera\" key. In Telugu \"సెల్ఫీ కెమెరా\".\n    *   \"Comms\" -> \"కమ్యూనికేషన్\".\n    *   \"Features\" (Main Camera) -> \"విశేషాలు\".\n    *   \"Features\" (General) -> \"విశేషాలు\".\n    *   Since there are two \"Features\" sections (one under Main Camera, one root level), I need to make sure the translation is consistent or appropriate.\n    *   Root \"Features\" -> \"విశేషాలు\".\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n    *   Under \"Main Camera\", \"Features\" -> \"విశేషాలు\".\n    *   Under \"Sound\", \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\".\n    *   Under \"Sound\", \"3.5mm jack\" -> \"3.5mm జాక్\".\n\n    *   Wait, \"Network\" section keys: \"Technology\", \"2G bands\", \"3G bands\", \"4G bands\", \"Speed\".\n    *   \"Technology\" -> \"టెక్నాలజీ\".\n    *   \"2G bands\" -> \"2G బ్యాండ్స్\".\n    *   \"3G bands\" -> \"3G బ్యాండ్స్\".\n    *   \"4G bands\" -> \"4G బ్యాండ్స్\".\n    *   \"Speed\" -> \"వేగం\".\n\n    *   \"Display\" section: \"Type\", \"Size\", \"Resolution\".\n    *   \"Type\" -> \"రకం\".\n    *   \"Size\" -> \"పరిమాణం\".\n    *   \"Resolution\" -> \"రిజల్యూషన్\".\n\n    *   \"Platform\" section: \"OS\", \"Chipset\", \"CPU\", \"GPU\".\n    *   \"OS\" -> \"ఆపరేటింగ్ సిస్టమ్\".\n    *   \"Chipset\" -> \"చిప్‌సెట్\".\n    *   \"CPU\" -> \"CPU\".\n    *   \"GPU\" -> \"GPU\".\n\n    *   \"Memory\" section: \"Card slot\", \"Internal\".\n    *   \"Card slot\" -> \"కార్డ్ స్లాట్\".\n    *   \"Internal\" -> \"అంతర్గత\".\n\n    *   \"Battery\" section: \"Type\", \"Charging\".\n    *   \"Type\" -> \"రకం\".\n    *   \"Charging\" -> \"చార్జింగ్\".\n\n    *   \"Misc\" section: \"Colors\".\n    *   \"Colors\" -> \"రంగులు\".\n\n    *   Final check on \"August\". Source: \"2026, August\". Target: \"2026, ఆగస్టు\".\n    *   Final check on \"Sunrise Orange...\". Target: \"సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్\".\n    *   Final check on \"Yes/No\". Target: \"అవును/లేదు\".\n\n    *   Wait, \"Available. Released 2026, August\".\n    *   Translation: \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల\".\n    *   Wait, \"Released 2026, August\" is part of the value.\n    *   So: \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల\".\n\n    *   Wait, \"Glass front, plastic frame, plastic back\".\n    *   Translation: \"కటాకం ముందు, ప్లాస్టిక్ ఫ్రేమ్, ప్లాస్టిక్ వెనుక\".\n\n    *   Wait, \"Li-Po 8100 mAh\".\n    *   Translation: \"Li-Po 8100 mAh\" (Type: \"రకం\").\n    *   Wait, \"Charging\": \"45W wired 7.5W reverse wired\".\n    *   Translation: \"45W వైర్డ్ 7.5W రివర్స్ వైర్డ్\". (Keep W, wired as technical terms).\n\n    *   Wait, \"Octa-core\".\n    *   Translation: \"ఆక్టా-కోర్\". (Transliterate).\n    *   \"Cortex-A73\". Keep Latin.\n\n    *   Wait, \"2026-08-21\". Keep Latin.\n\n    *   Wait, \"Honor X7e Plus 4G\". Keep Latin.\n\n    *   Wait, \"Qualcomm SM6225 Snapdragon 685\". Keep Latin.\n\n    *   Wait, \"Android 16, MagicOS 10\". Keep Latin.\n\n    *   Wait, \"TFT LCD, 120Hz, 1020 nits (HBM)\". Keep Latin.\n\n    *   Wait, \"720 x 1592 pixels (~254 ppi density)\". Keep Latin.\n\n    *   Wait, \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\". Keep Latin.\n    *   \"dual-band\" -> \"డ్యూయల్-బ్యాండ్\" (Transliterate). \"Wi-Fi Direct\" -> Keep \"Wi-Fi Direct\".\n\n    *   Wait, \"4.2, A2DP, LE, aptX HD, LHDC 5.0\". Keep Latin.\n\n    *   Wait, \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\". Keep Latin.\n\n    *   Wait, \"Unspecified\". Translate -> \"నిర్దిష్టం లేదు\".\n\n    *   Wait, \"USB Type-C 2.0, OTG\". Keep Latin.\n\n    *   Wait, \"Fingerprint (side-mounted), accelerometer, proximity, compass\".\n    *   \"Fingerprint\" -> \"ఫింగర్‌ప్రింట్\". \"accelerometer\" -> \"అక్సలరోమీటర్\". \"proximity\" -> \"ప్రొక్సిమిటీ\". \"compass\" -> \"కాంప్స్\".\n    *   \"Sensors\" -> \"సెన్సార్లు\".\n\n    *   Wait, \"Side-mounted\". \"సైడ్-మౌంట్డ్\".\n\n    *   Wait, \"LED flash, panorama, HDR\". Keep Latin.\n\n    *   Wait, \"108 MP, f/1.8, (wide), AF Auxiliary Lens\".\n    *   \"AF Auxiliary Lens\" -> \"AF సహాయ లెన్స్\".\n\n    *   Wait, \"Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)\".\n    *   \"Octa-core\" -> \"ఆక్టా-కోర్\".\n    *   \"Cortex-A73\" -> Keep.\n    *   \"Cortex-A53\" -> Keep.\n\n    *   Wait, \"Adreno 610\". Keep.\n\n    *   Wait, \"256GB 6GB RAM\". Keep.\n\n    *   Wait, \"No\", \"Yes\". Translate.\n\n    *   Wait, \"2026, August\". \"2026, ఆగస్టు\".\n\n    *   Wait, \"Sunrise Orange, Desert Gold, Velvet Black\". \"సన్‌రైజ్ ఆరంజ్, డెసర్ట్ గోల్డ్, వెల్వెట్ బ్లాక్\".\n\n    *   Wait, \"Mobile Name\" -> \"మొబైల్ పేరు\".\n    *   \"Release Date\" -> \"విడుదల తేదీ\".\n    *   \"Network\" -> \"నిట్‌వర్క్\".\n    *   \"Launch\" -> \"లంచ్\".\n    *   \"Body\" -> \"బాడీ\".\n    *   \"Display\" -> \"డిస్ప్లే\".\n    *   \"Platform\" -> \"ప్లాట్‌ఫారమ్\".\n    *   \"Memory\" -> \"మెమరీ\".\n    *   \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n    *   \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\".\n    *   \"Sound\" -> \"ధ్వని\".\n    *   \"Comms\" -> \"కమ్యూనికేషన్\".\n    *   \"Features\" -> \"విశేషాలు\".\n    *   \"Battery\" -> \"బ్యాటరీ\".\n    *   \"Misc\" -> \"ఇతరాలు\".\n\n    *   Wait, \"Comms\" -> \"కమ్యూనికేషన్\".\n    *   \"Features\" (Root) -> \"విశేషాలు\".\n    *   \"Features\" (Camera) -> \"విశేషాలు\".\n\n    *   Okay, looks consistent.\n\n    *   One detail: \"Release Date\": \"2026-08-21\".\n    *   \"Launch\" -> \"Announced\": \"2026, August\".\n    *   \"Status\": \"Available. Released 2026, August\".\n\n    *   Wait, \"2026-08-21\" contains hyphens. Keep exactly.\n    *   \"2026, August\". Comma. Keep.\n\n    *   Wait, \"168.3 x 78.5 x 8.3 mm\". Spaces. Keep.\n    *   \"6.63 x 3.09 x 0.33 in\". Keep.\n    *   \"218.5 g (7.72 oz)\". Keep.\n\n    *   Wait, \"114.3 cm 2\". Source has \"cm 2\". Keep \"cm 2\".\n\n    *   Wait, \"720 x 1592 pixels (~254 ppi density)\". Keep.\n\n    *   Wait, \"108 MP, f/1.8, (wide), AF Auxiliary Lens\". Keep commas.\n\n    *   Wait, \"1080p@30fps\". Keep.\n\n    *   Wait, \"Octa-core (4x2.8 GHz Cortex-A73 & 4x1.9 GHz Cortex-A53)\". Keep parens.\n\n    *   Wait, \"Wi-Fi 802.11 a/b/g/n/ac, dual-band, Wi-Fi Direct\". Keep.\n\n    *   Wait, \"4.2, A2DP, LE, aptX HD, LHDC 5.0\". Keep.\n\n    *   Wait, \"GPS, GLONASS, GALILEO, BDS (B1I + B1C)\". Keep.\n\n    *   Wait, \"USB Type-C 2.0, OTG\". Keep.\n\n    *   Wait, \"Li-Po 8100 mAh\". Keep.\n\n    *   Wait, \"45W wired 7.5W reverse wired\". Keep \"45W\", \"7.5W\". Translate \"wired\".\n\n    *   Wait, \"Nano-SIM + Nano-SIM\". Keep \"+\".\n\n    *   Wait, \"2026, August\". Translate \"August\".\n\n    *   Okay, proceeding to generate JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 9873,
+    "prompt_tokens": 1023,
+    "total_tokens": 10896,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 280.46
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,385 @@
+{
+ "id": "test_037",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S4_section_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Win2",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+   "Dimensions": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "Weight": "237 g (8.36 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+   "Size": "6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio)",
+   "Resolution": "1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K, 1080p, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10100 mAh",
+   "Charging": "100W wired 80W wireless 27W reverse wired Reverse wireless"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue/Red",
+   "Models": "BRM-AN00",
+   "Price": "About 730 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor Win2",
+  "మోడల్ విడుదల తేదీ": "2026-11-01",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన": "2026, అక్టోబర్ 21",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడిన 2026, నవంబర్ 01"
+  },
+  "శరీరం": {
+   "మాపాలు": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "భారం": "237 g (8.36 oz)",
+   "నిర్మాణం": "కాంతి ముందు, అల్యూమినియం ఫ్రేమ్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B రంగులు, 185Hz, 5920Hz PWM, Dolby వీక్షణ, HDR ప్రత్యేకమైన, 2000 nits (HBM), 10000 nits (సాధారణ HDR శిఖరం)",
+   "Size": "6.89 inches, 116.9 cm 2 (~92.0% స్క్రీన్-టు-బాడీ నిష్పత్తి)",
+   "Resolution": "1440 x 3104 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~497 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 17, MagicOS 11",
+   "చిప్‌సెట్": "Qualcomm SM8975 Snapdragon 8 ఎలిట్ ఎక్స్‌ట్రీమ్ జెన్ 6 (2 nm)",
+   "CPU": "ఆక్టా-కోర్ (2x5.01 GHz ప్రైమ్ + 3x4.03 GHz పర్ఫార్మెన్స్ + 3x3.74 GHz పర్ఫార్మెన్స్)",
+   "GPU": "Adreno 850"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గత": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "డ్యూయల్": "200 MP, f/1.9, (వైడ్), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (అల్ట్రావైడ్), AF",
+   "ఫీచర్స్": "LED ఫ్లాష్, HDR, పానోరామా",
+   "వీడియో": "4K@30/60fps, 1080p@30/60/120/240fps; జైరో-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K, 1080p, gyro-EIS"
+  },
+  "ధ్వని": {
+   "స్పీకర్": "అవును, స్టీరియో స్పీకర్‌లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, ద్వి-బ్యాండ్, Wi-Fi నేరుగా",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX అడాప్టివ్, aptX లాస్‌లెస్, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "అవును",
+   "Infrared port": "అవును",
+   "Radio": "లేదు",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, అల్ట్రాసానిక్), అక్సలెరోమీటర్, జైరో, కాంప్యాస్, దగ్గరగా ఉండేదాన్ని గుర్తించేది (అల్ట్రాసౌండ్)"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Po 10100 mAh",
+   "ఛార్జింగ్": "100W వైర్డ్ 80W లేస్‌వైర్డ్ 27W రివర్స్ వైర్డ్ రివర్స్ లేస్‌వైర్డ్"
+  },
+  "Misc": {
+   "Colors": "కాల్పు, తెల్లని, నీలం/ఎరుపు",
+   "Models": "BRM-AN00",
+   "Price": "సుమారు 730 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"మోడల్ విడుదల తేదీ\": \"[[T1]]\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 233,
+    "total_tokens": 275,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.53
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 135,
+    "prompt_tokens": 302,
+    "total_tokens": 437,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 4.86
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన\": \"[[T12]], అక్టోబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడిన [[T14]], నవంబర్ [[T15]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 89,
+    "prompt_tokens": 258,
+    "total_tokens": 347,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.79
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"శరీరం\": {\n  \"మాపాలు\": \"[[T16]]\",\n  \"భారం\": \"[[T17]]\",\n  \"నిర్మాణం\": \"కాంతి ముందు, అల్యూమినియం ఫ్రేమ్\",\n  \"[[T18]]\": \"[[T19]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 91,
+    "prompt_tokens": 270,
+    "total_tokens": 361,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 3.14
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"[[T20]] రంగులు, [[T21]] వీక్షణ, [[T22]] ప్రత్యేకమైన, [[T23]] (సాధారణ [[T24]] శిఖరం)\",\n  \"Size\": \"[[T25]] స్క్రీన్-టు-బాడీ నిష్పత్తి)\",\n  \"Resolution\": \"[[T26]] పిక్సెల్స్, [[T27]] నిష్పత్తి ([[T28]] సాంద్రత)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 141,
+    "prompt_tokens": 302,
+    "total_tokens": 443,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.61
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫారమ్\": {\n  \"[[T29]]\": \"[[T30]]\",\n  \"చిప్‌సెట్\": \"[[T31]] ఎలిట్ ఎక్స్‌ట్రీమ్ జెన్ [[T32]]\",\n  \"[[T33]]\": \"ఆక్టా-కోర్ ([[T34]] ప్రైమ్ + [[T35]] పర్ఫార్మెన్స్ + [[T36]] పర్ఫార్మెన్స్)\",\n  \"[[T37]]\": \"[[T38]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 140,
+    "prompt_tokens": 305,
+    "total_tokens": 445,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.05
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గత\": \"[[T39]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 45,
+    "prompt_tokens": 239,
+    "total_tokens": 284,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 1.53
+  },
+  {
+   "unit": "Main Camera",
+   "content": "{\n \"ప్రధాన కెమెరా\": {\n  \"డ్యూయల్\": \"[[T40]], (వైడ్), [[T41]] (అల్ట్రావైడ్), [[T42]]\",\n  \"ఫీచర్స్\": \"[[T43]] ఫ్లాష్, [[T44]], పానోరామా\",\n  \"వీడియో\": \"[[T45]]; జైరో-EIS, [[T46]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 120,
+    "prompt_tokens": 291,
+    "total_tokens": 411,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 5.52
+  },
+  {
+   "unit": "Selfie camera",
+   "content": "{\n \"Selfie camera\": {\n  \"Single\": \"[[T47]] (wide)\",\n  \"Video\": \"[[T48]], gyro-EIS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 42,
+    "prompt_tokens": 249,
+    "total_tokens": 291,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.56
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"స్పీకర్\": \"అవును, స్టీరియో స్పీకర్‌లతో\",\n  \"[[T49]] జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 57,
+    "prompt_tokens": 245,
+    "total_tokens": 302,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.36
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"Comms\": {\n  \"[[T50]]\": \"[[T51]], ద్వి-బ్యాండ్, [[T52]] నేరుగా\",\n  \"[[T53]]\": \"[[T54]] అడాప్టివ్, [[T55]] లాస్‌లెస్, [[T56]], Auracast, [[T57]]\",\n  \"Positioning\": \"[[T58]]\",\n  \"[[T59]]\": \"అవును\",\n  \"Infrared port\": \"అవును\",\n  \"Radio\": \"లేదు\",\n  \"[[T60]]\": \"[[T61]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 160,
+    "prompt_tokens": 343,
+    "total_tokens": 503,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 7.7
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (డైస్‌ప్లే కింద, అల్ట్రాసానిక్), అక్సలెరోమీటర్, జైరో, కాంప్యాస్, దగ్గరగా ఉండేదాన్ని గుర్తించేది (అల్ట్రాసౌండ్)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 108,
+    "prompt_tokens": 245,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.33
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Po [[T62]]\",\n  \"ఛార్జింగ్\": \"[[T63]] వైర్డ్ [[T64]] లేస్‌వైర్డ్ [[T65]] రివర్స్ వైర్డ్ రివర్స్ లేస్‌వైర్డ్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 94,
+    "prompt_tokens": 264,
+    "total_tokens": 358,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.12
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"కాల్పు, తెల్లని, నీలం/ఎరుపు\",\n  \"Models\": \"[[T66]]\",\n  \"Price\": \"సుమారు [[T67]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 63,
+    "prompt_tokens": 257,
+    "total_tokens": 320,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 2.54
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 68,
+  "restored": 68,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

@@ -1,0 +1,319 @@
+{
+ "id": "test_028",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S2_section",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "Speed": "No",
+   "GPRS": "No",
+   "EDGE": "No"
+  },
+  "Launch": {
+   "Announced": "2026, September 02",
+   "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, aluminum frame, plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "Unspecified"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "Battery": {
+   "Charging": "5W wireless"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Models": "RIV-B10, RIV-B12"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Huawei Watch D3",
+  "మోతాదు తేదీ": "2026-09-23",
+  "సాంకేతిక వివరాలు": {
+   "సాంకేతికత": "కాంతి సాంకేతికత లేదు",
+   "2G బ్యాండ్‌లు": "అందుబాటులో లేదు",
+   "3G బ్యాండ్‌లు": "అందుబాటులో లేదు",
+   "4G బ్యాండ్‌లు": "అందుబాటులో లేదు",
+   "వేగం": "లేదు",
+   "GPRS": "లేదు",
+   "EDGE": "లేదు"
+  },
+  "ప్రారంభం": {
+   "ప్రకటించబడిన తేదీ": "2026, సెప్టెంబర్ 02",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 23 న విడుదలైంది"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, aluminum frame, plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "ఆపరేటింగ్ సిస్టం": "HarmonyOS"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గతం": "నిర్దేశించబడలేదు"
+  },
+  "ధ్వని": {
+   "లౌడ్‌స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "సంభాషణలు": {
+   "వై-ఫై": "లేదు",
+   "బ్లూటూత్": "6.0, A2DP, LE",
+   "స్థాన నిర్ధారణ": "GPS",
+   "ఎన్‌ఎఫ్‌సీ": "అవును (మార్కెట్/ప్రాంతం ఆధారపడినది)",
+   "రేడియో": "లేదు",
+   "యూఎస్‌బీ": "లేదు"
+  },
+  "విశేషాలు": {
+   "సెన్సార్లు": "అక్సలరోమీటర్, జైరో, కాంప్యాస్, హార్ట్ రేట్, SpO2, థర్మోమీటర్ (చర్మ ఉష్ణోగ్రత), డిఫరెన్షియల్ ప్రెషర్ సెన్సార్, బారోమీటర్"
+  },
+  "బ్యాటరీ": {
+   "ఛార్జింగ్": "5W వైర్‌లెస్"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Models": "RIV-B10, RIV-B12"
+  }
+ },
+ "calls": [
+  {
+   "unit": "_header",
+   "content": "{\n \"మొబైల్ పేరు\": \"Huawei Watch D3\",\n \"మోతాదు తేదీ\": \"2026-09-23\"\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 46,
+    "prompt_tokens": 206,
+    "total_tokens": 252,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.89
+  },
+  {
+   "unit": "Network",
+   "content": "{\n \"సాంకేతిక వివరాలు\": {\n  \"సాంకేతికత\": \"కాంతి సాంకేతికత లేదు\",\n  \"2G బ్యాండ్‌లు\": \"అందుబాటులో లేదు\",\n  \"3G బ్యాండ్‌లు\": \"అందుబాటులో లేదు\",\n  \"4G బ్యాండ్‌లు\": \"అందుబాటులో లేదు\",\n  \"వేగం\": \"లేదు\",\n  \"GPRS\": \"లేదు\",\n  \"EDGE\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 146,
+    "prompt_tokens": 252,
+    "total_tokens": 398,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 4.75
+  },
+  {
+   "unit": "Launch",
+   "content": "{\n \"ప్రారంభం\": {\n  \"ప్రకటించబడిన తేదీ\": \"2026, సెప్టెంబర్ 02\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, సెప్టెంబర్ 23 న విడుదలైంది\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 93,
+    "prompt_tokens": 221,
+    "total_tokens": 314,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 2.88
+  },
+  {
+   "unit": "Body",
+   "content": "{\n \"Body\": {\n  \"Dimensions\": \"46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)\",\n  \"Weight\": \"40 g (1.41 oz)\",\n  \"Build\": \"Glass front, aluminum frame, plastic back\",\n  \"SIM\": \"No\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 90,
+    "prompt_tokens": 263,
+    "total_tokens": 353,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.29
+  },
+  {
+   "unit": "Display",
+   "content": "{\n \"Display\": {\n  \"Type\": \"AMOLED, 3000 nits (peak)\",\n  \"Size\": \"1.92 inches\",\n  \"Resolution\": \"480 x 408 pixels (~328 ppi density)\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 65,
+    "prompt_tokens": 238,
+    "total_tokens": 303,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 2.07
+  },
+  {
+   "unit": "Platform",
+   "content": "{\n \"ప్లాట్‌ఫామ్\": {\n  \"ఆపరేటింగ్ సిస్టం\": \"HarmonyOS\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 194,
+    "total_tokens": 231,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 1.92
+  },
+  {
+   "unit": "Memory",
+   "content": "{\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గతం\": \"నిర్దేశించబడలేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 50,
+    "prompt_tokens": 202,
+    "total_tokens": 252,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.57
+  },
+  {
+   "unit": "Sound",
+   "content": "{\n \"ధ్వని\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 47,
+    "prompt_tokens": 206,
+    "total_tokens": 253,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.91
+  },
+  {
+   "unit": "Comms",
+   "content": "{\n \"సంభాషణలు\": {\n  \"వై-ఫై\": \"లేదు\",\n  \"బ్లూటూత్\": \"6.0, A2DP, LE\",\n  \"స్థాన నిర్ధారణ\": \"GPS\",\n  \"ఎన్‌ఎఫ్‌సీ\": \"అవును (మార్కెట్/ప్రాంతం ఆధారపడినది)\",\n  \"రేడియో\": \"లేదు\",\n  \"యూఎస్‌బీ\": \"లేదు\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 133,
+    "prompt_tokens": 249,
+    "total_tokens": 382,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 5.92
+  },
+  {
+   "unit": "Features",
+   "content": "{\n \"విశేషాలు\": {\n  \"సెన్సార్లు\": \"అక్సలరోమీటర్, జైరో, కాంప్యాస్, హార్ట్ రేట్, SpO2, థర్మోమీటర్ (చర్మ ఉష్ణోగ్రత), డిఫరెన్షియల్ ప్రెషర్ సెన్సార్, బారోమీటర్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 107,
+    "prompt_tokens": 217,
+    "total_tokens": 324,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 3.29
+  },
+  {
+   "unit": "Battery",
+   "content": "{\n \"బ్యాటరీ\": {\n  \"ఛార్జింగ్\": \"5W వైర్‌లెస్\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 37,
+    "prompt_tokens": 195,
+    "total_tokens": 232,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 3.67
+  },
+  {
+   "unit": "Misc",
+   "content": "{\n \"Misc\": {\n  \"Colors\": \"Black, Gold\",\n  \"Models\": \"RIV-B10, RIV-B12\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 39,
+    "prompt_tokens": 212,
+    "total_tokens": 251,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8082",
+   "latency_s": 1.43
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

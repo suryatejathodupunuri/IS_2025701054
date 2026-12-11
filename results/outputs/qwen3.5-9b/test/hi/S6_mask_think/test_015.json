@@ -1,0 +1,183 @@
+{
+ "id": "test_015",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S6_mask_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Oscal Flat 3C",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, August 04",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)",
+   "Weight": "199.5 g (7.05 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD",
+   "Size": "6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, DokeOS 5.0",
+   "Chipset": "Unisoc Tiger T310 (12 nm)",
+   "CPU": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+   "GPU": "PowerVR GE8300"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "32 MP",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@60fps"
+  },
+  "Selfie camera": {
+   "Single": "13 MP",
+   "Video": "720p@60fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Yes"
+  },
+  "Battery": {
+   "Type": "5000 mAh",
+   "Charging": "10W wired"
+  },
+  "Misc": {
+   "Colors": "Blaze Orange, Ice Blue, Midnight Black",
+   "SAR": "0.74 W/kg (head) 1.22 W/kg (body)",
+   "Price": "About 120 EUR"
+  },
+  "EU LABEL": {
+   "Energy": "Class B",
+   "Battery": "47:39h endurance, 800 cycles",
+   "Free fall": "Class C (90 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Oscal Flat 3C",
+  "रिलीज तारीख": "2026-08-18",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G बैंड": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "गति": "HSPA, LTE"
+  },
+  "लांच": {
+   "घोषित": "2026, अगस्त 04",
+   "स्थिति": "उपलब्ध। रिलीज 2026, अगस्त 18"
+  },
+  "बॉडी": {
+   "माप": "165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)",
+   "वजन": "199.5 g (7.05 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "IPS LCD",
+   "आकार": "6.56 inches, 103.4 cm 2 (~81.5% स्क्रीन-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "720 x 1612 पिक्सेल, 20:9 अनुपात (~269 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "Android 16, DokeOS 5.0",
+   "चिपसेट": "Unisoc Tiger T310 (12 nm)",
+   "CPU": "क्वाड-कोर (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+   "GPU": "PowerVR GE8300"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "microSDXC (विशिष्ट स्लॉट)",
+   "आंतरिक": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "एकल": "32 MP",
+   "विशेषताएं": "LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "1080p@60fps"
+  },
+  "सेल्फी कैमरा": {
+   "एकल": "13 MP",
+   "वीडियो": "720p@60fps"
+  },
+  "आवाज़": {
+   "लाउडस्पीकर": "हाँ",
+   "3.5mm जैक": "हाँ"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 ए/बी/जी/एन/एसी, ड्यूल-बैंड",
+   "Bluetooth": "5.0, A2DP, LE",
+   "स्थिति निर्धारण": "GPS, GLONASS, GALILEO",
+   "NFC": "नहीं",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 2.0"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "हाँ"
+  },
+  "बैटरी": {
+   "प्रकार": "5000 mAh",
+   "चार्जिंग": "10W केबल"
+  },
+  "अन्य": {
+   "रंग": "Blaze Orange, Ice Blue, Midnight Black",
+   "SAR": "0.74 W/kg (हेड) 1.22 W/kg (बॉडी)",
+   "मूल्य": "लगभग 120 EUR"
+  },
+  "EU LABEL": {
+   "ऊर्जा": "वर्ग B",
+   "बैटरी": "47:39h कालावधि, 800 साइकिल",
+   "फ्री फॉल": "वर्ग C (90 गिरावट)",
+   "मरम्मत योग्यता": "वर्ग B"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"[[T0]]\",\n \"रिलीज तारीख\": \"[[T1]]\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"[[T2]]\",\n  \"[[T3]] बैंड\": \"[[T4]]\",\n  \"[[T5]] बैंड\": \"[[T6]]\",\n  \"[[T7]] बैंड\": \"[[T8]]\",\n  \"गति\": \"[[T9]]\"\n },\n \"लांच\": {\n  \"घोषित\": \"[[T10]], अगस्त [[T11]]\",\n  \"स्थिति\": \"उपलब्ध। रिलीज [[T12]], अगस्त [[T13]]\"\n },\n \"बॉडी\": {\n  \"माप\": \"[[T14]]\",\n  \"वजन\": \"[[T15]]\",\n  \"[[T16]]\": \"[[T17]]\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"[[T18]]\",\n  \"आकार\": \"[[T19]] स्क्रीन-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"[[T20]] पिक्सेल, [[T21]] अनुपात ([[T22]] घनत्व)\"\n },\n \"प्लेटफॉर्म\": {\n  \"[[T23]]\": \"[[T24]], DokeOS [[T25]]\",\n  \"चिपसेट\": \"[[T26]] Tiger [[T27]]\",\n  \"[[T28]]\": \"क्वाड-कोर ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"[[T32]] (विशिष्ट स्लॉट)\",\n  \"आंतरिक\": \"[[T33]]\"\n },\n \"मुख्य कैमरा\": {\n  \"एकल\": \"[[T34]]\",\n  \"विशेषताएं\": \"[[T35]] फ्लैश, [[T36]], पैनोरामा\",\n  \"वीडियो\": \"[[T37]]\"\n },\n \"सेल्फी कैमरा\": {\n  \"एकल\": \"[[T38]]\",\n  \"वीडियो\": \"[[T39]]\"\n },\n \"आवाज़\": {\n  \"लाउडस्पीकर\": \"हाँ\",\n  \"[[T40]] जैक\": \"हाँ\"\n },\n \"संचार\": {\n  \"[[T41]]\": \"[[T42]] ए/बी/जी/एन/एसी, ड्यूल-बैंड\",\n  \"[[T43]]\": \"[[T44]]\",\n  \"स्थिति निर्धारण\": \"[[T45]]\",\n  \"[[T46]]\": \"नहीं\",\n  \"रेडियो\": \"नहीं\",\n  \"[[T47]]\": \"[[T48]]\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"हाँ\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"[[T49]]\",\n  \"चार्जिंग\": \"[[T50]] केबल\"\n },\n \"अन्य\": {\n  \"रंग\": \"Blaze Orange, Ice Blue, Midnight Black\",\n  \"[[T51]]\": \"[[T52]] W/kg (हेड) [[T53]] W/kg (बॉडी)\",\n  \"मूल्य\": \"लगभग [[T54]]\"\n },\n \"[[T55]]\": {\n  \"ऊर्जा\": \"वर्ग [[T56]]\",\n  \"बैटरी\": \"[[T57]] कालावधि, [[T58]] साइकिल\",\n  \"फ्री फॉल\": \"वर्ग [[T59]] गिरावट)\",\n  \"मरम्मत योग्यता\": \"वर्ग [[T60]]\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Hindi.\n    *   **Format:** JSON object.\n    *   **Constraints:**\n        *   Return ONLY a JSON object.\n        *   Exactly the same nesting, number of sections, and number of fields in the same order.\n        *   Translate section names, field names, and field values into natural Hindi.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words without good Hindi equivalents into Hindi script.\n        *   Copy protected placeholders `[[T0]], [[T1]], ...` exactly once, unchanged, at the grammatically correct position.\n        *   Do not add explanations or markdown.\n\n2.  **Analyze the Source JSON:**\n    *   It's a spec table structure typical of GSMArena or similar.\n    *   Keys are in English.\n    *   Values often contain placeholders like `[[T0]]` to `[[T60]]`.\n    *   Some values are static text (e.g., \"Available\", \"Yes\", \"No\", \"Blaze Orange...\").\n    *   Some values contain placeholders within sentences (e.g., \"August [[T11]]\").\n\n3.  **Translation Strategy:**\n    *   **Keys (Section Names & Field Names):** Translate to Hindi (e.g., \"Mobile Name\" -> \"मोबाइल का नाम\", \"Network\" -> \"नेटवर्क\").\n    *   **Values:** Translate static text to Hindi. Keep placeholders `[[Tn]]` exactly as is. Keep technical acronyms (GSM, LTE, USB, 4G, 5G, etc.) in Latin script. Keep numbers (5.5, 64, etc.) in Western digits.\n    *   **Grammar:** Ensure the Hindi translation flows naturally within the JSON structure.\n    *   **Placeholders:** Must remain `[[T0]]`, `[[T1]]`, etc., in their specific positions.\n\n4.  **Drafting the Translation (Mental or Scratchpad):**\n\n    *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n    *   \"Release Date\" -> \"रिलीज तारीख\"\n    *   \"Network\" -> \"नेटवर्क\"\n    *   \"Technology\" -> \"प्रौद्योगिकी\" or \"तकनीक\" (तकनीक is better for GSM/LTE context)\n    *   \"[[T3]] bands\" -> \"[[T3]] बैंड\"\n    *   \"Speed\" -> \"गति\" (Speed in network context often implies data speed)\n    *   \"Launch\" -> \"लांच\" or \"प्रस्तुतीकरण\" (लांच is commonly used)\n    *   \"Announced\" -> \"घोषित\"\n    *   \"Status\" -> \"स्थिति\"\n    *   \"Body\" -> \"शरीर\" (usually \"बॉडी\" or \"कॉरपस\" in specs, but \"शरीर\" is literal. In tech specs, \"शरीर\" is often used for physical dimensions/weight, or \"बॉडी\". Let's use \"बॉडी\" for technical accuracy as \"शरीर\" sounds odd for a phone, but \"शरीर\" is the direct translation. However, for specs, \"बॉडी\" is often transliterated. Let's stick to natural Hindi: \"शारीरिक विशेषताएं\" or just \"बॉडी\". Let's use \"बॉडी\" as it's standard in Indian tech context, or \"शरीर\". I will use \"बॉडी\" for clarity or \"शारीरिक\" for dimensions. Actually, \"Body\" in specs usually translates to \"बॉडी\" or \"शरीर\". Let's use \"बॉडी\".)\n    *   \"Dimensions\" -> \"माप\"\n    *   \"Weight\" -> \"वजन\"\n    *   \"Display\" -> \"डिस्प्ले\" or \"प्रदर्शन\". \"डिस्प्ले\" is standard.\n    *   \"Type\" -> \"प्रकार\"\n    *   \"Size\" -> \"आकार\"\n    *   \"Resolution\" -> \"रिज़ॉल्यूशन\" or \"विभेदन\". \"रिज़ॉल्यूशन\" is common.\n    *   \"Platform\" -> \"प्लेटफॉर्म\"\n    *   \"Chipset\" -> \"चिपसेट\"\n    *   \"Memory\" -> \"याददाश्त\" or \"मेमोरी\". \"मेमोरी\" is common.\n    *   \"Card slot\" -> \"कार्ड स्लॉट\" or \"मेमोरी कार्ड स्लॉट\". \"कार्ड स्लॉट\" is understandable.\n    *   \"Internal\" -> \"आंतरिक\"\n    *   \"Main Camera\" -> \"मुख्य कैमरा\"\n    *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n    *   \"Sound\" -> \"आवाज़\"\n    *   \"Loudspeaker\" -> \"लूडस्पीकर\" or \"लाउडस्पीकर\". \"लाउडस्पीकर\" is common.\n    *   \"Comms\" -> \"संचार\"\n    *   \"Positioning\" -> \"स्थिति निर्धारण\"\n    *   \"Features\" -> \"विशेषताएं\"\n    *   \"Sensors\" -> \"सेंसर्स\" or \"संवेदक\". \"सेंसर्स\" is common.\n    *   \"Battery\" -> \"बैटरी\"\n    *   \"Misc\" -> \"अन्य\"\n    *   \"Colors\" -> \"रंग\"\n    *   \"Energy\" -> \"ऊर्जा\"\n    *   \"Repairability\" -> \"मरम्मत योग्यता\"\n    *   \"[[T55]]\" (Likely \"Durability\" or \"Safety\" based on Energy/Battery/Fall/Repairability context). Looking at the fields: Energy, Battery endurance, Free fall, Repairability. This looks like a durability/safety section. In GSMArena, this is often \"Durability\" or \"Safety\". Since I must translate the key, I will translate \"[[T55]]\" as is if it's a placeholder key? Wait, the instruction says \"Translate section names...\". But `[[T55]]` is a placeholder for a key name. The instruction says \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    *   Wait, `[[T55]]` is a *Key* in the JSON: `\"[[T55]]\": { ... }`.\n    *   Instruction: \"Translate section names, field names and field values into natural Hindi.\"\n    *   Instruction: \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    *   Conflict: If `[[T55]]` is a key name, should I translate it to Hindi or keep the placeholder?\n    *   Usually, placeholders like `[[T0]]` represent dynamic data (e.g., \"Samsung Galaxy S21\"). If `[[T55]]` is a key, it represents a specific section name that might vary or is a placeholder for a specific term.\n    *   However, the instruction says \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged\". This applies to the text content. Does it apply to Keys?\n    *   \"Translate section names, field names and field values into natural Hindi.\"\n    *   If a section name *is* a placeholder like `[[T55]]`, I should probably keep the placeholder as it represents a variable section name in the template.\n    *   Let's check the other placeholders. `[[T3]] bands`, `[[T5]] bands`. These are keys. I need to translate \"bands\" to \"बैंड\" but keep `[[T3]]`. So key becomes `[[T3]] बैंड`.\n    *   For `[[T55]]`, it stands alone as a key. It likely represents a section header like \"Durability\" or \"Safety\". Since it's a placeholder token, I should keep `[[T55]]` as the key name to satisfy the \"protected placeholders\" rule, OR translate the *concept* if it's meant to be a label.\n    *   Re-reading: \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    *   This implies if the source has `[[T55]]`, the output must have `[[T55]]`.\n    *   However, the instruction also says \"Translate section names... into natural Hindi\".\n    *   If a section name is literally `[[T55]]`, translating it would remove the placeholder.\n    *   Interpretation: The placeholders are variable content. The *structure* keys that are not placeholders should be translated. Keys that *are* placeholders (like `[[T55]]`) should remain as placeholders because they represent dynamic section names in the template logic.\n    *   Wait, looking at the pattern: `[[T3]] bands`. Key: `[[T3]] bands`. Value: `[[T4]]`.\n    *   Here \"bands\" is part of the key. I should translate \"bands\" to \"बैंड\". So `[[T3]] बैंड`.\n    *   For `[[T55]]`, the key is just `[[T55]]`. I should keep `[[T55]]` exactly as is because it's a protected placeholder token.\n    *   Wait, is `[[T55]]` a placeholder for a word like \"Durability\"? Yes. So the key represents a specific section. If I translate it, I lose the placeholder.\n    *   Let's look at the constraint: \"copy each one exactly once, unchanged\". This refers to the tokens `[[T0]]`... `[[T60]]`.\n    *   So, in the key `[[T55]]`, I must output `[[T55]]`. I cannot translate `[[T55]]` to Hindi.\n    *   But what about keys like \"Mobile Name\"? Translate to \"मोबाइल का नाम\".\n    *   What about keys like \"[[T3]] bands\"? The \"bands\" part is text. Translate \"bands\" to \"बैंड\". Keep `[[T3]]`. Result: `[[T3]] बैंड`.\n    *   What about keys like `[[T40]] jack`? \"jack\" -> \"जैक\". Key: `[[T40]] जैक`.\n    *   What about `[[T51]]`? Key is `[[T51]]`. Keep `[[T51]]`.\n    *   Wait, if `[[T55]]` is a section name placeholder, usually in these templates, `[[T55]]` is the value for a dynamic field name or the value is the section name. Here it is a Key.\n    *   Okay, I will treat `[[T0]]`...`[[T60]]` as immutable strings that must appear exactly as written in the output JSON, wherever they occur (keys or values).\n    *   Any English text surrounding them (like \"bands\", \"jack\", \"Mobile Name\") must be translated to Hindi.\n    *   Any static English text (like \"Yes\", \"No\", \"Available\") must be translated to Hindi.\n\n    *   *Correction on `[[T55]]`*: If the key is `[[T55]]`, I cannot translate the placeholder itself. I must keep `[[T55]]`.\n    *   Wait, is `[[T55]]` a placeholder for a word like \"Durability\"? If the source says `\"[[T55]]\": { ... }`, and I translate the *section names*, does `[[T55]]` count as a section name?\n    *   Constraint: \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged\".\n    *   This overrides the \"Translate section names\" instruction for the placeholder tokens themselves.\n    *   So, Key `[[T55]]` -> `[[T55]]`.\n    *   Key `[[T3]] bands` -> `[[T3]] बैंड`.\n    *   Key `[[T40]] jack` -> `[[T40]] जैक`.\n    *   Key `[[T51]]` -> `[[T51]]`.\n    *   Value `[[T0]]` -> `[[T0]]`.\n    *   Value `August [[T11]]` -> `अगस्त [[T11]]`.\n\n    *   Wait, one more check: \"Translate section names, field names and field values into natural Hindi.\"\n    *   If a key is `[[T55]]`, it is a section name placeholder. I keep it.\n    *   If a key is `[[T3]] bands`, \"bands\" is a field name modifier. I translate \"bands\".\n    *   If a key is `Mobile Name`, I translate \"Mobile Name\".\n    *   If a value is `Yes`, I translate `Yes` -> `हाँ`.\n    *   If a value is `No`, I translate `No` -> `नहीं`.\n\n    *   Specific Technical Terms:\n        *   GSM, LTE, USB, NFC -> Keep Latin.\n        *   pixels, density, W/kg, W, Hz -> Keep Latin/Numbers.\n        *   \"screen-to-body ratio\" -> \"स्क्रीन-बॉडी अनुपात\" (Keep English terms in brackets or transliterate? Instruction: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\" \"Screen-to-body ratio\" is technical. \"स्क्रीन-बॉडी अनुपात\" is acceptable. \"Resolution\" -> \"रिज़ॉल्यूशन\". \"Chipset\" -> \"चिपसेट\". \"Platform\" -> \"प्लेटफॉर्म\". \"Memory\" -> \"मेमोरी\". \"Camera\" -> \"कैमरा\". \"Flash\" -> \"फ्लैश\". \"Panorama\" -> \"पैनोरामा\". \"Video\" -> \"वीडियो\". \"Sound\" -> \"ऑडियो\" or \"ध्वनि\". \"Loudspeaker\" -> \"लाउडस्पीकर\". \"Comms\" -> \"संचार\". \"Positioning\" -> \"स्थिति निर्धारण\". \"Sensors\" -> \"सेंसर्स\". \"Battery\" -> \"बैटरी\". \"Misc\" -> \"अन्य\". \"Energy\" -> \"ऊर्जा\". \"Repairability\" -> \"मरम्मत योग्यता\". \"Free fall\" -> \"स्वतंत्र गिरावट\".\n        *   Wait, \"Free fall\" is often \"ड्रॉप टेस्ट\" or \"फ्री फॉल\". \"स्वतंत्र गिरावट\" is literal. In specs, \"फ्री फॉल\" is common. I'll use \"फ्री फॉल\" for technical accuracy as \"Free fall\" is a specific test term. Or \"स्वतंत्र गिरावट\". Let's use \"फ्री फॉल\" (transliterated) as per \"common technical words... transliterate\".\n        *   \"Energy Class\" -> \"ऊर्जा वर्ग\".\n        *   \"Repairability\" -> \"मरम्मत क्षमता\".\n\n    *   Wait, I need to check the placeholders again.\n    *   Source: `[[T55]]` (Key).\n    *   Source: `[[T56]]` (Value).\n    *   Source: `[[T57]]` (Value).\n    *   Source: `[[T58]]` (Value).\n    *   Source: `[[T59]]` (Value).\n    *   Source: `[[T60]]` (Value).\n\n    *   Let's refine the translation for specific fields.\n    *   `[[T3]] bands` -> `[[T3]] बैंड`\n    *   `[[T5]] bands` -> `[[T5]] बैंड`\n    *   `[[T7]] bands` -> `[[T7]] बैंड`\n    *   `[[T40]] jack` -> `[[T40]] जैक`\n    *   `[[T41]]` (Key) -> `[[T41]]` (Placeholder)\n    *   `[[T43]]` (Key) -> `[[T43]]` (Placeholder)\n    *   `[[T46]]` (Key) -> `[[T46]]` (Placeholder)\n    *   `[[T47]]` (Key) -> `[[T47]]` (Placeholder)\n    *   `[[T51]]` (Key) -> `[[T51]]` (Placeholder)\n    *   `[[T55]]` (Key) -> `[[T55]]` (Placeholder)\n\n    *   Wait, I need to be careful with \"bands\". In `[[T3]] bands`, `[[T3]]` is likely \"GSM\" or \"LTE\". \"bands\" is the word following.\n    *   In `[[T40]] jack`, `[[T40]]` is likely \"3.5mm\". \"jack\" is the word following.\n    *   In `[[T51]]`, it's a standalone key. It likely stands for \"SAR\" (Specific Absorption Rate) section. I must keep `[[T51]]`.\n\n    *   Static Text Translation:\n        *   \"Available\" -> \"उपलब्ध\"\n        *   \"Released\" -> \"रिलीज\" or \"निकाला\". \"रिलीज\" is common. \"निकाला\" is better for \"released\". Let's use \"निकाला\".\n        *   \"Yes\" -> \"हाँ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"About\" -> \"लगभग\"\n        *   \"Blaze Orange, Ice Blue, Midnight Black\" -> Keep as is (Product names/colors). Instruction: \"Keep ... product names ... exactly as in the source\". Colors might be considered product names. I will keep them exactly as is.\n        *   \"Class [[T56]]\" -> \"वर्ग [[T56]]\"\n        *   \"wired\" -> \"वायरलेस\" or \"कैबल\". \"wired\" -> \"तार\" or \"केबल\". \"wired\" -> \"केबल\" (common).\n\n    *   Wait, \"wired\" in \"Charging: [[T50]] wired\".\n    *   Translation: \"चार्जिंग: [[T50]] तार\" or \"केबल\". \"तार\" is literal. \"केबल\" is common. Let's use \"केबल\". Or \"वायर\". \"wired\" -> \"कैबल\".\n    *   Actually, \"wired\" describes the type. \"Type: [[T49]]\", \"Charging: [[T50]] wired\".\n    *   If I translate \"wired\" -> \"केबल\".\n    *   If I translate \"Type\" -> \"प्रकार\".\n    *   If I translate \"Charging\" -> \"चार्जिंग\".\n\n    *   Wait, `[[T50]]` is a placeholder.\n    *   Value: `[[T50]] wired`.\n    *   Translation: `[[T50]] केबल`.\n\n    *   \"screen-to-body ratio\" -> \"स्क्रीन-बॉडी अनुपात\" (Transliterate technical term).\n    *   \"density\" -> \"घनत्व\".\n    *   \"DoceOS\" -> Keep as is (Product name).\n    *   \"Tiger\" -> Keep as is (Product name).\n    *   \"Quad-core\" -> \"क्वाड-कोर\".\n    *   \"dedicated slot\" -> \"विशिष्ट स्लॉट\".\n\n    *   Let's check the placeholders count.\n    *   T0 to T60.\n    *   I need to ensure every `[[Tn]]` is preserved exactly.\n\n    *   One detail: \"Return ONLY a JSON object\".\n    *   I must ensure valid JSON syntax (quotes, commas, braces).\n\n    *   Section Name Translation:\n        *   \"Mobile Name\" -> \"मोबाइल का नाम\"\n        *   \"Release Date\" -> \"रिलीज तारीख\"\n        *   \"Network\" -> \"नेटवर्क\"\n        *   \"Launch\" -> \"लांच\"\n        *   \"Body\" -> \"बॉडी\"\n        *   \"Display\" -> \"डिस्प्ले\"\n        *   \"Platform\" -> \"प्लेटफॉर्म\"\n        *   \"Memory\" -> \"मेमोरी\"\n        *   \"Main Camera\" -> \"मुख्य कैमरा\"\n        *   \"Selfie camera\" -> \"सेल्फी कैमरा\"\n        *   \"Sound\" -> \"आवाज़\"\n        *   \"Comms\" -> \"संचार\"\n        *   \"Features\" -> \"विशेषताएं\"\n        *   \"Battery\" -> \"बैटरी\"\n        *   \"Misc\" -> \"अन्य\"\n        *   \"[[T55]]\" -> \"[[T55]]\" (Placeholder)\n\n    *   Field Name Translation:\n        *   \"Technology\" -> \"तकनीक\"\n        *   \"bands\" (in keys) -> \"बैंड\"\n        *   \"Speed\" -> \"गति\"\n        *   \"Announced\" -> \"घोषित\"\n        *   \"Status\" -> \"स्थिति\"\n        *   \"Dimensions\" -> \"माप\"\n        *   \"Weight\" -> \"वजन\"\n        *   \"Type\" -> \"प्रकार\"\n        *   \"Size\" -> \"आकार\"\n        *   \"Resolution\" -> \"रिज़ॉल्यूशन\"\n        *   \"Chipset\" -> \"चिपसेट\"\n        *   \"Card slot\" -> \"कार्ड स्लॉट\"\n        *   \"Internal\" -> \"आंतरिक\"\n        *   \"Single\" -> \"एकल\"\n        *   \"Features\" (in Camera) -> \"विशेषताएं\"\n        *   \"Video\" -> \"वीडियो\"\n        *   \"Loudspeaker\" -> \"लाउडस्पीकर\"\n        *   \"jack\" (in key) -> \"जैक\"\n        *   \"Positioning\" -> \"स्थिति निर्धारण\"\n        *   \"Radio\" -> \"रेडियो\"\n        *   \"Sensors\" -> \"सेंसर्स\"\n        *   \"Energy\" -> \"ऊर्जा\"\n        *   \"Charging\" -> \"चार्जिंग\"\n        *   \"Colors\" -> \"रंग\"\n        *   \"Free fall\" -> \"फ्री फॉल\" (Technical term)\n        *   \"Repairability\" -> \"मरम्मत योग्यता\"\n\n    *   Values Translation:\n        *   \"August [[T11]]\" -> \"अगस्त [[T11]]\"\n        *   \"Released [[T12]], August [[T13]]\" -> \"रिलीज [[T12]], अगस्त [[T13]]\"\n        *   \"Available.\" -> \"उपलब्ध।\"\n        *   \"Yes\" -> \"हाँ\"\n        *   \"No\" -> \"नहीं\"\n        *   \"About [[T54]]\" -> \"लगभग [[T54]]\"\n\n    *   Wait, \"August\" is a month name. In Hindi, it's \"अगस्त\".\n    *   \"Released\" -> \"रिलीज\" or \"निकाला\". \"रिलीज\" is often used in tech specs. \"निकाला\" is natural. Let's use \"रिलीज\" to match \"Release Date\" style or \"निकाला\". \"Released\" is a verb. \"Available. Released ...\". \"उपलब्ध। रिलीज ...\".\n    *   Let's check \"wired\". \"Charging: [[T50]] wired\". \"चार्जिंग: [[T50]] केबल\".\n    *   Let's check \"dedicated slot\". \"विशिष्ट स्लॉट\".\n\n    *   Wait, one critical check: \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged, at the grammatically correct position.\"\n    *   This means if `[[T55]]` is a key, I keep `[[T55]]`.\n    *   If `[[T56]]` is a value, I keep `[[T56]]`.\n    *   If `[[T3]]` is part of a key `[[T3]] bands`, I keep `[[T3]]` and translate `bands`.\n    *   If `[[T51]]` is a key, I keep `[[T51]]`.\n    *   If `[[T55]]` is a key, I keep `[[T55]]`.\n\n    *   Wait, `[[T55]]` key has values `Energy`, `Battery`, `Free fall`, `Repairability`.\n    *   In the source: `[[T55]]` is the Key.\n    *   Inside `[[T55]]`, keys are \"Energy\", \"Battery\", \"Free fall\", \"Repairability\".\n    *   I need to translate these inner keys too.\n    *   \"Energy\" -> \"ऊर्जा\"\n    *   \"Battery\" -> \"बैटरी\"\n    *   \"Free fall\" -> \"फ्री फॉल\" (Transliterated as technical term)\n    *   \"Repairability\" -> \"मरम्मत योग्यता\"\n    *   Values inside `[[T55]]` contain placeholders `[[T56]]`...`[[T60]]`.\n    *   \"Class [[T56]]\" -> \"वर्ग [[T56]]\"\n    *   \"[[T57]] endurance\" -> \"[[T57]] टिकाव\" (Endurance -> टिकाव / स्थायित्व). \"बैटरी [[T57]] टिकाव\".\n    *   Wait, \"Battery: [[T57]] endurance\". Translation: \"बैटरी: [[T57]] टिकाव\".\n    *   \"Free fall: Class [[T59]] falls)\" -> \"फ्री फॉल: वर्ग [[T59]] गिरावट)\" (Wait, source says \"falls)\". I should translate \"falls\" -> \"गिरावट\". Keep \"Class [[T59]]\".\n    *   Actually, source: `\"Free fall\": \"Class [[T59]] falls)\"`.\n    *   Translation: `\"फ्री फॉल\": \"वर्ग [[T59]] गिरावट)\"`.\n    *   \"Repairability\": \"Class [[T60]]\" -> \"मरम्मत योग्यता: वर्ग [[T60]]\".\n\n    *   Wait, I need to check the exact keys in `[[T55]]`.\n    *   Source:\n        ```\n        \"[[T55]]\": {\n          \"Energy\": \"Class [[T56]]\",\n          \"Battery\": \"[[T57]] endurance, [[T58]] cycles\",\n          \"Free fall\": \"Class [[T59]] falls)\",\n          \"Repairability\": \"Class [[T60]]\"\n        }\n        ```\n    *   Translation:\n        ```\n        \"[[T55]]\": {\n          \"ऊर्जा\": \"वर्ग [[T56]]\",\n          \"बैटरी\": \"[[T57]] टिकाव, [[T58]] चक्र\",\n          \"फ्री फॉल\": \"वर्ग [[T59]] गिरावट)\",\n          \"मरम्मत योग्यता\": \"वर्ग [[T60]]\"\n        }\n        ```\n    *   Wait, \"cycles\" in battery context -> \"चक्र\" or \"साइकिल\". \"साइकिल\" is common for battery cycles.\n    *   \"Endurance\" -> \"टिकाव\" or \"कालावधि\". \"कालावधि\" is better for battery life/endurance.\n    *   \"Free fall\" -> \"फ्री फॉल\" (Standard term).\n    *   \"falls)\" -> \"गिरावट)\" (Keep parenthesis).\n\n    *   One more check: \"Tokens... copy each one exactly once, unchanged\".\n    *   Does `[[T55]]` count as a token? Yes.\n    *   Does `[[T56]]` count as a token? Yes.\n    *   Does `[[T57]]` count as a token? Yes.\n    *   ...\n    *   Does `[[T60]]` count as a token? Yes.\n    *   I must ensure I don't accidentally translate `[[T55]]` to `[[T55]]` (it's the same) or change it to `[[T55]]` (same).\n    *   I must ensure I don't change `[[T56]]` to `[[T56]]` (same).\n    *   I must ensure I don't translate `[[T56]]` to `[[T56]]` (same).\n    *   Wait, the instruction says \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged\".\n    *   This means `[[T56]]` must appear as `[[T56]]` in the output.\n    *   My draft above: `\"वर्ग [[T56]]\"`. `[[T56]]` is preserved.\n    *   Wait, `[[T55]]` is a Key. I keep it as `[[T55]]`.\n    *   Wait, I need to make sure I don't miss any `[[Tn]]`.\n    *   T0, T1, T2, T3, T4, T5, T6, T7, T8, T9, T10, T11, T12, T13, T14, T15, T16, T17, T18, T19, T20, T21, T22, T23, T24, T25, T26, T27, T28, T29, T30, T31, T32, T33, T34, T35, T36, T37, T38, T39, T40, T41, T42, T43, T44, T45, T46, T47, T48, T49, T50, T51, T52, T53, T54, T55, T56, T57, T58, T59, T60.\n    *   Total 61 tokens (0 to 60).\n    *   I need to verify I map them correctly.\n\n    *   Wait, `[[T51]]` is a key.\n    *   `[[T52]]` is a value.\n    *   `[[T53]]` is a value.\n    *   `[[T54]]` is a value.\n    *   `[[T55]]` is a key.\n    *   `[[T56]]` is a value.\n    *   `[[T57]]` is a value.\n    *   `[[T58]]` is a value.\n    *   `[[T59]]` is a value.\n    *   `[[T60]]` is a value.\n\n    *   Okay, ready to construct the JSON.\n\n    *   One nuance: \"Do not add explanations or markdown, output only the JSON.\"\n    *   I must ensure the JSON is valid.\n\n    *   Double check \"Free fall\". Source: `\"Free fall\": \"Class [[T59]] falls)\"`.\n    *   Translation: `\"फ्री फॉल\": \"वर्ग [[T59]] गिरावट)\"`.\n    *   Wait, \"falls)\" in source. Is \"falls)\" part of the value or the key? It's in the value. \"Class [[T59]] falls)\".\n    *   So \"falls\" is text. \"giraavat\".\n    *   \"Class\" is text. \"Varg\".\n    *   So `\"वर्ग [[T59]] गिरावट)\"`.\n\n    *   Double check \"Battery\": `[[T57]] endurance, [[T58]] cycles`.\n    *   Translation: `[[T57]] टिकाव, [[T58]] चक्र`.\n    *   \"Endurance\" -> \"कालावधि\" is better.\n    *   \"Battery: [[T57]] endurance\" -> \"बैटरी: [[T57]] कालावधि\".\n    *   \"cycles\" -> \"साइकिल\".\n\n    *   Double check \"Charging\": `[[T50]] wired`.\n    *   Translation: `[[T50]] केबल`.\n    *   \"wired\" -> \"तार\" or \"केबल\". \"केबल\" is more common in tech specs.\n\n    *   Double check \"Speed\": `[[T9]]`.\n    *   Translation: `[[T9]]`. Wait, \"Speed\" is the key. `[[T9]]` is the value.\n    *   Key: `Speed` -> `गति`. Value: `[[T9]]`.\n    *   Wait, source: `\"Speed\": \"[[T9]]\"`.\n    *   Translation: `\"गति\": \"[[T9]]\"`.\n\n    *   Double check \"Technology\": `[[T2]]`.\n    *   Key: `Technology` -> `तकनीक`. Value: `[[T2]]`.\n\n    *   Double check \"[[T3]] bands\": `[[T4]]`.\n    *   Key: `[[T3]] bands` -> `[[T3]] बैंड`. Value: `[[T4]]`.\n\n    *   Double check \"Announced\": `[[T10]], August [[T11]]`.\n    *   Key: `Announced` -> `घोषित`. Value: `[[T10]], अगस्त [[T11]]`.\n\n    *   Double check \"Status\": `Available. Released [[T12]], August [[T13]]`.\n    *   Key: `Status` -> `स्थिति`. Value: `उपलब्ध। रिलीज [[T12]], अगस्त [[T13]]`.\n\n    *   Double check \"Dimensions\": `[[T14]]`.\n    *   Key: `Dimensions` -> `माप`. Value: `[[T14]]`.\n\n    *   Double check \"Weight\": `[[T15]]`.\n    *   Key: `Weight` -> `वजन`. Value: `[[T15]]`.\n\n    *   Double check \"[[T16]]\": `[[T17]]`.\n    *   Key: `[[T16]]`. Value: `[[T17]]`.\n\n    *   Double check \"Type\": `[[T18]]`.\n    *   Key: `Type` -> `प्रकार`. Value: `[[T18]]`.\n\n    *   Double check \"Size\": `[[T19]] screen-to-body ratio)`.\n    *   Key: `Size` -> `आकार`. Value: `[[T19]] स्क्रीन-बॉडी अनुपात)`.\n\n    *   Double check \"Resolution\": `[[T20]] pixels, [[T21]] ratio ([[T22]] density)`.\n    *   Key: `Resolution` -> `रिज़ॉल्यूशन`. Value: `[[T20]] पिक्सेल, [[T21]] अनुपात ([[T22]] घनत्व)`.\n\n    *   Double check \"[[T23]]\": `[[T24]], DokeOS [[T25]]`.\n    *   Key: `[[T23]]`. Value: `[[T24]], डोकईओएस [[T25]]`. (DokeOS -> डोकईओएस or डोकूओएस). Keep product names in Latin? Instruction: \"Keep ... chipset / brand / product names ... exactly as in the source, in Latin script\".\n    *   Wait, \"DokeOS\". Is it a product name? Yes. \"Keep ... product names ... exactly as in the source, in Latin script\".\n    *   So `DokeOS` should remain `DokeOS`.\n    *   Wait, instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms ... exactly as in the source, in Latin script\".\n    *   So `DokeOS` stays `DokeOS`.\n    *   So Value: `[[T24]], DokeOS [[T25]]`.\n    *   Wait, \"[[T23]]\" is the Key. I keep `[[T23]]`.\n\n    *   Double check \"Chipset\": `[[T26]] Tiger [[T27]]`.\n    *   Key: `Chipset` -> `चिपसेट`.\n    *   Value: `[[T26]] टाइगर [[T27]]`.\n    *   Wait, \"Tiger\" is a product name (Processor model). Keep in Latin script? \"Tiger\" -> `Tiger`.\n    *   Instruction: \"Keep ... chipset / brand / product names ... exactly as in the source, in Latin script\".\n    *   So `Tiger` stays `Tiger`.\n    *   Value: `[[T26]] Tiger [[T27]]`.\n\n    *   Double check \"[[T28]]\": `Quad-core ([[T29]]`.\n    *   Key: `[[T28]]`. Value: `क्वाड-कोर ([[T29]]`.\n    *   \"Quad-core\" is technical. Transliterate `क्वाड-कोर`.\n    *   Wait, \"Quad-core\" is often kept as is or transliterated. Instruction: \"For common technical words that have no good Hindi equivalent, transliterate them into Hindi script.\"\n    *   \"Quad-core\" is technical. I will transliterate `क्वाड-कोर`.\n    *   Wait, `[[T28]]` is the key.\n\n    *   Double check \"[[T30]]\": `[[T31]]`.\n    *   Key: `[[T30]]`. Value: `[[T31]]`.\n\n    *   Double check \"Card slot\": `[[T32]] (dedicated slot)`.\n    *   Key: `Card slot` -> `कार्ड स्लॉट`. Value: `[[T32]] (विशिष्ट स्लॉट)`.\n    *   \"dedicated slot\" -> `विशिष्ट स्लॉट`.\n\n    *   Double check \"Internal\": `[[T33]]`.\n    *   Key: `Internal` -> `आंतरिक`. Value: `[[T33]]`.\n\n    *   Double check \"Single\": `[[T34]]`.\n    *   Key: `Single` -> `एकल`. Value: `[[T34]]`.\n\n    *   Double check \"Features\": `[[T35]] flash, [[T36]], panorama`.\n    *   Key: `Features` -> `विशेषताएं`. Value: `[[T35]] फ्लैश, [[T36]], पैनोरामा`.\n    *   \"flash\" -> `फ्लैश`. \"panorama\" -> `पैनोरामा`.\n\n    *   Double check \"Video\": `[[T37]]`.\n    *   Key: `Video` -> `वीडियो`. Value: `[[T37]]`.\n\n    *   Double check \"Single\": `[[T38]]`.\n    *   Key: `Single` -> `एकल`. Value: `[[T38]]`.\n\n    *   Double check \"Video\": `[[T39]]`.\n    *   Key: `Video` -> `वीडियो`. Value: `[[T39]]`.\n\n    *   Double check \"Loudspeaker\": `Yes`.\n    *   Key: `Loudspeaker` -> `लाउडस्पीकर`. Value: `हाँ`.\n\n    *   Double check \"[[T40]] jack\": `Yes`.\n    *   Key: `[[T40]] jack` -> `[[T40]] जैक`. Value: `हाँ`.\n\n    *   Double check \"[[T41]]\": `[[T42]] a/b/g/n/ac, dual-band`.\n    *   Key: `[[T41]]`. Value: `[[T42]] ए/बी/जी/एन/एसी, ड्यूल-बैंड`.\n    *   \"dual-band\" -> `ड्यूल-बैंड`.\n\n    *   Double check \"[[T43]]\": `[[T44]]`.\n    *   Key: `[[T43]]`. Value: `[[T44]]`.\n\n    *   Double check \"Positioning\": `[[T45]]`.\n    *   Key: `Positioning` -> `स्थिति निर्धारण`. Value: `[[T45]]`.\n\n    *   Double check \"[[T46]]\": `No`.\n    *   Key: `[[T46]]`. Value: `नहीं`.\n\n    *   Double check \"Radio\": `No`.\n    *   Key: `Radio` -> `रेडियो`. Value: `नहीं`.\n\n    *   Double check \"[[T47]]\": `[[T48]]`.\n    *   Key: `[[T47]]`. Value: `[[T48]]`.\n\n    *   Double check \"Sensors\": `Yes`.\n    *   Key: `Sensors` -> `सेंसर्स`. Value: `हाँ`.\n\n    *   Double check \"Type\": `[[T49]]`.\n    *   Key: `Type` -> `प्रकार`. Value: `[[T49]]`.\n\n    *   Double check \"Charging\": `[[T50]] wired`.\n    *   Key: `Charging` -> `चार्जिंग`. Value: `[[T50]] केबल`.\n\n    *   Double check \"Colors\": `Blaze Orange, Ice Blue, Midnight Black`.\n    *   Key: `Colors` -> `रंग`. Value: `Blaze Orange, Ice Blue, Midnight Black`. (Keep product names/colors in Latin).\n\n    *   Double check \"[[T51]]\": `[[T52]] W/kg (head) [[T53]] W/kg (body)`.\n    *   Key: `[[T51]]`. Value: `[[T52]] वाट/किग्रा (हेड) [[T53]] वाट/किग्रा (बॉडी)`.\n    *   \"W/kg\" -> `W/kg`.\n    *   \"head\" -> `हेड`.\n    *   \"body\" -> `बॉडी`.\n\n    *   Double check \"Price\": `About [[T54]]`.\n    *   Key: `Price` -> `मूल्य`. Value: `लगभग [[T54]]`.\n\n    *   Double check \"Energy\": `Class [[T56]]`.\n    *   Key: `Energy` -> `ऊर्जा`. Value: `वर्ग [[T56]]`.\n\n    *   Double check \"Battery\": `[[T57]] endurance, [[T58]] cycles`.\n    *   Key: `Battery` -> `बैटरी`. Value: `[[T57]] कालावधि, [[T58]] साइकिल`.\n\n    *   Double check \"Free fall\": `Class [[T59]] falls)`.\n    *   Key: `Free fall` -> `फ्री फॉल`. Value: `वर्ग [[T59]] गिरावट)`.\n\n    *   Double check \"Repairability\": `Class [[T60]]`.\n    *   Key: `Repairability` -> `मरम्मत योग्यता`. Value: `वर्ग [[T60]]`.\n\n    *   Wait, I need to check `[[T55]]` key.\n    *   Source: `\"[[T55]]\": {`.\n    *   Output: `\"[[T55]]\": {`.\n    *   This is the last section.\n\n    *   Wait, one thing: \"DokeOS\". The instruction says \"Keep ... product names ... exactly as in the source, in Latin script\".\n    *   So `DokeOS` remains `DokeOS`.\n    *   `Tiger` remains `Tiger`.\n\n    *   Wait, one more check: \"Return ONLY a JSON object\".\n    *   I will output the JSON string.\n\n    *   Wait, I need to check if `[[T55]]` is a placeholder for a section name like \"Durability\". If I translate the key to \"ड्यूरैबिलिटी\", I violate the placeholder rule.\n    *   Rule: \"Tokens of the form [[T0]], [[T1]], ... are protected placeholders: copy each one exactly once, unchanged\".\n    *   So `[[T55]]` must be `[[T55]]`.\n    *   This implies the JSON structure is dynamic, and `[[T55]]` is the key for a section whose name is determined by the placeholder.\n    *   So I keep `[[T55]]`.\n\n    *   Wait, I need to check if `[[T55]]` appears in the JSON.\n    *   Yes, at the end.\n    *   Okay, I will construct the JSON now.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 11534,
+    "prompt_tokens": 976,
+    "total_tokens": 12510,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 323.63
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 61,
+  "restored": 61,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

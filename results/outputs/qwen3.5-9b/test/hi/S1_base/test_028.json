@@ -1,0 +1,143 @@
+{
+ "id": "test_028",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Huawei Watch D3",
+  "Release Date": "2026-09-23",
+  "Network": {
+   "Technology": "No cellular connectivity",
+   "2G bands": "N/A",
+   "3G bands": "N/A",
+   "4G bands": "N/A",
+   "Speed": "No",
+   "GPRS": "No",
+   "EDGE": "No"
+  },
+  "Launch": {
+   "Announced": "2026, September 02",
+   "Status": "Available. Released 2026, September 23"
+  },
+  "Body": {
+   "Dimensions": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "Weight": "40 g (1.41 oz)",
+   "Build": "Glass front, aluminum frame, plastic back",
+   "SIM": "No"
+  },
+  "Display": {
+   "Type": "AMOLED, 3000 nits (peak)",
+   "Size": "1.92 inches",
+   "Resolution": "480 x 408 pixels (~328 ppi density)"
+  },
+  "Platform": {
+   "OS": "HarmonyOS"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "Unspecified"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "6.0, A2DP, LE",
+   "Positioning": "GPS",
+   "NFC": "Yes (market/region dependent)",
+   "Radio": "No",
+   "USB": "No"
+  },
+  "Features": {
+   "Sensors": "Accelerometer, gyro, compass, heart rate, SpO2, thermometer (skin temperature), differential pressure sensor, barometer"
+  },
+  "Battery": {
+   "Charging": "5W wireless"
+  },
+  "Misc": {
+   "Colors": "Black, Gold",
+   "Models": "RIV-B10, RIV-B12"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "हुवावी वाच D3",
+  "रिलीज़ तारीख": "2026-09-23",
+  "नेटवर्क": {
+   "तकनीक": "कोई सेल्युलर कनेक्टिविटी नहीं",
+   "2G बैंड": "N/A",
+   "3G बैंड": "N/A",
+   "4G बैंड": "N/A",
+   "स्पीड": "नहीं",
+   "GPRS": "नहीं",
+   "EDGE": "नहीं"
+  },
+  "लांच": {
+   "घोषित": "2026, सितंबर 02",
+   "स्थिति": "उपलब्ध। 2026, सितंबर 23 को रिलीज़ हुआ"
+  },
+  "शरीर": {
+   "आयाम": "46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)",
+   "वजन": "40 g (1.41 oz)",
+   "निर्माण": "ग्लास फ्रंट, एल्यूमीनियम फ्रेम, प्लास्टिक बैक",
+   "SIM": "नहीं"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 3000 nits (peak)",
+   "आकार": "1.92 inches",
+   "रिज़ॉल्यूशन": "480 x 408 pixels (~328 ppi density)"
+  },
+  "प्लेटफॉर्म": {
+   "OS": "HarmonyOS"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "अनिर्दिष्ट"
+  },
+  "साउंड": {
+   "लॉउडस्पीकर": "हाँ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "नहीं",
+   "Bluetooth": "6.0, A2DP, LE",
+   "पोजीशनिंग": "GPS",
+   "NFC": "हाँ (बाजार/क्षेत्र पर निर्भर)",
+   "रेडियो": "नहीं",
+   "USB": "नहीं"
+  },
+  "फ़ीचर्स": {
+   "सेंसर्स": "एक्सेलेरोमीटर, ज़ायरो, कंपास, हार्ट रेट, SpO2, थर्मामीटर (स्किन तापमान), डिफरेंशियल प्रेशर सेंसर, बरॉमीटर"
+  },
+  "बैटरी": {
+   "चार्जिंग": "5W वायरलेस"
+  },
+  "मिश्रित": {
+   "रंग": "काला, गोल्ड",
+   "मॉडल": "RIV-B10, RIV-B12"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"हुवावी वाच D3\",\n \"रिलीज़ तारीख\": \"2026-09-23\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"कोई सेल्युलर कनेक्टिविटी नहीं\",\n  \"2G बैंड\": \"N/A\",\n  \"3G बैंड\": \"N/A\",\n  \"4G बैंड\": \"N/A\",\n  \"स्पीड\": \"नहीं\",\n  \"GPRS\": \"नहीं\",\n  \"EDGE\": \"नहीं\"\n },\n \"लांच\": {\n  \"घोषित\": \"2026, सितंबर 02\",\n  \"स्थिति\": \"उपलब्ध। 2026, सितंबर 23 को रिलीज़ हुआ\"\n },\n \"शरीर\": {\n  \"आयाम\": \"46.5 x 41 x 11.3 mm (1.83 x 1.61 x 0.44 in)\",\n  \"वजन\": \"40 g (1.41 oz)\",\n  \"निर्माण\": \"ग्लास फ्रंट, एल्यूमीनियम फ्रेम, प्लास्टिक बैक\",\n  \"SIM\": \"नहीं\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"AMOLED, 3000 nits (peak)\",\n  \"आकार\": \"1.92 inches\",\n  \"रिज़ॉल्यूशन\": \"480 x 408 pixels (~328 ppi density)\"\n },\n \"प्लेटफॉर्म\": {\n  \"OS\": \"HarmonyOS\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"अनिर्दिष्ट\"\n },\n \"साउंड\": {\n  \"लॉउडस्पीकर\": \"हाँ\",\n  \"3.5mm जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"WLAN\": \"नहीं\",\n  \"Bluetooth\": \"6.0, A2DP, LE\",\n  \"पोजीशनिंग\": \"GPS\",\n  \"NFC\": \"हाँ (बाजार/क्षेत्र पर निर्भर)\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"नहीं\"\n },\n \"फ़ीचर्स\": {\n  \"सेंसर्स\": \"एक्सेलेरोमीटर, ज़ायरो, कंपास, हार्ट रेट, SpO2, थर्मामीटर (स्किन तापमान), डिफरेंशियल प्रेशर सेंसर, बरॉमीटर\"\n },\n \"बैटरी\": {\n  \"चार्जिंग\": \"5W वायरलेस\"\n },\n \"मिश्रित\": {\n  \"रंग\": \"काला, गोल्ड\",\n  \"मॉडल\": \"RIV-B10, RIV-B12\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 724,
+    "prompt_tokens": 704,
+    "total_tokens": 1428,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 22.77
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

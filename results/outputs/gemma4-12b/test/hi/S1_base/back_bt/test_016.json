@@ -1,0 +1,92 @@
+{
+ "id": "test_016",
+ "back": {
+  "Mobile Name": "Oscal Flat 3C Mini",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Band": "GSM 850 / 900 / 1800 / 1900",
+   "3G Band": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Band": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announcement": "2026, August 04",
+   "Status": "Available. Released on 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)",
+   "Weight": "158.5 g (5.61 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 400 nits",
+   "Size": "5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)",
+   "Resolution": "480 x 854 pixels, 16:9 ratio (~196 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16 (Go edition)",
+   "Chipset": "Unisoc SC9863A1 (28 nm)",
+   "CPU": "Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)",
+   "GPU": "IMG8322"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "32 GB, 3 GB RAM"
+  },
+  "Main Camera": {
+   "Single": "5 MP",
+   "Video": "1080p@30fps"
+  },
+  "Selfie Camera": {
+   "Single": "2 MP",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "Yes"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 b/g/n",
+   "Bluetooth": "4.2",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0"
+  },
+  "Features": {
+   "Sensors": "Yes"
+  },
+  "Battery": {
+   "Type": "3000 mAh",
+   "Charging": "10W Wired"
+  },
+  "Misc": {
+   "Colors": "Obsidian Black, Amber Orange",
+   "SAR": "0.74 W/kg (head) 1.22 W/kg (body)",
+   "Price": "Approx. 120 EUR"
+  },
+  "EU Label": {
+   "Energy": "Class A",
+   "Battery": "32:16h endurance, 800 cycles",
+   "Free Fall": "Class A (270 falls)",
+   "Repairability": "Class B"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Oscal Flat 3C Mini\",\n \"Release Date\": \"2026-08-18\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Band\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Band\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Band\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announcement\": \"2026, August 04\",\n  \"Status\": \"Available. Released on 2026, August 18\"\n },\n \"Body\": {\n  \"Dimensions\": \"135.6 x 70.2 x 11.1 mm (5.34 x 2.76 x 0.44 in)\",\n  \"Weight\": \"158.5 g (5.61 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 400 nits\",\n  \"Size\": \"5.0 inches, 68.9 cm 2 (~72.4% screen-to-body ratio)\",\n  \"Resolution\": \"480 x 854 pixels, 16:9 ratio (~196 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16 (Go edition)\",\n  \"Chipset\": \"Unisoc SC9863A1 (28 nm)\",\n  \"CPU\": \"Octa-core (4x1.6 GHz Cortex-A55 & 4x1.2 GHz Cortex-A55)\",\n  \"GPU\": \"IMG8322\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"32 GB, 3 GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"5 MP\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"2 MP\",\n  \"Video\": \"720p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 b/g/n\",\n  \"Bluetooth\": \"4.2\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO\",\n  \"NFC\": \"No\",\n  \"Radio\": \"No\",\n  \"USB\": \"USB Type-C 2.0\"\n },\n \"Features\": {\n  \"Sensors\": \"Yes\"\n },\n \"Battery\": {\n  \"Type\": \"3000 mAh\",\n  \"Charging\": \"10W Wired\"\n },\n \"Misc\": {\n  \"Colors\": \"Obsidian Black, Amber Orange\",\n  \"SAR\": \"0.74 W/kg (head) 1.22 W/kg (body)\",\n  \"Price\": \"Approx. 120 EUR\"\n },\n \"EU Label\": {\n  \"Energy\": \"Class A\",\n  \"Battery\": \"32:16h endurance, 800 cycles\",\n  \"Free Fall\": \"Class A (270 falls)\",\n  \"Repairability\": \"Class B\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 902,
+   "prompt_tokens": 1037,
+   "total_tokens": 1939,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 47.85
+ }
+}

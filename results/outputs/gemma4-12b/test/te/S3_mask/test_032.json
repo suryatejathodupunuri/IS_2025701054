@@ -1,0 +1,173 @@
+{
+ "id": "test_032",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S3_mask",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Tecno Spark 50s",
+  "Release Date": "2026-10-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 16",
+   "Status": "Available. Released 2026, October 20"
+  },
+  "Body": {
+   "Dimensions": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "Weight": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz, 560 nits",
+   "Size": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body ratio)",
+   "Resolution": "720 x 1576 pixels, 19.5:9 ratio (~256 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, HIOS 16",
+   "Chipset": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (dedicated slot)",
+   "Internal": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "Main Camera": {
+   "Single": "50 MP, f/1.8, (wide), AF",
+   "Features": "LED flash",
+   "Video": "Yes"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide)",
+   "Video": "Yes"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.3, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted); unspecified sensors"
+  },
+  "Battery": {
+   "Type": "6500 mAh",
+   "Charging": "45W wired Bypass charging"
+  },
+  "Misc": {
+   "Colors": "Burgundy Red, Breeze Blue",
+   "Models": "KN8s",
+   "Price": "About 190 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Tecno Spark 50s",
+  "విడుదల తేదీ": "2026-10-20",
+  "నెట్‌వర్క్": {
+   "సాంకేతికత": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడింది": "2026, అక్టోబర్ 16",
+   "స్థితి": "అందుబాటులో ఉంది. విడుదల చేయబడింది 2026, అక్టోబర్ 20"
+  },
+  "బాడీ": {
+   "కొలతలు": "167.9 x 79.3 x 8.2 mm (6.61 x 3.12 x 0.32 in)",
+   "బరువు": "210 g (7.41 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz, 560 nits",
+   "పరిమాణం": "6.78 inches, 112.1 cm 2 (~84.2% screen-to-body నిష్పత్తి)",
+   "రిజల్యూషన్": "720 x 1576 పిక్సెల్స్, 19.5:9 నిష్పత్తి (~256 ppi సాంద్రత)"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 16, HIOS 16",
+   "చిప్‌సెట్": "Mediatek Dimensity 6400 (6 nm)",
+   "CPU": "Octa-core (2x2.5 GHz Cortex-A76 & 6x2.0 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MC2"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (ప్రత్యేక స్లాట్)",
+   "ఇంటర్నల్": "128GB 6GB RAM, 128GB 8GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "50 MP, f/1.8, (wide), AF",
+   "ఫీచర్లు": "LED ఫ్లాష్",
+   "వీడియో": "అవును"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide)",
+   "వీడియో": "అవును"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును",
+   "3.5mm జాక్": "అవును"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, డ్యూయల్-బ్యాండ్",
+   "Bluetooth": "5.3, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS, QZSS",
+   "NFC": "కాదు",
+   "రేడియో": "నిర్దేశించబడలేదు",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్); నిర్దేశించబడని సెన్సార్లు"
+  },
+  "బ్యాటరీ": {
+   "రకం": "6500 mAh",
+   "ఛార్జింగ్": "45W వైర్డ్ బైపాస్ ఛార్జింగ్"
+  },
+  "ఇతర": {
+   "రంగులు": "Burgundy Red, Breeze Blue",
+   "మోడల్స్": "KN8s",
+   "ధర": "సుమారుగా 190 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"[[T0]]\",\n \"విడుదల తేదీ\": \"[[T1]]\",\n \"నెట్‌వర్క్\": {\n  \"సాంకేతికత\": \"[[T2]]\",\n  \"[[T3]] బ్యాండ్‌లు\": \"[[T4]]\",\n  \"[[T5]] బ్యాండ్‌లు\": \"[[T6]]\",\n  \"[[T7]] బ్యాండ్‌లు\": \"[[T8]]\",\n  \"[[T9]] బ్యాండ్‌లు\": \"[[T10]]\",\n  \"వేగం\": \"[[T11]]\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడింది\": \"[[T12]], అక్టోబర్ [[T13]]\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. విడుదల చేయబడింది [[T14]], అక్టోబర్ [[T15]]\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"[[T16]]\",\n  \"బరువు\": \"[[T17]]\",\n  \"[[T18]]\": \"[[T19]]\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"[[T20]]\",\n  \"పరిమాణం\": \"[[T21]] screen-to-body నిష్పత్తి)\",\n  \"రిజల్యూషన్\": \"[[T22]] పిక్సెల్స్, [[T23]] నిష్పత్తి ([[T24]] సాంద్రత)\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"[[T25]]\": \"[[T26]]\",\n  \"చిప్‌సెట్\": \"Mediatek [[T27]]\",\n  \"[[T28]]\": \"Octa-core ([[T29]]\",\n  \"[[T30]]\": \"[[T31]]\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"[[T32]] (ప్రత్యేక స్లాట్)\",\n  \"ఇంటర్నల్\": \"[[T33]]\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"[[T34]], (wide), [[T35]]\",\n  \"ఫీచర్లు\": \"[[T36]] ఫ్లాష్\",\n  \"వీడియో\": \"అవును\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"[[T37]], (wide)\",\n  \"వీడియో\": \"అవును\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును\",\n  \"[[T38]] జాక్\": \"అవును\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"[[T39]]\": \"[[T40]] a/b/g/n/ac, డ్యూయల్-బ్యాండ్\",\n  \"[[T41]]\": \"[[T42]]\",\n  \"పొజిషనింగ్\": \"[[T43]]\",\n  \"[[T44]]\": \"కాదు\",\n  \"రేడియో\": \"నిర్దేశించబడలేదు\",\n  \"[[T45]]\": \"[[T46]]\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (సైడ్-మౌంటెడ్); నిర్దేశించబడని సెన్సార్లు\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"[[T47]]\",\n  \"ఛార్జింగ్\": \"[[T48]] వైర్డ్ బైపాస్ ఛార్జింగ్\"\n },\n \"ఇతర\": {\n  \"రంగులు\": \"Burgundy Red, Breeze Blue\",\n  \"మోడల్స్\": \"[[T49]]\",\n  \"ధర\": \"సుమారుగా [[T50]]\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 882,
+    "prompt_tokens": 905,
+    "total_tokens": 1787,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 41.65
+  }
+ ],
+ "errors": [],
+ "mask_stats": {
+  "n_placeholders": 51,
+  "restored": 51,
+  "missing": 0,
+  "unknown": 0
+ },
+ "shape_ok": true
+}

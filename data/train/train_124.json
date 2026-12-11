@@ -1,0 +1,239 @@
+{
+  "Mobile Name": "Oppo Find X10 E",
+  "Release Date": "2026-09-24",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100",
+    "4G bands": "1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66",
+    "5G bands": "1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, September 22",
+    "Status": "Available. Released 2026, September 24"
+  },
+  "Body": {
+    "Dimensions": "157 x 73.9 x 8 mm (6.18 x 2.91 x 0.31 in)",
+    "Weight": "203 g (7.16 oz)",
+    "Build": "Glass front, aluminum frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 120Hz, 3840Hz PWM, Dolby Vision, HDR Vivid, 800 nits (typ), 1800 nits (peak)",
+    "Size": "6.59 inches, 105.6 cm 2 (~91.0% screen-to-body ratio)",
+    "Resolution": "1256 x 2760 pixels (~460 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, ColorOS 17",
+    "Chipset": "Mediatek Dimensity 9500s (3 nm)",
+    "CPU": "Octa-core (1x3.73 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720)",
+    "GPU": "Immortalis-G925 MC11"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+    "Triple": "50 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom 50 MP, f/2.0, 15mm (ultrawide), 1/2.75\", 0.64µm, PDAF",
+    "Features": "Laser AF, color spectrum sensor, Hasselblad Color Calibration, LED flash, HDR, panorama, LUT preview",
+    "Video": "4K@30/60fps, 1080p@30/60/240fps, gyro-EIS, Dolby Vision, 10-bit HDR"
+  },
+  "Selfie camera": {
+    "Single": "32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.8µm",
+    "Features": "Panorama",
+    "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.2, A2DP, LE, aptX HD, LHDC 5",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L5)",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Ion 7025 mAh",
+    "Charging": "80W wired, 44/80W UFCS, 55W PPS, 13.5W PD 50W wireless 10W reverse wireless"
+  },
+  "Misc": {
+    "Colors": "Titanium Gray, Blue",
+    "Models": "PNA110",
+    "Price": "About 650 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, September 22 Status Available. Released 2026, September 24 Body Dimensions 157 x 73.9 x 8 mm (6.18 x 2.91 x 0.31 in) Weight 203 g (7.16 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA",
+        "below": "Body Dimensions 157 x 73.9 x 8 mm (6.18 x 2.91 x 0.31 in) Weight 203 g (7.16 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, Dolby Vi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 800 / 850 / 900 / 1700(AWS) / 1900 / 2100 4G bands 1, 2, 3, 4, 5, 7, 8, 18, 19, 25, 26, 28, 34, 38, 39, 40, 41, 42, 43, 48, 66 5G bands 1, 2, 3, 5, 7, 8, 18, 25, 26, 28, 34, 38, 39, 40, 41, 48, 66, 77, 78 SA",
+        "below": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, Dolby Vision, HDR Vivid, 800 nits (typ), 1800 nits (peak) Size 6.59 inches, 105.6 cm 2 (~91.0% screen-to-body ratio) Resolution 1256 x 2760 pixels (~460 ppi density) Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 9500s (3 nm) CPU Octa",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, September 22 Status Available. Released 2026, September 24 Body Dimensions 157 x 73.9 x 8 mm (6.18 x 2.91 x 0.31 in) Weight 203 g (7.16 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible ",
+        "below": "Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 9500s (3 nm) CPU Octa-core (1x3.73 GHz Cortex-X925 & 3x3.3 GHz Cortex-X4 & 4x2.4 GHz Cortex-A720) GPU Immortalis-G925 MC11 Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM UFS 4.1 Main Camera Triple 50 MP, f/1.6, 23mm (wide), 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 157 x 73.9 x 8 mm (6.18 x 2.91 x 0.31 in) Weight 203 g (7.16 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69 dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, Dolby Vi",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM UFS 4.1 Main Camera Triple 50 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom 50 MP, f/2.0, 15mm (ultrawide), 1/2.75\", 0.64µm, PDAF Features Laser AF, color spectrum sensor, Hass",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, Dolby Vision, HDR Vivid, 800 nits (typ), 1800 nits (peak) Size 6.59 inches, 105.6 cm 2 (~91.0% screen-to-body ratio) Resolution 1256 x 2760 pixels (~460 ppi density) Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 9500s (3 nm) CPU Octa",
+        "below": "Main Camera Triple 50 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom 50 MP, f/2.0, 15mm (ultrawide), 1/2.75\", 0.64µm, PDAF Features Laser AF, color spectrum sensor, Hasselblad Color Calibration, LED flash, HDR, panorama, LUT preview Vide",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 120Hz, 3840Hz PWM, Dolby Vision, HDR Vivid, 800 nits (typ), 1800 nits (peak) Size 6.59 inches, 105.6 cm 2 (~91.0% screen-to-body ratio) Resolution 1256 x 2760 pixels (~460 ppi density) Platform OS Android 17, ColorOS 17 Chipset Mediatek Dimensity 9500s (3 nm) CPU Octa",
+        "below": "Selfie camera Single 32 MP, f/2.4, 21mm (wide), 1/2.74\", 0.8µm Features Panorama Video 4K@30/60fps, 1080p@30/60fps, gyro-EIS, HDR Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.2, A2DP, LE, aptX HD, LHDC 5 Positio",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom 50 MP, f/2.0, 15mm (ultrawide), 1/2.75\", 0.64µm, PDAF Features Laser AF, color spectrum sensor, Hasselblad Color Calibration, LED flash, HDR, panorama, LUT preview Vide",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.2, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L5) NFC Yes Infrared port Yes Radio N",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom 50 MP, f/2.0, 15mm (ultrawide), 1/2.75\", 0.64µm, PDAF Features Laser AF, color spectrum sensor, Hasselblad Color Calibration, LED flash, HDR, panorama, LUT preview Vide",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.2, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L5) NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (un",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Triple 50 MP, f/1.6, 23mm (wide), 1/1.4\", PDAF, OIS 50 MP, f/2.6, 73mm (telephoto), 1/1.95\", PDAF, OIS, 3x optical zoom 50 MP, f/2.0, 15mm (ultrawide), 1/2.75\", 0.64µm, PDAF Features Laser AF, color spectrum sensor, Hasselblad Color Calibration, LED flash, HDR, panorama, LUT preview Vide",
+        "below": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, proximity, compass Battery Type Si/C Li-Ion 7025 mAh Charging 80W wired, 44/80W UFCS, 55W PPS, 13.5W PD 50W wireless 10W reverse wireless Misc Colors Titanium Gray, Blue Models PNA110 Price About 650 EUR Disclaimer. We ca",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.2, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L5) NFC Yes Infrared port Yes Radio N",
+        "below": "Battery Type Si/C Li-Ion 7025 mAh Charging 80W wired, 44/80W UFCS, 55W PPS, 13.5W PD 50W wireless 10W reverse wireless Misc Colors Titanium Gray, Blue Models PNA110 Price About 650 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opin",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.2, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L5) NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (un",
+        "below": "Misc Colors Titanium Gray, Blue Models PNA110 Price About 650 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oppo Find X10 E - user opinions and reviews ? Anonymous vxr 29 Nov 2026 Find x9 on a disguised Reply m maksdroider",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.2, A2DP, LE, aptX HD, LHDC 5 Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L5) NFC Yes Infrared port Yes Radio No USB USB Type-C 2.0, OTG Features Sensors Fingerprint (un",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Oppo Find X10 E - user opinions and reviews ? Anonymous vxr 29 Nov 2026 Find x9 on a disguised Reply m maksdroider Sqr 30 Sep 2026 No, it still more a retweaked Find X9s than Find ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "e961e138e9fc",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/oppo_find_x10_e-14954.php",
+      "retrieved_at": "2026-12-10T16:13:58+05:30",
+      "release_date_evidence": "Status Available. Released 2026, September 24"
+    },
+    "release_year": 2026,
+    "family_group": "oppo find x10 e",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

@@ -1,0 +1,163 @@
+{
+ "id": "test_002",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Oukitel C67",
+  "Release Date": "2026-05-10",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, April 04",
+   "Status": "Available. Released 2026, May 10"
+  },
+  "Body": {
+   "Dimensions": "163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)",
+   "Weight": "240 g (8.47 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 120Hz",
+   "Size": "6.73 inches, 111.2 cm 2 (~86.4% screen-to-body ratio)",
+   "Resolution": "720 x 1560 pixels, 19.5:9 ratio (~255 ppi density)",
+   "Protection": "Panda glass"
+  },
+  "Platform": {
+   "OS": "Android 16",
+   "Chipset": "Unisoc T615 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "Memory": {
+   "Card slot": "microSDXC (uses shared SIM slot)",
+   "Internal": "128GB 4GB RAM, 256GB 6GB RAM"
+  },
+  "Main Camera": {
+   "Single": "64 MP, f/1.8, (wide), 1/2.0\", AF",
+   "Features": "LED flash, HDR",
+   "Video": "1080p@30fps"
+  },
+  "Selfie camera": {
+   "Single": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "Video": "720p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "Positioning": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "Battery": {
+   "Type": "Li-Po 5000 mAh",
+   "Charging": "18W wired Reverse wired"
+  },
+  "Misc": {
+   "Colors": "Gray, Gold, Black, Orange"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Oukitel C67",
+  "విడుదల తేదీ": "2026-05-10",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66",
+   "వేగం": "HSPA, LTE"
+  },
+  "లాంచ్": {
+   "ప్రకటన": "2026, April 04",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, May 10న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "డైమెన్షన్స్": "163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)",
+   "బరువు": "240 g (8.47 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "IPS LCD, 120Hz",
+   "పరిమాణం": "6.73 inches, 111.2 cm 2 (~86.4% screen-to-body ratio)",
+   "రిజల్యూషన్": "720 x 1560 pixels, 19.5:9 ratio (~255 ppi density)",
+   "రక్షణ": "Panda glass"
+  },
+  "ప్లాట్‌ఫాం": {
+   "OS": "Android 16",
+   "చిప్‌సెట్": "Unisoc T615 (12 nm)",
+   "CPU": "Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)",
+   "GPU": "Mali-G57 MP1"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDXC (shared SIM slotని ఉపయోగిస్తుంది)",
+   "ఇంటర్నల్": "128GB 4GB RAM, 256GB 6GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "సింగిల్": "64 MP, f/1.8, (wide), 1/2.0\", AF",
+   "ఫీచర్లు": "LED flash, HDR",
+   "వీడియో": "1080p@30fps"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "8 MP, f/2.0, (wide), 1/4.0\"",
+   "వీడియో": "720p@30fps"
+  },
+  "సౌండ్": {
+   "లౌడ్ స్పీకర్": "అవును",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.2, A2DP, LE",
+   "పొజిషనింగ్": "GPS, GALILEO, GLONASS, BDS",
+   "NFC": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 2.0, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "Fingerprint (side-mounted), accelerometer, proximity, compass"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Li-Po 5000 mAh",
+   "ఛార్జింగ్": "18W wired Reverse wired"
+  },
+  "ఇతరాలు": {
+   "రంకులు": "Gray, Gold, Black, Orange"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Oukitel C67\",\n \"విడుదల తేదీ\": \"2026-05-10\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 25, 26, 28, 34, 38, 39, 40, 41, 66\",\n  \"వేగం\": \"HSPA, LTE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటన\": \"2026, April 04\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, May 10న విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"డైమెన్షన్స్\": \"163.8 x 78.6 x 8.7 mm (6.45 x 3.09 x 0.34 in)\",\n  \"బరువు\": \"240 g (8.47 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"IPS LCD, 120Hz\",\n  \"పరిమాణం\": \"6.73 inches, 111.2 cm 2 (~86.4% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"720 x 1560 pixels, 19.5:9 ratio (~255 ppi density)\",\n  \"రక్షణ\": \"Panda glass\"\n },\n \"ప్లాట్‌ఫాం\": {\n  \"OS\": \"Android 16\",\n  \"చిప్‌సెట్\": \"Unisoc T615 (12 nm)\",\n  \"CPU\": \"Octa-core (2x1.8 GHz Cortex-A75 & 6x1.6 GHz Cortex-A55)\",\n  \"GPU\": \"Mali-G57 MP1\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDXC (shared SIM slotని ఉపయోగిస్తుంది)\",\n  \"ఇంటర్నల్\": \"128GB 4GB RAM, 256GB 6GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"సింగిల్\": \"64 MP, f/1.8, (wide), 1/2.0\\\", AF\",\n  \"ఫీచర్లు\": \"LED flash, HDR\",\n  \"వీడియో\": \"1080p@30fps\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"8 MP, f/2.0, (wide), 1/4.0\\\"\",\n  \"వీడియో\": \"720p@30fps\"\n },\n \"సౌండ్\": {\n  \"లౌడ్ స్పీకర్\": \"అవును\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.2, A2DP, LE\",\n  \"పొజిషనింగ్\": \"GPS, GALILEO, GLONASS, BDS\",\n  \"NFC\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 2.0, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"Fingerprint (side-mounted), accelerometer, proximity, compass\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Li-Po 5000 mAh\",\n  \"ఛార్జింగ్\": \"18W wired Reverse wired\"\n },\n \"ఇతరాలు\": {\n  \"రంకులు\": \"Gray, Gold, Black, Orange\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1031,
+    "prompt_tokens": 1085,
+    "total_tokens": 2116,
+    "prompt_tokens_details": {
+     "cached_tokens": 0
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 44.64
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

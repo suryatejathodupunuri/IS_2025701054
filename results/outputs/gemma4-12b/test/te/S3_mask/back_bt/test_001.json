@@ -1,0 +1,92 @@
+{
+ "id": "test_001",
+ "back": {
+  "Mobile Name": "Blackview Wave 7C",
+  "Release Date": "2026-04-20",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE",
+   "2G Bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G Bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G Bands": "1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66",
+   "Speed": "HSPA, LTE"
+  },
+  "Launch": {
+   "Announced": "2026, April",
+   "Status": "Available. Released in 2026, April"
+  },
+  "Body": {
+   "Dimensions": "165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)",
+   "Weight": "202 g (7.13 oz)",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "IPS LCD, 430 nits",
+   "Size": "6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)",
+   "Resolution": "720 x 1612 pixels, 20:9 ratio (~269 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 16, DokeOS 5",
+   "Chipset": "Unisoc Tiger T310 (12 nm)",
+   "CPU": "Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)",
+   "GPU": "PowerVR GE8300"
+  },
+  "Memory": {
+   "Card Slot": "microSDXC (dedicated slot)",
+   "Internal": "64GB 4GB RAM, 128GB 4GB RAM"
+  },
+  "Main Camera": {
+   "Single": "32 MP, f/2.0, (wide), 1/3.0\", AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "1080p@30fps"
+  },
+  "Selfie Camera": {
+   "Single": "13 MP, f/2.0, (wide), 1/4.0\"",
+   "Features": "HDR",
+   "Video": "1080p@30fps"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm Jack": "Yes"
+  },
+  "Communications": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac, dual-band",
+   "Bluetooth": "5.0, A2DP, LE",
+   "Positioning": "GPS, GLONASS, GALILEO",
+   "NFC": "No",
+   "Radio": "FM Radio",
+   "USB": "USB Type-C, OTG"
+  },
+  "Features": {
+   "Sensors": "Accelerometer"
+  },
+  "Battery": {
+   "Type": "5000 mAh",
+   "Charging": "10W Wired"
+  },
+  "Other": {
+   "Colors": "Vitality Orange, Phantom Black, Arctic Blue"
+  },
+  "EU LABEL": {
+   "Power": "Class B",
+   "Battery": "47:45h endurance, 800 cycles",
+   "Free Fall": "Class C (90 drops)",
+   "Repairability": "Class B"
+  }
+ },
+ "error": null,
+ "call": {
+  "content": "{\n \"Mobile Name\": \"Blackview Wave 7C\",\n \"Release Date\": \"2026-04-20\",\n \"Network\": {\n  \"Technology\": \"GSM / HSPA / LTE\",\n  \"2G Bands\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G Bands\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G Bands\": \"1, 2, 3, 4, 5, 7, 8, 12, 17, 18, 19, 20, 26, 28, 38, 40, 41, 66\",\n  \"Speed\": \"HSPA, LTE\"\n },\n \"Launch\": {\n  \"Announced\": \"2026, April\",\n  \"Status\": \"Available. Released in 2026, April\"\n },\n \"Body\": {\n  \"Dimensions\": \"165.3 x 76.7 x 8.9 mm (6.51 x 3.02 x 0.35 in)\",\n  \"Weight\": \"202 g (7.13 oz)\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"Display\": {\n  \"Type\": \"IPS LCD, 430 nits\",\n  \"Size\": \"6.56 inches, 103.4 cm 2 (~81.5% screen-to-body ratio)\",\n  \"Resolution\": \"720 x 1612 pixels, 20:9 ratio (~269 ppi density)\"\n },\n \"Platform\": {\n  \"OS\": \"Android 16, DokeOS 5\",\n  \"Chipset\": \"Unisoc Tiger T310 (12 nm)\",\n  \"CPU\": \"Quad-core (1x2.0 GHz Cortex-A75 & 3x1.8 GHz Cortex-A55)\",\n  \"GPU\": \"PowerVR GE8300\"\n },\n \"Memory\": {\n  \"Card Slot\": \"microSDXC (dedicated slot)\",\n  \"Internal\": \"64GB 4GB RAM, 128GB 4GB RAM\"\n },\n \"Main Camera\": {\n  \"Single\": \"32 MP, f/2.0, (wide), 1/3.0\\\", AF\",\n  \"Features\": \"LED flash, HDR, panorama\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Selfie Camera\": {\n  \"Single\": \"13 MP, f/2.0, (wide), 1/4.0\\\"\",\n  \"Features\": \"HDR\",\n  \"Video\": \"1080p@30fps\"\n },\n \"Sound\": {\n  \"Loudspeaker\": \"Yes\",\n  \"3.5mm Jack\": \"Yes\"\n },\n \"Communications\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac, dual-band\",\n  \"Bluetooth\": \"5.0, A2DP, LE\",\n  \"Positioning\": \"GPS, GLONASS, GALILEO\",\n  \"NFC\": \"No\",\n  \"Radio\": \"FM Radio\",\n  \"USB\": \"USB Type-C, OTG\"\n },\n \"Features\": {\n  \"Sensors\": \"Accelerometer\"\n },\n \"Battery\": {\n  \"Type\": \"5000 mAh\",\n  \"Charging\": \"10W Wired\"\n },\n \"Other\": {\n  \"Colors\": \"Vitality Orange, Phantom Black, Arctic Blue\"\n },\n \"EU LABEL\": {\n  \"Power\": \"Class B\",\n  \"Battery\": \"47:45h endurance, 800 cycles\",\n  \"Free Fall\": \"Class C (90 drops)\",\n  \"Repairability\": \"Class B\"\n }\n}",
+  "reasoning": null,
+  "finish_reason": "stop",
+  "usage": {
+   "completion_tokens": 940,
+   "prompt_tokens": 1165,
+   "total_tokens": 2105,
+   "prompt_tokens_details": {
+    "cached_tokens": 15
+   }
+  },
+  "server": "http://127.0.0.1:8080",
+  "latency_s": 43.23
+ }
+}

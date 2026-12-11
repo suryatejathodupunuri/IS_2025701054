@@ -1,0 +1,238 @@
+{
+  "Mobile Name": "Honor Win Turbo2",
+  "Release Date": "2026-11-01",
+  "Network": {
+    "Technology": "GSM / HSPA / LTE / 5G",
+    "2G bands": "GSM 850 / 900 / 1800 / 1900",
+    "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+    "4G bands": "LTE",
+    "5G bands": "SA/NSA",
+    "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+    "Announced": "2026, October 21",
+    "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+    "Dimensions": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+    "Weight": "235 g (8.29 oz)",
+    "Build": "Glass front, aluminum frame",
+    "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+    "Type": "AMOLED, 1B colors, 185Hz, 5920Hz PWM, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+    "Size": "6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio)",
+    "Resolution": "1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)"
+  },
+  "Platform": {
+    "OS": "Android 17, MagicOS 11",
+    "Chipset": "Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm)",
+    "CPU": "Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720)",
+    "GPU": "Adreno 825"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM"
+  },
+  "Main Camera": {
+    "Dual": "50 MP, f/1.9, (wide), 1/2.0\", 0.8µm, PDAF, OIS (CIPA 6.0) 12 MP, f/2.2, (ultrawide)",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+    "Single": "50 MP, f/2.0, 22mm (wide)",
+    "Video": "4K, 1080p, gyro-EIS"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+    "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+    "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+    "NFC": "Yes",
+    "Infrared port": "Yes",
+    "Radio": "No",
+    "USB": "USB Type-C 2.0, OTG"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound)"
+  },
+  "Battery": {
+    "Type": "Si/C Li-Po 12070 mAh",
+    "Charging": "90W wired 27W reverse wired"
+  },
+  "Misc": {
+    "Colors": "Black, White, Blue/Red",
+    "Models": "BRS-AN00",
+    "Price": "About 350 EUR"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "",
+        "below": "Launch Announced 2026, October 21 Status Available. Released 2026, November 01 Body Dimensions 163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in) Weight 235 g (8.29 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G",
+        "below": "Body Dimensions 163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in) Weight 235 g (8.29 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 1B colors, 185Hz, 5920Hz PWM, HDR Viv",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Network Technology GSM / HSPA / LTE / 5G 2G bands GSM 850 / 900 / 1800 / 1900 3G bands HSDPA 850 / 900 / 1900 / 2100 4G bands LTE 5G bands SA/NSA Speed HSPA, LTE, 5G Launch Announced 2026, October 21 Status Available. Released 2026, November 01",
+        "below": "Display Type AMOLED, 1B colors, 185Hz, 5920Hz PWM, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio) Resolution 1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density) Ultra HDR image support Platform OS Android 17, MagicOS 11 Chipset Qual",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, October 21 Status Available. Released 2026, November 01 Body Dimensions 163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in) Weight 235 g (8.29 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up",
+        "below": "Platform OS Android 17, MagicOS 11 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in) Weight 235 g (8.29 oz) Build Glass front, aluminum frame SIM Nano-SIM + Nano-SIM IP68/IP69K dust tight and water resistant (high pressure water jets; immersible up to 1.5m for 30 min) Display Type AMOLED, 1B colors, 185Hz, 5920Hz PWM, HDR Viv",
+        "below": "Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM UFS Main Camera Dual 50 MP, f/1.9, (wide), 1/2.0\", 0.8µm, PDAF, OIS (CIPA 6.0) 12 MP, f/2.2, (ultrawide) Features LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, O",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type AMOLED, 1B colors, 185Hz, 5920Hz PWM, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak) Size 6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio) Resolution 1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density) Ultra HDR image support Platform OS Android 17, MagicOS 11 Chipset Qual",
+        "below": "Main Camera Dual 50 MP, f/1.9, (wide), 1/2.0\", 0.8µm, PDAF, OIS (CIPA 6.0) 12 MP, f/2.2, (ultrawide) Features LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS Selfie camera Single 50 MP, f/2.0, 22mm (wide) Video 4K, 1080p, gyro-EIS Sound Loudspeaker Yes, with stereo ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 17, MagicOS 11 Chipset Qualcomm SM8735 Snapdragon 8s Gen 4 (4 nm) CPU Octa-core (1x3.21 GHz Cortex-X4 & 3x3.0 GHz Cortex-A720 & 2x2.8 GHz Cortex-A720 & 2x2.0 GHz Cortex-A720) GPU Adreno 825 Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM",
+        "below": "Selfie camera Single 50 MP, f/2.0, 22mm (wide) Video 4K, 1080p, gyro-EIS Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM UFS Main Camera Dual 50 MP, f/1.9, (wide), 1/2.0\", 0.8µm, PDAF, OIS (CIPA 6.0) 12 MP, f/2.2, (ultrawide) Features LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, O",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 8GB RAM, 256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM UFS Main Camera Dual 50 MP, f/1.9, (wide), 1/2.0\", 0.8µm, PDAF, OIS (CIPA 6.0) 12 MP, f/2.2, (ultrawide) Features LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, O",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Main Camera Dual 50 MP, f/1.9, (wide), 1/2.0\", 0.8µm, PDAF, OIS (CIPA 6.0) 12 MP, f/2.2, (ultrawide) Features LED flash, HDR, panorama Video 4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS Selfie camera Single 50 MP, f/2.0, 22mm (wide) Video 4K, 1080p, gyro-EIS Sound Loudspeaker Yes, with stereo ",
+        "below": "Features Sensors Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound) Battery Type Si/C Li-Po 12070 mAh Charging 90W wired 27W reverse wired Misc Colors Black, White, Blue/Red Models BRS-AN00 Price About 350 EUR Disclaimer. We can not guarantee that the infor",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB",
+        "below": "Battery Type Si/C Li-Po 12070 mAh Charging 90W wired 27W reverse wired Misc Colors Black, White, Blue/Red Models BRS-AN00 Price About 350 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Win Turbo2 - user opinions and r",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB",
+        "below": "Misc Colors Black, White, Blue/Red Models BRS-AN00 Price About 350 EUR Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Win Turbo2 - user opinions and reviews ? Anonymous Dhx 06 Dec 2026 Silly name, downgraded chipset Reply",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct Bluetooth 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA Positioning GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5) NFC Yes Infrared port Yes Radio No USB USB",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Pictures Compare Opinions Honor Win Turbo2 - user opinions and reviews ? Anonymous Dhx 06 Dec 2026 Silly name, downgraded chipset Reply ? Anonymous 64P 19 Nov 2026 the base model, the next models are all 12",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "1e63bbbf4357",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/honor_win_turbo2_5g-15019.php",
+      "retrieved_at": "2026-12-10T16:11:13+05:30",
+      "release_date_evidence": "Status Available. Released 2026, November 01"
+    },
+    "release_year": 2026,
+    "family_group": "honor win turbo2",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}

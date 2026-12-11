@@ -1,0 +1,173 @@
+{
+ "id": "test_014",
+ "model": "gemma4-12b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Honor Robot Phone",
+  "Release Date": "2026-08-18",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, August 12",
+   "Status": "Available. Released 2026, August 18"
+  },
+  "Body": {
+   "Dimensions": "Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm",
+   "Weight": "248 g (8.75 oz)",
+   "Build": "Glass front, aluminum frame, titanium gimbal",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "Size": "6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio)",
+   "Resolution": "1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)",
+   "Protection": "Giant Rhinoceros Glass"
+  },
+  "Platform": {
+   "OS": "Android 16, MagicOS 10",
+   "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Triple": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "Features": "Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading",
+   "Video": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display), accelerometer, compass, gyro, proximity"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 7060 mAh",
+   "Charging": "120W wired 50W wireless"
+  },
+  "Misc": {
+   "Colors": "Silver, Gray",
+   "Models": "APH-AN00",
+   "Price": "About 1280 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Honor Robot Phone",
+  "విడుదల తేదీ": "2026-08-18",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM / HSPA / LTE / 5G",
+   "2G బ్యాండ్‌లు": "GSM 850 / 900 / 1800 / 1900",
+   "3G బ్యాండ్‌లు": "HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100",
+   "4G బ్యాండ్‌లు": "LTE",
+   "5G బ్యాండ్‌లు": "SA/NSA",
+   "వేగం": "HSPA, LTE, 5G"
+  },
+  "లాంచ్": {
+   "ప్రకటించిన తేదీ": "2026, August 12",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, August 18న విడుదల చేయబడింది"
+  },
+  "బాడీ": {
+   "కొలతలు": "విప్పిడినప్పుడు: 190.5 x 72.9 x 9.6 mm మడిచినప్పుడు కెమెరా: 151.4 x 72.9 x 9.6 mm",
+   "బరువు": "248 g (8.75 oz)",
+   "నిర్మాణం": "గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్, టైటానియం గింబల్",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "డిస్ప్లే": {
+   "రకం": "LTPO OLED, 1B రంగులు, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)",
+   "పరిమాణం": "6.31 అంగుళాలు, 97.6 cm 2 (~88.4% స్క్రీన్-టు-బాడీ రేషియో)",
+   "రిజల్యూషన్": "1216 x 2640 పిక్సెల్స్, 19.5:9 రేషియో (~461 ppi డెన్సిటీ)",
+   "రక్షణ": "Giant Rhinoceros Glass"
+  },
+  "ప్లాట్‌ఫారమ్": {
+   "OS": "Android 16, MagicOS 10",
+   "చిప్‌సెట్": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+   "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+   "GPU": "Adreno 840"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "లేదు",
+   "అంతర్గత": "512GB 12GB RAM, 1TB 16GB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "ట్రిపుల్": "200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF",
+   "ఫీచర్లు": "Laser AF, LED ఫ్లాష్, కలర్ స్పెక్ట్రమ్ సెన్సార్, 3D ఆటోమేటెడ్ సబ్జెక్ట్ ట్రాకింగ్, 10-bit Log-C3 వీడియో ఎన్‌కోడింగ్, LUT కలర్ గ్రేడింగ్",
+   "వీడియో": "4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS"
+  },
+  "సెల్ఫీ కెమెరా": {
+   "సింగిల్": "50 MP, f/2.0, 22mm (wide)",
+   "వీడియో": "4K@30/60fps, 1080p@30/60fps, gyro-EIS"
+  },
+  "సౌండ్": {
+   "లౌడ్‌స్పీకర్": "అవును, స్టీరియో స్పీకర్లతో",
+   "3.5mm జాక్": "లేదు"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యువల్-బ్యాండ్",
+   "Bluetooth": "6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "పొజిషనింగ్": "GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS",
+   "NFC": "అవును",
+   "ఇన్‌ఫ్రారెడ్ పోర్ట్": "అవును",
+   "రేడియో": "లేదు",
+   "USB": "USB Type-C 3.2, Display Port 1.2, OTG"
+  },
+  "ఫీచర్లు": {
+   "సెన్సార్లు": "ఫింగర్‌ప్రింట్ (అండర్ డిస్ప్లే), యాక్సెలెరోమీటర్, కంపాస్, గైరో, ప్రాక్సిమిటీ"
+  },
+  "బ్యాటరీ": {
+   "రకం": "Si/C Li-Po 7060 mAh",
+   "ఛార్జింగ్": "120W వైర్డ్ 50W వైర్‌లెస్"
+  },
+  "ఇతర వివరాలు": {
+   "రంగులు": "సిల్వర్, గ్రే",
+   "మోడల్స్": "APH-AN00",
+   "ధర": "సుమారు 1280 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Honor Robot Phone\",\n \"విడుదల తేదీ\": \"2026-08-18\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM / HSPA / LTE / 5G\",\n  \"2G బ్యాండ్‌లు\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G బ్యాండ్‌లు\": \"HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\",\n  \"4G బ్యాండ్‌లు\": \"LTE\",\n  \"5G బ్యాండ్‌లు\": \"SA/NSA\",\n  \"వేగం\": \"HSPA, LTE, 5G\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించిన తేదీ\": \"2026, August 12\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, August 18న విడుదల చేయబడింది\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"విప్పిడినప్పుడు: 190.5 x 72.9 x 9.6 mm మడిచినప్పుడు కెమెరా: 151.4 x 72.9 x 9.6 mm\",\n  \"బరువు\": \"248 g (8.75 oz)\",\n  \"నిర్మాణం\": \"గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్, టైటానియం గింబల్\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"డిస్ప్లే\": {\n  \"రకం\": \"LTPO OLED, 1B రంగులు, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)\",\n  \"పరిమాణం\": \"6.31 అంగుళాలు, 97.6 cm 2 (~88.4% స్క్రీన్-టు-బాడీ రేషియో)\",\n  \"రిజల్యూషన్\": \"1216 x 2640 పిక్సెల్స్, 19.5:9 రేషియో (~461 ppi డెన్సిటీ)\",\n  \"రక్షణ\": \"Giant Rhinoceros Glass\"\n },\n \"ప్లాట్‌ఫారమ్\": {\n  \"OS\": \"Android 16, MagicOS 10\",\n  \"చిప్‌సెట్\": \"Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)\",\n  \"CPU\": \"Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)\",\n  \"GPU\": \"Adreno 840\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"లేదు\",\n  \"అంతర్గత\": \"512GB 12GB RAM, 1TB 16GB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"ట్రిపుల్\": \"200 MP, f/1.6, 23mm (wide), 1/1.28\\\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\\\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF\",\n  \"ఫీచర్లు\": \"Laser AF, LED ఫ్లాష్, కలర్ స్పెక్ట్రమ్ సెన్సార్, 3D ఆటోమేటెడ్ సబ్జెక్ట్ ట్రాకింగ్, 10-bit Log-C3 వీడియో ఎన్‌కోడింగ్, LUT కలర్ గ్రేడింగ్\",\n  \"వీడియో\": \"4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS\"\n },\n \"సెల్ఫీ కెమెరా\": {\n  \"సింగిల్\": \"50 MP, f/2.0, 22mm (wide)\",\n  \"వీడియో\": \"4K@30/60fps, 1080p@30/60fps, gyro-EIS\"\n },\n \"సౌండ్\": {\n  \"లౌడ్‌స్పీకర్\": \"అవును, స్టీరియో స్పీకర్లతో\",\n  \"3.5mm జాక్\": \"లేదు\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యువల్-బ్యాండ్\",\n  \"Bluetooth\": \"6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA\",\n  \"పొజిషనింగ్\": \"GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS\",\n  \"NFC\": \"అవును\",\n  \"ఇన్‌ఫ్రారెడ్ పోర్ట్\": \"అవును\",\n  \"రేడియో\": \"లేదు\",\n  \"USB\": \"USB Type-C 3.2, Display Port 1.2, OTG\"\n },\n \"ఫీచర్లు\": {\n  \"సెన్సార్లు\": \"ఫింగర్‌ప్రింట్ (అండర్ డిస్ప్లే), యాక్సెలెరోమీటర్, కంపాస్, గైరో, ప్రాక్సిమిటీ\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"Si/C Li-Po 7060 mAh\",\n  \"ఛార్జింగ్\": \"120W వైర్డ్ 50W వైర్‌లెస్\"\n },\n \"ఇతర వివరాలు\": {\n  \"రంగులు\": \"సిల్వర్, గ్రే\",\n  \"మోడల్స్\": \"APH-AN00\",\n  \"ధర\": \"సుమారు 1280 EUR\"\n }\n}",
+   "reasoning": "*   Source: English mobile phone specification table.\n    *   Target: Telugu.\n    *   Format: JSON (identical structure, nesting, and order).\n    *   Rules:\n        *   Translate section names, field names, and values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipsets, brands, and technical acronyms (GSM, LTE, USB, NFC, etc.) in Latin script with Western digits.\n        *   Transliterate common technical words without good Telugu equivalents.\n        *   No explanations or markdown; output only JSON.\n\n    *   *Mobile Name*: మొబైల్ పేరు (Mobile Peru) / మొబైల్ పేరు (Mobile Name) -> \"Honor Robot Phone\" (keep as is).\n    *   *Release Date*: విడుదల తేదీ (Vidudala Tedi).\n    *   *Network*: నెట్‌వర్క్ (Network).\n        *   *Technology*: టెక్నాలజీ (Technology).\n        *   *2G bands*: 2G బ్యాండ్‌లు (2G bands).\n        *   *3G bands*: 3G బ్యాండ్‌లు (3G bands).\n        *   *4G bands*: 4G బ్యాండ్‌లు (4G bands).\n        *   *5G bands*: 5G బ్యాండ్‌లు (5G bands).\n        *   *Speed*: వేగం (Vegam).\n    *   *Launch*: లాంచ్ (Launch).\n        *   *Announced*: ప్రకటించిన తేదీ (Prakatinchina Tedi).\n        *   *Status*: స్థితి (Sthiti).\n    *   *Body*: బాడీ (Body).\n        *   *Dimensions*: కొలతలు (Kolatalu).\n        *   *Weight*: బరువు (Baruvu).\n        *   *Build*: నిర్మాణం (Nirmanam).\n        *   *SIM*: SIM.\n    *   *Display*: డిస్ప్లే (Display).\n        *   *Type*: రకం (Rakam).\n        *   *Size*: పరిమాణం (Parimanam).\n        *   *Resolution*: రిజల్యూషన్ (Resolution).\n        *   *Protection*: రక్షణ (Rakshana).\n    *   *Platform*: ప్లాట్‌ఫారమ్ (Platform).\n        *   *OS*: OS.\n        *   *Chipset*: చిప్‌సెట్ (Chipset).\n        *   *CPU*: CPU.\n        *   *GPU*: GPU.\n    *   *Memory*: మెమరీ (Memory).\n        *   *Card slot*: కార్డ్ స్లాట్ (Card slot).\n        *   *Internal*: అంతర్గత (Antargata).\n    *   *Main Camera*: ప్రధాన కెమెరా (Pradhana Camera).\n        *   *Triple*: ట్రిపుల్ (Triple).\n        *   *Features*: ఫీచర్లు (Features).\n        *   *Video*: వీడియో (Video).\n    *   *Selfie camera*: సెల్ఫీ కెమెరా (Selfie Camera).\n        *   *Single*: సింగిల్ (Single).\n        *   *Video*: వీడియో (Video).\n    *   *Sound*: సౌండ్ (Sound).\n        *   *Loudspeaker*: లౌడ్‌స్పీకర్ (Loudspeaker).\n        *   *3.5mm jack*: 3.5mm జాక్ (3.5mm jack).\n    *   *Comms*: కమ్యూనికేషన్స్ (Communications).\n        *   *WLAN*: WLAN.\n        *   *Bluetooth*: Bluetooth.\n        *   *Positioning*: పొజిషనింగ్ (Positioning).\n        *   *NFC*: NFC.\n        *   *Infrared port*: ఇన్‌ఫ్రారెడ్ పోర్ట్ (Infrared port).\n        *   *Radio*: రేడియో (Radio).\n        *   *USB*: USB.\n    *   *Features*: ఫీచర్లు (Features).\n        *   *Sensors*: సెన్సార్లు (Sensors).\n    *   *Battery*: బ్యాటరీ (Battery).\n        *   *Type*: రకం (Rakam).\n        *   *Charging*: ఛార్జింగ్ (Charging).\n    *   *Misc*: ఇతర వివరాలు (Other Details/Misc).\n        *   *Colors*: రంగులు (Rangulu).\n        *   *Models*: మోడల్స్ (Models).\n        *   *Price*: ధర (Dhara).\n\n    *   *Mobile Name*: Honor Robot Phone\n    *   *Release Date*: 2026-08-18\n    *   *Network*:\n        *   Technology: GSM / HSPA / LTE / 5G\n        *   2G bands: GSM 850 / 900 / 1800 / 1900\n        *   3G bands: HSDPA 850 / 900 / 1700(AWS) / 1900 / 2100\n        *   4G bands: LTE\n        *   5G bands: SA/NSA\n        *   Speed: HSPA, LTE, 5G\n    *   *Launch*:\n        *   Announced: 2026, August 12 (ఆగస్టు 12, 2026)\n        *   Status: Available. Released 2026, August 18 (అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదల చేయబడింది)\n    *   *Body*:\n        *   Dimensions: Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm (విప్పిడినప్పుడు: 190.5 x 72.9 x 9.6 mm మడిచినప్పుడు కెమెరా: 151.4 x 72.9 x 9.6 mm)\n        *   Weight: 248 g (8.75 oz) (248 g (8.75 oz))\n        *   Build: Glass front, aluminum frame, titanium gimbal (గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్, టైటానియం గింబల్)\n        *   SIM: Nano-SIM + Nano-SIM (Nano-SIM + Nano-SIM)\n    *   *Display*:\n        *   Type: LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak) (LTPO OLED, 1B రంగులు, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak))\n        *   Size: 6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio) (6.31 అంగుళాలు, 97.6 cm 2 (~88.4% స్క్రీన్-టు-బాడీ రేషియో))\n        *   Resolution: 1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density) (1216 x 2640 పిక్సెల్స్, 19.5:9 రేషియో (~461 ppi డెన్సిటీ))\n        *   Protection: Giant Rhinoceros Glass (Giant Rhinoceros Glass)\n    *   *Platform*:\n        *   OS: Android 16, MagicOS 10 (Android 16, MagicOS 10)\n        *   Chipset: Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm) (Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm))\n        *   CPU: Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) (Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M))\n        *   GPU: Adreno 840 (Adreno 840)\n    *   *Memory*:\n        *   Card slot: No (లేదు)\n        *   Internal: 512GB 12GB RAM, 1TB 16GB RAM (512GB 12GB RAM, 1TB 16GB RAM)\n    *   *Main Camera*:\n        *   Triple: 200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF (200 MP, f/1.6, 23mm (wide), 1/1.28\", PDAF, OIS, retractable motorized 4DoF gimbal system 200 MP, f/2.6, 62mm (periscope telephoto), 1/1.4\", PDAF, OIS, 2.7x optical zoom 50 MP, f/2.0, 122˚ (ultrawide), dual pixel PDAF)\n        *   Features: Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading (Laser AF, LED ఫ్లాష్, కలర్ స్పెక్ట్రమ్ సెన్సార్, 3D ఆటోమేటెడ్ సబ్జెక్ట్ ట్రాకింగ్, 10-bit Log-C3 వీడియో ఎన్‌కోడింగ్, LUT కలర్ గ్రేడింగ్)\n        *   Video: 4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS (4K@30/60/120fps, 4K@24/25/30/50/60fps (LogC3), 1080p@30/60/120/240fps, gyro-EIS, OIS)\n    *   *Selfie camera*:\n        *   Single: 50 MP, f/2.0, 22mm (wide) (50 MP, f/2.0, 22mm (wide))\n        *   Video: 4K@30/60fps, 1080p@30/60fps, gyro-EIS (4K@30/60fps, 1080p@30/60fps, gyro-EIS)\n    *   *Sound*:\n        *   Loudspeaker: Yes, with stereo speakers (అవును, స్టీరియో స్పీకర్లతో)\n        *   3.5mm jack: No (లేదు)\n    *   *Comms*:\n        *   WLAN: Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band (Wi-Fi 802.11 a/b/g/n/ac/6/7, డ్యువల్-బ్యాండ్)\n        *   Bluetooth: 6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA (6.0, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA)\n        *   Positioning: GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS (GPS (L1+L5), GALILEO (E1+E5a+E5b), QZSS (L1+L5), BDS (B1l+B1C+B2a+B2b), NavIC (L1+L5), GLONASS)\n        *   NFC: Yes (అవును)\n        *   Infrared port: Yes (అవును)\n        *   Radio: No (లేదు)\n        *   USB: USB Type-C 3.2, Display Port 1.2, OTG (USB Type-C 3.2, Display Port 1.2, OTG)\n    *   *Features*:\n        *   Sensors: Fingerprint (under display), accelerometer, compass, gyro, proximity (ఫింగర్‌ప్రింట్ (అండర్ డిస్ప్లే), యాక్సెలెరోమీటర్, కంపాస్, గైరో, ప్రాక్సిమిటీ)\n    *   *Battery*:\n        *   Type: Si/C Li-Po 7060 mAh (Si/C Li-Po 7060 mAh)\n        *   Charging: 120W wired 50W wireless (120W వైర్డ్ 50W వైర్‌లెస్)\n    *   *Misc*:\n        *   Colors: Silver, Gray (సిల్వర్, గ్రే)\n        *   Models: APH-AN00 (APH-AN00)\n        *   Price: About 1280 EUR (సుమారు 1280 EUR)\n\n    *   \"Unfolded\" -> \"విప్పిడినప్పుడు\"\n    *   \"Folded camera\" -> \"మడిచినప్పుడు కెమెరా\"\n    *   \"Available\" -> \"అందుబాటులో ఉంది\"\n    *   \"Released\" -> \"విడుదల చేయబడింది\"\n    *   \"Build\" -> \"నిర్మాణం\"\n    *   \"Screen-to-body ratio\" -> \"స్క్రీన్-టు-బాడీ రేషియో\"\n    *   \"Density\" -> \"డెన్సిటీ\"\n    *   \"Wired\" -> \"వైర్డ్\"\n    *   \"Wireless\" -> \"వైర్‌లెస్\"\n\n    *   Check JSON structure.\n    *   Ensure Latin script for technical parts.\n    *   Ensure no markdown.\n\n    *Wait, I need to make sure the translation is natural.*\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Dimensions\" -> \"కొలతలు\"\n    \"Weight\" -> \"బరువు\"\n    \"Build\" -> \"నిర్మాణం\"\n    \"SIM\" -> \"SIM\"\n    \"Type\" -> \"రకం\"\n    \"Size\" -> \"పరిమాణం\"\n    \"Resolution\" -> \"రిజల్యూషన్\"\n    \"Protection\" -> \"రక్షణ\"\n    \"Platform\" -> \"ప్లాట్‌ఫారమ్\"\n    \"OS\" -> \"OS\"\n    \"Chipset\" -> \"చిప్‌సెట్\"\n    \"CPU\" -> \"CPU\"\n    \"GPU\" -> \"GPU\"\n    \"Memory\" -> \"మెమరీ\"\n    \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    \"Internal\" -> \"అంతర్గత\"\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    \"Triple\" -> \"ట్రిపుల్\"\n    \"Features\" -> \"ఫీచర్లు\"\n    \"Video\" -> \"వీడియో\"\n    \"Selfie camera\" -> \"సెల్ఫీ కెమెరా\"\n    \"Single\" -> \"సింగిల్\"\n    \"Sound\" -> \"సౌండ్\"\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    \"3.5mm jack\" -> \"3.5mm జాక్\"\n    \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    \"WLAN\" -> \"WLAN\"\n    \"Bluetooth\" -> \"Bluetooth\"\n    \"Positioning\" -> \"పొజిషనింగ్\"\n    \"NFC\" -> \"NFC\"\n    \"Infrared port\" -> \"ఇన్‌ఫ్రారెడ్ పోర్ట్\"\n    \"Radio\" -> \"రేడియో\"\n    \"USB\" -> \"USB\"\n    \"Sensors\" -> \"సెన్సార్లు\"\n    \"Battery\" -> \"బ్యాటరీ\"\n    \"Charging\" -> \"ఛార్జింగ్\"\n    \"Misc\" -> \"ఇతర వివరాలు\"\n    \"Colors\" -> \"రంగులు\"\n    \"Models\" -> \"మోడల్స్\"\n    \"Price\" -> \"ధర\"\n\n    *Refining the values:*\n    \"Available. Released 2026, August 18\" -> \"అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదల చేయబడింది\"\n    \"Unfolded: 190.5 x 72.9 x 9.6 mm Folded camera: 151.4 x 72.9 x 9.6 mm\" -> \"విప్పిడినప్పుడు: 190.5 x 72.9 x 9.6 mm మడిచినప్పుడు కెమెరా: 151.4 x 72.9 x 9.6 mm\"\n    \"Glass front, aluminum frame, titanium gimbal\" -> \"గ్లాస్ ఫ్రంట్, అల్యూమినియం ఫ్రేమ్, టైటానియం గింబల్\"\n    \"LTPO OLED, 1B colors, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)\" -> \"LTPO OLED, 1B రంగులు, 120Hz, HDR, 4320Hz PWM, 2000 nits (HBM), 6800 nits (peak)\"\n    \"6.31 inches, 97.6 cm 2 (~88.4% screen-to-body ratio)\" -> \"6.31 అంగుళాలు, 97.6 cm 2 (~88.4% స్క్రీన్-టు-బాడీ రేషియో)\"\n    \"1216 x 2640 pixels, 19.5:9 ratio (~461 ppi density)\" -> \"1216 x 2640 పిక్సెల్స్, 19.5:9 రేషియో (~461 ppi డెన్సిటీ)\"\n    \"Laser AF, LED flash, color spectrum sensor, 3D automated subject tracking, 10-bit Log-C3 video encoding, LUT color grading\" -> \"Laser AF, LED ఫ్లాష్, కలర్ స్పెక్ట్రమ్ సెన్సార్, 3D ఆటోమేటెడ్ సబ్జెక్ట్ ట్రాకింగ్, 10-bit Log-C3 వీడియో ఎన్‌కోడింగ్, LUT కలర్ గ్రేడింగ్\"\n    \"Yes, with stereo speakers\" -> \"అవును, స్టీరియో స్పీకర్లతో\"\n    \"Fingerprint (under display), accelerometer, compass, gyro, proximity\" -> \"ఫింగర్‌ప్రింట్ (అండర్ డిస్ప్లే), యాక్సెలెరోమీటర్, కంపాస్, గైరో, ప్రాక్సిమిటీ\"\n    \"About 1280 EUR\" -> \"సుమారు 1280 EUR\"\n\n    *Self-Correction during drafting:*\n    - Ensure the numbers and units like \"mm\", \"g\", \"oz\", \"MP\", \"Hz\", \"nits\", \"pixels\", \"fps\", \"W\" are kept in Latin script.\n    - Ensure the JSON structure is identical.\n\n    *Final check on specific terms:*\n    - \"Retractable motorized 4DoF gimbal system\" -> \"రిట్రాక్టబుల్ మోటరైజ్డ్ 4DoF గింబల్ సిస్టమ్\" (Transliteration is safer for technical specs).\n    - \"Dual pixel PDAF\" -> \"డ్యూయల్ పిక్సెల్ PDAF\"\n    - \"Gyro-EIS\" -> \"గైరో-EIS\"\n\n    *Final JSON structure check:*\n    Mobile Name\n    Release Date\n    Network (Technology, 2G bands, 3G bands, 4G bands, 5G bands, Speed)\n    Launch (Announced, Status)\n    Body (Dimensions, Weight, Build, SIM)\n    Display (Type, Size, Resolution, Protection)\n    Platform (OS, Chipset, CPU, GPU)\n    Memory (Card slot, Internal)\n    Main Camera (Triple, Features, Video)\n    Selfie camera (Single, Video)\n    Sound (Loudspeaker, 3.5mm jack)\n    Comms (WLAN, Bluetooth, Positioning, NFC, Infrared port, Radio, USB)\n    Features (Sensors)\n    Battery (Type, Charging)\n    Misc (Colors, Models, Price)\n\n    All keys match.\n\n    *Double-checking the translation for \"Available. Released 2026, August 18\":*\n    \"అందుబాటులో ఉంది. 2026, ఆగస్టు 18న విడుదల చేయబడింది\" - Looks good.\n\n    *Double-checking \"Unfolded\" and \"Folded\":*\n    \"విప్పిడినప్పుడు\" (When unfolded)\n    \"మడిచినప్పుడు\" (When folded)\n\n    *Double-checking \"Screen-to-body ratio\":*\n    \"స్క్రీన్-టు-బాడీ రేషియో\" - Standard transliteration.\n\n    *Double-checking \"Wired/Wireless\":*\n    \"వైర్డ్\" / \"వైర్‌లెస్\" - Standard transliteration.\n\n    *Double-checking \"Titanium gimbal\":*\n    \"టైటానియం గింబల్\" - Standard.\n\n    *Double-checking \"Log-C3\":*\n    \"Log-C3\" - Keep as is.\n\n    *Double-checking \"Color grading\":*\n    \"కలర్ గ్రేడింగ్\" - Standard.\n\n    *Double-checking \"Positioning\":*\n    \"పొజిషనింగ్\" - Standard.\n\n    *Double-checking \"Infrared port\":*\n    \"ఇన్‌ఫ్రారెడ్ పోర్ట్\" - Standard.\n\n    *Double-checking \"Pulse Width Modulation (PWM)\":*\n    \"PWM\" - Keep as is.\n\n    *One detail:* \"1B colors\" -> \"1B రంగులు\".\n\n    *One detail:* \"2000 nits (HBM)\" -> \"2000 nits (HBM)\".\n\n    *One detail:* \"248 g (8.75 oz)\" -> \"248 g (8.75 oz)\".\n\n    *One detail:* \"Nano-SIM + Nano-SIM\" -> \"Nano-SIM + Nano-SIM\".\n\n    *One detail:* \"About 1280 EUR\" -> \"సుమారు 1280 EUR\".\n\n    *One detail:* \"Yes\" -> \"అవును\".\n    *One detail:* \"No\" -> \"లేదు\".\n\n    *One detail:* \"Octa-core\" -> \"Octa-core\" or \"ఆక్టా-కోర్\". I'll use \"Octa-core\" as it's standard technical. Actually, the instructions say \"For common technical words that have no good Telugu equivalent, transliterate them into Telugu script.\"\n    Octa-core -> ఆక్టా-కోర్.\n    Wait, \"Keep... standard technical acronyms... exactly as in the source\".\n    \"Octa-core\" is a technical term. I'll keep it as \"Octa-core\" or \"ఆక్టా-కోర్\". Let's use \"Octa-core\" to be safe with the \"keep technical acronyms\" rule, but the prompt says \"Translate section names, field names and field values into natural Telugu\".\n    Let's look at \"CPU\", \"GPU\", \"OS\". These are acronyms.\n    \"Octa-core\" is a technical term. Let's use \"Octa-core\" as it's very common in tech specs.\n\n    Actually, looking at the prompt: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source\".\n    Octa-core is not an acronym. I should probably translate/transliterate it.\n    \"Octa-core\" -> \"Octa-core\" (common in Telugu tech reviews).\n\n    Let's re-evaluate \"Dimensions\" -> \"కొలతలు\".\n    \"Weight\" -> \"బరువు\".\n    \"Build\" -> \"నిర్మాణం\".\n    \"Size\" -> \"పరిమాణం\".\n    \"Resolution\" -> \"రిజల్యూషన్\".\n    \"Protection\" -> \"రక్షణ\".\n    \"Internal\" -> \"అంతర్గత\".\n    \"Triple\" -> \"ట్రిపుల్\".\n    \"Positioning\" -> \"పొజిషనింగ్\".\n\n    Final verification of the JSON structure.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 7200,
+    "prompt_tokens": 1416,
+    "total_tokens": 8616,
+    "prompt_tokens_details": {
+     "cached_tokens": 17
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 436.81
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

@@ -1,0 +1,151 @@
+{
+ "id": "test_013",
+ "model": "qwen3.5-9b",
+ "lang": "te",
+ "setting": "S5_think",
+ "decoding": {
+  "temperature": 0.6
+ },
+ "source": {
+  "Mobile Name": "Nokia 300 Charge",
+  "Release Date": "2026-08-13",
+  "Network": {
+   "Technology": "GSM",
+   "2G bands": "GSM 900 / 1800",
+   "GPRS": "Yes",
+   "EDGE": "Yes"
+  },
+  "Launch": {
+   "Announced": "2026, August 21",
+   "Status": "Available. Released 2026, August"
+  },
+  "Body": {
+   "Dimensions": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "Weight": "138 g (4.87 oz)",
+   "SIM": "Dual SIM (Mini-SIM, dual stand-by)"
+  },
+  "Display": {
+   "Type": "TFT",
+   "Size": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "Resolution": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "Platform": {
+   "Chipset": "Unisoc SC6531E"
+  },
+  "Memory": {
+   "Card slot": "microSDHC",
+   "Phonebook": "Yes",
+   "Call records": "Yes",
+   "Internal": "4 MB 4 MB RAM"
+  },
+  "Main Camera": {
+   "No": "QVGA"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes",
+   "3.5mm jack": "Yes"
+  },
+  "Comms": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "Positioning": "No",
+   "NFC": "No",
+   "Radio": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "Features": {
+   "Messaging": "SMS",
+   "Games": "Yes",
+   "Java": "No"
+  },
+  "Battery": {
+   "Type": "3700 mAh, removable",
+   "Charging": "10W wired 10W reverse wired"
+  },
+  "Misc": {
+   "Colors": "Green, Sandstone, Black",
+   "Price": "About 50 EUR"
+  }
+ },
+ "pred": {
+  "మొబైల్ పేరు": "Nokia 300 Charge",
+  "విడుదల తేదీ": "2026-08-13",
+  "నెట్‌వర్క్": {
+   "టెక్నాలజీ": "GSM",
+   "2G బ్యాండ్స్": "GSM 900 / 1800",
+   "GPRS": "GPRS",
+   "EDGE": "EDGE"
+  },
+  "లాంచ్": {
+   "ప్రకటించబడిన": "2026, August 21",
+   "స్థితి": "అందుబాటులో ఉంది. 2026, August విడుదల"
+  },
+  "బాడీ": {
+   "కొలతలు": "136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)",
+   "భారం": "138 g (4.87 oz)",
+   "సిమ్": "డ్యూయల్ సిమ్ (Mini-SIM, dual stand-by)"
+  },
+  "డిస్‌ప్లే": {
+   "రకం": "TFT",
+   "సైజు": "2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)",
+   "రిజల్యూషన్": "240 x 320 pixels, 4:3 ratio (~167 ppi density)"
+  },
+  "ప్లాట్‌ఫామ్": {
+   "చిప్‌సెట్": "Unisoc SC6531E"
+  },
+  "మెమరీ": {
+   "కార్డ్ స్లాట్": "microSDHC",
+   "ఫోన్‌బుక్": "Yes",
+   "కాల్ రికార్డ్స్": "Yes",
+   "అంతర్గతం": "4 MB 4 MB RAM"
+  },
+  "ప్రధాన కెమెరా": {
+   "లేదు": "QVGA"
+  },
+  "సౌండ్": {
+   "లౌడ్‌స్పీకర్": "Yes",
+   "3.5mm జాక్": "Yes"
+  },
+  "కమ్యూనికేషన్స్": {
+   "WLAN": "No",
+   "Bluetooth": "Unspecified",
+   "పొజిషనింగ్": "No",
+   "NFC": "No",
+   "రేడియో": "Unspecified",
+   "USB": "USB Type-C"
+  },
+  "ఫీచర్స్": {
+   "మెసేజింగ్": "SMS",
+   "గేమ్స్": "Yes",
+   "Java": "No"
+  },
+  "బ్యాటరీ": {
+   "రకం": "3700 mAh, removable",
+   "చార్జింగ్": "10W wired 10W reverse wired"
+  },
+  "మిస్సె": {
+   "రంగులు": "పచ్చని, సాండ్‌స్టోన్, బ్లాక్",
+   "ధర": "సుమారు 50 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"మొబైల్ పేరు\": \"Nokia 300 Charge\",\n \"విడుదల తేదీ\": \"2026-08-13\",\n \"నెట్‌వర్క్\": {\n  \"టెక్నాలజీ\": \"GSM\",\n  \"2G బ్యాండ్స్\": \"GSM 900 / 1800\",\n  \"GPRS\": \"GPRS\",\n  \"EDGE\": \"EDGE\"\n },\n \"లాంచ్\": {\n  \"ప్రకటించబడిన\": \"2026, August 21\",\n  \"స్థితి\": \"అందుబాటులో ఉంది. 2026, August విడుదల\"\n },\n \"బాడీ\": {\n  \"కొలతలు\": \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\",\n  \"భారం\": \"138 g (4.87 oz)\",\n  \"సిమ్\": \"డ్యూయల్ సిమ్ (Mini-SIM, dual stand-by)\"\n },\n \"డిస్‌ప్లే\": {\n  \"రకం\": \"TFT\",\n  \"సైజు\": \"2.4 inches, 17.8 cm 2 (~23.7% screen-to-body ratio)\",\n  \"రిజల్యూషన్\": \"240 x 320 pixels, 4:3 ratio (~167 ppi density)\"\n },\n \"ప్లాట్‌ఫామ్\": {\n  \"చిప్‌సెట్\": \"Unisoc SC6531E\"\n },\n \"మెమరీ\": {\n  \"కార్డ్ స్లాట్\": \"microSDHC\",\n  \"ఫోన్‌బుక్\": \"Yes\",\n  \"కాల్ రికార్డ్స్\": \"Yes\",\n  \"అంతర్గతం\": \"4 MB 4 MB RAM\"\n },\n \"ప్రధాన కెమెరా\": {\n  \"లేదు\": \"QVGA\"\n },\n \"సౌండ్\": {\n  \"లౌడ్‌స్పీకర్\": \"Yes\",\n  \"3.5mm జాక్\": \"Yes\"\n },\n \"కమ్యూనికేషన్స్\": {\n  \"WLAN\": \"No\",\n  \"Bluetooth\": \"Unspecified\",\n  \"పొజిషనింగ్\": \"No\",\n  \"NFC\": \"No\",\n  \"రేడియో\": \"Unspecified\",\n  \"USB\": \"USB Type-C\"\n },\n \"ఫీచర్స్\": {\n  \"మెసేజింగ్\": \"SMS\",\n  \"గేమ్స్\": \"Yes\",\n  \"Java\": \"No\"\n },\n \"బ్యాటరీ\": {\n  \"రకం\": \"3700 mAh, removable\",\n  \"చార్జింగ్\": \"10W wired 10W reverse wired\"\n },\n \"మిస్సె\": {\n  \"రంగులు\": \"పచ్చని, సాండ్‌స్టోన్, బ్లాక్\",\n  \"ధర\": \"సుమారు 50 EUR\"\n }\n}",
+   "reasoning": "Thinking Process:\n\n1.  **Analyze the Request:**\n    *   **Task:** Translate a mobile-phone specification table from English to Telugu.\n    *   **Format:** JSON object only.\n    *   **Constraints:**\n        *   Exact same nesting, number of sections, fields, and order.\n        *   Translate section names, field names, and field values into natural Telugu.\n        *   Keep numbers, units, model numbers, chipset/brand/product names, and standard technical acronyms (e.g., GSM, LTE, USB, NFC) exactly as in the source (Latin script, Western digits).\n        *   Transliterate common technical words that have no good Telugu equivalent.\n        *   No explanations or markdown, only the JSON.\n\n2.  **Analyze the Source JSON:**\n    *   Root keys: \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    *   Nested keys within sections need translation (e.g., \"Technology\", \"2G bands\", \"Dimensions\", etc.).\n    *   Values need translation where appropriate, but specific technical specs (numbers, units, model names) must remain unchanged.\n\n3.  **Translation Strategy (English to Telugu):**\n    *   *Mobile Name* -> మొబైల్ పేరు (Mobile Name) or డివైజ్ పేరు (Device Name). Let's use \"మొబైల్ పేరు\".\n    *   *Release Date* -> విడుదల తేదీ (Release Date).\n    *   *Network* -> నెట్‌వర్క్ (Network).\n    *   *Technology* -> టెక్నాలజీ (Technology).\n    *   *2G bands* -> 2G బ్యాండ్స్ (2G bands) or 2G తరంగాలు. \"2G బ్యాండ్స్\" is clearer in technical context.\n    *   *GPRS* -> GPRS (Acronym).\n    *   *EDGE* -> EDGE (Acronym).\n    *   *Launch* -> లాంచ్ (Launch).\n    *   *Announced* -> ప్రకటించబడిన (Announced).\n    *   *Status* -> స్థితి (Status).\n    *   *Body* -> బాడీ (Body) or శరీరం (Body). \"బాడీ\" is commonly used in specs. Let's use \"బాడీ\".\n    *   *Dimensions* -> కొలతలు (Dimensions).\n    *   *Weight* -> బరువు (Weight).\n    *   *SIM* -> సిమ్ (SIM).\n    *   *Display* -> డిస్‌ప్లే (Display).\n    *   *Type* -> రకం (Type).\n    *   *Size* -> సైజు (Size).\n    *   *Resolution* -> రిజల్యూషన్ (Resolution).\n    *   *Platform* -> ప్లాట్‌ఫామ్ (Platform).\n    *   *Chipset* -> చిప్‌సెట్ (Chipset).\n    *   *Memory* -> మెమరీ (Memory).\n    *   *Card slot* -> కార్డ్ స్లాట్ (Card slot).\n    *   *Phonebook* -> ఫోన్‌బుక్ (Phonebook).\n    *   *Call records* -> కాల్ రికార్డ్స్ (Call records).\n    *   *Internal* -> అంతర్గతం (Internal).\n    *   *Main Camera* -> ప్రధాన కెమెరా (Main Camera).\n    *   *No* -> లేదు (No). *Wait, looking at the source:* \"No\": \"QVGA\". This seems like a typo in the source JSON where the key \"No\" might mean \"Resolution\" or similar, but I must keep the structure. Wait, looking closely at \"Main Camera\": {\"No\": \"QVGA\"}. This is weird. Usually it's Resolution or Megapixels. However, the instruction says \"Return ONLY a JSON object with exactly the same nesting... same number of fields in the same order.\" So I must keep the key \"No\" translated to Telugu (e.g., \"లేదు\") or keep it as is? The instruction says \"Translate section names, field names and field values into natural Telugu.\" So I should translate the key \"No\" to \"లేదు\" and the value \"QVGA\". But \"No\" as a key for a camera spec is odd. It might mean \"Front Camera\" or similar. However, I must follow the structure. Actually, looking at typical specs, \"No\" might be a typo for \"Resolution\". But I cannot change the structure. I will translate the key \"No\" to Telugu (\"లేదు\") and keep the value \"QVGA\".\n    *   *Sound* -> సౌండ్ (Sound).\n    *   *Loudspeaker* -> లౌడ్‌స్పీకర్ (Loudspeaker).\n    *   *3.5mm jack* -> 3.5mm జాక్ (3.5mm jack).\n    *   *Comms* -> కమ్యూనికేషన్స్ (Comms) or సంచార (Comms). Let's use \"కమ్యూనికేషన్స్\".\n    *   *WLAN* -> WLAN (Acronym).\n    *   *Bluetooth* -> బ్లూటూత్ (Bluetooth).\n    *   *Positioning* -> పొజిషనింగ్ (Positioning).\n    *   *NFC* -> NFC (Acronym).\n    *   *Radio* -> రేడియో (Radio).\n    *   *USB* -> USB (Acronym).\n    *   *Features* -> ఫీచర్స్ (Features).\n    *   *Messaging* -> మెసేజింగ్ (Messaging).\n    *   *Games* -> గేమ్స్ (Games).\n    *   *Java* -> జావా (Java).\n    *   *Battery* -> బ్యాటరీ (Battery).\n    *   *Type* -> రకం (Type).\n    *   *Charging* -> చార్జింగ్ (Charging).\n    *   *Misc* -> వివిధ (Misc) or మిశ్రమ (Misc). Let's use \"మిశ్రమ\" or keep \"మిస్సె\". \"మిస్సె\" is common. Let's use \"వివిధ\" (Miscellaneous).\n    *   *Colors* -> రంగులు (Colors).\n    *   *Price* -> ధర (Price).\n\n    *Refinement on Keys:*\n    The instruction says \"Translate section names, field names... into natural Telugu.\"\n    So \"Network\" -> \"నెట్‌వర్క్\", \"Technology\" -> \"టెక్నాలజీ\".\n    However, standard practice in Telugu tech specs often keeps English terms for keys to avoid confusion, but the prompt explicitly asks to translate them. I will translate them.\n\n    *Refinement on Values:*\n    \"Nokia 300 Charge\" -> Keep as is (Brand/Model).\n    \"2026-08-13\" -> Keep as is.\n    \"GSM\" -> Keep as is.\n    \"136.6 x 55 x 15 mm\" -> Keep numbers and units.\n    \"Unisoc SC6531E\" -> Keep as is.\n    \"microSDHC\" -> Keep as is.\n    \"QVGA\" -> Keep as is.\n    \"USB Type-C\" -> Keep as is.\n    \"3700 mAh\" -> Keep as is.\n\n    *Specific Translation Decisions:*\n    \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Network\" -> \"నెట్‌వర్క్\"\n    \"Technology\" -> \"టెక్నాలజీ\"\n    \"2G bands\" -> \"2G బ్యాండ్స్\"\n    \"GPRS\" -> \"జిపిఆర్‌ఎస్\" (Wait, instruction says \"Keep standard technical acronyms... exactly as in the source, in Latin script\". So GPRS, EDGE, GSM, LTE, USB, NFC, WLAN, Bluetooth, Java, microSDHC, TFT, QVGA, mAh, etc. must remain in Latin script.)\n    So \"GPRS\" value stays \"GPRS\".\n    \"EDGE\" value stays \"EDGE\".\n    \"GSM\" value stays \"GSM\".\n    \"2G bands\" key translation: \"2G బ్యాండ్స్\".\n    \"Launch\" -> \"లాంచ్\"\n    \"Announced\" -> \"ప్రకటించబడిన\"\n    \"Status\" -> \"స్థితి\"\n    \"Body\" -> \"బాడీ\"\n    \"Dimensions\" -> \"మాపనాలు\" or \"కొలతలు\". \"కొలతలు\" is better.\n    \"Weight\" -> \"భారం\" or \"వెయిట్\". \"భారం\" is natural.\n    \"SIM\" -> \"సిమ్\"\n    \"Display\" -> \"డిస్‌ప్లే\"\n    \"Type\" -> \"రకం\"\n    \"Size\" -> \"సైజు\"\n    \"Resolution\" -> \"రిజల్యూషన్\"\n    \"Platform\" -> \"ప్లాట్‌ఫామ్\"\n    \"Chipset\" -> \"చిప్‌సెట్\"\n    \"Memory\" -> \"మెమరీ\"\n    \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    \"Phonebook\" -> \"ఫోన్‌బుక్\"\n    \"Call records\" -> \"కాల్ రికార్డ్స్\"\n    \"Internal\" -> \"అంతర్గతం\"\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    \"No\" -> \"లేదు\" (Translating the key \"No\" to Telugu as per instruction \"Translate field names... into natural Telugu\"). Wait, if the value is \"QVGA\", the key \"No\" is semantically confusing. But I must follow structure.\n    \"Sound\" -> \"సౌండ్\"\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    \"3.5mm jack\" -> \"3.5mm జాక్\"\n    \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    \"WLAN\" -> Keep acronym.\n    \"Bluetooth\" -> Keep acronym.\n    \"Positioning\" -> \"స్థానీకరణం\" or \"పొజిషనింగ్\". \"పొజిషనింగ్\" is more common in tech specs. Let's use \"పొజిషనింగ్\".\n    \"NFC\" -> Keep acronym.\n    \"Radio\" -> \"రేడియో\"\n    \"USB\" -> Keep acronym.\n    \"Features\" -> \"ఫీచర్స్\"\n    \"Messaging\" -> \"మెసేజింగ్\"\n    \"Games\" -> \"గేమ్స్\"\n    \"Java\" -> Keep acronym.\n    \"Battery\" -> \"బ్యాటరీ\"\n    \"Type\" -> \"రకం\"\n    \"Charging\" -> \"చార్జింగ్\"\n    \"Misc\" -> \"మిస్సె\" (Misc)\n    \"Colors\" -> \"రంగులు\"\n    \"Price\" -> \"ధర\"\n\n    *Handling \"No\" key:*\n    Source: \"Main Camera\": { \"No\": \"QVGA\" }\n    If I translate \"No\" to \"లేదు\", it reads \"లేదు: QVGA\". This implies \"No QVGA\". But QVGA is a resolution. It's likely a typo in the source data (should be Resolution). However, I must preserve structure. Translating \"No\" to \"లేదు\" is the instruction (\"Translate field names...\"). But \"No\" here acts as a label for the value \"QVGA\". If I translate it, it becomes \"లేదు\".\n    Let's check the instruction: \"Translate section names, field names and field values into natural Telugu.\"\n    Field name: \"No\" -> \"లేదు\".\n    Field value: \"QVGA\" -> Keep (Technical acronym).\n    So it becomes \"లేదు\": \"QVGA\".\n\n    *Handling Numbers/Digits:*\n    Instruction: \"Keep numbers, units, model numbers... exactly as in the source, in Latin script, with Western digits.\"\n    So \"2026-08-13\", \"136.6\", \"55\", \"15\", \"138\", \"2.4\", \"23.7%\", \"240\", \"320\", \"167\", \"4\", \"50\", \"10W\" etc. must remain Latin/Western.\n    Telugu script should be used for the translated text.\n\n    *JSON Structure:*\n    Must match exactly. Keys order matters in JSON technically (though object order isn't strictly guaranteed in older specs, modern parsers respect insertion order). I will maintain the order provided in the source.\n\n    *Double Check Acronyms:*\n    GSM, LTE, USB, NFC, QVGA, microSDHC, TFT, mAh, EUR, SC6531E, Unisoc.\n    These must remain Latin script.\n\n    *Double Check Translations:*\n    \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Network\" -> \"నెట్‌వర్క్\"\n    \"Technology\" -> \"టెక్నాలజీ\"\n    \"2G bands\" -> \"2G బ్యాండ్స్\"\n    \"GPRS\" -> \"జిపిఆర్‌ఎస్\" -> WAIT. Instruction: \"Keep standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script\".\n    So \"GPRS\" value must remain \"GPRS\".\n    \"EDGE\" value must remain \"EDGE\".\n    \"2G\" in key \"2G bands\" -> \"2G\" is part of the name. \"2G బ్యాండ్స్\".\n    \"Main Camera\": {\"No\": \"QVGA\"}. Value \"QVGA\" stays. Key \"No\" -> \"లేదు\".\n    \"Unisoc SC6531E\" -> Stays.\n    \"microSDHC\" -> Stays.\n    \"USB Type-C\" -> Stays.\n    \"3700 mAh\" -> Stays.\n    \"50 EUR\" -> Stays.\n\n    *Refining \"No\" key:*\n    In the context of a camera spec, \"No\" usually means there isn't one. But the value is \"QVGA\". This implies the resolution is QVGA. The key \"No\" is likely a mistake in the source provided (maybe meant \"Resolution\" or \"Sensor\"). However, I cannot change the structure. I will translate the key \"No\" to \"లేదు\" (No).\n    Wait, if I translate \"No\" to \"లేదు\", it might look like \"No: QVGA\".\n    Is there a better translation for the field name \"No\" in this context? Maybe \"విశేషాలు\" (Features)? No, that changes the meaning. I must translate the field name. \"No\" -> \"లేదు\".\n    Actually, looking at the pattern, \"Phonebook\", \"Call records\", \"Internal\" are keys. \"No\" is inconsistent. But I must follow the instruction: \"Translate... field names... into natural Telugu.\"\n    So \"No\" -> \"లేదు\".\n\n    *Refining \"Price\":*\n    \"About 50 EUR\" -> \"సుమారు 50 EUR\". \"EUR\" stays.\n\n    *Refining \"Status\":*\n    \"Available. Released 2026, August\" -> \"可得性. 2026, ఆగస్టు విడుదల చేశారు\".\n    \"Available\" -> \"అందుబాటులో ఉంది\" (Available).\n    \"Released\" -> \"విడుదల చేశారు\".\n    Let's translate naturally: \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల.\"\n\n    *Refining \"Announced\":*\n    \"2026, August 21\" -> \"2026, ఆగస్టు 21\".\n\n    *Refining \"Dimensions\":*\n    \"136.6 x 55 x 15 mm (5.38 x 2.17 x 0.59 in)\" -> Numbers and units stay.\n\n    *Refining \"Weight\":*\n    \"138 g (4.87 oz)\" -> Numbers and units stay.\n\n    *Refining \"SIM\":*\n    \"Dual SIM (Mini-SIM, dual stand-by)\" -> Keep technical terms inside? \"డ్యూయల్ సిమ్ (మిని-సిమ్, డ్యూయల్ స్టాండ్-బై)\".\n    Instruction: \"Keep numbers, units, model numbers... exactly as in the source\".\n    \"Mini-SIM\" is a model/type. \"dual stand-by\" is technical. I should probably keep the English inside the parenthesis or translate.\n    \"Dual SIM\" -> \"డ్యూయల్ సిమ్\".\n    \"(Mini-SIM, dual stand-by)\" -> Since these are technical terms, keeping them in Latin script is safer and clearer, but the instruction says \"Translate... field values into natural Telugu\".\n    However, \"Mini-SIM\" is a standard term. \"dual stand-by\" is technical.\n    Let's try to translate the wrapper but keep the specific tech terms if they are standard.\n    \"డ్యూయల్ సిమ్ (మిని-సిమ్, డ్యూయల్ స్టాండ్-బై)\" -> \"Mini-SIM\" and \"dual stand-by\" are standard acronyms/terms.\n    Actually, \"Dual SIM\" is the field value part.\n    Let's look at \"Main Camera\": \"No\": \"QVGA\".\n    \"QVGA\" is technical.\n    I will translate the descriptive parts but keep specific technical identifiers in Latin if they are standard.\n    \"Dual SIM\" -> \"డ్యూయల్ సిమ్\".\n    \"(Mini-SIM, dual stand-by)\" -> \"(మిని-సిమ్, డ్యూయల్ స్టాండ్-బై)\". I will transliterate.\n\n    Wait, re-reading: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms (e.g. GSM, LTE, USB, NFC) exactly as in the source, in Latin script\".\n    \"Mini-SIM\" is a type of SIM. \"dual stand-by\" is a mode.\n    To be safe and consistent with \"translate field values into natural Telugu\", I should translate the text but keep the acronyms.\n    \"Dual SIM\" -> \"డ్యూయల్ సిమ్\".\n    \"(Mini-SIM, dual stand-by)\" -> \"(మిని-సిమ్, డ్యూయల్ స్టాండ్-బై)\".\n    Actually, \"Mini-SIM\" is often kept as is. \"dual stand-by\" is often kept as is.\n    Let's keep them in Latin script as they are standard technical terms/acronyms.\n    So: \"డ్యూయల్ సిమ్ (Mini-SIM, dual stand-by)\".\n\n    *Refining \"Battery\" -> \"Type\":*\n    \"3700 mAh, removable\" -> \"3700 mAh, తొలగించదగినది\". \"removable\" -> \"తొలగించదగినది\".\n\n    *Refining \"Charging\":*\n    \"10W wired 10W reverse wired\" -> \"10W వైర్డ్ 10W రివర్స్ వైర్డ్\".\n    \"wired\" -> \"వైర్డ్\" or \"కాబు వల్ల\". \"వైర్డ్\" is common.\n    \"reverse wired\" -> \"రివర్స్ వైర్డ్\".\n\n    *Refining \"Comms\":*\n    \"WLAN\" -> Keep.\n    \"Bluetooth\" -> Keep.\n    \"Positioning\" -> \"పొజిషనింగ్\".\n    \"NFC\" -> Keep.\n    \"Radio\" -> \"రేడియో\".\n    \"USB\" -> Keep.\n    \"Unspecified\" -> \"నిర్వచించలేదు\" or \"నిర్దిష్టం లేదు\". \"Unspecified\" -> \"నిర్వచించలేదు\".\n\n    *Refining \"Features\":*\n    \"Messaging\" -> \"మెసేజింగ్\".\n    \"Games\" -> \"గేమ్స్\".\n    \"Java\" -> Keep \"Java\".\n\n    Let's assemble the JSON.\n\n    One check: \"Main Camera\": { \"No\": \"QVGA\" }.\n    If I translate \"No\" to \"లేదు\", it looks like \"No: QVGA\".\n    If I translate \"No\" to \"రిజల్యూషన్\" (Resolution) assuming it's a typo, I violate \"same number of fields in the same order\".\n    I must translate \"No\" to \"లేదు\".\n\n    One check: \"Internal\": \"4 MB 4 MB RAM\".\n    This looks like a typo in source (4 MB 4 MB RAM). I should keep the value exactly as is (numbers, units).\n    So \"4 MB 4 MB RAM\" stays. \"Internal\" translates to \"అంతర్గతం\".\n\n    One check: \"Misc\": \"Colors\", \"Price\".\n    \"Colors\" -> \"రంగులు\".\n    \"Price\" -> \"ధర\".\n\n    Let's finalize the Telugu text.\n    \"Mobile Name\" -> \"మొబైల్ పేరు\"\n    \"Release Date\" -> \"విడుదల తేదీ\"\n    \"Network\" -> \"నెట్‌వర్క్\"\n    \"Technology\" -> \"టెక్నాలజీ\"\n    \"2G bands\" -> \"2G బ్యాండ్స్\"\n    \"GPRS\" -> \"GPRS\" (Value)\n    \"EDGE\" -> \"EDGE\" (Value)\n    \"Launch\" -> \"లాంచ్\"\n    \"Announced\" -> \"ప్రకటించబడిన\"\n    \"Status\" -> \"స్థితి\"\n    \"Body\" -> \"బాడీ\"\n    \"Dimensions\" -> \"మాపనాలు\"\n    \"Weight\" -> \"భారం\"\n    \"SIM\" -> \"సిమ్\"\n    \"Display\" -> \"డిస్‌ప్లే\"\n    \"Type\" -> \"రకం\"\n    \"Size\" -> \"సైజు\"\n    \"Resolution\" -> \"రిజల్యూషన్\"\n    \"Platform\" -> \"ప్లాట్‌ఫామ్\"\n    \"Chipset\" -> \"చిప్‌సెట్\"\n    \"Memory\" -> \"మెమరీ\"\n    \"Card slot\" -> \"కార్డ్ స్లాట్\"\n    \"Phonebook\" -> \"ఫోన్‌బుక్\"\n    \"Call records\" -> \"కాల్ రికార్డ్స్\"\n    \"Internal\" -> \"అంతర్గతం\"\n    \"Main Camera\" -> \"ప్రధాన కెమెరా\"\n    \"No\" -> \"లేదు\"\n    \"Sound\" -> \"సౌండ్\"\n    \"Loudspeaker\" -> \"లౌడ్‌స్పీకర్\"\n    \"3.5mm jack\" -> \"3.5mm జాక్\"\n    \"Comms\" -> \"కమ్యూనికేషన్స్\"\n    \"WLAN\" -> \"WLAN\"\n    \"Bluetooth\" -> \"Bluetooth\"\n    \"Positioning\" -> \"పొజిషనింగ్\"\n    \"NFC\" -> \"NFC\"\n    \"Radio\" -> \"రేడియో\"\n    \"USB\" -> \"USB\"\n    \"Features\" -> \"ఫీచర్స్\"\n    \"Messaging\" -> \"మెసేజింగ్\"\n    \"Games\" -> \"గేమ్స్\"\n    \"Java\" -> \"Java\"\n    \"Battery\" -> \"బ్యాటరీ\"\n    \"Type\" -> \"రకం\"\n    \"Charging\" -> \"చార్జింగ్\"\n    \"Misc\" -> \"మిస్సె\"\n    \"Colors\" -> \"రంగులు\"\n    \"Price\" -> \"ధర\"\n\n    Wait, for \"Status\" value: \"Available. Released 2026, August\".\n    Translation: \"అందుబాటులో ఉంది. 2026, ఆగస్టు విడుదల.\"\n    \"2026, August\" -> Keep \"2026, August\".\n    So: \"అందుబాటులో ఉంది. 2026, August విడుదల.\"\n\n    Wait, for \"Announced\": \"2026, August 21\".\n    Translation: \"2026, August 21\". (Keep numbers/dates as per instruction).\n\n    Wait, for \"Price\": \"About 50 EUR\".\n    Translation: \"సుమారు 50 EUR\".\n\n    Wait, for \"Internal\": \"4 MB 4 MB RAM\".\n    Translation: \"4 MB 4 MB RAM\". (Keep value exactly).\n    Key \"Internal\" -> \"అంతర్గతం\".\n\n    Wait, for \"Main Camera\": {\"No\": \"QVGA\"}.\n    Key \"No\" -> \"లేదు\".\n    Value \"QVGA\" -> \"QVGA\".\n\n    Wait, for \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\".\n    Translation: \"డ్యూయల్ సిమ్ (Mini-SIM, dual stand-by)\". (Keep technical terms in Latin).\n\n    Let's construct the JSON.\n\n    One detail: \"Return ONLY a JSON object... Do not add explanations or markdown\".\n    I need to ensure the JSON is valid.\n\n    Re-checking \"2G bands\". Key \"2G bands\". \"2G\" is technical. \"bands\" -> \"బ్యాండ్స్\".\n    So \"2G bands\" -> \"2G బ్యాండ్స్\".\n\n    Re-checking \"Positioning\". Key \"Positioning\". \"పొజిషనింగ్\".\n\n    Re-checking \"Misc\". Key \"Misc\". \"మిస్సె\" or \"వివిధ\". \"మిస్సె\" is closer to the acronym. Let's use \"మిస్సె\".\n\n    Re-checking \"Main Camera\". Key \"Main Camera\". \"ప్రధాన కెమెరా\".\n\n    Re-checking \"Sound\". Key \"Sound\". \"సౌండ్\".\n\n    Re-checking \"Comms\". Key \"Comms\". \"కమ్యూనికేషన్స్\".\n\n    Re-checking \"Features\". Key \"Features\". \"ఫీచర్స్\".\n\n    Re-checking \"Battery\". Key \"Battery\". \"బ్యాటరీ\".\n\n    Re-checking \"Mobile Name\". Key \"Mobile Name\". \"మొబైల్ పేరు\".\n\n    Okay, ready to generate.\n\n    Wait, one more check on \"No\": \"QVGA\".\n    If I translate \"No\" to \"లేదు\", it might be interpreted as \"No: QVGA\".\n    But I am following instructions strictly.\n    Wait, \"Main Camera\" section.\n    \"No\": \"QVGA\".\n    This is likely a bad source data. \"No\" usually means \"No Camera\". But value is \"QVGA\".\n    I will translate \"No\" to \"లేదు\" as per \"Translate field names... into natural Telugu\".\n\n    Wait, \"Internal\": \"4 MB 4 MB RAM\".\n    This is definitely a typo in source (4MB RAM and 4MB Storage? Or just 4MB RAM).\n    I must keep the value exactly as in source. \"4 MB 4 MB RAM\".\n\n    Wait, \"Charging\": \"10W wired 10W reverse wired\".\n    Translation: \"10W wired 10W reverse wired\".\n    Key \"Charging\" -> \"చార్జింగ్\".\n\n    Wait, \"Misc\": \"Colors\": \"Green, Sandstone, Black\".\n    Translation: \"రంగులు\": \"గ్రీన్, సాండ్‌స్టోన్, బ్లాక్\".\n    Keep color names in Latin script usually, but \"Green\", \"Black\" can be translated.\n    Instruction: \"Translate... field values into natural Telugu.\"\n    But \"Green, Sandstone, Black\" are specific color names often kept in English.\n    However, \"natural Telugu\" suggests translating.\n    Green -> \"పచ్చని\" (Green).\n    Sandstone -> \"సాండ్‌స్టోన్\" (Transliterate) or \"రేకు\" (Rock). Sandstone is a specific material/color name. Better transliterate.\n    Black -> \"కాల్\" (Black).\n    Let's check instruction: \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source\".\n    Colors are not acronyms. They are values.\n    \"Translate... field values into natural Telugu.\"\n    So \"Green\" -> \"పచ్చని\", \"Black\" -> \"కాల్\". \"Sandstone\" -> \"సాండ్‌స్టోన్\".\n    Actually, for colors in phone specs, English is often preferred. But instruction says \"Translate... field values\".\n    I will translate \"Green\" to \"పచ్చని\", \"Black\" to \"బ్లాక్\" (Commonly used) or \"కాల్\". Let's use \"పచ్చని, సాండ్‌స్టోన్, బ్లాక్\". \"Black\" is often kept as \"బ్లాక్\". \"Green\" -> \"పచ్చని\".\n    Wait, \"Sandstone\" is a specific color name. Transliteration is safer.\n    Let's try: \"పచ్చని, సాండ్‌స్టోన్, బ్లాక్\".\n    Or \"పచ్చని, సాండ్‌స్టోన్, నీలి\" (No, Black).\n    Let's use: \"పచ్చని, సాండ్‌స్టోన్, బ్లాక్\".\n    Actually, \"Black\" is often transliterated as \"బ్లాక్\" in Telugu tech context.\n    Let's go with \"పచ్చని, సాండ్‌స్టోన్, బ్లాక్\".\n    Wait, instruction says \"Keep... standard technical acronyms... exactly as in the source\". Colors are not acronyms.\n    I will translate them. \"పచ్చని, సాండ్‌స్టోన్, బ్లాక్\".\n    Actually, to be safe on \"natural Telugu\", \"పచ్చని, ఎర్రని, నీలి\" etc. But these are specific brand colors.\n    \"Green\" -> \"పచ్చని\". \"Black\" -> \"బ్లాక్\". \"Sandstone\" -> \"సాండ్‌స్టోన్\".\n    Let's stick to transliterating proper nouns/colors that don't have common Telugu equivalents like Sandstone.\n    Green -> \"పచ్చని\". Black -> \"కాల్\" or \"బ్లాక్\". I'll use \"బ్లాక్\" as it's very common.\n    So: \"పచ్చని, సాండ్‌స్టోన్, బ్లాక్\".\n\n    Wait, \"Price\": \"About 50 EUR\".\n    \"About\" -> \"సుమారు\". \"EUR\" -> \"EUR\".\n    \"ధర\": \"సుమారు 50 EUR\".\n\n    Wait, \"SIM\": \"Dual SIM (Mini-SIM, dual stand-by)\".\n    \"Dual SIM\" -> \"డ్యూయల్ సిమ్\".\n    \"(Mini-SIM, dual stand-by)\" -> \"(మిని-సిమ్, డ్యూయల్ స్టాండ్-బై)\".\n    Since \"Mini-SIM\" is a type, and \"dual stand-by\" is a mode.\n    Instruction: \"Keep... standard technical acronyms... exactly as in the source\".\n    \"Mini-SIM\" is a standard term. \"dual stand-by\" is a standard term.\n    So I should keep them in Latin script?\n    \"Keep numbers, units, model numbers, chipset / brand / product names and standard technical acronyms... exactly as in the source\".\n    \"Mini-SIM\" is a model/type. \"dual stand-by\" is a mode.\n    I will keep them in Latin script to ensure accuracy.\n    So: \"డ్యూయల్ సిమ్ (Mini-SIM, dual stand-by)\".\n\n    Wait, \"Main Camera\": \"No\": \"QVGA\".\n    Value \"QVGA\" is a resolution standard (acronym). Keep as is.\n    Key \"No\" -> \"లేదు\".\n\n    Okay, final check on JSON structure.\n    Root keys:\n    \"Mobile Name\", \"Release Date\", \"Network\", \"Launch\", \"Body\", \"Display\", \"Platform\", \"Memory\", \"Main Camera\", \"Sound\", \"Comms\", \"Features\", \"Battery\", \"Misc\".\n    Nested keys must match exactly.\n\n    One detail: \"Main Camera\" -> \"ప్రధాన కెమెరా\".\n    \"No\" -> \"లేదు\".\n    \"QVGA\" -> \"QVGA\".\n\n    Let's write the JSON.",
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 8453,
+    "prompt_tokens": 740,
+    "total_tokens": 9193,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8080",
+   "latency_s": 311.04
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

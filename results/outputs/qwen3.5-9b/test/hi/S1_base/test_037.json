@@ -1,0 +1,171 @@
+{
+ "id": "test_037",
+ "model": "qwen3.5-9b",
+ "lang": "hi",
+ "setting": "S1_base",
+ "decoding": {
+  "temperature": 0.0
+ },
+ "source": {
+  "Mobile Name": "Honor Win2",
+  "Release Date": "2026-11-01",
+  "Network": {
+   "Technology": "GSM / HSPA / LTE / 5G",
+   "2G bands": "GSM 850 / 900 / 1800 / 1900",
+   "3G bands": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G bands": "LTE",
+   "5G bands": "SA/NSA",
+   "Speed": "HSPA, LTE, 5G"
+  },
+  "Launch": {
+   "Announced": "2026, October 21",
+   "Status": "Available. Released 2026, November 01"
+  },
+  "Body": {
+   "Dimensions": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "Weight": "237 g (8.36 oz)",
+   "Build": "Glass front, aluminum frame",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "Display": {
+   "Type": "AMOLED, 1B colors, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+   "Size": "6.89 inches, 116.9 cm 2 (~92.0% screen-to-body ratio)",
+   "Resolution": "1440 x 3104 pixels, 19.5:9 ratio (~497 ppi density)"
+  },
+  "Platform": {
+   "OS": "Android 17, MagicOS 11",
+   "Chipset": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "Memory": {
+   "Card slot": "No",
+   "Internal": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+   "Dual": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF",
+   "Features": "LED flash, HDR, panorama",
+   "Video": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "Selfie camera": {
+   "Single": "50 MP, f/2.0, 22mm (wide)",
+   "Video": "4K, 1080p, gyro-EIS"
+  },
+  "Sound": {
+   "Loudspeaker": "Yes, with stereo speakers",
+   "3.5mm jack": "No"
+  },
+  "Comms": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "Positioning": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "Yes",
+   "Infrared port": "Yes",
+   "Radio": "No",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "Features": {
+   "Sensors": "Fingerprint (under display, ultrasonic), accelerometer, gyro, compass, proximity (ultrasound)"
+  },
+  "Battery": {
+   "Type": "Si/C Li-Po 10100 mAh",
+   "Charging": "100W wired 80W wireless 27W reverse wired Reverse wireless"
+  },
+  "Misc": {
+   "Colors": "Black, White, Blue/Red",
+   "Models": "BRM-AN00",
+   "Price": "About 730 EUR"
+  }
+ },
+ "pred": {
+  "मोबाइल का नाम": "Honor Win2",
+  "रिलीज़ तारीख": "2026-11-01",
+  "नेटवर्क": {
+   "तकनीक": "GSM / HSPA / LTE / 5G",
+   "2G बैंड": "GSM 850 / 900 / 1800 / 1900",
+   "3G बैंड": "HSDPA 850 / 900 / 1900 / 2100",
+   "4G बैंड": "LTE",
+   "5G बैंड": "SA/NSA",
+   "स्पीड": "HSPA, LTE, 5G"
+  },
+  "लॉन्च": {
+   "घोषित": "2026, 21 अक्टूबर",
+   "स्थिति": "उपलब्ध। 2026, 01 नवंबर को रिलीज़ हुआ"
+  },
+  "शरीर": {
+   "आयाम": "163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)",
+   "वजन": "237 g (8.36 oz)",
+   "निर्माण": "ग्लास फ्रंट, एल्यूमीनियम फ्रेम",
+   "SIM": "Nano-SIM + Nano-SIM"
+  },
+  "डिस्प्ले": {
+   "प्रकार": "AMOLED, 1B रंग, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)",
+   "आकार": "6.89 इंच, 116.9 cm 2 (~92.0% स्क्रीन-टू-बॉडी अनुपात)",
+   "रिज़ॉल्यूशन": "1440 x 3104 पिक्सेल, 19.5:9 अनुपात (~497 ppi घनत्व)"
+  },
+  "प्लेटफॉर्म": {
+   "ऑपरेटिंग सिस्टम": "Android 17, MagicOS 11",
+   "चिपसेट": "Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)",
+   "CPU": "Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)",
+   "GPU": "Adreno 850"
+  },
+  "मेमोरी": {
+   "कार्ड स्लॉट": "नहीं",
+   "आंतरिक": "256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "मुख्य कैमरा": {
+   "ड्यूल": "200 MP, f/1.9, (wide), 1/1.4\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF",
+   "विशेषताएं": "LED फ्लैश, HDR, पैनोरामा",
+   "वीडियो": "4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS"
+  },
+  "सेल्फी कैमरा": {
+   "सिंगल": "50 MP, f/2.0, 22mm (wide)",
+   "वीडियो": "4K, 1080p, gyro-EIS"
+  },
+  "साउंड": {
+   "लॉउडस्पीकर": "हाँ, स्टीरियो स्पीकर के साथ",
+   "3.5mm जैक": "नहीं"
+  },
+  "संचार": {
+   "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct",
+   "Bluetooth": "6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA",
+   "पोजीशनिंग": "GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)",
+   "NFC": "हाँ",
+   "इन्फ्रारेड पोर्ट": "हाँ",
+   "रेडियो": "नहीं",
+   "USB": "USB Type-C 3.2, OTG"
+  },
+  "विशेषताएं": {
+   "सेंसर्स": "फिंगरप्रिंट (अंडर डिस्प्ले, अल्ट्रासोनिक), एक्सेलेरोमीटर, ज़ाय्रो, कंपास, प्रॉक्सिमिटी (अल्ट्रासाउंड)"
+  },
+  "बैटरी": {
+   "प्रकार": "Si/C Li-Po 10100 mAh",
+   "चार्जिंग": "100W वायरल 80W वायरलेस 27W रिवर्स वायरल Reverse वायरलेस"
+  },
+  "अन्य": {
+   "रंग": "काला, सफेद, नीला/लाल",
+   "मॉडल": "BRM-AN00",
+   "मूल्य": "लगभग 730 EUR"
+  }
+ },
+ "calls": [
+  {
+   "unit": "ALL",
+   "content": "{\n \"मोबाइल का नाम\": \"Honor Win2\",\n \"रिलीज़ तारीख\": \"2026-11-01\",\n \"नेटवर्क\": {\n  \"तकनीक\": \"GSM / HSPA / LTE / 5G\",\n  \"2G बैंड\": \"GSM 850 / 900 / 1800 / 1900\",\n  \"3G बैंड\": \"HSDPA 850 / 900 / 1900 / 2100\",\n  \"4G बैंड\": \"LTE\",\n  \"5G बैंड\": \"SA/NSA\",\n  \"स्पीड\": \"HSPA, LTE, 5G\"\n },\n \"लॉन्च\": {\n  \"घोषित\": \"2026, 21 अक्टूबर\",\n  \"स्थिति\": \"उपलब्ध। 2026, 01 नवंबर को रिलीज़ हुआ\"\n },\n \"शरीर\": {\n  \"आयाम\": \"163 x 78 x 8.5 mm (6.42 x 3.07 x 0.33 in)\",\n  \"वजन\": \"237 g (8.36 oz)\",\n  \"निर्माण\": \"ग्लास फ्रंट, एल्यूमीनियम फ्रेम\",\n  \"SIM\": \"Nano-SIM + Nano-SIM\"\n },\n \"डिस्प्ले\": {\n  \"प्रकार\": \"AMOLED, 1B रंग, 185Hz, 5920Hz PWM, Dolby Vision, HDR Vivid, 2000 nits (HBM), 10000 nits (local HDR peak)\",\n  \"आकार\": \"6.89 इंच, 116.9 cm 2 (~92.0% स्क्रीन-टू-बॉडी अनुपात)\",\n  \"रिज़ॉल्यूशन\": \"1440 x 3104 पिक्सेल, 19.5:9 अनुपात (~497 ppi घनत्व)\"\n },\n \"प्लेटफॉर्म\": {\n  \"ऑपरेटिंग सिस्टम\": \"Android 17, MagicOS 11\",\n  \"चिपसेट\": \"Qualcomm SM8975 Snapdragon 8 Elite Extreme Gen 6 (2 nm)\",\n  \"CPU\": \"Octa-core (2x5.01 GHz Prime + 3x4.03 GHz Performance + 3x3.74 GHz Performance)\",\n  \"GPU\": \"Adreno 850\"\n },\n \"मेमोरी\": {\n  \"कार्ड स्लॉट\": \"नहीं\",\n  \"आंतरिक\": \"256GB 12GB RAM, 256GB 16GB RAM, 512GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM\"\n },\n \"मुख्य कैमरा\": {\n  \"ड्यूल\": \"200 MP, f/1.9, (wide), 1/1.4\\\", 0.56µm, PDAF, OIS (CIPA 7.0) 12 MP, f/2.2, 112˚ (ultrawide), AF\",\n  \"विशेषताएं\": \"LED फ्लैश, HDR, पैनोरामा\",\n  \"वीडियो\": \"4K@30/60fps, 1080p@30/60/120/240fps; gyro-EIS, OIS\"\n },\n \"सेल्फी कैमरा\": {\n  \"सिंगल\": \"50 MP, f/2.0, 22mm (wide)\",\n  \"वीडियो\": \"4K, 1080p, gyro-EIS\"\n },\n \"साउंड\": {\n  \"लॉउडस्पीकर\": \"हाँ, स्टीरियो स्पीकर के साथ\",\n  \"3.5mm जैक\": \"नहीं\"\n },\n \"संचार\": {\n  \"WLAN\": \"Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band, Wi-Fi Direct\",\n  \"Bluetooth\": \"6.3, A2DP, LE, aptX HD, aptX Adaptive, aptX Lossless, LHDC 5, Auracast, ASHA\",\n  \"पोजीशनिंग\": \"GPS (L1+L5), BDS (B1I+B1c+B2a+B2b), GALILEO (E1+E5a+E5b), QZSS (L1+L5), GLONASS, NavIC (L1+L5)\",\n  \"NFC\": \"हाँ\",\n  \"इन्फ्रारेड पोर्ट\": \"हाँ\",\n  \"रेडियो\": \"नहीं\",\n  \"USB\": \"USB Type-C 3.2, OTG\"\n },\n \"विशेषताएं\": {\n  \"सेंसर्स\": \"फिंगरप्रिंट (अंडर डिस्प्ले, अल्ट्रासोनिक), एक्सेलेरोमीटर, ज़ाय्रो, कंपास, प्रॉक्सिमिटी (अल्ट्रासाउंड)\"\n },\n \"बैटरी\": {\n  \"प्रकार\": \"Si/C Li-Po 10100 mAh\",\n  \"चार्जिंग\": \"100W वायरल 80W वायरलेस 27W रिवर्स वायरल Reverse वायरलेस\"\n },\n \"अन्य\": {\n  \"रंग\": \"काला, सफेद, नीला/लाल\",\n  \"मॉडल\": \"BRM-AN00\",\n  \"मूल्य\": \"लगभग 730 EUR\"\n }\n}",
+   "reasoning": null,
+   "finish_reason": "stop",
+   "usage": {
+    "completion_tokens": 1396,
+    "prompt_tokens": 1319,
+    "total_tokens": 2715,
+    "prompt_tokens_details": {
+     "cached_tokens": 15
+    }
+   },
+   "server": "http://127.0.0.1:8081",
+   "latency_s": 45.85
+  }
+ ],
+ "errors": [],
+ "shape_ok": true
+}

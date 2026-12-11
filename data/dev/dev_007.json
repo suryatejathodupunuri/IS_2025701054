@@ -1,0 +1,254 @@
+{
+  "Mobile Name": "ZTE RedMagic Astra 2",
+  "Release Date": "2026-06-30",
+  "Network": {
+    "Technology": "No cellular connectivity",
+    "2G bands": "N/A",
+    "3G bands": "N/A",
+    "4G bands": "N/A",
+    "GPRS": "No",
+    "EDGE": "No"
+  },
+  "Launch": {
+    "Announced": "2026, June 30",
+    "Status": "Available. Released 2026, June 30"
+  },
+  "Body": {
+    "Dimensions": "207.1 x 134.2 x 6.9 mm (8.15 x 5.28 x 0.27 in)",
+    "Weight": "363 g (12.80 oz)",
+    "Build": "Glass front, aluminum frame, aluminum back",
+    "SIM": "No"
+  },
+  "Display": {
+    "Type": "OLED, 1B colors, 185Hz, HDR, 1000 nits (typ), 1600 nits (peak)",
+    "Size": "9.06 inches, 238.3 cm 2 (~85.7% screen-to-body ratio)",
+    "Resolution": "1504 x 2400 pixels, 16:10 ratio (~313 ppi density)",
+    "Protection": "Corning Gorilla Glass 3"
+  },
+  "Platform": {
+    "OS": "Android 16, Redmagic OS 11.5",
+    "Chipset": "Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm)",
+    "CPU": "Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M)",
+    "GPU": "Adreno 840"
+  },
+  "Memory": {
+    "Card slot": "No",
+    "Internal": "256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM"
+  },
+  "Main Camera": {
+    "Single": "13 MP, f/2.2, 25mm (wide), 1/3.06\", 1.12µm, PDAF",
+    "Features": "LED flash, HDR, panorama",
+    "Video": "4K@30fps, 1080p@30fps"
+  },
+  "Selfie camera": {
+    "Single": "9 MP, f/2.2, 26mm (wide), 1/5.7\", 0.7µm",
+    "Video": "1080p@30fps"
+  },
+  "Sound": {
+    "Loudspeaker": "Yes, with stereo speakers",
+    "3.5mm jack": "No"
+  },
+  "Comms": {
+    "WLAN": "Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band",
+    "Bluetooth": "6.0, A2DP, LE",
+    "Positioning": "No",
+    "NFC": "No",
+    "Radio": "No",
+    "USB": "Dual USB Type-C 3.2 Gen2 & USB Type-C 2.0, Display Port, magnetic connector pins"
+  },
+  "Features": {
+    "Sensors": "Fingerprint (side-mounted), accelerometer, gyro, proximity, compass"
+  },
+  "Battery": {
+    "Type": "8300 mAh",
+    "Charging": "75W wired Bypass charging"
+  },
+  "Misc": {
+    "Colors": "Eclipse Black, Starfrost Silver",
+    "Models": "NP06J",
+    "Price": "About 580 EUR"
+  },
+  "Our Tests": {
+    "Performance": "AnTuTu: 3565930 (v10), 4159341 (v11) GeekBench: 11323 (v6) 3DMark: 7838 (Wild Life Extreme)",
+    "Display": "983 nits max brightness (measured)",
+    "Loudspeaker": "-24.8 LUFS (Very good)",
+    "Battery": "Active use score 10:25h"
+  },
+  "Page Context": [
+    {
+      "table_id": "spec_table_01",
+      "caption": "",
+      "context": {
+        "above": "Also known as RedMagic Gaming Tablet 5 Pro for China",
+        "below": "Launch Announced 2026, June 30 Status Available. Released 2026, June 30 Body Dimensions 207.1 x 134.2 x 6.9 mm (8.15 x 5.28 x 0.27 in) Weight 363 g (12.80 oz) Build Glass front, aluminum frame, aluminum back SIM No IP54 dust protected and water resistant (water splashes) RGB light on the back Aviati",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_02",
+      "caption": "",
+      "context": {
+        "above": "Also known as RedMagic Gaming Tablet 5 Pro for China Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No",
+        "below": "Body Dimensions 207.1 x 134.2 x 6.9 mm (8.15 x 5.28 x 0.27 in) Weight 363 g (12.80 oz) Build Glass front, aluminum frame, aluminum back SIM No IP54 dust protected and water resistant (water splashes) RGB light on the back Aviation-grade aluminum frame Splash resistant Display Type OLED, 1B colors, 1",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_03",
+      "caption": "",
+      "context": {
+        "above": "Also known as RedMagic Gaming Tablet 5 Pro for China Network Technology No cellular connectivity 2G bands N/A 3G bands N/A 4G bands N/A GPRS No EDGE No Launch Announced 2026, June 30 Status Available. Released 2026, June 30",
+        "below": "Display Type OLED, 1B colors, 185Hz, HDR, 1000 nits (typ), 1600 nits (peak) Size 9.06 inches, 238.3 cm 2 (~85.7% screen-to-body ratio) Resolution 1504 x 2400 pixels, 16:10 ratio (~313 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 16, Redmagic OS 11.5 Chipset Qualcomm SM8850-AC ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_04",
+      "caption": "",
+      "context": {
+        "above": "Launch Announced 2026, June 30 Status Available. Released 2026, June 30 Body Dimensions 207.1 x 134.2 x 6.9 mm (8.15 x 5.28 x 0.27 in) Weight 363 g (12.80 oz) Build Glass front, aluminum frame, aluminum back SIM No IP54 dust protected and water resistant (water splashes) RGB light on the back Aviati",
+        "below": "Platform OS Android 16, Redmagic OS 11.5 Chipset Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Pro Main Camera Single 13 ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_05",
+      "caption": "",
+      "context": {
+        "above": "Body Dimensions 207.1 x 134.2 x 6.9 mm (8.15 x 5.28 x 0.27 in) Weight 363 g (12.80 oz) Build Glass front, aluminum frame, aluminum back SIM No IP54 dust protected and water resistant (water splashes) RGB light on the back Aviation-grade aluminum frame Splash resistant Display Type OLED, 1B colors, 1",
+        "below": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Pro Main Camera Single 13 MP, f/2.2, 25mm (wide), 1/3.06\", 1.12µm, PDAF Features LED flash, HDR, panorama Video 4K@30fps, 1080p@30fps Selfie camera Single 9 MP, f/2.2, 26mm (wide), 1/5.7\", 0.7µm Video 1080p@30fps Sound",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_06",
+      "caption": "",
+      "context": {
+        "above": "Display Type OLED, 1B colors, 185Hz, HDR, 1000 nits (typ), 1600 nits (peak) Size 9.06 inches, 238.3 cm 2 (~85.7% screen-to-body ratio) Resolution 1504 x 2400 pixels, 16:10 ratio (~313 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 16, Redmagic OS 11.5 Chipset Qualcomm SM8850-AC ",
+        "below": "Main Camera Single 13 MP, f/2.2, 25mm (wide), 1/3.06\", 1.12µm, PDAF Features LED flash, HDR, panorama Video 4K@30fps, 1080p@30fps Selfie camera Single 9 MP, f/2.2, 26mm (wide), 1/5.7\", 0.7µm Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Snapdragon Sound Comms WLAN Wi-Fi",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_07",
+      "caption": "",
+      "context": {
+        "above": "Display Type OLED, 1B colors, 185Hz, HDR, 1000 nits (typ), 1600 nits (peak) Size 9.06 inches, 238.3 cm 2 (~85.7% screen-to-body ratio) Resolution 1504 x 2400 pixels, 16:10 ratio (~313 ppi density) Protection Corning Gorilla Glass 3 Platform OS Android 16, Redmagic OS 11.5 Chipset Qualcomm SM8850-AC ",
+        "below": "Selfie camera Single 9 MP, f/2.2, 26mm (wide), 1/5.7\", 0.7µm Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Snapdragon Sound Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB Dual USB Type-C 3.2 Gen2 & USB Type-C",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_08",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, Redmagic OS 11.5 Chipset Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Pro Main Camera Single 13 ",
+        "below": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Snapdragon Sound Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB Dual USB Type-C 3.2 Gen2 & USB Type-C 2.0, Display Port, magnetic connector pins Features Sensors Fingerprint (side-",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_09",
+      "caption": "",
+      "context": {
+        "above": "Platform OS Android 16, Redmagic OS 11.5 Chipset Qualcomm SM8850-AC Snapdragon 8 Elite Gen 5 (3 nm) CPU Octa-core (2x4.6 GHz Oryon V3 Phoenix L + 6x3.62 GHz Oryon V3 Phoenix M) GPU Adreno 840 Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Pro Main Camera Single 13 ",
+        "below": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB Dual USB Type-C 3.2 Gen2 & USB Type-C 2.0, Display Port, magnetic connector pins Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 8300 mAh Cha",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_10",
+      "caption": "",
+      "context": {
+        "above": "Memory Card slot No Internal 256GB 12GB RAM, 512GB 16GB RAM, 1TB 16GB RAM UFS 4.1 Pro Main Camera Single 13 MP, f/2.2, 25mm (wide), 1/3.06\", 1.12µm, PDAF Features LED flash, HDR, panorama Video 4K@30fps, 1080p@30fps Selfie camera Single 9 MP, f/2.2, 26mm (wide), 1/5.7\", 0.7µm Video 1080p@30fps Sound",
+        "below": "Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 8300 mAh Charging 75W wired Bypass charging Misc Colors Eclipse Black, Starfrost Silver Models NP06J Price About 580 EUR Our Tests Performance AnTuTu: 3565930 (v10), 4159341 (v11) GeekBench: 11323 (v6) ",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_11",
+      "caption": "",
+      "context": {
+        "above": "Selfie camera Single 9 MP, f/2.2, 26mm (wide), 1/5.7\", 0.7µm Video 1080p@30fps Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Snapdragon Sound Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB Dual USB Type-C 3.2 Gen2 & USB Type-C",
+        "below": "Battery Type 8300 mAh Charging 75W wired Bypass charging Misc Colors Eclipse Black, Starfrost Silver Models NP06J Price About 580 EUR Our Tests Performance AnTuTu: 3565930 (v10), 4159341 (v11) GeekBench: 11323 (v6) 3DMark: 7838 (Wild Life Extreme) Display 983 nits max brightness (measured) Loudspeak",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_12",
+      "caption": "",
+      "context": {
+        "above": "Sound Loudspeaker Yes, with stereo speakers 3.5mm jack No Snapdragon Sound Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB Dual USB Type-C 3.2 Gen2 & USB Type-C 2.0, Display Port, magnetic connector pins Features Sensors Fingerprint (side-",
+        "below": "Misc Colors Eclipse Black, Starfrost Silver Models NP06J Price About 580 EUR Our Tests Performance AnTuTu: 3565930 (v10), 4159341 (v11) GeekBench: 11323 (v6) 3DMark: 7838 (Wild Life Extreme) Display 983 nits max brightness (measured) Loudspeaker -24.8 LUFS (Very good) Battery Active use score 10:25h",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_13",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB Dual USB Type-C 3.2 Gen2 & USB Type-C 2.0, Display Port, magnetic connector pins Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 8300 mAh Cha",
+        "below": "Our Tests Performance AnTuTu: 3565930 (v10), 4159341 (v11) GeekBench: 11323 (v6) 3DMark: 7838 (Wild Life Extreme) Display 983 nits max brightness (measured) Loudspeaker -24.8 LUFS (Very good) Battery Active use score 10:25h Disclaimer. We can not guarantee that the information on this page is 100% c",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    },
+    {
+      "table_id": "spec_table_14",
+      "caption": "",
+      "context": {
+        "above": "Comms WLAN Wi-Fi 802.11 a/b/g/n/ac/6/7, dual-band Bluetooth 6.0, A2DP, LE Positioning No NFC No Radio No USB Dual USB Type-C 3.2 Gen2 & USB Type-C 2.0, Display Port, magnetic connector pins Features Sensors Fingerprint (side-mounted), accelerometer, gyro, proximity, compass Battery Type 8300 mAh Cha",
+        "below": "Disclaimer. We can not guarantee that the information on this page is 100% correct. Read more Review Pictures Compare Opinions",
+        "window_blocks": 5,
+        "character_limit": 300
+      }
+    }
+  ],
+  "_metadata": {
+    "schema_version": "1.2",
+    "record_id": "efd498affca2",
+    "source": {
+      "site": "GSMArena",
+      "url": "https://www.gsmarena.com/zte_redmagic_gaming_tablet_5_pro-14762.php",
+      "retrieved_at": "2026-12-10T16:23:06+05:30",
+      "release_date_evidence": "Status Available. Released 2026, June 30"
+    },
+    "release_year": 2026,
+    "family_group": "zte redmagic astra 2",
+    "extraction": {
+      "method": "HTML specification tables mapped to nested category/field/value JSON",
+      "context_window_blocks": 5,
+      "context_character_limit": 300,
+      "preserves": [
+        "mobile name",
+        "release date",
+        "all detected specification sections",
+        "field labels",
+        "field values",
+        "nested section grouping",
+        "repeated field values",
+        "table captions",
+        "adjacent page context"
+      ]
+    },
+    "quality_flags": {
+      "manual_verification_required": true,
+      "notes": [
+        "Only content represented in the fetched GSMArena HTML can be extracted.",
+        "Verify the record against its source page before treating it as gold-standard data."
+      ]
+    }
+  }
+}
